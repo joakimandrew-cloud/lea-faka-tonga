@@ -4,20 +4,21 @@ import { okinafy } from '@app/lib/okinafy.js'
  * lesson's own parsed blocks (its tables and example lines); only the English
  * past-tense glosses are composed here.
  */
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, MotionConfig, motion as Motion } from 'motion/react'
 import T from '../T.jsx'
-import { LOOP_HOLD_MS, stillPage, useAutoTurn } from '../../figure-engine/lib/clock.js'
+import { COUNT_MS, countTurn, roundTurn, stillPage, useAutoTurn } from '../../figure-engine/lib/clock.js'
 
 const strip = s => s.replace(/^\*|\*$/g, '').trim()
 const PAST = { eat: 'ate', drink: 'drank', go: 'went', come: 'came', sleep: 'slept', speak: 'spoke', sing: 'sang', stay: 'stayed', run: 'ran', study: 'studied', return: 'returned', cry: 'cried' }
 
 // No entrance: like the engine's figures, a Lesson 1 figure is simply there when the page loads,
 // and with reduced motion its own transitions keep only their fades (MotionConfig "user").
-function Frame({ k, title, children, caption, onPointerDownCapture, onKeyDownCapture }) {
+// A click or a key press anywhere in it is the student's: `takeOver` (useLoop).
+function Frame({ k, title, children, caption, takeOver }) {
   return (
     <MotionConfig reducedMotion="user">
-      <figure className="fig" onPointerDownCapture={onPointerDownCapture} onKeyDownCapture={onKeyDownCapture}>
+      <figure className="fig" onClickCapture={takeOver} onKeyDownCapture={takeOver}>
         <div className="fig-head">
           <span className="fig-k">{k}</span>
           <span className="fig-t">{title}</span>
@@ -30,8 +31,25 @@ function Frame({ k, title, children, caption, onPointerDownCapture, onKeyDownCap
 }
 
 const prefersReduced = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)
-// All four Lesson 1 figures loop like the engine's, in the same page-wide queue: one moving thing per screen.
-const loops = () => !prefersReduced() && !stillPage()
+
+/**
+ * All four Lesson 1 figures loop like the engine's, in the same page-wide queue (clock.js): one moving thing per
+ * screen, while half the figure is in view. A click or a key press hands the figure to the student (`takeOver`); ten
+ * seconds after their last one the loop has it again (`auto`) and goes on from what they left. A swipe that only
+ * scrolls the page is not a tap. With reduced motion, or ?still on a test build, it never moves.
+ */
+function useLoop({ id, enabled = true, play, away }) {
+  const rootRef = useRef(null)
+  const [moves] = useState(() => !prefersReduced() && !stillPage())
+  const [auto, setAuto] = useState(moves)
+  // It keeps its place while the student has it: `enabled` never follows `auto`, or the ten seconds would be lost.
+  const stop = useAutoTurn({ id, rootRef, enabled: moves && enabled, play, away, back: () => setAuto(true) })
+  const takeOver = useCallback(() => {
+    stop()
+    setAuto(false)
+  }, [stop])
+  return { rootRef, auto, takeOver }
+}
 
 /* 1 · The three parts. Tap a part to read what it does. */
 export function PatternFigure() {
@@ -41,28 +59,17 @@ export function PatternFigure() {
     { w: 'kai.', role: 'Verb', gloss: 'eat', what: 'Says what was done. It keeps the same form in every tense.' },
   ]
   const [on, setOn] = useState(0)
-  // While half the figure is in view it goes round the parts (each in turn, then back to the
-  // first) and keeps going; none at all with reduced motion; a tap stops it for good.
-  const [auto, setAuto] = useState(loops)
-  const rootRef = useRef(null)
-  const stop = useAutoTurn({
+  // It goes round the parts, from the one showing on to the first again.
+  const { rootRef, auto, takeOver } = useLoop({
     id: 'bespoke-1.1',
-    rootRef,
-    enabled: auto,
-    play: turn => {
-      turn.later(() => setOn(1), 2400)
-      turn.later(() => setOn(2), 2400 * 2)
-      turn.later(() => setOn(0), 2400 * 3)
-      turn.later(turn.done, 2400 * 3 + 600)
-    },
+    play: roundTurn(parts.length, setOn, { at: on, dwell: 2400 }),
     away: () => setOn(0),
   })
-  const takeOver = () => { stop(); setAuto(false) }
   return (
-    <Frame k="Figure 1.1" title="Three parts, always in this order" caption="Tap a word. The literal reading is “Past I eat”, which English says as “I ate.”" onPointerDownCapture={takeOver} onKeyDownCapture={takeOver}>
+    <Frame k="Figure 1.1" title="Three parts, always in this order" caption="Tap a word. The literal reading is “Past I eat”, which English says as “I ate.”" takeOver={takeOver}>
       <div className="pf" ref={rootRef}>
         {parts.map((p, i) => (
-          <button key={i} className={`pf-part ${on === i ? 'is-on' : ''}`} onClick={() => { takeOver(); setOn(i) }} aria-pressed={on === i}>
+          <button key={i} className={`pf-part ${on === i ? 'is-on' : ''}`} onClick={() => setOn(i)} aria-pressed={on === i}>
             <span className="pf-num">{i + 1}</span>
             <T className="pf-w">{p.w}</T>
             <span className="pf-g">{p.gloss}</span>
@@ -108,34 +115,26 @@ export function CombinatorFigure({ tables }) {
   const [q, setQ] = useState(false)
   // Lesson 1 only asks questions with ke ("you"), so question mode uses ke.
   const keIdx = grid.pronouns.findIndex(p => p.to === 'ke')
-  // While the figure is in view it builds one sentence after another, a verb at a time: each
-  // pronoun in turn, then the question with ke. A tap stops it for good.
+  // It builds one sentence after another, a verb at a time: each pronoun in turn, then the question
+  // with ke. It goes on from the sentence showing, whoever put it there.
   const order = useMemo(() => grid.verbs.flatMap((_, v) => [
     ...grid.pronouns.map((__, p) => ({ pr: p, vb: v, q: false })),
     ...(keIdx >= 0 ? [{ pr: keIdx, vb: v, q: true }] : []),
   ]), [grid, keIdx])
-  const [auto, setAuto] = useState(loops)
-  const rootRef = useRef(null)
-  const at = useRef(0)
-  const stop = useAutoTurn({
+  const show = i => {
+    setPr(order[i].pr)
+    setVb(order[i].vb)
+    setQ(order[i].q)
+  }
+  const { rootRef, auto, takeOver } = useLoop({
     id: 'bespoke-1.2',
-    rootRef,
-    enabled: auto && order.length > 1,
-    play: turn => {
-      const steps = Math.max(1, grid.pronouns.length + (keIdx >= 0 ? 1 : 0))
-      for (let i = 1; i <= steps; i += 1) {
-        turn.later(() => {
-          at.current = (at.current + 1) % order.length
-          const next = order[at.current]
-          setPr(next.pr)
-          setVb(next.vb)
-          setQ(next.q)
-        }, 2400 * i)
-      }
-      turn.later(turn.done, 2400 * steps + 600)
-    },
+    enabled: order.length > 1,
+    play: roundTurn(order.length, show, {
+      at: order.findIndex(s => s.pr === pr && s.vb === vb && s.q === q),
+      steps: grid.pronouns.length + (keIdx >= 0 ? 1 : 0),
+      dwell: 2400,
+    }),
   })
-  const takeOver = () => { stop(); setAuto(false) }
   if (!grid.verbs.length || !grid.pronouns.length) return null
   const askAs = (on) => { setQ(on); if (on && keIdx >= 0) setPr(keIdx) }
   const P = grid.pronouns[pr]
@@ -146,7 +145,7 @@ export function CombinatorFigure({ tables }) {
   const english = q ? `Did ${subj === 'I' ? 'I' : 'you'} ${V.en}?` : `${subj} ${PAST[V.en] || V.en}.`
 
   return (
-    <Frame k="Figure 1.2" title="Build any sentence from this lesson" caption={`${grid.pronouns.length} pronouns × ${grid.verbs.length} verbs = ${grid.pronouns.length * grid.verbs.length} sentences, and every one follows the same pattern. Asking someone “Did you…?” is the same words with a rising voice.`} onPointerDownCapture={takeOver} onKeyDownCapture={takeOver}>
+    <Frame k="Figure 1.2" title="Build any sentence from this lesson" caption={`${grid.pronouns.length} pronouns × ${grid.verbs.length} verbs = ${grid.pronouns.length * grid.verbs.length} sentences, and every one follows the same pattern. Asking someone “Did you…?” is the same words with a rising voice.`} takeOver={takeOver}>
       <div className="cb" ref={rootRef}>
         <div className="cb-out">
           <div className="cb-sentence">
@@ -197,28 +196,19 @@ export function IntonationFigure({ pairs }) {
   const statement = pairs.find(p => p.english.startsWith('↘'))
   const question = pairs.find(p => p.english.startsWith('↗'))
   const [q, setQ] = useState(false)
-  // While the figure is in view it says the sentence one way, then the other, and keeps going;
-  // a tap stops it for good.
-  const [auto, setAuto] = useState(loops)
-  const rootRef = useRef(null)
-  const stop = useAutoTurn({
+  // It says the sentence one way, then the other.
+  const { rootRef, takeOver } = useLoop({
     id: 'bespoke-1.3',
-    rootRef,
-    enabled: auto && Boolean(statement && question),
-    play: turn => {
-      turn.later(() => setQ(true), 2800)
-      turn.later(() => setQ(false), 2800 * 2)
-      turn.later(turn.done, 2800 * 2 + 400)
-    },
+    enabled: Boolean(statement && question),
+    play: roundTurn(2, i => setQ(i === 1), { at: Number(q), dwell: 2800 }),
     away: () => setQ(false),
   })
-  const takeOver = () => { stop(); setAuto(false) }
   if (!statement || !question) return null
   const cur = q ? question : statement
   const clean = s => s.replace(/^[↘↗]\s*=?\s*/, '')
   const words = okinafy(cur.tongan).split(' ')
   return (
-    <Frame k="Figure 1.3" title="Only the voice changes" caption="Same three words. A falling voice makes a statement; a rising voice at the end makes a question." onPointerDownCapture={takeOver} onKeyDownCapture={takeOver}>
+    <Frame k="Figure 1.3" title="Only the voice changes" caption="Same three words. A falling voice makes a statement; a rising voice at the end makes a question." takeOver={takeOver}>
       <div className="into" ref={rootRef}>
         <div className="into-toggle" role="radiogroup" aria-label="Sentence type">
           <button role="radio" aria-checked={!q} className={!q ? 'is-on' : ''} onClick={() => setQ(false)}>Statement</button>
@@ -254,39 +244,34 @@ export function StressFigure() {
   // With reduced motion the figure opens on its finished count, at rest.
   const [step, setStep] = useState(() => (prefersReduced() ? 3 : 0))
   const [run, setRun] = useState(0)
-  // While the figure is on screen it counts, holds the stressed pair, then counts the other
-  // pronoun, and keeps going; a tap stops it for good and the student counts it from there.
-  const [auto, setAuto] = useState(loops)
-  const rootRef = useRef(null)
-  const turns = useRef(0)
-  const stop = useAutoTurn({
+  // It counts, holds the stressed pair, then counts the other pronoun. A count the student cut
+  // short is finished first.
+  const { rootRef, takeOver } = useLoop({
     id: 'bespoke-1.4',
-    rootRef,
-    enabled: auto,
     play: turn => {
-      if (turns.current > 0) setPron(p => (p === 'ku' ? 'ke' : 'ku'))
-      turns.current += 1
-      setStep(0)
-      turn.later(() => setStep(1), 500)
-      turn.later(() => setStep(2), 1300)
-      turn.later(() => setStep(3), 2100)
-      turn.later(turn.done, 2100 + LOOP_HOLD_MS)
+      const finished = step >= COUNT_MS.length
+      if (finished) {
+        setPron(pron === 'ku' ? 'ke' : 'ku')
+        setStep(0)
+      }
+      countTurn(finished ? 0 : step, setStep)(turn)
     },
     away: () => setStep(3),
   })
-  const takeOver = () => { stop(); setAuto(false) }
   const syl = ['na', "'a", pron]
   const vowelsFromEnd = [2, 1] // syllable indexes counted back: last (1st), second-to-last (2nd)
   useEffect(() => {
-    // The student's own count: a pronoun or Count it again.
+    // The student's own count: a pronoun or Count it again. The ten seconds before the loop goes on are counted
+    // from its end. It runs on their press alone (`run`): the loop changes the pronoun too, with a count of its own.
     if (!run) return undefined
     const pace = prefersReduced() ? 0 : 1
-    const ids = [setTimeout(() => setStep(1), 500 * pace), setTimeout(() => setStep(2), 1300 * pace), setTimeout(() => setStep(3), 2100 * pace)]
+    const ids = COUNT_MS.map((ms, i) => setTimeout(() => setStep(i + 1), ms * pace))
+    ids.push(setTimeout(takeOver, COUNT_MS.at(-1) * pace))
     return () => ids.forEach(clearTimeout)
-  }, [pron, run])
-  const count = p => { takeOver(); setStep(0); if (p) setPron(p); setRun(r => r + 1) }
+  }, [run, takeOver])
+  const count = p => { setStep(0); if (p) setPron(p); setRun(r => r + 1) }
   return (
-    <Frame k="Figure 1.4" title="Two words, said as one" caption={<>The pronoun leans on <T>naʻa</T>, so the pair is stressed as one word, on its second-to-last vowel. The book marks that stress with an accent: <T>Naʻá ku</T>, <T>Naʻá ke</T>.</>} onPointerDownCapture={takeOver} onKeyDownCapture={takeOver}>
+    <Frame k="Figure 1.4" title="Two words, said as one" caption={<>The pronoun leans on <T>naʻa</T>, so the pair is stressed as one word, on its second-to-last vowel. The book marks that stress with an accent: <T>Naʻá ku</T>, <T>Naʻá ke</T>.</>} takeOver={takeOver}>
       <div className="st" ref={rootRef}>
         <div className="st-sylls" lang="to">
           {syl.map((s, i) => {

@@ -454,7 +454,17 @@ export default function Figure({ def, external = null, autoplay = true, compact 
   )), [def])
   const rootRef = useRef(null)
   const onFrame = useListLink(def, rootRef)
-  const clock = useFigureClock({ id: def.id, rootRef, timelines, external, autoplay, scenes: def.scenes.length, onFrame })
+  // The loop has the figure back: what the student had picked goes, and the example carries on from it.
+  // A Swap's first form is the example's first frame, so from there it starts at the top. A Path with a case
+  // picked has every arrow drawn, as at its end, so its next pass starts.
+  const onLoop = () => {
+    setPicked(null)
+    setChipOverride(null)
+    setPathPick(null)
+    if (pathPick !== null) return Infinity
+    return chipOverride?.to === 0 ? 0 : null
+  }
+  const clock = useFigureClock({ id: def.id, rootRef, timelines, external, autoplay, scenes: def.scenes.length, onFrame, onLoop })
 
   const scene = def.scenes[clock.scene]
   const atEnd = clock.atRest
@@ -507,7 +517,7 @@ export default function Figure({ def, external = null, autoplay = true, compact 
       data-scene={clock.scene}
       data-at-rest={atEnd ? 'true' : 'false'}
       aria-labelledby={headingId}
-      onPointerDownCapture={onInteract}
+      onClickCapture={onInteract}
       onKeyDownCapture={onInteract}
     >
       <figcaption className="fx-head" id={headingId}>
