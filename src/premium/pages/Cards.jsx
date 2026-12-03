@@ -20,6 +20,7 @@ import {
 } from '../lib/card-progress.js'
 import { deckForPickerLists, listMenu, otherMeanings, topicMenu } from '@app/lib/vocab-decks.js'
 import Card from '../components/practice/PracticeCard.jsx'
+import LoadFailure from '../components/LoadFailure.jsx'
 import '../styles/cards.css'
 
 const ALL_GLOBAL_CARDS = globalCards(vocabulary)
@@ -156,12 +157,14 @@ function Deck({ deckKey, words, mode, lessonNumber, meaningFor }) {
 
 function LessonDeck({ lessonNumber }) {
   const [lesson, setLesson] = useState(null)
+  const [loadError, setLoadError] = useState(false)
   useEffect(() => {
     let active = true
-    loadLesson(lessonNumber).then(value => { if (active) setLesson(value) })
+    loadLesson(lessonNumber).then(value => { if (active) setLesson(value) }).catch(() => { if (active) setLoadError(true) })
     return () => { active = false }
   }, [lessonNumber])
   const words = useMemo(() => wordsOf(lesson, lessonNumber), [lesson, lessonNumber])
+  if (loadError) return <LoadFailure message={`Lesson ${lessonNumber} cards did not load.`} />
   if (!lesson) return <div className="cards-loading" aria-busy="true">Loading lesson words…</div>
   return <Deck key={lessonDeckKey(lessonNumber)} deckKey={lessonDeckKey(lessonNumber)} words={words} mode="lesson" lessonNumber={lessonNumber} />
 }

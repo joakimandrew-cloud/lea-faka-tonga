@@ -1,10 +1,11 @@
-import { lazy, Suspense, useEffect, useRef } from 'react'
+import { Component, lazy, Suspense, useEffect, useRef } from 'react'
 import { Navigate, Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion as Motion } from 'motion/react'
 import { Header, Footer } from './components/Chrome.jsx'
 import RouteChrome from '@app/components/RouteChrome.jsx'
 import Home from './pages/Home.jsx'
 import NotBuilt from './pages/NotBuilt.jsx'
+import LoadFailure from './components/LoadFailure.jsx'
 import { BESPOKE } from '@app/lib/drill-routes.js'
 import { previewNoticeMode } from './lib/membership-offer.js'
 
@@ -47,6 +48,12 @@ const ScrubPage = __TEST_BUILD__ ? lazy(() => import('./pages/ScrubPage.jsx')) :
 
 const BESPOKE_DRILL_ROUTES = Object.entries(BESPOKE).filter(([id]) => id !== 'terminal-builder')
 
+class PageErrorBoundary extends Component {
+  state = { failed: false }
+  static getDerivedStateFromError() { return { failed: true } }
+  render() { return this.state.failed ? <LoadFailure /> : this.props.children }
+}
+
 function Page({ children, still = false }) {
   const pageRef = useRef(null)
   const loc = useLocation()
@@ -84,7 +91,7 @@ function Page({ children, still = false }) {
       exit={still ? undefined : { opacity: 0, y: -8 }}
       transition={{ duration: .45, ease: [.16, 1, .3, 1] }}
     >
-      <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>{children}</Suspense>
+      <PageErrorBoundary><Suspense fallback={<div style={{ minHeight: '100vh' }} />}>{children}</Suspense></PageErrorBoundary>
     </Motion.main>
   )
 }

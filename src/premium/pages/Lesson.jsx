@@ -38,6 +38,7 @@ import { useLessonPath } from '../components/lesson/LessonPath.jsx'
 import CourseStrip from '../components/lesson/CourseStrip.jsx'
 import PromiseCheck from '../components/lesson/PromiseCheck.jsx'
 import Contents from '../components/lesson/Contents.jsx'
+import LoadFailure from '../components/LoadFailure.jsx'
 import { SteppedExercises, SteppedQuick } from '../components/lesson/SteppedExercises.jsx'
 import Figure, { StaticTile } from '../figure-engine/Figure.jsx'
 import { anchorIndex } from '../figure-engine/anchor.js'
@@ -414,6 +415,7 @@ export default function Lesson() {
   usePageFlags(flag('band') === 'line')
 
   const [loaded, setLoaded] = useState(null)
+  const [loadError, setLoadError] = useState(false)
   const [active, setActive] = useState(null)
   const [exerciseProgress, setExerciseProgress] = useState({})
   const path = useLessonPath(n)
@@ -422,7 +424,9 @@ export default function Lesson() {
 
   useEffect(() => {
     let live = true
-    Promise.all([loadLesson(n), loadFigureFile(n)]).then(([lesson, file]) => { if (live) setLoaded({ n, lesson, file }) })
+    Promise.all([loadLesson(n), loadFigureFile(n)])
+      .then(([lesson, file]) => { if (live) setLoaded({ n, lesson, file }) })
+      .catch(() => { if (live) setLoadError(true) })
     if (meta) markLessonOpened(n)
     return () => { live = false }
   }, [n]) // eslint-disable-line react-hooks/exhaustive-deps
@@ -470,6 +474,7 @@ export default function Lesson() {
   const learn = useMemo(() => (meta && currentLesson ? learnModel({ n, meta: withRecall(meta, file?.recall), sections }) : null), [n, meta, sections, currentLesson, file])
 
   if (!meta) return <div className="wrap" style={{ padding: '160px 0' }}><h1 className="display">No Lesson {num}</h1><Link to="/lessons" className="link">All lessons</Link></div>
+  if (loadError) return <LoadFailure message={`Lesson ${n} did not load.`} />
   if (TestVariant && solo) return <Suspense fallback={null}><TestVariant which="solo" figures={figures} id={solo} /></Suspense>
   if (TestVariant && view === 'tile-compare') return <Suspense fallback={null}><TestVariant which="tile-compare" /></Suspense>
 
