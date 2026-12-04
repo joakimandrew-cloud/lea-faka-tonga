@@ -29,6 +29,13 @@
 .home-practice__card p { margin: 0 0 8px; color: var(--home-course-muted); font-size: 17px; line-height: 1.5; }
 .home-practice__card .wr-home__more { margin-top: auto; }
 
+/* Between phone and desktop the longest sentence still keeps to one line. */
+@media (min-width: 761px) and (max-width: 1100px) {
+  .home-rows__row { grid-template-columns: minmax(0, 190px) minmax(0, 1fr); gap: 16px 24px; }
+  .home-rows h3 { font-size: 28px; }
+  .home-rows .home-slides__word { font-size: 3.5vw; }
+}
+
 @media (max-width: 760px) {
   .home-rows__row { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 18px 0; }
   .home-rows h3 { font-size: 28px; }
