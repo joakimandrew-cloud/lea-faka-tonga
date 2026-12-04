@@ -8,5 +8,10 @@ export function recoverPreload(event) {
     window.sessionStorage.setItem(key, url)
   } catch { return }
   event.preventDefault()
+  // The page fails to draw before the new one arrives. Its message stays hidden
+  // meanwhile (base.css), unless the reload takes longer than ten seconds.
+  const root = window.document.documentElement
+  root.classList.add('reloading')
+  window.setTimeout(() => root.classList.remove('reloading'), 10000)
   window.location.reload()
 }
