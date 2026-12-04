@@ -10,7 +10,8 @@
 .wr-home__course { padding-block: clamp(48px, 4.6vw, 72px); color: #fff; }
 .wr-home__course .wr-home__split { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 .wr-home__course .wr-home__section-intro { max-width: none; display: grid; grid-template-columns: auto minmax(0, 390px); justify-content: space-between; align-items: end; gap: 24px 48px; }
-.wr-home__course .wr-home__section-intro h2 { margin: 0; font-size: clamp(40px, 7.1vw, 102px); font-weight: 900; line-height: .88; letter-spacing: -.02em; }
+/* Two lines, broken where the page breaks them: without nowrap Safari's engine makes three. */
+.wr-home__course .wr-home__section-intro h2 { margin: 0; white-space: nowrap; font-size: clamp(40px, 7.1vw, 102px); font-weight: 900; line-height: .88; letter-spacing: -.02em; }
 .wr-home__course .wr-home__section-intro > p:last-child { color: var(--home-course-muted); font-size: 17px; }
 .wr-home__course .wr-home__more { color: #fff; text-decoration: underline; text-underline-offset: 5px; }
 .wr-home .wr-home__course :focus-visible { outline-color: #fff; }
