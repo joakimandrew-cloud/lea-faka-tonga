@@ -1,4 +1,4 @@
-/* The four sentence slides, the six-stage list and the three practice cards (2026-11-17). Only the slides move by themselves. */
+/* The four sentence slides (2026-11-17), unused since 2026-12-04. The lesson, sentence, part, word and English rules also dress the rows in home-course.css. */
 .home-slides__stage { display: grid; padding: clamp(32px, 3.4vw, 48px); background: var(--wr-wash); border-radius: 24px; }
 .home-slides__slide { grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; visibility: hidden; opacity: 0; transition: opacity .25s ease, visibility 0s .25s; }
 .home-slides__slide[data-active='true'] { visibility: visible; opacity: 1; transition: opacity .25s ease; }
@@ -31,19 +31,6 @@
 .home-slides__arrow { width: 48px; height: 48px; display: grid; place-items: center; padding: 0 0 4px; color: var(--wr-ink); background: var(--wr-wash); border: 0; border-radius: 50%; font-size: 28px; line-height: 1; cursor: pointer; transition: background-color .2s, color .2s; }
 .home-slides__arrow:hover:not(:disabled) { color: #fff; background: var(--wr-ink); }
 
-.home-stages__list { list-style: none; margin: 0 0 16px; padding: 0; border-bottom: 1px solid #d9d9d5; }
-.home-stages__row { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid #d9d9d5; }
-.home-stages__number { color: var(--wr-red); font: 800 24px/1 var(--f-display); }
-.home-stages__name { font: 800 28px/1 var(--f-display); letter-spacing: -.01em; text-transform: uppercase; }
-.home-stages__range { color: var(--wr-muted); font-size: 14px; white-space: nowrap; }
-
-.home-practice { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.home-practice__card { height: 100%; display: flex; flex-direction: column; padding: 32px; color: #171717; background: var(--wr-wash); border-radius: 24px; text-decoration: none; transition: box-shadow .25s ease; }
-.home-practice__card:hover { box-shadow: inset 0 0 0 2px var(--wr-ink); }
-.home-practice__card h3 { margin: 0 0 8px; font-size: 32px; line-height: 1; }
-.home-practice__card p { margin: 0 0 8px; color: #5c5c5c; font-size: 17px; line-height: 1.5; }
-.home-practice__card .wr-home__more { margin-top: auto; }
-
 @media (max-width: 760px) {
   .home-slides__stage { padding: 32px 24px; border-radius: 20px; }
   .home-slides__lesson { margin-bottom: 24px; }
@@ -54,11 +41,6 @@
   .home-slides__controls { flex-wrap: wrap; gap: 0 16px; }
   .home-slides__next { order: 3; width: 100%; margin-left: 0; }
   .home-slides__arrows { margin-left: auto; }
-  .home-stages__row { grid-template-columns: 20px minmax(0, 1fr) auto; gap: 12px; }
-  .home-stages__name { font-size: 21px; }
-  .home-stages__range { font-size: 13px; }
-  .home-practice { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .home-practice__card { padding: 24px; border-radius: 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -66,6 +48,5 @@
   .home-slides__slide[data-active='true'],
   .home-slides__dot,
   .home-slides__dot::after,
-  .home-slides__arrow,
-  .home-practice__card { transition: none; }
+  .home-slides__arrow { transition: none; }
 }

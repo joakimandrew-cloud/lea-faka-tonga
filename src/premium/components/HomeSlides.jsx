@@ -1,26 +1,32 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import DATA from '@app/data/sentence-frame-data.js'
+import { HEADING, SLIDES } from '../lib/home-sentences.js'
 
 // Four slides in place of the frame film (2026-11-17); they change by themselves every two and a half seconds (his rulings the same day). Every Tongan sentence, its English and its part names are read
 // from the film's own data file, src/data/sentence-frame-data.js; nothing Tongan is typed here. A slide names a lesson's row
 // and which of its parts to mark. A slide is held for two and a half seconds, so it carries only what can be read in that time:
 // the lesson, the sentence, its English and a three-word title.
-const HEADING = Object.fromEntries(DATA.frame.columns.map(column => [column.key, column.heading]))
-const row = lesson => DATA.frame.rows.find(item => item.lesson === lesson)
-const BASE = new Set(['tense', 'pron', 'verb'])
-
-const SLIDES = [
-  { lesson: 1, title: 'One sentence, three parts.', marked: () => true },
-  { lesson: 2, title: 'Change one part.', marked: part => part.shaded },
-  { lesson: 4, title: 'Add detail.', marked: part => !BASE.has(part.col) },
-  { lesson: 9, title: 'Say what did not happen.', marked: part => part.shaded },
-].map(slide => ({ ...slide, row: row(slide.lesson) }))
+// Since 2026-12-04 the homepage shows the same four sentences as still rows (HomeSentenceRows.jsx), which draw them with
+// SlideSentence from here. The slides are kept, unused; to put them back, mount <HomeSlides /> in Home.jsx.
 
 // Each slide holds for HOLD_MS and the set loops. It plays only while the slides are on screen, the tab is showing, nothing is
 // hovering or focused inside, and the visitor has not taken over (a dot, an arrow or the pause button). Under reduced motion
 // it never plays by itself.
 export const HOLD_MS = 2500
+
+export function SlideSentence({ slide }) {
+  return (
+    <p className="home-slides__sentence" lang="to">
+      {slide.row.parts.map((part, partIndex) => (
+        <span key={partIndex} className="home-slides__part" data-marked={slide.marked(part)}>
+          <span className="home-slides__label" lang="en">{HEADING[part.col]}</span>
+          <span className="home-slides__word">{part.text}</span>
+        </span>
+      ))}
+    </p>
+  )
+}
 
 export default function HomeSlides() {
   const [active, setActive] = useState(0)
@@ -73,14 +79,7 @@ export default function HomeSlides() {
           <article key={slide.lesson} className="home-slides__slide" data-active={index === active} aria-hidden={index !== active}
             role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${count}`}>
             <p className="home-slides__lesson">Lesson {slide.lesson} · {DATA.titles[slide.lesson]}</p>
-            <p className="home-slides__sentence" lang="to">
-              {slide.row.parts.map((part, partIndex) => (
-                <span key={partIndex} className="home-slides__part" data-marked={slide.marked(part)}>
-                  <span className="home-slides__label" lang="en">{HEADING[part.col]}</span>
-                  <span className="home-slides__word">{part.text}</span>
-                </span>
-              ))}
-            </p>
+            <SlideSentence slide={slide} />
             <p className="home-slides__english">{slide.row.english}</p>
             <h3 className="home-slides__caption">{slide.title}</h3>
           </article>

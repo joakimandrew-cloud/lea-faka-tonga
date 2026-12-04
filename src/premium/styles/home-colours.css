@@ -8,6 +8,8 @@
   --home-muted: #5c5c5c;
   --home-hero: #fff;
   --home-sentence: #fff;
+  --home-course: #171717;
+  --home-course-muted: #c9c5bf;
   --home-practice: #f5f4f1;
   --home-practice-ink: #171717;
   --home-practice-muted: #5c5c5c;
@@ -43,6 +45,8 @@
   --home-muted: #665950;
   --home-hero: #f7f0e8;
   --home-sentence: #fffaf5;
+  --home-course: #211b18;
+  --home-course-muted: #d8c8bc;
   --home-practice: #28221e;
   --home-practice-ink: #fffaf4;
   --home-practice-muted: #d8c8bc;
@@ -68,6 +72,8 @@
   --home-muted: #4d5b75;
   --home-hero: #f2f7ff;
   --home-sentence: #fff;
+  --home-course: #101a30;
+  --home-course-muted: #c3cfe6;
   --home-practice: #e7f1ff;
   --home-practice-ink: #101a30;
   --home-practice-muted: #4d5b75;
@@ -111,8 +117,8 @@
 
 .wr-home[data-home-theme] .wr-home__hero { background: var(--home-hero); }
 .wr-home[data-home-theme] .wr-home__sentence { background: var(--home-sentence); }
-.wr-home[data-home-theme] .wr-home__access,
-.wr-home[data-home-theme] .wr-home__course { background: var(--home-sentence); }
+.wr-home[data-home-theme] .wr-home__access { background: var(--home-sentence); }
+.wr-home[data-home-theme] .wr-home__course { background: var(--home-course); }
 .wr-home[data-home-theme] .wr-home__eyebrow { color: var(--home-eyebrow); }
 .wr-home[data-home-theme] .wr-home__hero-lede { color: var(--home-muted); }
 .wr-home[data-home-theme] .wr-home__offer-member { background: var(--home-offer); }

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { PDF_URL, EPUB_URL } from '../components/Chrome.jsx'
 import { useTitle } from '../lib/title.js'
 import HomeColourPicker from '../components/HomeColourPicker.jsx'
-import HomeSlides from '../components/HomeSlides.jsx'
+import HomeSentenceRows from '../components/HomeSentenceRows.jsx'
 import HomeStages from '../components/HomeStages.jsx'
 import HomePracticeCards from '../components/HomePracticeCards.jsx'
 import LearningPaths from '../components/LearningPaths.jsx'
@@ -12,10 +12,12 @@ import { EXISTING_SUPPORTER_NOTICE, LIFETIME_MEMBERSHIP_URL } from '../lib/membe
 import { HOME_HUB } from '@app/seo/learning-paths.js'
 import '../styles/white-red-home.css'
 import '../styles/home-slides.css'
+import '../styles/home-course.css'
 import '../styles/home-colours.css'
 
-// The homepage since 2026-11-17: one button shape, one column, and nothing moving by itself but the four slides. The frame film and the course map
-// (HomeBlueprint.jsx) and the moving practice preview (HomePracticePreview.jsx) are kept in the app, unused. To put the film back,
+// The homepage since 2026-11-17: one button shape and one column. Since 2026-12-04 the four sentences stand as rows, the course section is
+// dark, and nothing moves by itself. The slides (HomeSlides.jsx), the frame film and the course map (HomeBlueprint.jsx) and the moving
+// practice preview (HomePracticePreview.jsx) are kept in the app, unused. To put the film back,
 // mount <HomeBlueprint /> in the sentence section and restore the .wr-home__film rules from app commit 312696e.
 function StartLesson({ children = 'Start Lesson 1, free' }) {
   return <Link className="wr-home__button wr-home__button--primary wr-home__button--go" to="/lessons/1">{children} <span className="wr-home__go" aria-hidden="true">→</span></Link>
@@ -63,7 +65,7 @@ export default function Home() {
             <h2 id="wr-sentence-heading">Every lesson adds a piece.</h2>
             <p>Start with one short sentence from Lesson 1. Each lesson changes a part of it or adds a new one.</p>
           </div>
-          <HomeSlides />
+          <HomeSentenceRows />
         </div>
       </section>
 
@@ -71,7 +73,6 @@ export default function Home() {
         <div className="wr-home__col">
           <div className="wr-home__split">
             <div className="wr-home__section-intro">
-              <p className="wr-home__eyebrow">The course</p>
               <h2 id="wr-course-heading">Lessons 1 to 52,<br />in order.</h2>
               <p>Six stages take you from the basic sentence to advanced patterns. Every lesson has worked examples, exercises and a 10-question quiz.</p>
             </div>

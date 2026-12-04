@@ -5,8 +5,8 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { MemoryRouter } from 'react-router-dom'
 import { createServer } from 'vite'
 
-// The homepage as rebuilt on 2026-11-17: still slides whose Tongan is the film data's own, six stages that match the course
-// map's data, no film, no moving preview, and one road to Lesson 1.
+// The homepage as rebuilt on 2026-11-17 and 2026-12-04: four sentence rows whose Tongan is the film data's own, six stages that
+// match the course map's data, practice links that go where their lines say, nothing that moves, and one road to Lesson 1.
 const viteOptions = { configFile: 'vite.config.js', server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' }
 const text = html => html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/\s+/g, ' ').trim()
 
@@ -21,18 +21,18 @@ async function withHome(run) {
   }
 }
 
-test('every slide prints a sentence from the film data, word for word, with its English', async () => {
+test('every sentence row prints a sentence from the film data, word for word, with its English', async () => {
   await withHome(async (html, server) => {
     const { default: DATA } = await server.ssrLoadModule('/src/data/sentence-frame-data.js')
-    const slides = html.split('class="home-slides__slide"').slice(1)
-    assert.equal(slides.length, 4, 'four slides')
-    for (const slide of slides) {
-      const words = [...slide.matchAll(/class="home-slides__word">([^<]+)</g)].map(match => match[1])
+    const rows = html.split('</ol>')[0].split('class="home-rows__row"').slice(1)
+    assert.equal(rows.length, 4, 'four rows')
+    for (const item of rows) {
+      const words = [...item.matchAll(/class="home-slides__word">([^<]+)</g)].map(match => match[1])
       const sentence = words.join(' ')
-      const row = DATA.frame.rows.find(item => item.text === sentence)
+      const row = DATA.frame.rows.find(entry => entry.text === sentence)
       assert.ok(row, `"${sentence}" is a row of the film data`)
-      assert.ok(text(slide).includes(text(row.english)), `the English of "${sentence}" is the data's`)
-      assert.ok(text(slide).includes(`Lesson ${row.lesson} · ${DATA.titles[row.lesson]}`), 'the slide names the lesson the sentence is from')
+      assert.ok(text(item).includes(text(row.english)), `the English of "${sentence}" is the data's`)
+      assert.ok(text(item).includes(`Lesson ${row.lesson} · ${DATA.titles[row.lesson]}`), 'the row names the lesson the sentence is from')
     }
   })
 })
@@ -46,9 +46,20 @@ test('the six stages are the course map\'s own names and lesson ranges', async (
   })
 })
 
-test('the page has no film, no moving preview and no em dash, and opens and ends on Lesson 1', async () => {
+test('the practice links go where their lines say', async () => {
   await withHome(async html => {
-    assert.doesNotMatch(html, /wr-home__film|wr-home__coursemap|practice-showcase|home-pattern-band/)
+    const links = [...html.matchAll(/<a class="home-practice__card" href="([^"]+)"[^>]*>(.*?)<\/a>/g)].map(match => [match[1], text(match[2])])
+    assert.deepEqual(links, [
+      ['/drill/tense-swap', 'Drills Change the tense of a Lesson 2 sentence. Try a drill ›'],
+      ['/quizzes/1', 'Quizzes Answer 10 questions on Lesson 1. Try the Lesson 1 quiz ›'],
+      ['/cards?lesson=1', 'Flip cards Turn over the words from Lesson 1. Try the flip cards ›'],
+    ])
+  })
+})
+
+test('the page has no film, no slides, no moving preview and no em dash, and opens and ends on Lesson 1', async () => {
+  await withHome(async html => {
+    assert.doesNotMatch(html, /wr-home__film|wr-home__coursemap|practice-showcase|home-pattern-band|aria-roledescription="carousel"/)
     assert.doesNotMatch(html, /—/)
     const buttons = [...html.matchAll(/<a class="wr-home__button wr-home__button--primary wr-home__button--go" href="([^"]+)"/g)].map(match => match[1])
     assert.deepEqual(buttons, ['/lessons/1', '/lessons/1'], 'two main buttons, both to Lesson 1')
