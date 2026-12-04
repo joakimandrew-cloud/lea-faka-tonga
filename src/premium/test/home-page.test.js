@@ -47,13 +47,17 @@ test('the six stages are the course map\'s own names and lesson ranges', async (
 })
 
 test('the practice links go where their lines say', async () => {
-  await withHome(async html => {
+  await withHome(async (html, server) => {
     const links = [...html.matchAll(/<a class="home-practice__card" href="([^"]+)"[^>]*>(.*?)<\/a>/g)].map(match => [match[1], text(match[2])])
     assert.deepEqual(links, [
       ['/drill/tense-swap', 'Drills Change the tense of a Lesson 2 sentence. Try a drill ›'],
       ['/quizzes/1', 'Quizzes Answer 10 questions on Lesson 1. Try the Lesson 1 quiz ›'],
       ['/cards?lesson=1', 'Flip cards Turn over the words from Lesson 1. Try the flip cards ›'],
     ])
+    const { default: quizzes } = await server.ssrLoadModule('/src/data/quizzes.json')
+    const { ALL_EXAMPLES } = await server.ssrLoadModule('/src/premium/data/tense-swap.js')
+    assert.equal(quizzes['1'].questions.length, 10, 'the Lesson 1 quiz has ten questions')
+    assert.equal(ALL_EXAMPLES[0].minChapter, 2, 'the drill opens on a Lesson 2 sentence')
   })
 })
 
