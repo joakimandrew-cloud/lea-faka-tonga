@@ -45,18 +45,27 @@ export function answerPlain(text) {
   return answerSegments(text).map(segment => segment.text).join('')
 }
 
+function shapePhrase(phrase) {
+  return {
+    tongan: phrase.tongan,
+    display: okinafy(phrase.tongan),
+    english: phrase.english,
+    use: phrase.use || '',
+    lesson: (phrase.sources || []).map(sourceLesson).find(Boolean) || null,
+  }
+}
+
+// The reply (a phrase with reply: true) is the answer to the others, shown
+// apart from them so it does not read as one more way to say the English.
 function shapeAnswer(answer) {
+  const phrases = answer.phrases || []
+  const reply = phrases.find(phrase => phrase.reply)
   return {
     slug: answer.slug,
     lead: answerSegments(answer.lead?.text),
     leadPlain: answerPlain(answer.lead?.text),
-    phrases: (answer.phrases || []).map(phrase => ({
-      tongan: phrase.tongan,
-      display: okinafy(phrase.tongan),
-      english: phrase.english,
-      use: phrase.use || '',
-      lesson: (phrase.sources || []).map(sourceLesson).find(Boolean) || null,
-    })),
+    phrases: phrases.filter(phrase => !phrase.reply).map(shapePhrase),
+    reply: reply ? shapePhrase(reply) : null,
     notes: (answer.notes || []).map(note => answerSegments(note.text)),
     links: (answer.links || []).map(item => ({ to: item.to, label: item.label })),
   }

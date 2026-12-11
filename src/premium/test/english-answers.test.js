@@ -1,38 +1,66 @@
 // The answer blocks on English dictionary pages (plan 2026-12-12-english-
-// answer-pages): the data keeps its rules, a changed letter or a dash is
-// caught, and the index puts each answer on its page and nowhere else.
+// answer-pages): the data keeps its rules, every planted fault is caught (the
+// loopholes the 2026-12-12 review found among them), and the index puts each
+// answer on its page and nowhere else.
 
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
 import { test } from 'node:test'
 import { APP_ROOT, ANSWERS_FILE, loadDictionaryIndex } from '../../../scripts/lib/dictionary-data.mjs'
-import { answerProblems, readSourceLines } from '../../../scripts/lib/english-answers.mjs'
+import { answerProblems, lineSpans, plantedFaults, readSourceLines } from '../../../scripts/lib/english-answers.mjs'
 import { answerSegments, attachAnswers, sourceLesson } from '../lib/dictionary-answers.js'
 
 const answers = JSON.parse(fs.readFileSync(path.join(APP_ROOT, ANSWERS_FILE), 'utf8'))
 const files = readSourceLines(APP_ROOT, answers)
+const index = loadDictionaryIndex()
 
-test('every answer keeps its rules against the lines it cites', () => {
-  assert.deepEqual(answerProblems({ answers, files, index: loadDictionaryIndex() }), [])
+// A built page of the answer, written here so the test needs no build: the
+// answer section as prerender writes it, and a head that repeats the phrases.
+const thanks = index.englishBySlug.get('thank-you')
+const section = [
+  `<section data-answer="thank-you"><p>${thanks.answer.lead.map(s => s.text).join('')}</p><ul>`,
+  ...thanks.answer.phrases.map(p => `<li><span lang="to">${p.display}</span><br>${p.english}${p.use ? `<br>${p.use}` : ''}</li>`),
+  `</ul><p><b>The reply:</b> <span lang="to">${thanks.answer.reply.display}</span> ${thanks.answer.reply.english} ${thanks.answer.reply.use}</p>`,
+  ...thanks.answer.notes.map(n => `<p>${n.map(s => s.text).join('')}</p>`),
+  `<p>${thanks.answer.links.map(l => `<a href="${l.to}">${l.label}</a>`).join(' &middot; ')}</p></section>`,
+].join('')
+const head = `<meta name="description" content="${thanks.answer.phrases.map(p => `${p.display} ${p.english}`).join(' ')}">`
+const pages = new Map([['/dictionary/english/thank-you', `<html><head>${head}</head><body>${section}</body></html>`]])
+const readPage = to => pages.get(to) ?? (/^\/(greetings|lessons\/\d+|drill\/[a-z-]+)$/.test(to) ? '<html></html>' : null)
+
+test('every answer keeps its rules against the lines it cites, and its built section says it all', () => {
+  assert.deepEqual(answerProblems({ answers, files, index, readPage }), [])
 })
 
-test('a changed letter in a phrase and a planted dash are both caught', () => {
-  const planted = structuredClone(answers)
-  planted.answers[0].phrases[0].tongan = planted.answers[0].phrases[0].tongan.replace('ā', 'a')
-  planted.answers[0].notes[0].text += ' — planted'
-  const problems = answerProblems({ answers: planted, files })
-  assert.ok(problems.some(p => p.includes('not printed at')), problems.join('\n'))
-  assert.ok(problems.some(p => p.includes('a dash in')), problems.join('\n'))
+const clean = answerProblems({ answers, files, index, readPage }).length
+for (const fault of plantedFaults(answers, readPage)) {
+  test(`caught: ${fault.name}`, () => {
+    const problems = answerProblems({ answers: fault.answers, files, index, readPage: fault.readPage || readPage })
+    assert.ok(problems.length > clean, `${fault.name} was not caught`)
+  })
+}
+
+test('the faults the 2026-12-12 review planted are all in the list', () => {
+  const names = plantedFaults(answers, readPage).map(f => f.name)
+  for (const want of ['a phrase that drops its opening fakauʻa', 'an English word given as the Tongan', 'a lead citation moved to a line that prints none of it',
+    'a note with its marks taken off', 'a Tongan word written plain in a note', 'a blank lead, phrase and link label', 'an invented fragment on a link',
+    'the answer section gone, the head left as it was', 'a link target missing from the built site']) assert.ok(names.includes(want), want)
+})
+
+test('a greetings.js line prints only its marked text and its ton values', () => {
+  assert.deepEqual(lineSpans('src/seo/pages/greetings.js', "        'for working, and the answer to any of these is *\\'Io!*',"), ["'Io!"])
+  assert.deepEqual(lineSpans('src/seo/pages/greetings.js', "        { ton: 'Mālō e \\'ofa!', en: 'Thank you for your kindness.' },"), ["Mālō e 'ofa!"])
+  assert.deepEqual(lineSpans('book/Chapter-14.md', '**Note:** a *one* and *two'), [])
 })
 
 test('the index puts each answer on its English page and leaves the rest without one', () => {
-  const index = loadDictionaryIndex()
   const slugs = new Set(answers.answers.map(a => a.slug))
   for (const page of index.english) assert.equal(Boolean(page.answer), slugs.has(page.slug), page.slug)
-  const thanks = index.englishBySlug.get('thank-you')
   assert.equal(thanks.answer.phrases[0].display, 'Mālō e ʻofa!')
   assert.deepEqual(thanks.answer.phrases[0].lesson, { number: 14, href: '/lessons/14', label: 'Lesson 14' })
+  assert.equal(thanks.answer.reply.display, 'ʻIo!')
+  assert.ok(thanks.answer.phrases.every(p => p.display !== 'ʻIo!'), 'the reply is not one of the phrases')
 })
 
 test('an answer never makes a page of its own', () => {

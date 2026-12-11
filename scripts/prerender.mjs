@@ -462,11 +462,14 @@ function dictionaryAnswerHtml(answer) {
         `${phrase.lesson ? `<br>${link(phrase.lesson.href, esc(phrase.lesson.label))}` : ''}</li>`
     )
     .join('')
+  const reply = answer.reply
+    ? `<p style="${P_STYLE}"><b>The reply:</b> ${to(answer.reply.display)} ${esc(answer.reply.english)}${answer.reply.use ? ` ${esc(answer.reply.use)}` : ''}</p>`
+    : ''
   return (
     `<ul style="${UL_STYLE}">${phrases}</ul>` +
+    reply +
     answer.notes.map((note) => `<p style="${P_STYLE}">${answerHtml(note)}</p>`).join('') +
-    `<p style="${P_STYLE}">${linkList(answer.links.map((item) => link(item.to, esc(item.label))))}</p>` +
-    `<h2 style="${H2_STYLE}">In the dictionary</h2>`
+    `<p style="${P_STYLE}">${linkList(answer.links.map((item) => link(item.to, esc(item.label))))}</p>`
   )
 }
 
@@ -498,7 +501,11 @@ function dictionaryEnglishRootHtml(page, before, after) {
     `<article style="${BLOCK_STYLE}">` +
     dictionaryCrumbs('English to Tongan') +
     `<h1 style="${H1_STYLE}">How to say ${esc(page.headword)} in Tongan</h1>` +
-    (page.answer ? `<p style="${P_STYLE}">${answerHtml(page.answer.lead)}</p>` + dictionaryAnswerHtml(page.answer) : '') +
+    (page.answer
+      ? `<section data-answer="${esc(page.slug)}"><p style="${P_STYLE}">${answerHtml(page.answer.lead)}</p>` +
+        dictionaryAnswerHtml(page.answer) +
+        `</section><h2 style="${H2_STYLE}">In the dictionary</h2>`
+      : '') +
     `<p style="${P_STYLE}">${lead}</p>` +
     `<ul style="${UL_STYLE}">${items}</ul>` +
     `<p style="${P_STYLE}">Open a word for its own page: its part of speech, the lesson that teaches it and sentences from that lesson. Supplemental words are in the course word list but not tied to one lesson.</p>` +

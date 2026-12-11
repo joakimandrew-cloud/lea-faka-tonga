@@ -351,7 +351,8 @@ export function dictionaryEnglishDescription(page) {
   // the phrases themselves, each with its English.
   if (page.answer) {
     const said = page.answer.phrases.map(phrase => `${phrase.display} ${phrase.english}`).join(' ')
-    return clamp(`How to say “${page.headword}” in Tongan: ${said}`, 220)
+    const reply = page.answer.reply ? ` The reply: ${page.answer.reply.display} ${page.answer.reply.english}` : ''
+    return clamp(`How to say “${page.headword}” in Tongan: ${said}${reply}`, 220)
   }
   const words = [...new Set(page.entries.map(entry => entry.display))]
   const shown = words.slice(0, 5).join(', ')

@@ -1,15 +1,16 @@
 {
-  "note": "Answer blocks for English dictionary pages (plan 2026-12-12-english-answer-pages). Every Tongan string sits between asterisks, spelled as the cited line prints it, and is found at that line of the app's lesson copy (book/Chapter-NN.md) or of src/seo/pages/greetings.js. The English is our own wording of the lesson's English. npm run check:english-answers holds the file to this.",
+  "note": "Answer blocks for English dictionary pages (plan 2026-12-12-english-answer-pages). Tongan in the lead and notes sits between asterisks; a phrase's tongan field is Tongan only. Each is spelled as the cited line prints it. sources are the lines that print the Tongan: a phrase is a whole italic span (or a whole greetings.js ton value or marked span) at every line it cites, and every line a lead or note cites prints one of its marked strings. context lines support the English or the use and are read by a person, not matched. A phrase with reply: true is the answer to the others and is shown apart from them. npm run check:english-answers holds the file to this.",
   "answers": [
     {
       "slug": "thank-you",
       "lead": {
-        "text": "Tongan thanks someone with *mālō*, the word for “worthy of praise”, followed by what you are thanking them for. The thank-you Lesson 14 teaches is *Mālō e 'ofa!*, “Thank you for your kindness.”",
+        "text": "The thank-you Lesson 14 teaches is *Mālō e 'ofa!*, “Thank you for your kindness.” It is built on *mālō*, the word for “worthy of praise”, followed by what you are thanking someone for.",
         "sources": [
+          "book/Chapter-14.md:53",
           "book/Chapter-14.md:16",
-          "book/Chapter-14.md:50",
-          "book/Chapter-14.md:53"
-        ]
+          "book/Chapter-14.md:50"
+        ],
+        "context": []
       },
       "phrases": [
         {
@@ -18,6 +19,9 @@
           "use": "Word for word, “the kindness is worthy of praise”.",
           "sources": [
             "book/Chapter-14.md:53"
+          ],
+          "context": [
+            "book/Chapter-14.md:56"
           ]
         },
         {
@@ -26,7 +30,8 @@
           "use": "",
           "sources": [
             "book/Chapter-14.md:58"
-          ]
+          ],
+          "context": []
         },
         {
           "tongan": "Mālō e lava mai!",
@@ -34,6 +39,9 @@
           "use": "The usual greeting for a visitor who has just arrived.",
           "sources": [
             "book/Chapter-14.md:58"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:141"
           ]
         },
         {
@@ -42,15 +50,20 @@
           "use": "",
           "sources": [
             "book/Chapter-14.md:137"
-          ]
+          ],
+          "context": []
         },
         {
           "tongan": "'Io!",
           "english": "Yes.",
-          "use": "The reply to any of these thanks. Lesson 14 reads it as “it is as you say”.",
+          "use": "The answer to any of these thanks. Lesson 14 reads it as “it is as you say”.",
+          "reply": true,
           "sources": [
             "book/Chapter-14.md:137",
             "src/seo/pages/greetings.js:148"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:147"
           ]
         }
       ],
@@ -60,12 +73,18 @@
           "sources": [
             "book/Chapter-14.md:58",
             "src/seo/pages/greetings.js:147"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:132"
           ]
         },
         {
           "text": "In formal and ceremonial speech, *fakafeta'i* is used in place of *mālō*: it is the respectful form of “thank you”.",
           "sources": [
             "book/Chapter-50.md:245"
+          ],
+          "context": [
+            "book/Chapter-50.md:242"
           ]
         }
       ],

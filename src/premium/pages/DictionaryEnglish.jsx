@@ -38,6 +38,12 @@ function Answer({ answer, headword }) {
           </li>
         ))}
       </ul>
+      {answer.reply && (
+        <p className="dictionary-answer-note dictionary-answer-reply">
+          <strong>The reply:</strong> <span className="to" lang="to">{answer.reply.display}</span> {answer.reply.english}
+          {answer.reply.use && <> {answer.reply.use}</>}
+        </p>
+      )}
       {answer.notes.map((note, index) => <p key={index} className="dictionary-answer-note"><Segments parts={note} /></p>)}
       <nav className="dictionary-answer-links" aria-label="Learn it">
         {answer.links.map(item => <Link key={item.to} to={item.to}>{item.label}</Link>)}
