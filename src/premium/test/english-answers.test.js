@@ -15,18 +15,23 @@ const answers = JSON.parse(fs.readFileSync(path.join(APP_ROOT, ANSWERS_FILE), 'u
 const files = readSourceLines(APP_ROOT, answers)
 const index = loadDictionaryIndex()
 
-// A built page of the answer, written here so the test needs no build: the
+// A built page of each answer, written here so the test needs no build: the
 // answer section as prerender writes it, and a head that repeats the phrases.
 const thanks = index.englishBySlug.get('thank-you')
-const section = [
-  `<section data-answer="thank-you"><p>${thanks.answer.lead.map(s => s.text).join('')}</p><ul>`,
-  ...thanks.answer.phrases.map(p => `<li><span lang="to">${p.display}</span><br>${p.english}${p.use ? `<br>${p.use}` : ''}</li>`),
-  `</ul><p><b>The reply:</b> <span lang="to">${thanks.answer.reply.display}</span> ${thanks.answer.reply.english} ${thanks.answer.reply.use}</p>`,
-  ...thanks.answer.notes.map(n => `<p>${n.map(s => s.text).join('')}</p>`),
-  `<p>${thanks.answer.links.map(l => `<a href="${l.to}">${l.label}</a>`).join(' &middot; ')}</p></section>`,
+const sectionOf = (slug, a) => [
+  `<section data-answer="${slug}"><p>${a.lead.map(s => s.text).join('')}</p><ul>`,
+  ...a.phrases.map(p => `<li><span lang="to">${p.display}</span><br>${p.english}${p.use ? `<br>${p.use}` : ''}</li>`),
+  `</ul>`,
+  a.reply ? `<p><b>The reply:</b> <span lang="to">${a.reply.display}</span> ${a.reply.english}${a.reply.use ? ` ${a.reply.use}` : ''}</p>` : '',
+  ...a.notes.map(n => `<p>${n.map(s => s.text).join('')}</p>`),
+  `<p>${a.links.map(l => `<a href="${l.to}">${l.label}</a>`).join(' &middot; ')}</p></section>`,
 ].join('')
-const head = `<meta name="description" content="${thanks.answer.phrases.map(p => `${p.display} ${p.english}`).join(' ')}">`
-const pages = new Map([['/dictionary/english/thank-you', `<html><head>${head}</head><body>${section}</body></html>`]])
+const pages = new Map(answers.answers.map(({ slug }) => {
+  const a = index.englishBySlug.get(slug).answer
+  const head = `<meta name="description" content="${a.phrases.map(p => `${p.display} ${p.english}`).join(' ')}">`
+  return [`/dictionary/english/${slug}`, `<html><head>${head}</head><body>${sectionOf(slug, a)}</body></html>`]
+}))
+for (const to of ['/dictionary/english/hello', '/dictionary/english/goodbye', '/dictionary/english/greetings', '/dictionary/english/no', '/dictionary/english/yes', '/dictionary/english/sorry', '/dictionary/english/please', '/dictionary/english/thank-you']) if (!pages.has(to)) pages.set(to, '<html></html>')
 const readPage = to => pages.get(to) ?? (/^\/(greetings|lessons\/\d+|drill\/[a-z-]+)$/.test(to) ? '<html></html>' : null)
 
 test('every answer keeps its rules against the lines it cites, and its built section says it all', () => {

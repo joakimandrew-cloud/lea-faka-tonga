@@ -9,10 +9,10 @@
 //
 //   node scripts/check-english-answers.mjs                       the data, and dist/ if it exists
 //   node scripts/check-english-answers.mjs --master <dir>        also find each lesson string in the master lessons in <dir>
-//   node scripts/check-english-answers.mjs --release --master <dir> [--slugs a,b]
-//        the check before anything goes live: dist/ and the master lessons
-//        are required, and with --slugs the answers must be exactly that set
-//   node scripts/check-english-answers.mjs --site <base URL> --master <dir> [--slugs a,b]
+//   node scripts/check-english-answers.mjs --release --master <dir> --slugs a,b
+//        the check before anything goes live: dist/, the master lessons and
+//        --slugs are required, and the answers must be exactly that set
+//   node scripts/check-english-answers.mjs --site <base URL> --master <dir> --slugs a,b
 //        the same section check on a served site (the test site, or the live one
 //        after a deploy): each answer page, link target and cited lesson is
 //        fetched as raw HTML before any script runs, and anything but status 200
@@ -73,6 +73,7 @@ if (args.includes('--self-test')) {
 const problems = []
 if (release && !built) problems.push('--release needs the built site: run npm run build first')
 if (site && !master) problems.push('--site needs --master <folder of the master lessons>')
+if ((release || site) && (slugs === null || !slugs.split(',').some((s) => s.trim()))) problems.push(`${release ? '--release' : '--site'} needs --slugs <the exact list of answer pages>`)
 if (release && !master) problems.push('--release needs --master <folder of the master lessons>')
 const index = loadDictionaryIndex()
 problems.push(...answerProblems({ answers, files, index, master, readPage }))

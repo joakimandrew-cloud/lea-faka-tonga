@@ -102,6 +102,892 @@
           "label": "Practise greeting and thanking"
         }
       ]
+    },
+    {
+      "slug": "hello",
+      "lead": {
+        "text": "The everyday Tongan hello is *Mālō e lelei!* The answer is the same words back, with *'io*, “yes”, in front.",
+        "sources": [
+          "book/Chapter-14.md:13",
+          "book/Chapter-14.md:21"
+        ],
+        "context": [
+          "book/Chapter-14.md:18"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "Mālō e lelei!",
+          "english": "Hello.",
+          "use": "Meeting anyone. Word for word, “the being-in-good-health is worthy of praise”.",
+          "sources": [
+            "book/Chapter-14.md:13"
+          ],
+          "context": [
+            "book/Chapter-14.md:16",
+            "src/seo/pages/greetings.js:58"
+          ]
+        },
+        {
+          "tongan": "Mālō 'etau lava ki he pongipongi ni.",
+          "english": "Good morning.",
+          "use": "A formal greeting, learned whole. Word for word, “congratulations on our surviving to this morning”.",
+          "sources": [
+            "book/Chapter-14.md:67"
+          ],
+          "context": [
+            "book/Chapter-14.md:64",
+            "book/Chapter-14.md:70"
+          ]
+        },
+        {
+          "tongan": "'Io, mālō e lelei!",
+          "english": "Hello.",
+          "use": "The answer to the hello: the same words, with “yes” in front.",
+          "sources": [
+            "book/Chapter-14.md:21"
+          ],
+          "context": [
+            "book/Chapter-14.md:18",
+            "book/Chapter-14.md:24"
+          ],
+          "reply": true
+        }
+      ],
+      "notes": [
+        {
+          "text": "After the hello comes *Fēfē hake?*, “How are you?”, and the stock answer is *Sai pē!*, “Just fine.”",
+          "sources": [
+            "book/Chapter-14.md:33",
+            "book/Chapter-14.md:41"
+          ],
+          "context": [
+            "book/Chapter-14.md:30",
+            "book/Chapter-14.md:38"
+          ]
+        },
+        {
+          "text": "*Mālō* means “worthy of praise”, *e* is “the”, and *lelei* is “well” or “good”.",
+          "sources": [
+            "book/Chapter-14.md:16"
+          ],
+          "context": []
+        }
+      ],
+      "links": [
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/drill/greet-thank",
+          "label": "Practise greeting and thanking"
+        }
+      ]
+    },
+    {
+      "slug": "hi",
+      "lead": {
+        "text": "The most common Tongan greeting, and the first one Lesson 14 teaches, is *Mālō e lelei!*, “Hello.”",
+        "sources": [
+          "book/Chapter-14.md:13"
+        ],
+        "context": [
+          "book/Chapter-14.md:8",
+          "book/Chapter-14.md:10"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "Mālō e lelei!",
+          "english": "Hello.",
+          "use": "Meeting anyone.",
+          "sources": [
+            "book/Chapter-14.md:13"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:58"
+          ]
+        },
+        {
+          "tongan": "'Io, mālō e lelei!",
+          "english": "Hello.",
+          "use": "The answer to the hello: the same words, with “yes” in front.",
+          "sources": [
+            "book/Chapter-14.md:21"
+          ],
+          "context": [
+            "book/Chapter-14.md:18",
+            "book/Chapter-14.md:24"
+          ],
+          "reply": true
+        }
+      ],
+      "notes": [],
+      "links": [
+        {
+          "to": "/dictionary/english/hello",
+          "label": "How to say hello in Tongan, with the formal greeting"
+        },
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        }
+      ]
+    },
+    {
+      "slug": "greetings",
+      "lead": {
+        "text": "Lesson 14 teaches Tongan greetings as fixed formulas: the everyday *Mālō e lelei!*, a welcome for a visitor, and a longer greeting for formal settings.",
+        "sources": [
+          "book/Chapter-14.md:13"
+        ],
+        "context": [
+          "book/Chapter-14.md:4",
+          "book/Chapter-14.md:64"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "Mālō e lelei!",
+          "english": "Hello.",
+          "use": "Meeting anyone.",
+          "sources": [
+            "book/Chapter-14.md:13"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:58"
+          ]
+        },
+        {
+          "tongan": "Mālō e lava mai!",
+          "english": "Thanks for coming.",
+          "use": "The usual greeting for a visitor who has just arrived.",
+          "sources": [
+            "book/Chapter-14.md:58"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:141"
+          ]
+        },
+        {
+          "tongan": "Mālō 'etau lava ki he pongipongi ni.",
+          "english": "Good morning.",
+          "use": "A formal greeting, learned whole. Word for word, “congratulations on our surviving to this morning”.",
+          "sources": [
+            "book/Chapter-14.md:67"
+          ],
+          "context": [
+            "book/Chapter-14.md:64",
+            "book/Chapter-14.md:70"
+          ]
+        },
+        {
+          "tongan": "Fēfē hake?",
+          "english": "How are you?",
+          "use": "The usual question after the hello.",
+          "sources": [
+            "book/Chapter-14.md:33",
+            "src/seo/pages/greetings.js:115"
+          ],
+          "context": [
+            "book/Chapter-14.md:30"
+          ]
+        },
+        {
+          "tongan": "'Io, mālō e lelei!",
+          "english": "Hello.",
+          "use": "The answer to the everyday hello. “Yes” is the right first word in answer to any greeting.",
+          "sources": [
+            "book/Chapter-14.md:21"
+          ],
+          "context": [
+            "book/Chapter-14.md:24"
+          ],
+          "reply": true
+        }
+      ],
+      "notes": [],
+      "links": [
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/drill/greet-thank",
+          "label": "Practise greeting and thanking"
+        }
+      ]
+    },
+    {
+      "slug": "greeting",
+      "lead": {
+        "text": "The most common Tongan greeting is *Mālō e lelei!*, “Hello.”",
+        "sources": [
+          "book/Chapter-14.md:13"
+        ],
+        "context": [
+          "book/Chapter-14.md:10"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "Mālō e lelei!",
+          "english": "Hello.",
+          "use": "Meeting anyone.",
+          "sources": [
+            "book/Chapter-14.md:13"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:58"
+          ]
+        },
+        {
+          "tongan": "Mālō e lava mai!",
+          "english": "Thanks for coming.",
+          "use": "The usual greeting for a visitor who has just arrived.",
+          "sources": [
+            "book/Chapter-14.md:58"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:141"
+          ]
+        },
+        {
+          "tongan": "'Io, mālō e lelei!",
+          "english": "Hello.",
+          "use": "The answer to the hello: the same words, with “yes” in front.",
+          "sources": [
+            "book/Chapter-14.md:21"
+          ],
+          "context": [
+            "book/Chapter-14.md:18",
+            "book/Chapter-14.md:24"
+          ],
+          "reply": true
+        }
+      ],
+      "notes": [],
+      "links": [
+        {
+          "to": "/dictionary/english/greetings",
+          "label": "How to say greetings in Tongan, the formal one included"
+        },
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        }
+      ]
+    },
+    {
+      "slug": "goodbye",
+      "lead": {
+        "text": "Which goodbye you say in Tongan depends on who is leaving: *'Alu ā!* to the person going, *Nofo ā!* to the person staying.",
+        "sources": [
+          "book/Chapter-14.md:101",
+          "book/Chapter-14.md:103"
+        ],
+        "context": [
+          "book/Chapter-14.md:98"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "'Alu ā!",
+          "english": "Goodbye.",
+          "use": "Said to the person who is leaving.",
+          "sources": [
+            "book/Chapter-14.md:101",
+            "src/seo/pages/greetings.js:186"
+          ],
+          "context": []
+        },
+        {
+          "tongan": "Nofo ā!",
+          "english": "Goodbye.",
+          "use": "Said to the person who is staying.",
+          "sources": [
+            "book/Chapter-14.md:103",
+            "src/seo/pages/greetings.js:187"
+          ],
+          "context": []
+        },
+        {
+          "tongan": "Mohe ā!",
+          "english": "Goodnight.",
+          "use": "Said to someone going to bed.",
+          "sources": [
+            "book/Chapter-14.md:105",
+            "src/seo/pages/greetings.js:188"
+          ],
+          "context": []
+        },
+        {
+          "tongan": "'Io!",
+          "english": "Yes.",
+          "use": "The right first word in answer to a farewell, as to any greeting. It may stand alone.",
+          "sources": [
+            "book/Chapter-14.md:137"
+          ],
+          "context": [
+            "book/Chapter-14.md:24"
+          ],
+          "reply": true
+        }
+      ],
+      "notes": [
+        {
+          "text": "Each one is a command made warm by *ā*: *'Alu!* on its own is just “Go.”",
+          "sources": [
+            "book/Chapter-14.md:112"
+          ],
+          "context": []
+        },
+        {
+          "text": "To two people leaving, say *Mo ō ā!*, and to three or more, *Mou ō ā!* To those staying, *Mo nofo ā!* and *Mou nofo ā!*",
+          "sources": [
+            "book/Chapter-14.md:128",
+            "book/Chapter-14.md:129"
+          ],
+          "context": [
+            "book/Chapter-14.md:131"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/drill/farewell-picker",
+          "label": "Practise picking the farewell"
+        }
+      ]
+    },
+    {
+      "slug": "bye",
+      "lead": {
+        "text": "Which goodbye you say in Tongan depends on who is leaving: *'Alu ā!* to the person going, *Nofo ā!* to the person staying.",
+        "sources": [
+          "book/Chapter-14.md:101",
+          "book/Chapter-14.md:103"
+        ],
+        "context": [
+          "book/Chapter-14.md:98"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "'Alu ā!",
+          "english": "Goodbye.",
+          "use": "Said to the person who is leaving.",
+          "sources": [
+            "book/Chapter-14.md:101",
+            "src/seo/pages/greetings.js:186"
+          ],
+          "context": []
+        },
+        {
+          "tongan": "Nofo ā!",
+          "english": "Goodbye.",
+          "use": "Said to the person who is staying.",
+          "sources": [
+            "book/Chapter-14.md:103",
+            "src/seo/pages/greetings.js:187"
+          ],
+          "context": []
+        }
+      ],
+      "notes": [],
+      "links": [
+        {
+          "to": "/dictionary/english/goodbye",
+          "label": "How to say goodbye in Tongan, to one person or more"
+        },
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        }
+      ]
+    },
+    {
+      "slug": "yes",
+      "lead": {
+        "text": "The Tongan for yes is *'Io*. In greetings it is also the first word of any answer, which Lesson 14 reads as “it is as you say”.",
+        "sources": [
+          "book/Chapter-01.md:140",
+          "book/Chapter-14.md:137"
+        ],
+        "context": []
+      },
+      "phrases": [
+        {
+          "tongan": "'Io",
+          "english": "Yes.",
+          "use": "",
+          "sources": [
+            "book/Chapter-01.md:140",
+            "book/Chapter-01.md:184"
+          ],
+          "context": []
+        },
+        {
+          "tongan": "'Io, na'á ku kai.",
+          "english": "Yes, I ate.",
+          "use": "Answering “Did you eat?”",
+          "sources": [
+            "book/Chapter-01.md:137"
+          ],
+          "context": [
+            "book/Chapter-01.md:135"
+          ]
+        },
+        {
+          "tongan": "'Io, mālō e lelei!",
+          "english": "Hello.",
+          "use": "Answering a hello, with “yes” first.",
+          "sources": [
+            "book/Chapter-14.md:21"
+          ],
+          "context": [
+            "book/Chapter-14.md:24"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "text": "Answering a negative question, Tongan says *'io* where English says “no”: *Na'e 'ikai té ke 'alu?*, “Didn’t you go?”, is answered *'Io, na'e 'ikai té u 'alu.*, “No, I didn’t go.”",
+          "sources": [
+            "book/Chapter-14.md:139"
+          ],
+          "context": []
+        }
+      ],
+      "links": [
+        {
+          "to": "/lessons/1",
+          "label": "Lesson 1: The Basic Sentence"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/dictionary/english/no",
+          "label": "How to say no in Tongan"
+        }
+      ]
+    },
+    {
+      "slug": "no",
+      "lead": {
+        "text": "The Tongan for no is *'Ikai*, used on its own to answer a question.",
+        "sources": [
+          "book/Chapter-01.md:140"
+        ],
+        "context": [
+          "book/Chapter-01.md:148"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "'Ikai",
+          "english": "No.",
+          "use": "",
+          "sources": [
+            "book/Chapter-01.md:140",
+            "book/Chapter-01.md:185"
+          ],
+          "context": []
+        },
+        {
+          "tongan": "'Ikai, na'á ku mohe.",
+          "english": "No, I slept.",
+          "use": "Answering “Did you drink?”",
+          "sources": [
+            "book/Chapter-01.md:145"
+          ],
+          "context": [
+            "book/Chapter-01.md:143"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "text": "Answering a negative question, Tongan says *'io* where English says “no”: *Na'e 'ikai té ke 'alu?*, “Didn’t you go?”, is answered *'Io, na'e 'ikai té u 'alu.*, “No, I didn’t go.”",
+          "sources": [
+            "book/Chapter-14.md:139"
+          ],
+          "context": []
+        },
+        {
+          "text": "*'Ikai* also makes a whole sentence negative, which Lesson 9 teaches.",
+          "sources": [
+            "book/Chapter-01.md:148"
+          ],
+          "context": []
+        }
+      ],
+      "links": [
+        {
+          "to": "/lessons/1",
+          "label": "Lesson 1: The Basic Sentence"
+        },
+        {
+          "to": "/lessons/9",
+          "label": "Lesson 9: The Negative"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/dictionary/english/yes",
+          "label": "How to say yes in Tongan"
+        }
+      ]
+    },
+    {
+      "slug": "please",
+      "lead": {
+        "text": "The lessons give two words for please: *mu'a*, after the verb of a command, and *kātaki*, at the front of a request.",
+        "sources": [
+          "book/Chapter-05.md:122",
+          "book/Chapter-14.md:149"
+        ],
+        "context": [
+          "book/Chapter-05.md:116",
+          "book/Chapter-14.md:151"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "Ha'u mu'a!",
+          "english": "Please come!",
+          "use": "The please goes after the verb.",
+          "sources": [
+            "book/Chapter-05.md:119"
+          ],
+          "context": [
+            "book/Chapter-05.md:122"
+          ]
+        },
+        {
+          "tongan": "Nofo mu'a!",
+          "english": "Please stay!",
+          "use": "",
+          "sources": [
+            "book/Chapter-05.md:127"
+          ],
+          "context": []
+        },
+        {
+          "tongan": "Kātaki, nofo hē.",
+          "english": "Please, sit over there.",
+          "use": "The please goes at the front.",
+          "sources": [
+            "book/Chapter-14.md:156",
+            "src/seo/pages/greetings.js:255"
+          ],
+          "context": [
+            "book/Chapter-14.md:151"
+          ]
+        },
+        {
+          "tongan": "Fakamolemole, ha'u ki heni.",
+          "english": "Excuse me, come here.",
+          "use": "A polite request that opens with “excuse me”.",
+          "sources": [
+            "book/Chapter-14.md:154",
+            "src/seo/pages/greetings.js:254"
+          ],
+          "context": [
+            "book/Chapter-14.md:147"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "text": "*Mu'a* is the least formal of these. In formal requests you may hear *fakamolemole* and *kātaki* together.",
+          "sources": [
+            "book/Chapter-14.md:159",
+            "book/Chapter-14.md:147",
+            "book/Chapter-14.md:149"
+          ],
+          "context": []
+        },
+        {
+          "text": "*Kātaki* on its own also means “sorry”.",
+          "sources": [
+            "book/Chapter-14.md:149"
+          ],
+          "context": []
+        }
+      ],
+      "links": [
+        {
+          "to": "/lessons/5",
+          "label": "Lesson 5: Commands and Emphasis"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/dictionary/english/sorry",
+          "label": "How to say sorry in Tongan"
+        }
+      ]
+    },
+    {
+      "slug": "sorry",
+      "lead": {
+        "text": "On its own, *Kātaki!* means “Sorry.”",
+        "sources": [
+          "book/Chapter-14.md:149"
+        ],
+        "context": []
+      },
+      "phrases": [
+        {
+          "tongan": "Kātaki!",
+          "english": "Sorry.",
+          "use": "The one word for a small accident, such as stepping on someone’s foot.",
+          "sources": [
+            "book/Chapter-14.md:149",
+            "src/seo/pages/greetings.js:256"
+          ],
+          "context": [
+            "book/Chapter-14.md:186",
+            "book/Chapter-14.md:189"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "text": "At the front of a request the same *kātaki* means “please”, literally “endure”: *Kātaki, nofo hē.*, “Please, sit over there.”",
+          "sources": [
+            "book/Chapter-14.md:149",
+            "book/Chapter-14.md:156"
+          ],
+          "context": []
+        }
+      ],
+      "links": [
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/dictionary/english/please",
+          "label": "How to say please in Tongan"
+        }
+      ]
+    },
+    {
+      "slug": "congratulations",
+      "lead": {
+        "text": "*Mālō* is the Tongan word for “congratulations” or “worthy of praise”. In the lessons it opens set phrases, praising what follows it.",
+        "sources": [
+          "book/Chapter-14.md:16",
+          "book/Chapter-14.md:285"
+        ],
+        "context": [
+          "book/Chapter-14.md:56"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "Mālō e lelei!",
+          "english": "Hello.",
+          "use": "The everyday greeting. Word for word, “the being-in-good-health is worthy of praise”.",
+          "sources": [
+            "book/Chapter-14.md:13"
+          ],
+          "context": [
+            "book/Chapter-14.md:16"
+          ]
+        },
+        {
+          "tongan": "Mālō 'etau lava ki he pongipongi ni.",
+          "english": "Good morning.",
+          "use": "A formal greeting, learned whole. Word for word, “congratulations on our surviving to this morning”.",
+          "sources": [
+            "book/Chapter-14.md:67"
+          ],
+          "context": [
+            "book/Chapter-14.md:64",
+            "book/Chapter-14.md:70"
+          ]
+        },
+        {
+          "tongan": "Mālō e 'ofa!",
+          "english": "Thank you for your kindness.",
+          "use": "Word for word, “the kindness is worthy of praise”.",
+          "sources": [
+            "book/Chapter-14.md:53"
+          ],
+          "context": [
+            "book/Chapter-14.md:56"
+          ]
+        },
+        {
+          "tongan": "'Io, mālō e lelei!",
+          "english": "Hello.",
+          "use": "The answer to the greeting. Word for word, “yes, congratulations on being well”.",
+          "sources": [
+            "book/Chapter-14.md:21"
+          ],
+          "context": [],
+          "reply": true
+        }
+      ],
+      "notes": [],
+      "links": [
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/dictionary/english/thank-you",
+          "label": "How to say thank you in Tongan"
+        }
+      ]
+    },
+    {
+      "slug": "hurry-up",
+      "lead": {
+        "text": "To tell someone to hurry up, Tongan puts *fai mo ke*, “hurry up and”, in front of the verb.",
+        "sources": [
+          "book/Chapter-38.md:150"
+        ],
+        "context": []
+      },
+      "phrases": [
+        {
+          "tongan": "Fai mo ke 'alu!",
+          "english": "Hurry up and go.",
+          "use": "",
+          "sources": [
+            "book/Chapter-38.md:147"
+          ],
+          "context": []
+        }
+      ],
+      "notes": [
+        {
+          "text": "It is always said to the person you are speaking to, with the action straight after it.",
+          "sources": [],
+          "context": [
+            "book/Chapter-38.md:150"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "to": "/lessons/38",
+          "label": "Lesson 38: Warnings, Hopes, Permissions, and Uncertainty"
+        }
+      ]
+    },
+    {
+      "slug": "sit-down",
+      "lead": {
+        "text": "The Tongan verb for sit down is *tangutu*, and Lesson 28 gives the command *Tangutu hifo!*, with *hifo* for “down”.",
+        "sources": [
+          "book/Chapter-06.md:185",
+          "book/Chapter-28.md:105"
+        ],
+        "context": [
+          "book/Chapter-28.md:98",
+          "book/Chapter-28.md:131"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "Tangutu hifo!",
+          "english": "Sit down!",
+          "use": "",
+          "sources": [
+            "book/Chapter-28.md:105"
+          ],
+          "context": []
+        },
+        {
+          "tongan": "Kātaki, nofo hē.",
+          "english": "Please, sit over there.",
+          "use": "A polite request.",
+          "sources": [
+            "book/Chapter-14.md:156",
+            "src/seo/pages/greetings.js:255"
+          ],
+          "context": []
+        }
+      ],
+      "notes": [
+        {
+          "text": "*Nofo hifo* can also mean “sit down”, or “stay behind”, depending on context.",
+          "sources": [
+            "book/Chapter-28.md:108"
+          ],
+          "context": []
+        }
+      ],
+      "links": [
+        {
+          "to": "/lessons/28",
+          "label": "Lesson 28: Directional Particles"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/drill/direction-picker",
+          "label": "Practise the direction words"
+        }
+      ]
     }
   ]
 }
