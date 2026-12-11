@@ -36,7 +36,7 @@ test('every answer keeps its rules against the lines it cites, and its built sec
 const clean = answerProblems({ answers, files, index, readPage }).length
 for (const fault of plantedFaults(answers, readPage)) {
   test(`caught: ${fault.name}`, () => {
-    const problems = answerProblems({ answers: fault.answers, files, index, readPage: fault.readPage || readPage })
+    const problems = answerProblems({ answers: fault.answers, files: readSourceLines(APP_ROOT, fault.answers), index, readPage: fault.readPage || readPage })
     assert.ok(problems.length > clean, `${fault.name} was not caught`)
   })
 }
@@ -45,13 +45,16 @@ test('the faults the 2026-12-12 review planted are all in the list', () => {
   const names = plantedFaults(answers, readPage).map(f => f.name)
   for (const want of ['a phrase that drops its opening fakauʻa', 'an English word given as the Tongan', 'a lead citation moved to a line that prints none of it',
     'a note with its marks taken off', 'a Tongan word written plain in a note', 'a blank lead, phrase and link label', 'an invented fragment on a link',
-    'the answer section gone, the head left as it was', 'a link target missing from the built site']) assert.ok(names.includes(want), want)
+    'the answer section gone, the head left as it was', 'a link target missing from the built site',
+    'the first phrase\'s Tongan and English gone from its item, the lead still saying them', 'the first phrase\'s whole item gone, its use blank',
+    'an English word a lesson italicises, marked as Tongan in a note', 'a bracketed English gloss given as the reply']) assert.ok(names.includes(want), want)
 })
 
 test('a greetings.js line prints only its marked text and its ton values', () => {
   assert.deepEqual(lineSpans('src/seo/pages/greetings.js', "        'for working, and the answer to any of these is *\\'Io!*',"), ["'Io!"])
   assert.deepEqual(lineSpans('src/seo/pages/greetings.js', "        { ton: 'Mālō e \\'ofa!', en: 'Thank you for your kindness.' },"), ["Mālō e 'ofa!"])
   assert.deepEqual(lineSpans('book/Chapter-14.md', '**Note:** a *one* and *two'), [])
+  assert.deepEqual(lineSpans('book/Chapter-01.md', "*'Io* *(yes)* is the standard Tongan word"), ["'Io"])
 })
 
 test('the index puts each answer on its English page and leaves the rest without one', () => {

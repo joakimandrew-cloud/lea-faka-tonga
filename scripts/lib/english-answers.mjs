@@ -13,16 +13,25 @@
 //   on a word edge (the fakauʻa counts as part of a word, so "Io!" is not
 //   "'Io!"), and every one of those sources must print one of the item's
 //   marked strings. Lines that only support the English go in context.
-// - Outside the marks there is no Tongan: no fakauʻa or straight apostrophe
-//   (English uses ’), no vowel with a macron, and no word of the answer's own
-//   Tongan written plain. English, use and link labels carry no marks at all.
+// - Every word of a phrase or a marked string is a Tongan form the dictionary
+//   knows (marks and fakauʻa set aside), so English a lesson happens to
+//   italicise ("*not*") cannot pass as Tongan; a span wholly in brackets
+//   ("*(yes)*") is an English gloss and prints no Tongan. Names are not in the
+//   dictionary, so a phrase carrying one fails: choose another line.
+// - Outside the marks the check catches Tongan spelling (a fakauʻa, a straight
+//   apostrophe, a vowel with a macron) and any word of the answer's own Tongan
+//   written plain. A Tongan word with none of those marks and not in the
+//   answer's own Tongan ("lelei") is not caught here; the judge reads for it.
+//   English, use and link labels carry no marks at all.
 // - No field that is published is blank, and none carries an em dash or a
 //   spaced hyphen used as one.
 // - Links are site paths with no fragment; a label naming a lesson goes to it;
 //   every lesson a phrase cites is linked, and /greetings when a line of it is.
 // With a built site the answer block of the page is read in its own section
-// (data-answer), in order: the lead, each phrase, the reply, the notes, the
-// links. Text in the head (the description) does not count.
+// (data-answer), block by block as prerender writes it: the lead paragraph
+// must read exactly as the lead, each list item exactly as its phrase (Tongan,
+// English, use), then the reply, each note and the links, in order and nothing
+// missing or extra. Text in the head (the description) does not count.
 
 import fs from 'node:fs'
 import path from 'node:path'
@@ -45,7 +54,8 @@ function italics(line) {
   const text = line.replace(/\*\*[^*]+\*\*/g, ' ').replace(/^\s*\*\s+/, '')
   // An odd count means a span runs across lines: none of this line's pairs can be trusted.
   if ((text.match(/\*/g) || []).length % 2) return []
-  return [...text.matchAll(/\*([^*]+)\*/g)].map((found) => found[1])
+  // A span wholly in brackets is an English gloss: *(yes)*.
+  return [...text.matchAll(/\*([^*]+)\*/g)].map((found) => found[1]).filter((span) => !/^\s*\(.*\)\s*$/.test(span))
 }
 export function lineSpans(file, raw) {
   if (file.startsWith('book/')) return italics(raw)
@@ -84,10 +94,25 @@ export function readSourceLines(root, answers) {
   return cache
 }
 
+// The Tongan forms the dictionary knows, each word bare (see bare above).
+const knownForms = new WeakMap()
+function tonganForms(index) {
+  if (!knownForms.has(index)) {
+    const forms = new Set()
+    for (const entry of index.entries) for (const form of [entry.tongan, entry.display, entry.alsoTyped]) {
+      for (const word of String(form || '').split(/[^\p{L}\p{M}'ʻ’‘]+/u)) if (bare(word)) forms.add(bare(word))
+    }
+    knownForms.set(index, forms)
+  }
+  return knownForms.get(index)
+}
+const unknownWords = (index, tongan) => (index ? String(tongan).split(/[^\p{L}\p{M}'ʻ’‘]+/u).filter((word) => bare(word) && !tonganForms(index).has(bare(word))) : [])
+
 const blank = (value) => typeof value !== 'string' || !value.trim()
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", middot: '·', nbsp: ' ' }
 const htmlText = (html) => html.replace(/<[^>]+>/g, '').replace(/&(amp|lt|gt|quot|#39|middot|nbsp);/g, (_, name) => ENTITIES[name]).replace(/\s+/g, ' ')
 const plain = (text) => String(text).replace(/\*([^*]+)\*/g, (_, tongan) => okinafy(tongan)).replace(/\s+/g, ' ').trim()
+const squash = (text) => String(text ?? '').replace(/\s+/g, ' ').trim()
 
 // The built page of a site path, or null. Prerender writes path.html for every route.
 export function distReader(dist) {
@@ -162,6 +187,7 @@ export function answerProblems({ answers, files, index = null, master = null, re
       const what = `${phrase.reply ? 'reply' : 'phrase'} ${i + 1} "${phrase.tongan}"`
       if (blank(phrase.tongan) || blank(phrase.english)) { problems.push(`${at}, ${what}: needs its Tongan and its English`); continue }
       if (/\*/.test(phrase.tongan)) problems.push(`${at}, ${what}: the tongan field takes no asterisks`)
+      for (const word of unknownWords(index, phrase.tongan)) problems.push(`${at}, ${what}: "${word}" is not a Tongan word the dictionary knows`)
       if (typeof phrase.use !== 'undefined' && typeof phrase.use !== 'string') problems.push(`${at}, ${what}: its use is not text`)
       const lines = cite(phrase, what)
       if (!(phrase.sources || []).length) problems.push(`${at}, ${what}: cites no line`)
@@ -185,6 +211,7 @@ export function answerProblems({ answers, files, index = null, master = null, re
       const lines = cite(item, what)
       for (const tongan of marked) {
         if (blank(tongan)) continue
+        for (const word of unknownWords(index, tongan)) problems.push(`${at}, ${what}: "${word}" in "${tongan}" is not a Tongan word the dictionary knows`)
         const home = lines.find(({ spans }) => withinSpan(spans, tongan))
         if (!home) problems.push(`${at}, ${what}: "${tongan}" is printed at none of ${(item.sources || []).join(', ')}`)
         else inMaster(home.file, tongan, withinSpan, what)
@@ -223,25 +250,35 @@ export function answerProblems({ answers, files, index = null, master = null, re
       if (!html) problems.push(`${at}: the built site has no page for it`)
       else if (!section) problems.push(`${at}: the built page has no answer section (data-answer="${answer.slug}")`)
       else {
-        const text = htmlText(section[1])
-        const want = [
-          ['the lead', plain(answer.lead?.text || '')],
-          ...phrases.filter((p) => !p.reply).flatMap((p) => [[`"${p.tongan}"`, okinafy(p.tongan)], [`the English of "${p.tongan}"`, p.english], ...(p.use ? [[`the use of "${p.tongan}"`, p.use]] : [])]),
-          ...phrases.filter((p) => p.reply).flatMap((p) => [['the reply label', 'The reply:'], [`"${p.tongan}"`, okinafy(p.tongan)], [`the English of "${p.tongan}"`, p.english], ...(p.use ? [[`the use of "${p.tongan}"`, p.use]] : [])]),
-          ...notes.map((n, i) => [`note ${i + 1}`, plain(n.text)]),
-          ...links.map((l) => [`the link label "${l.label}"`, l.label]),
-        ]
-        let from = 0
-        for (const [what, value] of want) {
-          const found = text.indexOf(String(value).replace(/\s+/g, ' ').trim(), from)
-          if (found < 0) { problems.push(`${at}: the built answer section lacks ${what}, or has it out of order`); continue }
-          from = found + 1
+        const regular = phrases.filter((p) => !p.reply)
+        const reply = phrases.find((p) => p.reply)
+        const blocks = [...section[1].matchAll(/<(p|ul)\b[^>]*>([\s\S]*?)<\/\1>/g)].map((found) => ({ tag: found[1], html: found[2] }))
+        const shape = ['p', 'ul', ...(reply ? ['p'] : []), ...notes.map(() => 'p'), 'p']
+        const same = (got, want, what) => {
+          if (squash(got) !== squash(want)) problems.push(`${at}: in the built answer section, ${what} reads "${squash(got)}", not "${squash(want)}"`)
         }
-        let hrefFrom = 0
-        for (const item of links) {
-          const found = section[1].indexOf(`href="${item.to}"`, hrefFrom)
-          if (found < 0) problems.push(`${at}: the built answer section lacks its link to ${item.to}, or has it out of order`)
-          else hrefFrom = found + 1
+        if (blocks.map((b) => b.tag).join(' ') !== shape.join(' ')) {
+          problems.push(`${at}: the built answer section is made of ${blocks.map((b) => b.tag).join(' ') || 'nothing'}; the data needs ${shape.join(' ')} (lead, phrases${reply ? ', reply' : ''}, ${notes.length} note${notes.length === 1 ? '' : 's'}, links)`)
+        } else {
+          let k = 0
+          same(htmlText(blocks[k++].html), plain(answer.lead?.text || ''), 'the lead')
+          const items = [...blocks[k++].html.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)].map((found) => found[1].split(/<br\s*\/?>/).map((part) => htmlText(part)))
+          if (items.length !== regular.length) problems.push(`${at}: the built answer section lists ${items.length} phrase(s); the data has ${regular.length}`)
+          for (const [n, phrase] of regular.entries()) {
+            const parts = items[n] || []
+            const what = `phrase ${n + 1} "${phrase.tongan}"`
+            same(parts[0], okinafy(phrase.tongan), `${what}'s Tongan`)
+            same(parts[1], phrase.english, `${what}'s English`)
+            if (phrase.use) same(parts[2], phrase.use, `${what}'s use`)
+          }
+          if (reply) same(htmlText(blocks[k++].html), `The reply: ${okinafy(reply.tongan)} ${reply.english}${reply.use ? ` ${reply.use}` : ''}`, 'the reply')
+          for (const [n, note] of notes.entries()) same(htmlText(blocks[k++].html), plain(note.text), `note ${n + 1}`)
+          const anchors = [...blocks[k].html.matchAll(/<a\b[^>]*\bhref="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)].map((found) => ({ to: found[1], label: squash(htmlText(found[2])) }))
+          if (anchors.length !== links.length) problems.push(`${at}: the built answer section has ${anchors.length} link(s); the data has ${links.length}`)
+          for (const [n, item] of links.entries()) {
+            const got = anchors[n]
+            if (!got || got.to !== item.to || got.label !== squash(item.label)) problems.push(`${at}: in the built answer section, link ${n + 1} is ${got ? `"${got.label}" to ${got.to}` : 'missing'}, not "${item.label}" to ${item.to}`)
+          }
         }
       }
     }
@@ -269,13 +306,26 @@ export function plantedFaults(answers, readPage = null) {
   add('a planted em dash', (a) => { a.phrases[0].english += ' — planted' })
   add('an invented fragment on a link', (a) => { a.links[0].to += '#nowhere' })
   add('the lesson link taken out', (a) => { a.links = a.links.filter((l) => !l.to.startsWith('/lessons/')) })
+  // The judge's second look, 2026-12-12: English a lesson italicises, given as Tongan.
+  add('an English word a lesson italicises, marked as Tongan in a note', (a) => { const n = a.notes[a.notes.length - 1]; n.text += ' Use it *not* for everyday thanks.'; n.sources = [...n.sources, 'book/Chapter-05.md:79'] })
+  add('a bracketed English gloss given as the reply', (a) => {
+    const r = a.phrases.find((p) => p.reply) || a.phrases[a.phrases.length - 1]
+    Object.assign(r, { tongan: 'Yes!', english: 'That is so.', sources: ['book/Chapter-01.md:140'], context: [] })
+    a.links = [...a.links, { to: '/lessons/1', label: 'Lesson 1' }]
+  })
   if (readPage) {
     const slug = answerList(answers)[0]?.slug
     const own = `/dictionary/english/${slug}`
     const page = readPage(own) || ''
     add('the answer section gone, the head left as it was', () => {}, (to) => (to === own ? page.replace(/<section data-answer=[\s\S]*?<\/section>/, '') : readPage(to)))
     add('a link target missing from the built site', () => {}, (to) => (to === answerList(answers)[0]?.links?.[0]?.to ? null : readPage(to)))
-    add('a phrase missing from the answer section', () => {}, (to) => (to === own ? page.replace(/<section data-answer=[\s\S]*?<\/section>/, (block) => block.replace(okinafy(answerList(answers)[0].phrases[1].tongan), '')) : readPage(to)))
+    const inSection = (edit) => (to) => (to === own ? page.replace(/<section data-answer=[\s\S]*?<\/section>/, edit) : readPage(to))
+    add('a phrase missing from the answer section', () => {}, inSection((block) => block.replace(okinafy(answerList(answers)[0].phrases[1].tongan), '')))
+    // The lead repeats the first phrase and its English; the item must still say them.
+    const firstPhrase = answerList(answers)[0]?.phrases?.[0]
+    if (firstPhrase) add('the first phrase\'s Tongan and English gone from its item, the lead still saying them', () => {},
+      inSection((block) => block.replace(/(<li\b[^>]*>)[\s\S]*?<br>[\s\S]*?<br>/, '$1')))
+    add('the first phrase\'s whole item gone, its use blank', (a) => { a.phrases[0].use = '' }, inSection((block) => block.replace(/<li\b[^>]*>[\s\S]*?<\/li>/, '')))
   }
   return faults
 }
