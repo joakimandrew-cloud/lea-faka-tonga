@@ -106,7 +106,12 @@ function tonganForms(index) {
   }
   return knownForms.get(index)
 }
-const unknownWords = (index, tongan) => (index ? String(tongan).split(/[^\p{L}\p{M}'ʻ’‘]+/u).filter((word) => bare(word) && !tonganForms(index).has(bare(word))) : [])
+// Under the definitive accent a long vowel splits into two, the second
+// stressed (Lesson 44: pō, poó ni), so poó is read as pō. Only a written accent
+// does this: a plain "poo" stays unknown.
+const accentFolded = (word) => word.normalize('NFD').replace(/([aeiou])\1\u0301/giu, '$1')
+const knownWord = (index, word) => tonganForms(index).has(bare(word)) || tonganForms(index).has(bare(accentFolded(word)))
+export const unknownWords = (index, tongan) => (index ? String(tongan).split(/[^\p{L}\p{M}'ʻ’‘]+/u).filter((word) => bare(word) && !knownWord(index, word)) : [])
 
 const blank = (value) => typeof value !== 'string' || !value.trim()
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", middot: '·', nbsp: ' ' }

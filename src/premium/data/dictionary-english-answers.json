@@ -106,7 +106,7 @@
     {
       "slug": "hello",
       "lead": {
-        "text": "The everyday Tongan hello is *Mālō e lelei!* Other moments have their own greeting built on *mālō*: a visitor arriving, someone at work, and a formal good morning.",
+        "text": "The everyday Tongan hello is *Mālō e lelei!* Other moments have their own greeting built on *mālō*: a visitor arriving, someone at work, and a formal greeting that changes with the time of day.",
         "sources": [
           "book/Chapter-14.md:13",
           "book/Chapter-14.md:16"
@@ -114,6 +114,7 @@
         "context": [
           "book/Chapter-14.md:58",
           "book/Chapter-14.md:67",
+          "book/Chapter-14.md:70",
           "book/Chapter-14.md:137"
         ]
       },
@@ -176,6 +177,16 @@
           "context": [
             "book/Chapter-14.md:18",
             "src/seo/pages/greetings.js:148"
+          ]
+        },
+        {
+          "text": "For the afternoon or evening, the formal greeting puts *efiafí ni* in place of *pongipongi ni*, and at night *poó ni*.",
+          "sources": [
+            "book/Chapter-14.md:70"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:170",
+            "src/seo/pages/greetings.js:171"
           ]
         },
         {
@@ -338,6 +349,16 @@
           "context": [
             "book/Chapter-14.md:18",
             "src/seo/pages/greetings.js:148"
+          ]
+        },
+        {
+          "text": "For the afternoon or evening, the formal greeting puts *efiafí ni* in place of *pongipongi ni*, and at night *poó ni*.",
+          "sources": [
+            "book/Chapter-14.md:70"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:170",
+            "src/seo/pages/greetings.js:171"
           ]
         },
         {

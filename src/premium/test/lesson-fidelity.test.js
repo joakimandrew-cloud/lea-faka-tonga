@@ -84,6 +84,22 @@ for (const [id, word, before, after] of approvedLesson44Cells) {
 assert.equal(createHash('sha256').update(fs.readFileSync(path.join(app, 'book/Chapter-44.md'))).digest('hex'),
   'c44682cf57a2691d3d11a1da1a44289c2512d7af331e24f409f7907b4dcd1aad', 'Lesson 44 matches the exact approved root copy')
 
+// Andrew approved bringing Lesson 14's time-of-day line to the root copy on
+// 2026-12-12 ("go with your recs", plans/2026-12-12-english-answer-pages.md):
+// efiafí ni and poó ni with the definitive accent, as the 2026-10-02 book source
+// review printed them. Keep the frozen oracle; amend only that sentence in memory.
+const lesson14 = inventory.lessons.find(lesson => lesson.chapter === 14)
+const approvedLesson14Text = [
+  ['substitute efiafi ni (this afternoon) or pō ni (this night) for pongipongi ni.', 'substitute efiafí ni (this afternoon) or poó ni (this night) for pongipongi ni (this morning; pongipongi = morning).'],
+]
+for (const [before, after] of approvedLesson14Text) {
+  const matches = lesson14.semanticBlocks.filter(block => block.text.includes(before))
+  assert.equal(matches.length, 1, `one frozen Lesson 14 passage matches ${before}`)
+  matches[0].text = matches[0].text.replace(before, after)
+}
+assert.equal(createHash('sha256').update(fs.readFileSync(path.join(app, 'book/Chapter-14.md'))).digest('hex'),
+  'c0342d1fd4f42f351a8d9dbb63c746b3151d1a81cfb8c13f6543fe3817f681bf', 'Lesson 14 matches the exact approved root line')
+
 const quickPractice = JSON.parse(fs.readFileSync(path.join(app, 'src/data/quick-practice.json')))
 const drillMap = JSON.parse(fs.readFileSync(path.join(app, 'src/data/drill-map.json')))
 // The September 26 teaching oracle stays frozen. These two exact source hashes

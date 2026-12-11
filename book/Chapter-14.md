@@ -67,7 +67,7 @@ In more formal settings, Tongan uses a longer greeting:
 *Mālō 'etau lava ki he pongipongi ni.* Good morning. (Lit. "Congratulations on our surviving to this morning.")
 :::
 
-The word *'etau* is a possessive pronoun meaning "our" (inclusive). It is formally taught in Lesson 17: Possessives. Treat this greeting as a formula to be memorized whole. The pattern works the same way for other times of day: substitute *efiafi ni* (this afternoon) or *pō ni* (this night) for *pongipongi ni*.
+The word *'etau* is a possessive pronoun meaning "our" (inclusive). It is formally taught in Lesson 17: Possessives. Treat this greeting as a formula to be memorized whole. The pattern works the same way for other times of day: substitute *efiafí ni* (this afternoon) or *poó ni* (this night) for *pongipongi ni* (this morning; *pongipongi* = morning).
 
 ---
 

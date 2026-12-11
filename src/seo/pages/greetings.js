@@ -167,8 +167,8 @@ export default {
     {
       k: 'p',
       text:
-        'Swap the time word for another part of the day and the formula still works: *efiafi ' +
-        'ni* for this afternoon or evening, *pō ni* for tonight. The *\'etau* inside it is a ' +
+        'Swap the time word for another part of the day and the formula still works: *efiafí ' +
+        'ni* for this afternoon or evening, *poó ni* for tonight. The *\'etau* inside it is a ' +
         'possessive pronoun meaning "our", including the person you are speaking to.',
     },
 

@@ -237,5 +237,13 @@ test('an English search word finds its row as a whole-word match, and the row sh
   const tiedRow = entries.find(entry => entry.id === 'book-v0025')
   assert.deepEqual(tiedRow.searchWords, ['hi', 'greeting'])
   assert.deepEqual({ ...tiedRow, searchWords: undefined }, { ...untouched, searchWords: undefined })
-  assert.equal(entries.filter(entry => entry.searchWords).length, 3)
+  // "thank you" for book-v0217 mālō "congratulations, worthy of praise" (2026-12-12, plans/2026-12-12-english-answer-pages.md):
+  // the row keeps its own meaning, and the search page points on to the thank-you answer page.
+  for (const typed of ['thank you', 'Thank you']) {
+    const found = searchDictionaryDetailed(entries, typed)
+    assert.deepEqual(ids(found.matches), ['book-v0217'], typed)
+    assert.equal(found.matches[0].english, 'congratulations, worthy of praise')
+  }
+  assert.deepEqual(ids(searchDictionaryDetailed(plainEntries, 'thank you').matches), ['book-v0006'], 'without the tie, fakamālō answers')
+  assert.equal(entries.filter(entry => entry.searchWords).length, 4)
 })

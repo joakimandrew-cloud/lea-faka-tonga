@@ -8,7 +8,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { test } from 'node:test'
 import { APP_ROOT, ANSWERS_FILE, loadDictionaryIndex } from '../../../scripts/lib/dictionary-data.mjs'
-import { answerProblems, lineSpans, plantedFaults, readSourceLines } from '../../../scripts/lib/english-answers.mjs'
+import { answerProblems, lineSpans, plantedFaults, readSourceLines, unknownWords } from '../../../scripts/lib/english-answers.mjs'
 import { answerSegments, attachAnswers, sourceLesson } from '../lib/dictionary-answers.js'
 
 const answers = JSON.parse(fs.readFileSync(path.join(APP_ROOT, ANSWERS_FILE), 'utf8'))
@@ -82,4 +82,12 @@ test('Tongan between asterisks becomes its own segment, shown with the fakauʻa'
     { tongan: false, text: ' now' },
   ])
   assert.equal(sourceLesson('src/seo/pages/greetings.js:148'), null)
+})
+
+test('a long vowel under the definitive accent reads as its word, and only with the accent written', () => {
+  assert.deepEqual(unknownWords(index, 'poó ni'), [])
+  assert.deepEqual(unknownWords(index, 'efiafí ni'), [])
+  assert.deepEqual(unknownWords(index, 'poo ni'), ['poo'])
+  // The fold never makes a word: an accented form of a root the dictionary lacks stays unknown.
+  assert.deepEqual(unknownWords(index, 'mōtaá'), ['mōtaá'])
 })
