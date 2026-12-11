@@ -286,6 +286,31 @@ export function answerProblems({ answers, files, index = null, master = null, re
   return problems
 }
 
+// The cited lesson lines (sources and context) whose site copy is not in the
+// master lesson word for word. The site's lessons lag the master (the book
+// source review of 2026-09 changed the master), so an English claim resting on
+// one of these lines is read against the master's version; the Step 9 judge
+// found four that had drifted. A notice, not a failure: most differences touch
+// other sentences of the line.
+export function masterDrift({ answers, files, master }) {
+  if (!master) return []
+  const masters = new Map()
+  const drift = new Set()
+  for (const answer of answerList(answers)) {
+    const items = [answer.lead, ...(answer.phrases || []), ...(answer.notes || [])]
+    for (const source of items.flatMap((item) => [...(item?.sources || []), ...(item?.context || [])])) {
+      const found = ANSWER_SOURCE.exec(source)
+      if (!found || !found[1].startsWith('book/')) continue
+      const lines = files.get(found[1])
+      const name = path.join(master, path.basename(found[1]))
+      if (!masters.has(name)) masters.set(name, fs.existsSync(name) ? new Set(fs.readFileSync(name, 'utf8').split('\n').map((line) => line.trim())) : null)
+      const line = lines?.[Number(found[2]) - 1]
+      if (line && masters.get(name) && !masters.get(name).has(line.trim())) drift.add(source)
+    }
+  }
+  return [...drift].sort()
+}
+
 // The faults the check must catch, each planted in a copy of the data. Used by
 // --self-test and by the tests. Each gives the copy and, where the fault is in
 // the built page, a reader that serves the doctored page.

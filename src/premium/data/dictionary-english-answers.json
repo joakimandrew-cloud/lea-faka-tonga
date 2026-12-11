@@ -246,7 +246,7 @@
     {
       "slug": "greetings",
       "lead": {
-        "text": "Lesson 14 teaches Tongan greetings as fixed formulas: the everyday *Mālō e lelei!*, a welcome for a visitor, and a longer greeting for formal settings.",
+        "text": "Lesson 14 teaches Tongan greetings as set patterns: the everyday *Mālō e lelei!*, a welcome for a visitor, and a longer greeting for formal settings.",
         "sources": [
           "book/Chapter-14.md:13"
         ],
@@ -289,33 +289,32 @@
             "book/Chapter-14.md:64",
             "book/Chapter-14.md:70"
           ]
-        },
+        }
+      ],
+      "notes": [
         {
-          "tongan": "Fēfē hake?",
-          "english": "How are you?",
-          "use": "The usual question after the hello.",
+          "text": "The answer to *Mālō e lelei!* is the same words back, with *'io*, “yes”, in front: *'Io, mālō e lelei!*",
           "sources": [
-            "book/Chapter-14.md:33",
-            "src/seo/pages/greetings.js:115"
-          ],
-          "context": [
-            "book/Chapter-14.md:30"
-          ]
-        },
-        {
-          "tongan": "'Io, mālō e lelei!",
-          "english": "Hello.",
-          "use": "The answer to the everyday hello. “Yes” is the right first word in answer to any greeting.",
-          "sources": [
+            "book/Chapter-14.md:13",
             "book/Chapter-14.md:21"
           ],
           "context": [
+            "book/Chapter-14.md:18",
             "book/Chapter-14.md:24"
+          ]
+        },
+        {
+          "text": "After the hello comes *Fēfē hake?*, “How are you?”, and the stock answer is *Sai pē!*, “Just fine.”",
+          "sources": [
+            "book/Chapter-14.md:33",
+            "book/Chapter-14.md:41"
           ],
-          "reply": true
+          "context": [
+            "book/Chapter-14.md:30",
+            "book/Chapter-14.md:38"
+          ]
         }
       ],
-      "notes": [],
       "links": [
         {
           "to": "/greetings",
@@ -453,7 +452,7 @@
       ],
       "notes": [
         {
-          "text": "Each one is a command made warm by *ā*: *'Alu!* on its own is just “Go.”",
+          "text": "Each one is a command that *ā* makes less abrupt and more polite: *'Alu!* on its own is just “Go.”",
           "sources": [
             "book/Chapter-14.md:112"
           ],
@@ -606,11 +605,12 @@
     {
       "slug": "no",
       "lead": {
-        "text": "The Tongan for no is *'Ikai*, used on its own to answer a question.",
+        "text": "The Tongan for no is *'Ikai*, said on its own to answer a plain question. A negative question works differently, as the note below shows.",
         "sources": [
           "book/Chapter-01.md:140"
         ],
         "context": [
+          "book/Chapter-01.md:143",
           "book/Chapter-01.md:148"
         ]
       },
@@ -675,7 +675,7 @@
     {
       "slug": "please",
       "lead": {
-        "text": "The lessons give two words for please: *mu'a*, after the verb of a command, and *kātaki*, at the front of a request.",
+        "text": "To say please in Tongan, put *mu'a* after the verb of a command, or *kātaki* at the front of a request.",
         "sources": [
           "book/Chapter-05.md:122",
           "book/Chapter-14.md:149"
@@ -733,13 +733,15 @@
       ],
       "notes": [
         {
-          "text": "*Mu'a* is the least formal of these. In formal requests you may hear *fakamolemole* and *kātaki* together.",
+          "text": "You may also hear *fakamolemole* and *kātaki* together in one request. Like *mu'a*, both soften a request, and they come at its start.",
           "sources": [
-            "book/Chapter-14.md:159",
             "book/Chapter-14.md:147",
-            "book/Chapter-14.md:149"
+            "book/Chapter-14.md:149",
+            "book/Chapter-14.md:159"
           ],
-          "context": []
+          "context": [
+            "book/Chapter-14.md:151"
+          ]
         },
         {
           "text": "*Kātaki* on its own also means “sorry”.",
@@ -760,7 +762,7 @@
         },
         {
           "to": "/greetings",
-          "label": "Hello, thank you and goodbye, with the whole exchange"
+          "label": "Greetings, goodbyes and polite words, on one page"
         },
         {
           "to": "/dictionary/english/sorry",
@@ -781,7 +783,7 @@
         {
           "tongan": "Kātaki!",
           "english": "Sorry.",
-          "use": "The one word for a small accident, such as stepping on someone’s foot.",
+          "use": "An apology. Lesson 14’s example is stepping on someone’s foot by accident.",
           "sources": [
             "book/Chapter-14.md:149",
             "src/seo/pages/greetings.js:256"
@@ -805,7 +807,7 @@
       "links": [
         {
           "to": "/greetings",
-          "label": "Hello, thank you and goodbye, with the whole exchange"
+          "label": "Greetings, goodbyes and polite words, on one page"
         },
         {
           "to": "/lessons/14",
@@ -863,16 +865,6 @@
           "context": [
             "book/Chapter-14.md:56"
           ]
-        },
-        {
-          "tongan": "'Io, mālō e lelei!",
-          "english": "Hello.",
-          "use": "The answer to the greeting. Word for word, “yes, congratulations on being well”.",
-          "sources": [
-            "book/Chapter-14.md:21"
-          ],
-          "context": [],
-          "reply": true
         }
       ],
       "notes": [],
@@ -913,8 +905,10 @@
       ],
       "notes": [
         {
-          "text": "It is always said to the person you are speaking to, with the action straight after it.",
-          "sources": [],
+          "text": "When the speaker joins in, *tau* takes the place of *ke*: *Fai mo tau ō!*, “Come on, let us go.”",
+          "sources": [
+            "book/Chapter-38.md:158"
+          ],
           "context": [
             "book/Chapter-38.md:150"
           ]
@@ -981,7 +975,7 @@
         },
         {
           "to": "/greetings",
-          "label": "Hello, thank you and goodbye, with the whole exchange"
+          "label": "Greetings, goodbyes and polite words, on one page"
         },
         {
           "to": "/drill/direction-picker",

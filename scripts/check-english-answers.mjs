@@ -24,7 +24,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { APP_ROOT, ANSWERS_FILE, loadDictionaryIndex } from './lib/dictionary-data.mjs'
-import { answerProblems, distReader, plantedFaults, readSourceLines } from './lib/english-answers.mjs'
+import { answerProblems, distReader, masterDrift, plantedFaults, readSourceLines } from './lib/english-answers.mjs'
 import { answerList } from '../src/premium/lib/dictionary-answers.js'
 
 const args = process.argv.slice(2)
@@ -87,6 +87,8 @@ const phrases = list.reduce((n, a) => n + (a.phrases || []).length, 0)
 console.log(`english answers: ${list.length} answer${list.length === 1 ? '' : 's'} (${list.map((a) => a.slug).join(', ')}), ${phrases} phrases with replies; ` +
   `source lines read from ${files.size} file${files.size === 1 ? '' : 's'}; master lessons ${master ? `read from ${master}` : 'not read (pass --master <dir>)'}; ` +
   `${site ? `pages fetched from ${site}` : `built site ${built ? 'read' : 'not built, not read'}`}${release ? '; release check' : ''}`)
+const drift = masterDrift({ answers, files, master })
+if (drift.length) console.log(`notice: ${drift.length} cited lesson line${drift.length === 1 ? '' : 's'} read differently in the master; check the English against the master's version: ${drift.join(', ')}`)
 if (problems.length) {
   for (const problem of problems) console.error(`  PROBLEM ${problem}`)
   console.error(`check:english-answers FAILED with ${problems.length} problem${problems.length === 1 ? '' : 's'}`)
