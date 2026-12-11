@@ -106,13 +106,15 @@
     {
       "slug": "hello",
       "lead": {
-        "text": "The everyday Tongan hello is *Mālō e lelei!* The answer is the same words back, with *'io*, “yes”, in front.",
+        "text": "The everyday Tongan hello is *Mālō e lelei!* Other moments have their own greeting built on *mālō*: a visitor arriving, someone at work, and a formal good morning.",
         "sources": [
           "book/Chapter-14.md:13",
-          "book/Chapter-14.md:21"
+          "book/Chapter-14.md:16"
         ],
         "context": [
-          "book/Chapter-14.md:18"
+          "book/Chapter-14.md:58",
+          "book/Chapter-14.md:67",
+          "book/Chapter-14.md:137"
         ]
       },
       "phrases": [
@@ -129,6 +131,28 @@
           ]
         },
         {
+          "tongan": "Mālō e lava mai!",
+          "english": "Thanks for coming.",
+          "use": "The usual greeting for a visitor who has just arrived.",
+          "sources": [
+            "book/Chapter-14.md:58"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:141"
+          ]
+        },
+        {
+          "tongan": "Mālō e ngāue!",
+          "english": "Thanks for working.",
+          "use": "Said to someone who is working.",
+          "sources": [
+            "book/Chapter-14.md:137"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:147"
+          ]
+        },
+        {
           "tongan": "Mālō 'etau lava ki he pongipongi ni.",
           "english": "Good morning.",
           "use": "A formal greeting, learned whole. Word for word, “congratulations on our surviving to this morning”.",
@@ -139,30 +163,30 @@
             "book/Chapter-14.md:64",
             "book/Chapter-14.md:70"
           ]
-        },
-        {
-          "tongan": "'Io, mālō e lelei!",
-          "english": "Hello.",
-          "use": "The answer to the hello: the same words, with “yes” in front.",
-          "sources": [
-            "book/Chapter-14.md:21"
-          ],
-          "context": [
-            "book/Chapter-14.md:18",
-            "book/Chapter-14.md:24"
-          ],
-          "reply": true
         }
       ],
       "notes": [
         {
-          "text": "After the hello comes *Fēfē hake?*, “How are you?”, and the stock answer is *Sai pē!*, “Just fine.”",
+          "text": "The answer to *Mālō e lelei!* is the same words back, with *'io*, “yes”, in front: *'Io, mālō e lelei!* To the other greetings, *'Io!* on its own is the answer.",
+          "sources": [
+            "book/Chapter-14.md:21",
+            "book/Chapter-14.md:24",
+            "book/Chapter-14.md:137"
+          ],
+          "context": [
+            "book/Chapter-14.md:18",
+            "src/seo/pages/greetings.js:148"
+          ]
+        },
+        {
+          "text": "After the hello comes *Fēfē hake?*, “How are you?”, asked especially of someone who has been unwell. The stock answer is *Sai pē!*, “Just fine.”",
           "sources": [
             "book/Chapter-14.md:33",
             "book/Chapter-14.md:41"
           ],
           "context": [
             "book/Chapter-14.md:30",
+            "book/Chapter-14.md:36",
             "book/Chapter-14.md:38"
           ]
         },
@@ -246,13 +270,14 @@
     {
       "slug": "greetings",
       "lead": {
-        "text": "Lesson 14 teaches Tongan greetings as set patterns: the everyday *Mālō e lelei!*, a welcome for a visitor, and a longer greeting for formal settings.",
+        "text": "Lesson 14 teaches Tongan greetings as set patterns: the everyday *Mālō e lelei!*, a welcome for a visitor, a greeting for someone at work, and a longer greeting for formal settings.",
         "sources": [
           "book/Chapter-14.md:13"
         ],
         "context": [
           "book/Chapter-14.md:4",
-          "book/Chapter-14.md:64"
+          "book/Chapter-14.md:64",
+          "book/Chapter-14.md:137"
         ]
       },
       "phrases": [
@@ -279,6 +304,17 @@
           ]
         },
         {
+          "tongan": "Mālō e ngāue!",
+          "english": "Thanks for working.",
+          "use": "Said to someone who is working.",
+          "sources": [
+            "book/Chapter-14.md:137"
+          ],
+          "context": [
+            "src/seo/pages/greetings.js:147"
+          ]
+        },
+        {
           "tongan": "Mālō 'etau lava ki he pongipongi ni.",
           "english": "Good morning.",
           "use": "A formal greeting, learned whole. Word for word, “congratulations on our surviving to this morning”.",
@@ -293,24 +329,26 @@
       ],
       "notes": [
         {
-          "text": "The answer to *Mālō e lelei!* is the same words back, with *'io*, “yes”, in front: *'Io, mālō e lelei!*",
+          "text": "The answer to *Mālō e lelei!* is the same words back, with *'io*, “yes”, in front: *'Io, mālō e lelei!* To the other greetings, *'Io!* on its own is the answer.",
           "sources": [
-            "book/Chapter-14.md:13",
-            "book/Chapter-14.md:21"
+            "book/Chapter-14.md:21",
+            "book/Chapter-14.md:24",
+            "book/Chapter-14.md:137"
           ],
           "context": [
             "book/Chapter-14.md:18",
-            "book/Chapter-14.md:24"
+            "src/seo/pages/greetings.js:148"
           ]
         },
         {
-          "text": "After the hello comes *Fēfē hake?*, “How are you?”, and the stock answer is *Sai pē!*, “Just fine.”",
+          "text": "After the hello comes *Fēfē hake?*, “How are you?”, asked especially of someone who has been unwell. The stock answer is *Sai pē!*, “Just fine.”",
           "sources": [
             "book/Chapter-14.md:33",
             "book/Chapter-14.md:41"
           ],
           "context": [
             "book/Chapter-14.md:30",
+            "book/Chapter-14.md:36",
             "book/Chapter-14.md:38"
           ]
         }
