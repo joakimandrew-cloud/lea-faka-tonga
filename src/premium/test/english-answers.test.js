@@ -90,4 +90,6 @@ test('a long vowel under the definitive accent reads as its word, and only with 
   assert.deepEqual(unknownWords(index, 'poo ni'), ['poo'])
   // The fold never makes a word: an accented form of a root the dictionary lacks stays unknown.
   assert.deepEqual(unknownWords(index, 'mōtaá'), ['mōtaá'])
+  // Only at the end of a word: a doubled vowel inside a word is not read as a long one.
+  assert.deepEqual(unknownWords(index, 'maáma'), ['maáma'])
 })
