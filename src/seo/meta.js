@@ -240,6 +240,7 @@ export const STATIC_META = {
 
 // Per-lesson <title> overrides, kept for search wording (traffic report 2026-11, row 7).
 export const LESSON_TITLES = {
+  14: 'Greetings, Thanks and How Old Are You in Tongan | Lesson 14',
   20: 'Tongan Numbers 1 to 10, Counting and Telling Time | Lesson 20',
 }
 
@@ -290,11 +291,28 @@ export const DICTIONARY_PAGE_PATH = /^\/dictionary\/(?:english\/)?[a-z0-9-]+$/
 export const DICTIONARY_TITLE_MAX = 60
 const DICTIONARY_TITLE_TAIL = ' | Tongan Dictionary'
 
+// Title test (plan 2026-12-11-search-console-opportunities, row 2): half the
+// Tongan word pages carry the short title "<word> meaning | Tongan Dictionary"
+// and half keep the meaning in it, so the two can be read side by side over the
+// same weeks. The half is fixed by the page's address alone (bit 16 of the
+// FNV-1a hash of the slug; 1 = short), so every build and every reading puts a
+// page in the same half. Bit 0 is not used: it follows only how many letters of
+// the slug have odd character codes, which splits the pages unevenly.
+export function dictionaryTitleArm(page) {
+  let hash = 0x811c9dc5
+  for (const ch of String(page.slug || '')) {
+    hash ^= ch.codePointAt(0)
+    hash = Math.imul(hash, 0x01000193) >>> 0
+  }
+  return (hash >>> 16) & 1 ? 'short' : 'meaning'
+}
+
 // The word with its marks and the word "meaning"; the meaning itself when the
-// whole title still fits in about 60 characters.
+// whole title still fits in about 60 characters and the page is in the
+// "meaning" half of the title test.
 export function dictionaryWordTitle(page) {
   const word = page.words.join(', ')
-  if (page.words.length === 1) {
+  if (page.words.length === 1 && dictionaryTitleArm(page) === 'meaning') {
     const meanings = [...new Set(page.entries.map(entry => entry.english))].join('; ')
     const full = `${word} meaning: ${meanings}${DICTIONARY_TITLE_TAIL}`
     if (meanings && full.length <= DICTIONARY_TITLE_MAX) return full

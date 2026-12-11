@@ -11,6 +11,38 @@
     {
       "english": "bye",
       "rows": ["book-v0002", "book-v0035"]
+    },
+    {
+      "english": "thank you",
+      "rows": ["book-v0217"]
+    },
+    {
+      "english": "health",
+      "rows": ["book-v0029"]
+    },
+    {
+      "english": "arise",
+      "rows": ["book-v0047"]
+    },
+    {
+      "english": "donation",
+      "rows": ["book-v0013"]
+    },
+    {
+      "english": "improve",
+      "rows": ["book-v0401"]
+    },
+    {
+      "english": "knowledge",
+      "rows": ["book-v0317"]
+    },
+    {
+      "english": "nice",
+      "rows": ["book-v0078", "book-v0218"]
+    },
+    {
+      "english": "word",
+      "rows": ["book-v0059"]
     }
   ]
 }

@@ -2501,6 +2501,20 @@
       "part_of_speech": "noun",
       "lesson": 52,
       "found_in": "workbook"
+    },
+    {
+      "id": "cw-0356",
+      "tongan": "mālō e ngāue",
+      "english": "thanks for working, said to someone at work (the reply is 'io)",
+      "part_of_speech": "greeting phrase",
+      "lesson": 14
+    },
+    {
+      "id": "cw-0357",
+      "tongan": "sai pē",
+      "english": "just fine (an answer to \"how are you?\")",
+      "part_of_speech": "expression",
+      "lesson": 14
     }
   ]
 }

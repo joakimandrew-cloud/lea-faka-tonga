@@ -11,6 +11,54 @@
       "tongan": "fefeka",
       "english": "hard (physically), stiff",
       "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0003",
+      "tongan": "laveʻi",
+      "english": "to affect, to touch; an effect",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0004",
+      "tongan": "tupu",
+      "english": "to grow, spring up; to increase",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0005",
+      "tongan": "hengihengi",
+      "english": "early morning",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0006",
+      "tongan": "fononga",
+      "english": "to travel, journey (mostly by land)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0007",
+      "tongan": "leʻo",
+      "english": "voice; a sound",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0008",
+      "tongan": "tauʻatāina",
+      "english": "free, at liberty; independent",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0009",
+      "tongan": "vali",
+      "english": "to paint, to smear; paint",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0010",
+      "tongan": "fakakata",
+      "english": "funny, humorous; a joke, joking",
+      "part_of_speech": "adjective"
     }
   ]
 }

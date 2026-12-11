@@ -15,6 +15,62 @@
         "Shumway, Intensive Course in Tongan, Glossary, p. 660, fefeka",
         "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), adjectives, entries 171 and 385 counting from 1"
       ]
+    },
+    {
+      "id": "add-0003",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 289, headword laveʻi (lave¹)",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 431 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0004",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 513, headword tupu¹",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), verbs, entry 241 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0005",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 220, headword hengihengi",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 876 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0006",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 195, headword fononga",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 709 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0007",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 293, headword leʻo¹",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1545 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0008",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 471, headword tauʻatāina",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 545 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0009",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 533, headword vali¹",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), verbs, entry 370 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0010",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 51, headword fakakata",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entries 668 and 708 counting from 1"
+      ]
     }
   ],
   "courseWords": [
@@ -2711,6 +2767,21 @@
         "Churchward, Tongan Dictionary (1959), p. 224, headword hilifaki-kalauni (coronation, to crown)",
         "Shumway, Intensive Course in Tongan, Glossary, p. 675, kalauni"
       ]
+    },
+    {
+      "id": "cw-0356",
+      "sources": [
+        "Churchward, Tongan Grammar, source-materials/Churchward/34.md:42",
+        "Churchward, Tongan Grammar, source-materials/Churchward/34.md:192"
+      ]
+    },
+    {
+      "id": "cw-0357",
+      "sources": [
+        "Churchward, Tongan Grammar, source-materials/Churchward/34.md:80",
+        "Shumway, Intensive Course in Tongan, source-materials/Shumway/shumway_L000-L030.md:14",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), phrases, entry 9 counting from 1"
+      ]
     }
   ],
   "englishKeys": [
@@ -2742,6 +2813,78 @@
       "row": "book-v0035",
       "support": {
         "meaning": "goodbye (to person staying)"
+      }
+    },
+    {
+      "english": "thank you",
+      "row": "book-v0217",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 802, English-Tongan headword thank you"
+      }
+    },
+    {
+      "english": "health",
+      "row": "book-v0029",
+      "support": {
+        "source": "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001)",
+        "location": "nouns, entry 629 counting from 1"
+      }
+    },
+    {
+      "english": "arise",
+      "row": "book-v0047",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 517, headword tuʻu¹"
+      }
+    },
+    {
+      "english": "donation",
+      "row": "book-v0013",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 631, English-Tongan headword donation"
+      }
+    },
+    {
+      "english": "improve",
+      "row": "book-v0401",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 61, headword fakalelei"
+      }
+    },
+    {
+      "english": "knowledge",
+      "row": "book-v0317",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 560, headword ʻilo¹"
+      }
+    },
+    {
+      "english": "nice",
+      "row": "book-v0078",
+      "support": {
+        "source": "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001)",
+        "location": "adjectives, entry 256 counting from 1"
+      }
+    },
+    {
+      "english": "nice",
+      "row": "book-v0218",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 716, English-Tongan headword nice"
+      }
+    },
+    {
+      "english": "word",
+      "row": "book-v0059",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 289, headword lea"
       }
     }
   ]

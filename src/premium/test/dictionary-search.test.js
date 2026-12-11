@@ -237,5 +237,7 @@ test('an English search word finds its row as a whole-word match, and the row sh
   const tiedRow = entries.find(entry => entry.id === 'book-v0025')
   assert.deepEqual(tiedRow.searchWords, ['hi', 'greeting'])
   assert.deepEqual({ ...tiedRow, searchWords: undefined }, { ...untouched, searchWords: undefined })
-  assert.equal(entries.filter(entry => entry.searchWords).length, 3)
+  assert.equal(entries.filter(entry => entry.searchWords).length, 12)
+  // "thank you" for book-v0217 mālō (plan 2026-12-11-search-console-opportunities, row 1).
+  assert.deepEqual(ids(searchDictionaryDetailed(entries, 'thank you in tongan').matches), ['book-v0006', 'book-v0217'], 'fakamālō has "thank" in its own meaning')
 })
