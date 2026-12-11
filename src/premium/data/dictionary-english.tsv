@@ -39,7 +39,6 @@ appear	appear	cw-0162	appear	meaning
 appearance	appearance	cw-0163	appearance	meaning
 April	april	book-v0522	April	meaning
 area	area	book-v0389	area	meaning
-arise	arise	book-v0047	stand, stop	search word
 armpit	armpit	wl-body-024	armpit	meaning
 around	around	book-v0356	around	meaning
 arrive	arrive	book-v0194 | book-v0216 | book-v0480	arrive | arrive | arrive	meaning | meaning | meaning
@@ -265,7 +264,6 @@ do with school	do-with-school	cw-0078	to do with school	meaning
 doctor	doctor	book-v0227	doctor	meaning
 dog	dog	book-v0254	dog	meaning
 dollar	dollar	book-v0240	dollar	meaning
-donation	donation	book-v0013	give	search word
 don't	dont	book-v0108	don't	meaning
 door	door	book-v0117	door	meaning
 dormitory	dormitory	book-v0145	dormitory	meaning
@@ -441,7 +439,6 @@ hat	hat	book-v0242	hat	meaning
 have	have	cw-0076	have	meaning
 have difficulty	have-difficulty	cw-0158	have difficulty	meaning
 head	head	book-v0003	head	meaning
-health	health	book-v0029	live, be alive, be well	search word
 hear	hear	book-v0146	hear	meaning
 heart	heart	wl-body-047	heart	meaning
 heaven	heaven	book-v0022	heaven	meaning
@@ -494,7 +491,6 @@ illegal	illegal	book-v0542	illegal	meaning
 illustration	illustration	book-v0419	illustration	meaning
 immediately	immediately	book-v0303	immediately	meaning
 important	important	cw-0286	important	meaning
-improve	improve	book-v0401	to fix, to make good	search word
 in	in	book-v0120	in	meaning
 in European style	in-european-style	book-v0396	in European style	meaning
 in good time	in-good-time	book-v0613	in good time	meaning
@@ -546,7 +542,6 @@ kingly	kingly	cw-0344	kingly	meaning
 knee	knee	wl-body-058	knee	meaning
 knife	knife	book-v0160	knife	meaning
 know	know	book-v0317	know	meaning
-knowledge	knowledge	book-v0317	know	search word
 ladder	ladder	book-v0580	ladder	meaning
 land	land	book-v0230	land	meaning
 last night	last-night	book-v0093	last night	meaning
@@ -665,7 +660,6 @@ nevertheless	nevertheless	book-v0383	nevertheless	meaning
 new	new	book-v0248	new	meaning
 news	news	book-v0647	news	meaning
 next	next	book-v0525	next	meaning
-nice	nice	book-v0078 | book-v0218	well, good | good, well, fine	search word | search word
 night	night	book-v0100	night	meaning
 nighttime	nighttime	book-v0280	nighttime	meaning
 nine	nine	book-v0014	nine	meaning
@@ -967,7 +961,6 @@ tell a lie	tell-a-lie	book-v0664	tell a lie	meaning
 ten	ten	book-v0274	ten	meaning
 test	test	book-v0483	test	meaning
 thank	thank	book-v0006 | cw-0232	thank | thank	meaning | meaning
-thank you	thank-you	book-v0217	congratulations, worthy of praise	search word
 thanks for working	thanks-for-working	cw-0356	thanks for working	meaning
 that	that	book-v0197 | book-v0199 | cw-0003	that | that | that	meaning | meaning | meaning
 that is why	that-is-why	book-v0432	that is why	meaning
@@ -1120,7 +1113,6 @@ with	with	book-v0416	with	meaning
 woman	woman	book-v0247 | cw-0354	woman | woman	meaning | meaning
 woman's breast	womans-breast	wl-body-031	a woman's breast	meaning
 women	women	book-v0325	women	meaning
-word	word	book-v0059	speak	search word
 work	work	book-v0081	work	meaning
 workplace	workplace	book-v0575	workplace	meaning
 world	world	book-v0642	world	meaning

@@ -461,7 +461,7 @@ test('the added words: their own data file, their own pages, a label, no lesson 
 // for book-v0002 and book-v0035.
 test('English search words are tied to rows the dictionary already has, each with its support, and change no meaning', () => {
   const list = englishKeyList(englishKeys)
-  assert.deepEqual(list.map(key => `${key.english} ${key.rowId}`), ['hi book-v0025', 'greeting book-v0025', 'bye book-v0002', 'bye book-v0035', 'thank you book-v0217', 'health book-v0029', 'arise book-v0047', 'donation book-v0013', 'improve book-v0401', 'knowledge book-v0317', 'nice book-v0078', 'nice book-v0218', 'word book-v0059'])
+  assert.deepEqual(list.map(key => `${key.english} ${key.rowId}`), ['hi book-v0025', 'greeting book-v0025', 'bye book-v0002', 'bye book-v0035'])
   // The app's file holds the word and its row ids; the support of each tie is in the evidence file.
   assert.deepEqual(Object.keys(englishKeys), ['keys'])
   for (const key of englishKeys.keys) assert.deepEqual([Object.keys(key).sort(), key.rows.every(id => typeof id === 'string')], [['english', 'rows'], true])
@@ -502,8 +502,7 @@ test('English search words are tied to rows the dictionary already has, each wit
   assert.ok(unused)
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
   assert.deepEqual(['hi', 'greeting', 'bye'].map(word => without.englishBySlug.has(word)), [false, false, false])
-  assert.equal(index.english.length - without.english.length, 11)
-  assert.deepEqual(index.englishBySlug.get('thank-you').entries.map(entry => entry.id), ['book-v0217'])
+  assert.equal(index.english.length - without.english.length, 3)
   // A tie to a row that is not there is refused.
   assert.throws(() => buildDictionaryIndex({ ...rest, englishKeys: { keys: [{ english: 'hi', rows: ['book-v9999'] }] }, examples: storedExamples }), /not an entry/)
   assert.equal(vocabulary.some(row => /\bhi\b|\bbye\b/i.test(row.english)), false, 'book-vocabulary.json is not edited: no row has "hi" or "bye" as a word')
