@@ -1,0 +1,88 @@
+{
+  "note": "Answer blocks for English dictionary pages (plan 2026-12-12-english-answer-pages). Every Tongan string sits between asterisks, spelled as the cited line prints it, and is found at that line of the app's lesson copy (book/Chapter-NN.md) or of src/seo/pages/greetings.js. The English is our own wording of the lesson's English. npm run check:english-answers holds the file to this.",
+  "answers": [
+    {
+      "slug": "thank-you",
+      "lead": {
+        "text": "Tongan thanks someone with *mālō*, the word for “worthy of praise”, followed by what you are thanking them for. The thank-you Lesson 14 teaches is *Mālō e 'ofa!*, “Thank you for your kindness.”",
+        "sources": [
+          "book/Chapter-14.md:16",
+          "book/Chapter-14.md:50",
+          "book/Chapter-14.md:53"
+        ]
+      },
+      "phrases": [
+        {
+          "tongan": "Mālō e 'ofa!",
+          "english": "Thank you for your kindness.",
+          "use": "Word for word, “the kindness is worthy of praise”.",
+          "sources": [
+            "book/Chapter-14.md:53"
+          ]
+        },
+        {
+          "tongan": "Mālō e tokoni mai!",
+          "english": "Thanks for your help.",
+          "use": "",
+          "sources": [
+            "book/Chapter-14.md:58"
+          ]
+        },
+        {
+          "tongan": "Mālō e lava mai!",
+          "english": "Thanks for coming.",
+          "use": "The usual greeting for a visitor who has just arrived.",
+          "sources": [
+            "book/Chapter-14.md:58"
+          ]
+        },
+        {
+          "tongan": "Mālō e ngāue!",
+          "english": "Thanks for working.",
+          "use": "",
+          "sources": [
+            "book/Chapter-14.md:137"
+          ]
+        },
+        {
+          "tongan": "'Io!",
+          "english": "Yes.",
+          "use": "The reply to any of these thanks. Lesson 14 reads it as “it is as you say”.",
+          "sources": [
+            "book/Chapter-14.md:137",
+            "src/seo/pages/greetings.js:148"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "text": "The pattern keeps going: put what you are grateful for after *Mālō e*.",
+          "sources": [
+            "book/Chapter-14.md:58",
+            "src/seo/pages/greetings.js:147"
+          ]
+        },
+        {
+          "text": "In formal and ceremonial speech, *fakafeta'i* is used in place of *mālō*: it is the respectful form of “thank you”.",
+          "sources": [
+            "book/Chapter-50.md:245"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "to": "/greetings",
+          "label": "Hello, thank you and goodbye, with the whole exchange"
+        },
+        {
+          "to": "/lessons/14",
+          "label": "Lesson 14: Greetings and Social Formulas"
+        },
+        {
+          "to": "/drill/greet-thank",
+          "label": "Practise greeting and thanking"
+        }
+      ]
+    }
+  ]
+}

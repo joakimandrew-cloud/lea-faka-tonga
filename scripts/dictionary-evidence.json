@@ -2814,6 +2814,14 @@
       "support": {
         "meaning": "goodbye (to person staying)"
       }
+    },
+    {
+      "english": "thank you",
+      "row": "book-v0217",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 802, English-Tongan headword thank you"
+      }
     }
   ]
 }

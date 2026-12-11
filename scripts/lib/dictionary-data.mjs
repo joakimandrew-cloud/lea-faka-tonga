@@ -24,6 +24,8 @@ export const ADDITIONS_FILE = 'src/premium/data/dictionary-additions.json'
 // 2026-11-18-dictionary-course-words). Read by the dictionary only.
 export const COURSE_WORDS_FILE = 'src/premium/data/dictionary-course-words.json'
 export const ENGLISH_KEYS_FILE = 'src/premium/data/dictionary-english-keys.json'
+// Answer blocks on English pages (plan 2026-12-12-english-answer-pages).
+export const ANSWERS_FILE = 'src/premium/data/dictionary-english-answers.json'
 // Why each added word, each course word and each English search word is in the
 // dictionary: the sources and the support. Read by scripts and tests only; the app never
 // imports it, so none of it is in what a browser loads.
@@ -43,6 +45,7 @@ export function readDictionarySources(root = APP_ROOT) {
     // Added words and English search words (DECISIONS.md 2026-11-18).
     additions: readJson(root, ADDITIONS_FILE),
     englishKeys: readJson(root, ENGLISH_KEYS_FILE),
+    answers: readJson(root, ANSWERS_FILE),
     chapters: readJson(root, 'src/data/chapters.json'),
   }
 }

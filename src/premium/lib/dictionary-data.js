@@ -9,6 +9,7 @@ import wordListData from '../data/word-lists.json'
 import courseWordData from '../data/dictionary-course-words.json'
 import additionData from '../data/dictionary-additions.json'
 import englishKeyData from '../data/dictionary-english-keys.json'
+import answerData from '../data/dictionary-english-answers.json'
 import exampleData from '../data/dictionary-examples.json'
 import { buildDictionary } from './course-dictionary.js'
 import { buildAdditionSearchEntries, withEnglishKeys } from './dictionary-additions.js'
@@ -16,7 +17,7 @@ import { buildCourseWordSearchEntries } from './dictionary-course-words.js'
 import { buildDictionaryIndex } from './dictionary-pages.js'
 import { buildWordListSearchEntries } from './word-lists.js'
 
-export const DICTIONARY = buildDictionaryIndex({ vocabulary, wordLists: wordListData, courseWords: courseWordData, additions: additionData, englishKeys: englishKeyData, chapters, examples: exampleData.examples })
+export const DICTIONARY = buildDictionaryIndex({ vocabulary, wordLists: wordListData, courseWords: courseWordData, additions: additionData, englishKeys: englishKeyData, answers: answerData, chapters, examples: exampleData.examples })
 
 // The course's own 649 words.
 export const COURSE_ENTRIES = buildDictionary(vocabulary)

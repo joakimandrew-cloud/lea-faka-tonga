@@ -347,6 +347,12 @@ export function dictionaryEnglishTitle(page) {
 }
 
 export function dictionaryEnglishDescription(page) {
+  // A page with an answer block (plan 2026-12-12-english-answer-pages) gives
+  // the phrases themselves, each with its English.
+  if (page.answer) {
+    const said = page.answer.phrases.map(phrase => `${phrase.display} ${phrase.english}`).join(' ')
+    return clamp(`How to say “${page.headword}” in Tongan: ${said}`, 220)
+  }
   const words = [...new Set(page.entries.map(entry => entry.display))]
   const shown = words.slice(0, 5).join(', ')
   const more = words.length > 5 ? `, and ${words.length - 5} more` : ''

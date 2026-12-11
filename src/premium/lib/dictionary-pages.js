@@ -24,6 +24,7 @@
 import { okinafy } from '../../lib/okinafy.js'
 import { entryLesson } from './course-dictionary.js'
 import { ADDED_WORD_LABEL, additionRows, englishKeyList } from './dictionary-additions.js'
+import { attachAnswers } from './dictionary-answers.js'
 import { courseWordRows } from './dictionary-course-words.js'
 import { ENGLISH_HEADWORD_MAX_WORDS, englishPagePath, englishSlug, plainKey, plainTyping, RESERVED_SLUGS, senseDropReason, splitSenses, withoutNotes, wordPagePath, wordSlug } from './dictionary-text.js'
 import { themeHref, wordListSearchLabel } from './word-lists.js'
@@ -190,7 +191,7 @@ export function englishPageLead(page) {
 }
 
 // Everything the dictionary shows, built once from the data files.
-export function buildDictionaryIndex({ vocabulary, wordLists, courseWords = null, additions = null, englishKeys = null, chapters = [], examples = {} }) {
+export function buildDictionaryIndex({ vocabulary, wordLists, courseWords = null, additions = null, englishKeys = null, answers = null, chapters = [], examples = {} }) {
   const titles = new Map((Array.isArray(chapters) ? chapters : []).map(chapter => [Number(chapter.chapter), chapter.title || '']))
   const themes = new Map((Array.isArray(wordLists?.themes) ? wordLists.themes : []).map(theme => [theme.id, theme]))
   const course = (Array.isArray(vocabulary) ? vocabulary : []).filter(row => row && typeof row.tongan === 'string' && row.tongan.trim())
@@ -299,6 +300,8 @@ export function buildDictionaryIndex({ vocabulary, wordLists, courseWords = null
     sources: item.sources,
     entries: item.sources.map(source => byId.get(source.rowId)),
   }))
+  // Answer blocks for searched phrases (plan 2026-12-12-english-answer-pages).
+  attachAnswers(english, answers)
 
   // English headwords each entry gave, for the links on its word page.
   for (const page of english) for (const entry of page.entries) (entry.englishPages ||= []).push({ headword: page.headword, path: page.path })

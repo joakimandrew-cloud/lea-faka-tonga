@@ -13,6 +13,38 @@ import '../styles/dictionary.css'
 // the English search words tied to rows (dictionary-english-keys.json,
 // DECISIONS.md 2026-11-18); each page lists every Tongan word that has the
 // sense or is tied to the word, with the meaning in full as the data has it.
+// A searched phrase with an answer (dictionary-english-answers.json) shows the
+// phrases the lessons print for it above that list.
+
+// Text with its Tongan marked, as dictionary-answers.js splits it.
+function Segments({ parts }) {
+  return parts.map((part, index) => (part.tongan
+    ? <span key={index} className="to" lang="to">{part.text}</span>
+    : <span key={index}>{part.text}</span>))
+}
+
+// The answer block (plan 2026-12-12-english-answer-pages): the phrases a lesson
+// prints for the searched English, then notes, then where to learn them.
+function Answer({ answer, headword }) {
+  return (
+    <section className="dictionary-answer" aria-label={`Saying ${headword} in Tongan`}>
+      <ul className="dictionary-answer-phrases">
+        {answer.phrases.map(phrase => (
+          <li key={phrase.tongan} className="dictionary-pair">
+            <span className="dictionary-pair-to to" lang="to">{phrase.display}</span>
+            <span className="dictionary-answer-english">{phrase.english}</span>
+            {phrase.use && <span className="dictionary-pair-en">{phrase.use}</span>}
+            {phrase.lesson && <Link className="dictionary-lesson" to={phrase.lesson.href}>{phrase.lesson.label}</Link>}
+          </li>
+        ))}
+      </ul>
+      {answer.notes.map((note, index) => <p key={index} className="dictionary-answer-note"><Segments parts={note} /></p>)}
+      <nav className="dictionary-answer-links" aria-label="Learn it">
+        {answer.links.map(item => <Link key={item.to} to={item.to}>{item.label}</Link>)}
+      </nav>
+    </section>
+  )
+}
 
 const MISSING_META = { title: 'Not in the dictionary | Tongan Dictionary', description: STATIC_META['/dictionary'].description }
 
@@ -31,10 +63,17 @@ export default function DictionaryEnglish() {
         <div className="wrap">
           <p className="eyebrow"><Link to="/dictionary">Dictionary</Link><span aria-hidden="true">·</span><span>English to Tongan</span></p>
           <h1 className="display dictionary-english-title">How to say <span>{page.headword}</span> in Tongan</h1>
-          <p>{englishPageLead(page)}</p>
+          <p>{page.answer ? <Segments parts={page.answer.lead} /> : englishPageLead(page)}</p>
         </div>
       </header>
       <div className="wrap catalog-body">
+        {page.answer && <Answer answer={page.answer} headword={page.headword} />}
+        {page.answer && (
+          <header className="dictionary-answer-dictionary">
+            <h2 className="catalog-kicker">In the dictionary</h2>
+            <p className="dictionary-pointer">{englishPageLead(page)}</p>
+          </header>
+        )}
         <ul className="dictionary-list">
           {page.entries.map(entry => <EntryRow key={entry.id} entry={entry} />)}
         </ul>

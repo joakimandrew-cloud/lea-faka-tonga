@@ -110,6 +110,21 @@ a.dictionary-word-link:hover { color: var(--red); text-decoration-color: var(--r
 .dictionary-examples-note { margin: 14px 0 0; color: var(--muted); font-size: 14px; }
 .dictionary-examples-note a { display: inline-block; margin-block: -10px; padding-block: 10px; }
 
+/* Answer blocks on English pages for searched phrases (plan 2026-12-12-english-
+   answer-pages): the lesson's phrases on the examples' orange rule, then notes
+   and the links on, then the dictionary rows under their own kicker. */
+.dictionary-answer { max-width: 860px; }
+.dictionary-answer-phrases { display: flex; flex-direction: column; gap: 22px; margin: 0; padding: 6px 0 6px 26px; list-style: none; border-left: 4px solid var(--orange); }
+.dictionary-answer-phrases .dictionary-pair-to { font-size: 27px; }
+.dictionary-answer-english { color: var(--ink); font: 19px/1.45 var(--f-serif); }
+.dictionary-answer-phrases .dictionary-lesson { align-self: flex-start; display: inline-block; margin-block: -10px 0; padding-block: 10px; }
+.dictionary-answer-note { max-width: 62ch; margin: 22px 0 0; color: var(--ink); font: 18px/1.55 var(--f-serif); }
+.dictionary-answer-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.dictionary-answer-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1.5px solid var(--line-strong); border-radius: 999px; background: var(--paper); color: var(--ink); font: 650 15px/1.3 var(--f-ui); text-decoration: none; }
+.dictionary-answer-links a:hover { border-color: var(--red); color: var(--red); }
+.dictionary-answer-dictionary { margin-top: clamp(46px, 6vw, 72px); }
+.dictionary-answer-dictionary + .dictionary-list { margin-top: 18px; }
+
 .dictionary-related > header { margin-bottom: 20px; }
 .dictionary-word-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .dictionary-word-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--line-strong); border-radius: 999px; background: var(--paper); color: var(--ink); font-size: 18px; text-decoration: none; }
@@ -126,6 +141,8 @@ a.dictionary-neighbour:hover span { color: var(--red); }
 @media (max-width: 620px) {
   .dictionary-facts > div { grid-template-columns: 1fr; gap: 2px; min-height: 0; padding: 13px 0; }
   .dictionary-examples ul { padding-left: 18px; }
+  .dictionary-answer-phrases { padding-left: 18px; }
+  .dictionary-answer-phrases .dictionary-pair-to { font-size: 23px; }
   .dictionary-pair-to { font-size: 21px; }
   .dictionary-neighbours { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .dictionary-neighbours .btn { grid-column: 1 / -1; grid-row: 1; }

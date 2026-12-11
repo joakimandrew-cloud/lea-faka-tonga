@@ -449,6 +449,27 @@ function dictionaryWordRootHtml(page) {
   )
 }
 
+// Text with Tongan between asterisks (dictionary-answers.js), marked lang="to".
+const answerHtml = (parts) => parts.map((part) => (part.tongan ? to(part.text) : esc(part.text))).join('')
+
+// The answer block of a searched phrase (plan 2026-12-12-english-answer-pages).
+function dictionaryAnswerHtml(answer) {
+  const phrases = answer.phrases
+    .map(
+      (phrase) =>
+        `<li style="${LI_STYLE}">${to(phrase.display)}<br>${esc(phrase.english)}` +
+        `${phrase.use ? `<br>${esc(phrase.use)}` : ''}` +
+        `${phrase.lesson ? `<br>${link(phrase.lesson.href, esc(phrase.lesson.label))}` : ''}</li>`
+    )
+    .join('')
+  return (
+    `<ul style="${UL_STYLE}">${phrases}</ul>` +
+    answer.notes.map((note) => `<p style="${P_STYLE}">${answerHtml(note)}</p>`).join('') +
+    `<p style="${P_STYLE}">${linkList(answer.links.map((item) => link(item.to, esc(item.label))))}</p>` +
+    `<h2 style="${H2_STYLE}">In the dictionary</h2>`
+  )
+}
+
 function dictionaryEnglishRootHtml(page, before, after) {
   const lead = esc(englishPageLead(page))
   const items = page.entries
@@ -477,6 +498,7 @@ function dictionaryEnglishRootHtml(page, before, after) {
     `<article style="${BLOCK_STYLE}">` +
     dictionaryCrumbs('English to Tongan') +
     `<h1 style="${H1_STYLE}">How to say ${esc(page.headword)} in Tongan</h1>` +
+    (page.answer ? `<p style="${P_STYLE}">${answerHtml(page.answer.lead)}</p>` + dictionaryAnswerHtml(page.answer) : '') +
     `<p style="${P_STYLE}">${lead}</p>` +
     `<ul style="${UL_STYLE}">${items}</ul>` +
     `<p style="${P_STYLE}">Open a word for its own page: its part of speech, the lesson that teaches it and sentences from that lesson. Supplemental words are in the course word list but not tied to one lesson.</p>` +

@@ -11,6 +11,10 @@
     {
       "english": "bye",
       "rows": ["book-v0002", "book-v0035"]
+    },
+    {
+      "english": "thank you",
+      "rows": ["book-v0217"]
     }
   ]
 }
