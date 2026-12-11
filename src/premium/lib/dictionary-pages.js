@@ -177,6 +177,23 @@ export function addEnglishKeys(headwords, englishKeys, byId) {
 // The line under an English page's heading. A page that lists a row by an
 // English search word cannot say the word is "in its meaning", so it says the
 // row is given for the word.
+// /dictionary/english, the English A to Z (plan 2026-12-12-english-answer-pages,
+// option A of its thin-pages recommendation): every English page under the
+// first letter of its headword, in the index's own order. The React page and
+// the prerendered body both use it, so the two lists cannot differ.
+export const ENGLISH_INDEX_PATH = '/dictionary/english'
+export const ENGLISH_INDEX_HEADING = 'English to Tongan, A to Z'
+export const ENGLISH_INDEX_INTRO = 'Every English word and phrase in the dictionary has a page of its own. Each page lists the Tongan words with that meaning, and opens on to each word’s own page.'
+export function englishIndexGroups(english) {
+  const groups = new Map()
+  for (const page of english) {
+    const letter = page.headword.charAt(0).toUpperCase()
+    if (!/^[A-Z]$/.test(letter)) throw new Error(`English page ${page.slug} starts with "${letter}", not a letter A to Z`)
+    groups.set(letter, [...(groups.get(letter) || []), page])
+  }
+  return [...groups].sort(([a], [b]) => a.localeCompare(b))
+}
+
 export function englishPageLead(page) {
   const count = page.entries.length
   const word = `“${page.headword}”`

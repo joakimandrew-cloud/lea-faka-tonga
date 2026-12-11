@@ -104,6 +104,7 @@ export default function Dictionary() {
       </header>
       <div className="wrap catalog-body">
         <p className="dictionary-wordlists">Looking for everyday words the lessons do not teach, such as parts of the body? <Link to="/word-lists">See the word lists</Link>.</p>
+        <p className="dictionary-wordlists">Starting from an English word? <Link to="/dictionary/english">Browse English to Tongan, A to Z</Link>.</p>
         <div className="catalog-tools">
           <label className="catalog-search">
             <span>Search the dictionary</span>

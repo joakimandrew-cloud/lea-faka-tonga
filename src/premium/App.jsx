@@ -28,6 +28,8 @@ const Dictionary = lazy(() => import('./pages/Dictionary.jsx'))
 // A page for every word and for every English headword (plan 2026-11-18-dictionary-search-and-word-pages).
 const DictionaryWord = lazy(() => import('./pages/DictionaryWord.jsx'))
 const DictionaryEnglish = lazy(() => import('./pages/DictionaryEnglish.jsx'))
+// The English A to Z (plan 2026-12-12-english-answer-pages).
+const DictionaryEnglishIndex = lazy(() => import('./pages/DictionaryEnglishIndex.jsx'))
 const WordLists = lazy(() => import('./pages/WordLists.jsx'))
 const ReportIssue = lazy(() => import('./pages/ReportIssue.jsx'))
 const Keepers = lazy(() => import('./pages/Keepers.jsx'))
@@ -137,6 +139,7 @@ export default function App() {
           <Route path="/questions" element={<Page><TopicArticle /></Page>} />
           <Route path="/grammar/*" element={<Page><TopicArticle /></Page>} />
           <Route path="/dictionary" element={<Page><Dictionary /></Page>} />
+          <Route path="/dictionary/english" element={<Page><DictionaryEnglishIndex /></Page>} />
           <Route path="/dictionary/english/:slug" element={<Page><DictionaryEnglish /></Page>} />
           <Route path="/dictionary/:slug" element={<Page><DictionaryWord /></Page>} />
           <Route path="/word-lists" element={<Page><WordLists /></Page>} />

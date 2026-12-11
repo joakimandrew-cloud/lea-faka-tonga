@@ -74,6 +74,11 @@ export const STATIC_META = {
     title: `Tongan Dictionary, Browse and Search | ${SITE_NAME}`,
     description: 'Browse the course vocabulary by letter, including vowels beginning with fakauʻa, or search in Tongan and English.',
   },
+  // The English A to Z (plan 2026-12-12-english-answer-pages, option A).
+  '/dictionary/english': {
+    title: `English to Tongan Dictionary, A to Z | ${SITE_NAME}`,
+    description: 'Every English word and phrase in the Lea Faka-Tonga dictionary, from A to Z. Each opens a page listing the Tongan words with that meaning.',
+  },
   '/word-lists': {
     title: `Tongan Word Lists: Parts of the Body | ${SITE_NAME}`,
     description: 'Everyday Tongan words the lessons do not teach, grouped by theme, starting with the parts of the body. Each word is checked against two published sources.',

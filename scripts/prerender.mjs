@@ -59,7 +59,7 @@ import possessivesDoc from '../src/seo/pages/possessives.js'
 import koSentencesDoc from '../src/seo/pages/ko-sentences.js'
 import questionsDoc from '../src/seo/pages/questions.js'
 import { loadDictionaryIndex } from './lib/dictionary-data.mjs'
-import { englishPageLead } from '../src/premium/lib/dictionary-pages.js'
+import { ENGLISH_INDEX_HEADING, ENGLISH_INDEX_INTRO, ENGLISH_INDEX_PATH, englishIndexGroups, englishPageLead } from '../src/premium/lib/dictionary-pages.js'
 import { COURSE_WORD_LABEL, courseWordFoundInNote } from '../src/premium/lib/dictionary-course-words.js'
 import { DICTIONARY_GROUPS, dictionaryBrowseKey } from '../src/premium/lib/course-dictionary.js'
 import {
@@ -535,10 +535,27 @@ function dictionaryHubRootHtml(index) {
     `<h1 style="${H1_STYLE}">Look up a word.</h1>` +
     `<p style="${P_STYLE}">Search in Tongan or English, or browse by the first Tongan letter. You can type a word without its macrons or fakauʻa. Each word opens its own page, with its meaning, its part of speech and the lesson that teaches it.</p>` +
     `<p style="${P_STYLE}">Looking for everyday words the lessons do not teach, such as parts of the body? ${link('/word-lists', 'See the word lists')}.</p>` +
+    `<p style="${P_STYLE}">Starting from an English word? ${link(ENGLISH_INDEX_PATH, 'Browse English to Tongan, A to Z')}.</p>` +
     [...groups]
       .filter(([, links]) => links.length)
       .map(([g, links]) => `<h2 style="${H2_STYLE}">${to(label(g))}</h2><p style="${P_STYLE}">${linkList(links)}</p>`)
       .join('') +
+    `</article>`
+  )
+}
+
+// /dictionary/english: the English A to Z (plan 2026-12-12-english-answer-pages),
+// a link to every English page under the first letter of its headword, from the
+// same grouping the React page uses.
+function dictionaryEnglishIndexRootHtml(index) {
+  const groups = englishIndexGroups(index.english)
+  return (
+    `<article style="${BLOCK_STYLE}">` +
+    `<p style="${P_STYLE}">${link('/', esc(SITE_NAME))} &middot; ${link('/dictionary', 'Dictionary')}</p>` +
+    `<h1 style="${H1_STYLE}">${esc(ENGLISH_INDEX_HEADING)}</h1>` +
+    `<p style="${P_STYLE}">${esc(ENGLISH_INDEX_INTRO)}</p>` +
+    groups.map(([letter, pages]) => `<h2 style="${H2_STYLE}">${letter}</h2><p style="${P_STYLE}">${linkList(pages.map((page) => link(page.path, esc(page.headword))))}</p>`).join('') +
+    `<p style="${P_STYLE}">${link('/dictionary', 'Search the dictionary')}</p>` +
     `</article>`
   )
 }
@@ -1001,6 +1018,25 @@ async function main() {
         dictionarySet,
         breadcrumb([{ name: 'Home', path: '/' }, { name: 'Dictionary', path: urlPath }]),
       ])
+    } else if (urlPath === ENGLISH_INDEX_PATH) {
+      jsonLd = graph([
+        organization,
+        website,
+        {
+          '@type': 'WebPage',
+          '@id': `${SITE_URL}${urlPath}#webpage`,
+          name: meta.title,
+          description: meta.description,
+          url: `${SITE_URL}${urlPath}`,
+          inLanguage: 'en',
+          isPartOf: { '@id': SITE_ID },
+        },
+        breadcrumb([
+          { name: 'Home', path: '/' },
+          { name: 'Dictionary', path: '/dictionary' },
+          { name: ENGLISH_INDEX_HEADING, path: urlPath },
+        ]),
+      ])
     } else {
       jsonLd = graph([
         organization,
@@ -1023,7 +1059,8 @@ async function main() {
           : urlPath === '/topics' ? renderTopicsHub()
             : undefined
     const rootHtml = docRoot || hubRoot || (urlPath === '/support' ? supportRootHtml()
-      : urlPath === '/dictionary' ? dictionaryHubRootHtml(dictionary) : servedRootHtml(urlPath))
+      : urlPath === '/dictionary' ? dictionaryHubRootHtml(dictionary)
+        : urlPath === ENGLISH_INDEX_PATH ? dictionaryEnglishIndexRootHtml(dictionary) : servedRootHtml(urlPath))
     await writeRoute(
       urlPath,
       renderPage(template, { ...meta, urlPath, jsonLd, rootHtml, ogType: docRoot ? 'article' : undefined })

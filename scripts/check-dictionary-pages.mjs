@@ -35,6 +35,12 @@
 //     the app's book/Chapter-*.md
 //     (a plain typing is allowed when it is the plain form of such a string)
 //   - /dictionary's static body links to every word page
+//   - the English A to Z (/dictionary/english, plan 2026-12-12-english-answer-
+//     pages): its two files, english.html beside the word pages and
+//     english/index.html beside the English pages, are the only files of their
+//     kind there, are identical, carry their own canonical, title, description
+//     and one <h1>, link to exactly the English pages of the index, are in the
+//     sitemap and are linked from /dictionary
 //   - nothing about sources is in what a browser loads: no string of
 //     scripts/dictionary-evidence.json that names a source or a place in one
 //     (its note, each citation, each support's source and location) is in any
@@ -43,12 +49,13 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import { SITE_URL, dictionaryPageMeta } from '../src/seo/meta.js'
+import { SITE_URL, STATIC_META, dictionaryPageMeta } from '../src/seo/meta.js'
 import { okinafy } from '../src/lib/okinafy.js'
 import { DICTIONARY_GROUPS, foldSearchKey } from '../src/premium/lib/course-dictionary.js'
 import { ADDED_WORD_LABEL, englishKeyList } from '../src/premium/lib/dictionary-additions.js'
 import { COURSE_WORD_FOUND_IN, COURSE_WORD_LABEL, courseWordFoundInNote } from '../src/premium/lib/dictionary-course-words.js'
 import { englishSlug } from '../src/premium/lib/dictionary-text.js'
+import { ENGLISH_INDEX_PATH } from '../src/premium/lib/dictionary-pages.js'
 import { ADDITIONS_FILE, APP_ROOT, COURSE_WORDS_FILE, ENGLISH_KEYS_FILE, chapterFile, evidenceStrings, lessonHoldsWord, loadDictionaryIndex, readDictionaryEvidence, readDictionarySources } from './lib/dictionary-data.mjs'
 
 const DIST = path.join(APP_ROOT, 'dist')
@@ -132,7 +139,9 @@ const listIndexDirs = (dir, skip = []) => fs.existsSync(dir)
   ? fs.readdirSync(dir, { withFileTypes: true }).filter((e) => e.isDirectory() && !skip.includes(e.name) && fs.existsSync(path.join(dir, e.name, 'index.html'))).map((e) => e.name)
   : []
 
-const wordFlat = listHtml(dictDir)
+// english.html is the English A to Z's flat file (section 7b), named here so
+// that no other stray file can pass as it.
+const wordFlat = listHtml(dictDir).filter((n) => n !== 'english.html')
 const wordDirs = listIndexDirs(dictDir, ['english'])
 const englishFlat = listHtml(englishDir)
 const englishDirs = listIndexDirs(englishDir)
@@ -384,6 +393,36 @@ const hubLinks = new Set([...hubBody.matchAll(/href="([^"]+)"/g)].map((m) => m[1
 none('/dictionary\'s static body links to every word page', index.pages.length, index.pages.filter((p) => !hubLinks.has(p.path)).map((p) => p.path))
 none('/dictionary\'s static body has exactly one <h1>', 1, (hubBody.match(/<h1\b/g) || []).length === 1 ? [] : ['not one'])
 none('/dictionary links to /word-lists', 1, hubLinks.has('/word-lists') ? [] : ['missing'])
+
+// ---- 7b. the English A to Z ----------------------------------------------------
+{
+  const flat = path.join(DIST, `${ENGLISH_INDEX_PATH}.html`)
+  const folder = path.join(DIST, ENGLISH_INDEX_PATH, 'index.html')
+  const both = [flat, folder].filter((file) => !fs.existsSync(file)).map((file) => path.relative(DIST, file))
+  none('the English A to Z has both files (dictionary/english.html, dictionary/english/index.html)', 2, both)
+  if (!both.length) {
+    const html = read(flat)
+    none('the two files of the English A to Z are identical', 1, read(folder) === html ? [] : ['they differ'])
+    const body = bodyOf(html)
+    const meta = STATIC_META[ENGLISH_INDEX_PATH]
+    const wrong = []
+    if (canonicalOf(html) !== `${SITE_URL}${ENGLISH_INDEX_PATH}`) wrong.push(`canonical ${canonicalOf(html)}`)
+    if (titleOf(html) !== meta.title) wrong.push(`title ${titleOf(html)}`)
+    if (descriptionOf(html) !== meta.description) wrong.push(`description ${descriptionOf(html)}`)
+    if ((body.match(/<h1\b/g) || []).length !== 1) wrong.push('not one <h1>')
+    if (/<meta name="robots"[^>]*noindex/.test(html)) wrong.push('carries noindex')
+    if (body.includes(EM_DASH)) wrong.push('an em dash')
+    none('the English A to Z carries its own canonical, title, description and one <h1>', 1, wrong)
+    const englishLinks = [...body.matchAll(/href="(\/dictionary\/english\/[^"]+)"/g)].map((m) => m[1])
+    const want = index.english.map((page) => page.path)
+    const got = new Set(englishLinks)
+    none('the English A to Z links to every English page of the index', want.length, want.filter((p) => !got.has(p)))
+    none('the English A to Z links to no English page outside the index, and to each once', englishLinks.length,
+      [...englishLinks.filter((p) => !want.includes(p)), ...englishLinks.filter((p, i) => englishLinks.indexOf(p) !== i)])
+  }
+  none('/dictionary links to the English A to Z', 1, hubLinks.has(ENGLISH_INDEX_PATH) ? [] : ['missing'])
+  none('the English A to Z is in sitemap.xml', 1, seenLocs.has(`${SITE_URL}${ENGLISH_INDEX_PATH}`) ? [] : ['missing'])
+}
 
 // ---- 8. nothing about sources in what a browser loads -------------------------
 // The app's three data files hold only what a page shows or search needs.
