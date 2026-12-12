@@ -91,14 +91,29 @@ a:hover > .wr-home__more { color: var(--wr-red-deep); text-decoration: underline
 .wr-home__hero-inner {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  grid-template-rows: auto auto;
   align-items: center;
-  gap: clamp(32px, 5vw, 96px);
+  gap: 8px clamp(32px, 5vw, 96px);
   padding-block: clamp(40px, 3.6vw, 56px) clamp(48px, 3.9vw, 64px);
 }
+/* The book's links sit under the book; in the page's order they come straight after the main button, which is where phones show them. */
+.wr-home__hero-copy { grid-area: 1 / 1; }
+.wr-home__hero-inner > .wr-home__book-route { grid-area: 2 / 2; text-align: center; }
+.wr-home__hero-visual { grid-area: 1 / 2; }
 .wr-home__hero h1 { text-wrap: balance; margin-bottom: 24px; font-size: clamp(44px, 5.9vw, 88px); line-height: .94; }
 .wr-home__hero-lede { max-width: 560px; margin-bottom: 32px; color: var(--wr-muted); font-size: 20px; line-height: 1.5; }
 .wr-home__hero-action { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
-.wr-home__book-route { margin: 24px 0 0; color: var(--wr-muted); font-size: 14px; line-height: 1.5; }
+.wr-home__other-ways { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 12px 0 0; }
+/* The sentence belongs to the phone opening; wider screens keep the description (the phone rules below swap them). */
+.wr-home__hero-sentence { display: none; }
+/* A returning learner's opening: the next lesson, and how far they have come. */
+.wr-home__next-lesson { max-width: 560px; margin-bottom: 24px; color: var(--wr-ink); font-size: 24px; font-weight: 650; line-height: 1.3; text-wrap: balance; }
+.wr-home__next-lesson span { display: block; margin-bottom: 4px; color: var(--home-muted, var(--wr-muted)); font-size: 17px; font-weight: 400; }
+.wr-home__progress { max-width: 400px; margin-bottom: 32px; }
+.wr-home__progress p { margin: 0 0 8px; color: var(--home-muted, var(--wr-muted)); font-size: 14px; line-height: 1.5; }
+.wr-home__progress > span { display: block; height: 6px; overflow: hidden; background: #d9d9d5; border-radius: 6px; }
+.wr-home__progress i { display: block; height: 100%; background: var(--wr-red); border-radius: 6px; }
+.wr-home__book-route { margin: 0; color: var(--wr-muted); font-size: 14px; line-height: 1.5; }
 .wr-home__book-route a { color: var(--wr-ink); font-weight: 650; text-underline-offset: 4px; }
 .wr-home__book-route a:hover { color: var(--wr-red); }
 .wr-home__hero-visual { min-width: 0; }
@@ -149,7 +164,8 @@ a:hover > .wr-home__more { color: var(--wr-red-deep); text-decoration: underline
 .wr-home__free-resources a:hover { color: var(--wr-red); }
 .wr-home__lifetime-note { margin: 0; color: var(--wr-muted); font-size: 14px; line-height: 1.5; }
 
-/* The page ends on the same action it opens with. */
+/* The page ends on the same action it opens with; on phones that comes before the reference links, so one of the two shows. */
+.wr-home__closing-phone { display: none; }
 .wr-home__closing { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 24px; }
 
 @media (max-width: 900px) {
@@ -158,23 +174,54 @@ a:hover > .wr-home__more { color: var(--wr-red-deep); text-decoration: underline
 
 @media (max-width: 760px) {
   .wr-home { --wr-section: 64px; }
-  .wr-home__hero-inner { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-block: 32px 48px; }
+  .wr-home__hero-inner { display: block; padding-block: 32px 48px; }
   .wr-home__hero h1 { margin-bottom: 16px; font-size: clamp(44px, 12.4vw, 60px); line-height: .96; }
-  .wr-home__hero-lede { margin-bottom: 24px; font-size: 17px; }
+  .wr-home__hero-lede { display: none; }
+  .wr-home__hero-sentence { display: block; margin-bottom: 24px; }
+  .wr-home__hero-sentence .home-slides__sentence { gap: 0 14px; margin-bottom: 8px; }
+  .wr-home__hero-sentence .home-slides__part { gap: 4px; padding-bottom: 4px; }
+  .wr-home__hero-sentence .home-slides__word { font-size: min(10.2vw, 44px); }
+  .wr-home__hero-sentence .home-slides__english { line-height: 24px; }
+  .wr-home[data-opening='first'] .home-rows__row:first-child { display: none; }
+  .wr-home__next-lesson { margin-bottom: 16px; font-size: 20px; }
+  .wr-home__next-lesson span { margin-bottom: 0; }
+  .wr-home__progress { max-width: none; margin-bottom: 24px; }
+  .wr-home__button--go { justify-content: space-between; }
   .wr-home__hero-action,
   .wr-home__closing { flex-direction: column; align-items: stretch; gap: 12px; }
-  .wr-home__book-route { margin-top: 24px; }
+  .wr-home__hero-inner > .wr-home__book-route { margin: 24px 0 40px; text-align: left; }
+  .wr-home__closing-phone { display: block; padding-block: 0 48px; background: var(--home-sentence, #fff); }
+  .wr-home__closing { margin-top: 0; }
+  .learning-paths .wr-home__closing { display: none; }
   .wr-home__hero-book img { width: min(64%, 240px); filter: drop-shadow(0 16px 14px rgba(0, 0, 0, .16)); }
   .wr-home__section-intro { margin-bottom: 32px; }
   .wr-home__section-intro h2 { margin-bottom: 16px; font-size: clamp(38px, 10.6vw, 48px); }
   .wr-home__section-intro > p:last-child { font-size: 17px; }
-  .wr-home__offer-benefits .wr-home__section-intro h2 { font-size: clamp(30px, 9.4vw, 44px); }
+  /* Membership in about one screen: the same words, prices and links, set closer. */
+  .wr-home__access { padding-block: 40px 32px; }
+  .wr-home__access .wr-home__split { gap: 12px; }
+  .wr-home__access .wr-home__eyebrow { margin-bottom: 8px; }
+  .wr-home__offer-benefits .wr-home__section-intro { margin-bottom: 16px; }
+  .wr-home__offer-benefits .wr-home__section-intro h2 { margin-bottom: 8px; font-size: clamp(30px, 9.4vw, 44px); }
+  .wr-home__offer-benefits .wr-home__section-intro > p:last-child { font-size: 16px; line-height: 1.4; }
+  .wr-home__offer-benefits ul { gap: 10px; margin-bottom: 4px; }
+  .wr-home__offer-benefits li { gap: 12px; }
+  .wr-home__offer-benefits li > span { line-height: 20px; }
+  .wr-home__offer-benefits h3 { margin-bottom: 2px; font-size: 20px; }
+  .wr-home__offer-benefits li p { font-size: 15px; line-height: 1.4; }
   .wr-home__practice { margin-top: 48px; }
   .wr-home__practice > h3 { font-size: 28px; }
-  .wr-home__offer-member { padding: 32px 24px; border-radius: 20px; }
+  .wr-home__offer-member { padding: 20px; border-radius: 20px; }
+  .wr-home__access-kicker { margin-bottom: 12px; }
+  .wr-home__price-caption { margin-bottom: 4px; }
+  .wr-home__offer-amount { font-size: 72px; }
+  .wr-home__offer-amount--future { font-size: 48px; }
+  .wr-home__offer-member .wr-home__offer-once { margin: 4px 0 12px; font-size: 14px; line-height: 1.4; }
   .wr-home__offer-member .wr-home__button { padding-inline: 16px; }
-  .wr-home__free { padding-top: 16px; }
-  .wr-home__lifetime-note { margin-top: 8px; }
+  .wr-home__offer-member .wr-home__offer-handoff { margin-top: 8px; }
+  .wr-home__offer-member .wr-home__offer-condition { margin-top: 12px; padding-top: 12px; line-height: 1.4; }
+  .wr-home__free { margin-top: 12px; padding-top: 0; border-top: 0; }
+  .wr-home__lifetime-note { line-height: 1.4; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -47,6 +47,7 @@ import {
   LIFETIME_MEMBERSHIP_URL,
 } from '../src/premium/lib/membership-offer.js'
 import { okinafy } from '../src/lib/okinafy.js'
+import { RETURNING_FIRST_PAINT } from '../src/premium/lib/resume.js'
 import { BESPOKE } from '../src/lib/drill-routes.js'
 import { tokenizeInline } from '../src/seo/inline.js'
 import { GROUPS, LESSON_DRILLS, LEVELS } from '../src/data/drills-catalog.js'
@@ -254,6 +255,8 @@ function headFor({ title, description, urlPath, ogType, jsonLd, canonicalPath })
     const json = JSON.stringify(jsonLd).replaceAll('</', '<\\/')
     lines.push(`<script type="application/ld+json">${json}</script>`)
   }
+  // The homepage alone changes for a returning learner, so it alone holds the first paint back (src/premium/lib/resume.js).
+  if (urlPath === '/') lines.push(`<script>${RETURNING_FIRST_PAINT}</script>`)
   return lines.join('\n    ')
 }
 

@@ -181,6 +181,11 @@ a { color: inherit; }
 }
 
 html[data-hdr='hidden'] { --hdr-top: 0px; }
+
+/* The prerendered homepage speaks to a first visitor. For a returning learner it stays unseen until the app draws their own opening
+   (RETURNING_FIRST_PAINT in src/premium/lib/resume.js sets and clears the attribute). It is display and not visibility because the
+   reduced-motion rule above gives every element a transition, and Safari's engine left visibility stuck part-way through it. */
+html[data-returning] #root > main:not([id]) { display: none; }
 @media (max-width: 880px) { :root { --hdr-h: 62px; } }
 .band :focus-visible, .hdr :focus-visible, .fig :focus-visible, .note :focus-visible { outline-color: var(--orange); }
 @media (hover: none) { .kbd-only { display: none; } }

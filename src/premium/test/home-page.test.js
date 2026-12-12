@@ -7,6 +7,8 @@ import { createServer } from 'vite'
 
 // The homepage as rebuilt on 2026-11-17 and 2026-12-04: four sentence rows whose Tongan is the film data's own, six stages that
 // match the course map's data, practice links that go where their lines say, nothing that moves, and one road to Lesson 1.
+// Since 2026-12-12 (mobile Batch 2) the stages open to their lessons, phones open on Lesson 1's sentence, and the main button resumes
+// for a returning learner; these tests render the page as a first visit, and src/premium/test/resume.test.js holds the rule itself.
 const viteOptions = { configFile: 'vite.config.js', server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' }
 const text = html => html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/\s+/g, ' ').trim()
 
@@ -46,6 +48,27 @@ test('the six stages are the course map\'s own names and lesson ranges', async (
   })
 })
 
+test('every stage starts closed and the stages list all 52 lessons once, in order, under the course\'s own titles', async () => {
+  await withHome(async (html, server) => {
+    const { default: chapters } = await server.ssrLoadModule('/src/data/chapters.json')
+    const stages = html.split('class="home-stages__list"')[1].split('Browse all 52 lessons')[0]
+    assert.equal((stages.match(/<details class="home-stages__stage">/g) || []).length, 6, 'six stages, none open')
+    const links = [...stages.matchAll(/<a href="([^"]+)"[^>]*>(.*?)<\/a>/g)].map(match => [match[1], text(match[2])])
+    assert.deepEqual(links, chapters.map(chapter => [`/lessons/${chapter.chapter}`, `${chapter.chapter} ${chapter.title}`]))
+    assert.ok(text(html).includes('Every lesson has worked examples, exercises and a 10-question quiz.'))
+  })
+})
+
+test('the phone opening is Lesson 1\'s own sentence with its parts named, and one closing button belongs to each width', async () => {
+  await withHome(async html => {
+    const opening = html.split('class="wr-home__hero-sentence"')[1].split('<div class="wr-home__hero-action"')[0]
+    assert.equal(text(opening.slice(1)), 'Tense marker Naʻá Pronoun ke Verb kai. You ate.')
+    const closing = html.split('class="wr-home__closing-phone"')
+    assert.equal(closing.length, 2)
+    assert.ok(closing[1].indexOf('wr-home__button--go') < closing[1].indexOf('class="learning-paths"'), 'phones reach the button before the reference links')
+  })
+})
+
 test('the practice links go where their lines say', async () => {
   await withHome(async (html, server) => {
     const links = [...html.matchAll(/<a class="home-practice__card" href="([^"]+)"[^>]*>(.*?)<\/a>/g)].map(match => [match[1], text(match[2])])
@@ -66,7 +89,8 @@ test('the page has no film, no slides, no moving preview and no em dash, and ope
     assert.doesNotMatch(html, /wr-home__film|wr-home__coursemap|practice-showcase|home-pattern-band|aria-roledescription="carousel"/)
     assert.doesNotMatch(html, /—/)
     const buttons = [...html.matchAll(/<a class="wr-home__button wr-home__button--primary wr-home__button--go" href="([^"]+)"/g)].map(match => match[1])
-    assert.deepEqual(buttons, ['/lessons/1', '/lessons/1'], 'two main buttons, both to Lesson 1')
+    assert.deepEqual(buttons, ['/lessons/1', '/lessons/1', '/lessons/1'], 'the opening button and the two closing placements, all to Lesson 1')
+    assert.doesNotMatch(html, /Welcome back|wr-home__other-ways/)
     assert.equal((html.match(/name="home-colour"/g) || []).length, 4, 'the four colour choices remain')
   })
 })

@@ -67,6 +67,8 @@
   .hdr .wm { gap: 8px; }
   .hdr .wm-text { font-size: 20px; white-space: nowrap; }
   .hdr-link { font-size: 13px; padding: 10px 9px; white-space: nowrap; }
+  /* Room for the longest label, Continue Lesson 52, without sideways scroll. */
+  .hdr-cta .btn { padding: 0 12px; font-size: 13.5px; }
 }
 
 /* Seven links (Membership added, Strategy change 5): tighten the link padding,

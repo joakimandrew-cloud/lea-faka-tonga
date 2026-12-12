@@ -7,7 +7,7 @@ import LogoMark from '@app/components/LogoMark.jsx'
 import { supportUrl } from '@app/lib/partner-link.js'
 import HomePatternBand from './HomePatternBand.jsx'
 import MembershipNotice from './MembershipNotice.jsx'
-import { useProgress } from '../lib/progress.js'
+import { useResume } from '../lib/resume.js'
 
 const NAV = [
   { to: '/lessons', label: 'Lessons' },
@@ -135,9 +135,8 @@ export function Header({ progress = false, noticeMode = null }) {
     }
   }, [hidden, noticeMode, loc.pathname])
 
-  const { done, last } = useProgress()
-  const next = last ? (done.has(last) ? Math.min(52, last + 1) : last) : 1
-  const ctaLabel = !last ? 'Start Lesson 1' : done.has(last) ? `Start Lesson ${next}` : `Continue Lesson ${next}`
+  const resume = useResume()
+  const countStart = resume.kind === 'start' || resume.kind === 'next' ? countStartTap : undefined
   const compactNotice = scrolled && /^\/(lessons|quizzes|dictionary)(?:\/|$)/.test(loc.pathname)
   const hideCta = /^\/(lessons\/\d+|__proto\/lesson\/\d+|quizzes|drill)/.test(loc.pathname)
   const toggleMenu = () => {
@@ -164,7 +163,7 @@ export function Header({ progress = false, noticeMode = null }) {
             ))}
           </nav>
           <div className="hdr-cta">
-            {!hideCta && <Link to={`/lessons/${next}`} className="btn btn-primary btn-sm" onClick={!last || done.has(last) ? countStartTap : undefined}>{ctaLabel}</Link>}
+            {!hideCta && <Link to={resume.to} className="btn btn-primary btn-sm" onClick={countStart}>{resume.label}</Link>}
             <button ref={toggleRef} className="hdr-burger" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="site-menu" onClick={toggleMenu}>
               <span /><span />
             </button>
@@ -192,7 +191,7 @@ export function Header({ progress = false, noticeMode = null }) {
               ))}
             </nav>
             <div className="sheet-foot">
-              <Link to="/lessons/1" className="btn btn-primary" onClick={countStartTap}>Start Lesson 1, it's free <EntryMotif size={20} /></Link>
+              <Link to={resume.to} className="btn btn-primary" onClick={countStart}>{resume.kind === 'start' ? "Start Lesson 1, it's free" : resume.label} <EntryMotif size={20} /></Link>
               <a href={PDF_URL} onClick={countPdfTap} className="btn btn-ghost">Download the book (PDF)</a>
             </div>
           </Motion.div>

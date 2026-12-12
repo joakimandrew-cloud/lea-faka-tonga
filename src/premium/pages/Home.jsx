@@ -5,11 +5,15 @@ import { PDF_URL, EPUB_URL } from '../components/Chrome.jsx'
 import { useTitle } from '../lib/title.js'
 import HomeColourPicker from '../components/HomeColourPicker.jsx'
 import HomeSentenceRows from '../components/HomeSentenceRows.jsx'
+import { SlideSentence } from '../components/HomeSlides.jsx'
 import HomeStages from '../components/HomeStages.jsx'
 import HomePracticeCards from '../components/HomePracticeCards.jsx'
 import LearningPaths from '../components/LearningPaths.jsx'
+import { LESSON_COUNT, useResume } from '../lib/resume.js'
+import { SLIDES } from '../lib/home-sentences.js'
 import { getHomeColour, readHomeColour, saveHomeColour } from '../lib/home-colours.js'
 import { EXISTING_SUPPORTER_NOTICE, LIFETIME_MEMBERSHIP_URL } from '../lib/membership-offer.js'
+import DATA from '@app/data/sentence-frame-data.js'
 import { HOME_HUB } from '@app/seo/learning-paths.js'
 import '../styles/white-red-home.css'
 import '../styles/home-slides.css'
@@ -20,14 +24,61 @@ import '../styles/home-colours.css'
 // dark, and nothing moves by itself. The slides (HomeSlides.jsx), the frame film and the course map (HomeBlueprint.jsx) and the moving
 // practice preview (HomePracticePreview.jsx) are kept in the app, unused. To put the film back,
 // mount <HomeBlueprint /> in the sentence section and restore the .wr-home__film rules from app commit 312696e.
-function StartLesson({ children = 'Start Lesson 1, free' }) {
-  return <Link className="wr-home__button wr-home__button--primary wr-home__button--go" to="/lessons/1" onClick={countStartTap}>{children} <span className="wr-home__go" aria-hidden="true">→</span></Link>
+// Since 2026-12-12 the main button takes a returning learner to their next lesson (lib/resume.js), and on phones the opening shows
+// Lesson 1's sentence with its parts named, in place of the description. The sentence rows below then start from Lesson 2 there,
+// so the sentence is on the page once at every width.
+function MainButton({ resume }) {
+  const starting = resume.kind === 'start' || resume.kind === 'next'
+  return (
+    <Link className="wr-home__button wr-home__button--primary wr-home__button--go" to={resume.to} onClick={starting ? countStartTap : undefined}>
+      {resume.kind === 'start' ? 'Start Lesson 1, free' : resume.label} <span className="wr-home__go" aria-hidden="true">→</span>
+    </Link>
+  )
+}
+
+function FirstVisit() {
+  return (
+    <>
+      <p className="wr-home__eyebrow">{HOME_HUB.eyebrow}</p>
+      <h1>{HOME_HUB.heading[0]}<br />{HOME_HUB.heading[1]}</h1>
+      <p className="wr-home__hero-lede">{HOME_HUB.lead}</p>
+      <div className="wr-home__hero-sentence">
+        <SlideSentence slide={SLIDES[0]} />
+        {/* The data's English carries the word-for-word reading in brackets; the opening shows the plain one. */}
+        <p className="home-slides__english">{SLIDES[0].row.english.split(' (Lit.')[0]}</p>
+      </div>
+    </>
+  )
+}
+
+function WelcomeBack({ resume }) {
+  return (
+    <>
+      <p className="wr-home__eyebrow">{HOME_HUB.eyebrow}</p>
+      <h1>Welcome back.</h1>
+      {resume.lesson && <p className="wr-home__next-lesson"><span>Lesson {resume.lesson}</span> {DATA.titles[resume.lesson]}</p>}
+      <div className="wr-home__progress">
+        <p>{resume.finished} of {LESSON_COUNT} lessons complete</p>
+        <span aria-hidden="true"><i style={{ width: `${resume.finished / LESSON_COUNT * 100}%` }} /></span>
+      </div>
+    </>
+  )
+}
+
+function Closing({ resume }) {
+  return (
+    <div className="wr-home__closing">
+      <MainButton resume={resume} />
+      <p className="wr-home__access-note">All 52 lessons are open during the free preview.</p>
+    </div>
+  )
 }
 
 export default function Home() {
   useTitle('Build your first Tongan sentence')
   const [homeColour, setHomeColour] = useState(readHomeColour)
   const colour = getHomeColour(homeColour)
+  const resume = useResume()
 
   const chooseHomeColour = nextColour => {
     setHomeColour(nextColour)
@@ -35,21 +86,25 @@ export default function Home() {
   }
 
   return (
-    <div className="wr-home" data-home-theme={colour.id}>
+    <div className="wr-home" data-home-theme={colour.id} data-opening={resume.returning ? 'returning' : 'first'}>
       <section className="wr-home__hero">
         <div className="wr-home__col wr-home__hero-inner">
           <div className="wr-home__hero-copy">
-            <p className="wr-home__eyebrow">{HOME_HUB.eyebrow}</p>
-            <h1>{HOME_HUB.heading[0]}<br />{HOME_HUB.heading[1]}</h1>
-            <p className="wr-home__hero-lede">{HOME_HUB.lead}</p>
+            {resume.returning ? <WelcomeBack resume={resume} /> : <FirstVisit />}
             <div className="wr-home__hero-action">
-              <StartLesson />
+              <MainButton resume={resume} />
               <p className="wr-home__access-note">All 52 lessons are open during the free preview.</p>
             </div>
-            <p className="wr-home__book-route">
-              Prefer the book? <a href={PDF_URL} onClick={countPdfTap}>Download the free PDF</a> or <a href={EPUB_URL} onClick={countEpubTap}>EPUB</a>.
-            </p>
+            {(resume.detour || resume.returning) && (
+              <p className="wr-home__other-ways">
+                {resume.detour && <Link className="wr-home__more" to={resume.detour.to}>{resume.detour.label} <span aria-hidden="true">›</span></Link>}
+                {resume.returning && <Link className="wr-home__more" to="/lessons/1">Go to Lesson 1 <span aria-hidden="true">›</span></Link>}
+              </p>
+            )}
           </div>
+          <p className="wr-home__book-route">
+            Prefer the book? <a href={PDF_URL} onClick={countPdfTap}>Download the free PDF</a> or <a href={EPUB_URL} onClick={countEpubTap}>EPUB</a>.
+          </p>
           <div className="wr-home__hero-visual">
             <figure className="wr-home__hero-book">
               <img src={colour.cover} alt={colour.alt} width={colour.width} height={colour.height} />
@@ -131,12 +186,9 @@ export default function Home() {
         </div>
       </section>
 
-      <LearningPaths>
-        <div className="wr-home__closing">
-          <StartLesson />
-          <p className="wr-home__access-note">All 52 lessons are open during the free preview.</p>
-        </div>
-      </LearningPaths>
+      {/* Phones close on the main button before the reference links; wider screens keep it after them. One of the two shows. */}
+      <div className="wr-home__closing-phone"><div className="wr-home__col"><Closing resume={resume} /></div></div>
+      <LearningPaths><Closing resume={resume} /></LearningPaths>
     </div>
   )
 }
