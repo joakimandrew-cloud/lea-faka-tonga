@@ -4,7 +4,8 @@
 // A learner is "returning" once a lesson is finished, or Lesson 1 is under way past its first section. Anyone else keeps the
 // first-visit opening. Opening a lesson from the dictionary or a search result is a detour: it does not take over the main
 // button, and is offered as a small second link instead. A returning learner who reads past that lesson's first section has
-// it under way, and the main button then continues it.
+// it under way: the main button then continues it, and the second link keeps the next lesson in order. Reading on from one
+// lesson to the next counts as moving forward whether or not Finish was pressed.
 import { useEffect, useMemo, useState } from 'react'
 import { LESSON_PATH_EVENT, LESSON_PATH_KEY, readPath } from './lesson-path-store.js'
 import { PREMIUM_PROGRESS_KEY } from './progress-migration.js'
@@ -23,9 +24,16 @@ function nextUnfinished(done, n) {
   return null
 }
 
-// A lesson past its first section reopens at the section last read. An id the lesson no longer has leaves the reader at the top.
+// A lesson past its first section reopens at the section last read.
 export function lessonAddress(n, path) {
   return underWay(path) && path.at ? `/lessons/${n}#${encodeURIComponent(path.at)}` : `/lessons/${n}`
+}
+
+// The app leaves the scroll alone when an address names a section, so that it can go to it. Going to the top first means a saved
+// section the lesson no longer has opens the lesson at its top, not part-way down.
+export function leaveFromTop(event) {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  if (event.currentTarget.hash) window.scrollTo({ top: 0, behavior: 'instant' })
 }
 
 /**
@@ -35,21 +43,23 @@ export function lessonAddress(n, path) {
  * kind: 'start' (first visit), 'next' (unopened lesson), 'continue' (opened lesson) or 'complete' (all 52 finished)
  */
 export function resumePoint({ done, last, path }) {
-  if (done.size >= LESSON_COUNT) return { kind: 'complete', returning: true, lesson: null, to: '/lessons', label: 'Review lessons', detour: null }
+  if (done.size >= LESSON_COUNT) return { kind: 'complete', returning: true, lesson: null, to: '/lessons', label: 'Review lessons', other: null }
 
-  const returning = done.size > 0 || underWay(path(1))
-  const open = last && !done.has(last) ? last : null
-  const frontier = done.size ? nextUnfinished(done, [...done].at(-1)) : 1
-  const lesson = returning && open && underWay(path(open)) ? open : frontier
-  const kind = !returning ? 'start' : lesson === open || underWay(path(lesson)) ? 'continue' : 'next'
-  return {
-    kind,
-    returning,
-    lesson,
-    to: kind === 'start' ? '/lessons/1' : lessonAddress(lesson, path(lesson)),
-    label: kind === 'continue' ? `Continue Lesson ${lesson}` : `Start Lesson ${lesson}`,
-    detour: open && open !== lesson ? { lesson: open, to: lessonAddress(open, path(open)), label: `Continue Lesson ${open}` } : null,
+  const reading = n => underWay(path(n))
+  const link = n => {
+    const label = n === last || reading(n) ? `Continue Lesson ${n}` : `Start Lesson ${n}`
+    return { lesson: n, to: lessonAddress(n, path(n)), label }
   }
+  const returning = done.size > 0 || reading(1)
+  const open = last && !done.has(last) ? last : null
+  if (!returning) return { kind: 'start', returning, lesson: 1, to: '/lessons/1', label: 'Start Lesson 1', other: open && open !== 1 ? link(open) : null }
+
+  let frontier = done.size ? nextUnfinished(done, [...done].at(-1)) : 1
+  while (frontier < LESSON_COUNT && reading(frontier) && reading(frontier + 1) && !done.has(frontier + 1)) frontier++
+  const inOrder = open && (done.has(open - 1) || reading(open - 1))
+  const lesson = open && (inOrder || reading(open)) ? open : frontier
+  const other = open && open !== lesson ? open : lesson !== frontier && !inOrder ? frontier : null
+  return { kind: lesson === open || reading(lesson) ? 'continue' : 'next', returning, ...link(lesson), other: other && link(other) }
 }
 
 export function useResume() {

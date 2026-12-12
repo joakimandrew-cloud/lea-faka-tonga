@@ -9,7 +9,7 @@ import { SlideSentence } from '../components/HomeSlides.jsx'
 import HomeStages from '../components/HomeStages.jsx'
 import HomePracticeCards from '../components/HomePracticeCards.jsx'
 import LearningPaths from '../components/LearningPaths.jsx'
-import { LESSON_COUNT, useResume } from '../lib/resume.js'
+import { LESSON_COUNT, leaveFromTop, useResume } from '../lib/resume.js'
 import { SLIDES } from '../lib/home-sentences.js'
 import { getHomeColour, readHomeColour, saveHomeColour } from '../lib/home-colours.js'
 import { EXISTING_SUPPORTER_NOTICE, LIFETIME_MEMBERSHIP_URL } from '../lib/membership-offer.js'
@@ -30,7 +30,7 @@ import '../styles/home-colours.css'
 function MainButton({ resume }) {
   const starting = resume.kind === 'start' || resume.kind === 'next'
   return (
-    <Link className="wr-home__button wr-home__button--primary wr-home__button--go" to={resume.to} onClick={starting ? countStartTap : undefined}>
+    <Link className="wr-home__button wr-home__button--primary wr-home__button--go" to={resume.to} onClick={event => { if (starting) countStartTap(); leaveFromTop(event) }}>
       {resume.kind === 'start' ? 'Start Lesson 1, free' : resume.label} <span className="wr-home__go" aria-hidden="true">→</span>
     </Link>
   )
@@ -95,9 +95,9 @@ export default function Home() {
               <MainButton resume={resume} />
               <p className="wr-home__access-note">All 52 lessons are open during the free preview.</p>
             </div>
-            {(resume.detour || resume.returning) && (
+            {(resume.other || resume.returning) && (
               <p className="wr-home__other-ways">
-                {resume.detour && <Link className="wr-home__more" to={resume.detour.to}>{resume.detour.label} <span aria-hidden="true">›</span></Link>}
+                {resume.other && <Link className="wr-home__more" to={resume.other.to} onClick={event => { if (resume.other.label.startsWith('Start')) countStartTap(); leaveFromTop(event) }}>{resume.other.label} <span aria-hidden="true">›</span></Link>}
                 {resume.returning && <Link className="wr-home__more" to="/lessons/1">Go to Lesson 1 <span aria-hidden="true">›</span></Link>}
               </p>
             )}

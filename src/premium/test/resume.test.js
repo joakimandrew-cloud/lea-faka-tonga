@@ -18,7 +18,7 @@ function point(storage) {
   const progress = readProgress(storage)
   return resumePoint({ done: new Set(progress.done), last: progress.last ?? null, path: n => readPath(n, storage) })
 }
-const brief = ({ kind, returning, to, label, detour }) => [kind, returning, to, label, detour?.to ?? null]
+const brief = ({ kind, returning, to, label, other }) => [kind, returning, to, label, other?.to ?? null]
 
 test('a first visit starts Lesson 1, and cleared or broken storage reads as a first visit', () => {
   const first = ['start', false, '/lessons/1', 'Start Lesson 1', null]
@@ -48,7 +48,15 @@ test('a finished lesson leads to the next one not finished, from the lesson fini
 
 test('for a returning learner an opened lesson is a second link until it is read past its first section', () => {
   assert.deepEqual(brief(point(saved({ done: range(8), last: 14 }))), ['next', true, '/lessons/9', 'Start Lesson 9', '/lessons/14'])
-  assert.deepEqual(brief(point(saved({ done: range(8), last: 14, lessons: { 14: { read: 1, at: 'b' } } }))), ['continue', true, '/lessons/14#b', 'Continue Lesson 14', null])
+  assert.deepEqual(brief(point(saved({ done: range(8), last: 14, lessons: { 14: { read: 1, at: 'b' } } }))), ['continue', true, '/lessons/14#b', 'Continue Lesson 14', '/lessons/9'], 'and Lesson 9 is still offered')
+  assert.equal(point(saved({ done: range(8), last: 14, lessons: { 14: { read: 1, at: 'b' } } })).other.label, 'Start Lesson 9')
+})
+
+test('reading on without pressing Finish moves forward, and a detour does not undo it', () => {
+  const read = { 1: { read: 4, at: 'a' }, 2: { read: 4, at: 'b' } }
+  assert.deepEqual(brief(point(saved({ last: 3, lessons: read }))), ['continue', true, '/lessons/3', 'Continue Lesson 3', null])
+  assert.deepEqual(brief(point(saved({ last: 14, lessons: read }))), ['continue', true, '/lessons/2#b', 'Continue Lesson 2', '/lessons/14'])
+  assert.deepEqual(brief(point(saved({ done: range(8), last: 10, lessons: { 9: { read: 3, at: 'c' } } }))), ['continue', true, '/lessons/10', 'Continue Lesson 10', null])
 })
 
 test('all 52 finished offers the lessons to review, whatever was opened last', () => {
