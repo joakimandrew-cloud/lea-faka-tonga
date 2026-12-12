@@ -2,10 +2,10 @@ import EntryMotif from './EntryMotif.jsx'
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { useProgress } from '../lib/progress.js'
-import { AUDIO_MEMBERSHIP_NOTICE, EXISTING_SUPPORTER_NOTICE, FREE_PREVIEW_AUDIO_NOTICE, LIFETIME_MEMBERSHIP_URL } from '../lib/membership-offer.js'
+import { AUDIO_MEMBERSHIP_NOTICE, EXISTING_SUPPORTER_NOTICE, FREE_PREVIEW_AUDIO_NOTICE, LIFETIME_MEMBERSHIP_URL, LIFETIME_PRICE_NOW } from '../lib/membership-offer.js'
 import '../styles/membership-notice.css'
 
-export default function MembershipNotice({ mode = 'course', menuOpen = false }) {
+export default function MembershipNotice({ mode = 'course', menuOpen = false, compact = false }) {
   const detailsRef = useRef(null)
   const dictionary = mode === 'dictionary'
 
@@ -30,19 +30,20 @@ export default function MembershipNotice({ mode = 'course', menuOpen = false }) 
   }, [menuOpen])
 
   return (
-    <aside className="membership-notice" aria-labelledby="membership-notice-title" inert={menuOpen}>
+    <aside className="membership-notice" data-compact={compact || undefined} aria-labelledby="membership-notice-title" inert={menuOpen}>
       <div className="wrap membership-notice__inner">
         <div className="membership-notice__copy">
           <p id="membership-notice-title" className="membership-notice__heading">
             <strong>{dictionary ? 'Free dictionary' : 'Free preview'}</strong>
-            <span>{dictionary ? 'Lessons on free preview' : 'All 52 lessons open'}</span>
+            <span className={dictionary ? 'membership-notice__dictionary' : 'membership-notice__availability'}>{dictionary ? 'Lessons on free preview' : 'All 52 lessons open'}</span>
+            {compact && !dictionary && <span className="membership-notice__price">· Lifetime {LIFETIME_PRICE_NOW} now</span>}
           </p>
           <p className="membership-notice__body">{dictionary ? 'Dictionary search and definitions stay free. Course lessons are on free preview.' : FREE_PREVIEW_AUDIO_NOTICE}</p>
         </div>
         <details ref={detailsRef} className="membership-notice__details">
-          <summary><span className="membership-notice__summary-full">Preview &amp; membership details</span><span className="membership-notice__summary-short">Details</span></summary>
+          <summary aria-label="Preview & membership details"><span className="membership-notice__summary-full">Preview &amp; membership details</span><span className="membership-notice__summary-short">Details</span></summary>
           <div className="membership-notice__panel">
-            <p className="membership-notice__compact-copy">All 52 lessons are open during the free preview. {FREE_PREVIEW_AUDIO_NOTICE}</p>
+            <p className="membership-notice__compact-copy">{dictionary && 'Dictionary search and definitions stay free. Course lessons are on free preview. '}All 52 lessons are open during the free preview. {FREE_PREVIEW_AUDIO_NOTICE}</p>
             <p>Audio must cover every Tongan example, including sentences and exercises, before paid website membership starts.</p>
             <p>A one-time donation of <strong>US$35</strong> now secures lifetime website membership, including future audio. Once the audio is complete, lifetime website membership will cost US$99.</p>
             <a href={LIFETIME_MEMBERSHIP_URL} className="membership-notice__button">Get lifetime membership · US$35 once <span aria-hidden="true">↗</span></a>

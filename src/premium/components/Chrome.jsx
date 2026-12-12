@@ -1,3 +1,4 @@
+import { countPdfTap, countEpubTap, countStartTap } from '../lib/course-events.js'
 import EntryMotif from './EntryMotif.jsx'
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
@@ -137,6 +138,7 @@ export function Header({ progress = false, noticeMode = null }) {
   const { done, last } = useProgress()
   const next = last ? (done.has(last) ? Math.min(52, last + 1) : last) : 1
   const ctaLabel = !last ? 'Start Lesson 1' : done.has(last) ? `Start Lesson ${next}` : `Continue Lesson ${next}`
+  const compactNotice = scrolled && /^\/(lessons|quizzes|dictionary)(?:\/|$)/.test(loc.pathname)
   const hideCta = /^\/(lessons\/\d+|__proto\/lesson\/\d+|quizzes|drill)/.test(loc.pathname)
   const toggleMenu = () => {
     if (!open) setHidden(false)
@@ -162,7 +164,7 @@ export function Header({ progress = false, noticeMode = null }) {
             ))}
           </nav>
           <div className="hdr-cta">
-            {!hideCta && <Link to={`/lessons/${next}`} className="btn btn-primary btn-sm">{ctaLabel}</Link>}
+            {!hideCta && <Link to={`/lessons/${next}`} className="btn btn-primary btn-sm" onClick={!last || done.has(last) ? countStartTap : undefined}>{ctaLabel}</Link>}
             <button ref={toggleRef} className="hdr-burger" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="site-menu" onClick={toggleMenu}>
               <span /><span />
             </button>
@@ -170,7 +172,7 @@ export function Header({ progress = false, noticeMode = null }) {
         </div>
         {progress && <Motion.div className="hdr-progress" style={{ scaleX: bar }} />}
       </header>
-      {noticeMode && <MembershipNotice key={loc.pathname} mode={noticeMode} menuOpen={open} />}
+      {noticeMode && <MembershipNotice key={loc.pathname} mode={noticeMode} menuOpen={open} compact={compactNotice} />}
 
       <AnimatePresence>
         {open && (
@@ -190,8 +192,8 @@ export function Header({ progress = false, noticeMode = null }) {
               ))}
             </nav>
             <div className="sheet-foot">
-              <Link to="/lessons/1" className="btn btn-primary">Start Lesson 1, it's free <EntryMotif size={20} /></Link>
-              <a href={PDF_URL} className="btn btn-ghost">Download the book (PDF)</a>
+              <Link to="/lessons/1" className="btn btn-primary" onClick={countStartTap}>Start Lesson 1, it's free <EntryMotif size={20} /></Link>
+              <a href={PDF_URL} onClick={countPdfTap} className="btn btn-ghost">Download the book (PDF)</a>
             </div>
           </Motion.div>
         )}
@@ -227,8 +229,8 @@ export function Footer() {
         </div>
         <div className="ftr-col">
           <h2>The book</h2>
-          <a href={PDF_URL}>Download PDF</a>
-          <a href={EPUB_URL}>Download EPUB</a>
+          <a href={PDF_URL} onClick={countPdfTap}>Download PDF</a>
+          <a href={EPUB_URL} onClick={countEpubTap}>Download EPUB</a>
           <span className="ftr-note">Free forever. Lifetime updates.</span>
         </div>
         <div className="ftr-col">

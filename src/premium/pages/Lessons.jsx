@@ -1,3 +1,4 @@
+import { countStartTap } from '../lib/course-events.js'
 import EntryMotif from '../components/EntryMotif.jsx'
 import { okinafy } from '@app/lib/okinafy.js'
 import { useMemo, useRef, useState } from 'react'
@@ -40,7 +41,7 @@ function ResumeCard() {
       {lesson.teaching?.key_rules?.[0] && (
         <p className="resume-ex"><T>{lesson.teaching.key_rules[0].example_tongan}</T> <span>{lesson.teaching.key_rules[0].example_english}</span></p>
       )}
-      <Link to={`/lessons/${lesson.chapter}`} className="btn btn-primary">
+      <Link to={`/lessons/${lesson.chapter}`} className="btn btn-primary" onClick={!resuming || upNext ? countStartTap : undefined}>
         {upNext ? `Start Lesson ${lesson.chapter}` : resuming ? `Continue Lesson ${lesson.chapter}` : "Start Lesson 1, it's free"} <EntryMotif size={20} index={lesson.chapter - 1} />
       </Link>
       <div className="resume-meter" aria-label={`${done.size} of 52 lessons complete`}>

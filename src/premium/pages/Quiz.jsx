@@ -8,6 +8,7 @@ import chapters from '@app/data/chapters.json'
 import { Md } from '../components/lesson/Blocks.jsx'
 import { saveQuizScore, useProgress } from '../lib/progress.js'
 import { QuizChoices, QuizExplanation } from '../components/practice/QuizParts.jsx'
+import { practiceQuestions, resultAction } from '../lib/quiz-practice.js'
 import '../styles/quiz.css'
 
 function Ring({ right, total }) {
@@ -26,12 +27,15 @@ function Ring({ right, total }) {
   )
 }
 
-function Results({ quiz, n, answers, onRetry }) {
+function Results({ quiz, n, answers, onRetry, onPractice }) {
   const total = quiz.questions.length
   const right = answers.filter((a, i) => quiz.questions[i].options[a]?.correct).length
   const { quiz: best } = useProgress()
   const nextQuiz = quizzes[String(n + 1)] ? n + 1 : null
-  const line = right === total ? 'Every one right.' : right >= total * .8 ? 'Strong. A couple to revisit.' : right >= total * .5 ? 'Good start. The misses are below.' : 'Worth another read of the lesson.'
+  const action = resultAction(right, total)
+  const line = action === 'next' ? 'Every one right.'
+    : action === 'study' ? 'Worth another read of the lesson.'
+    : total - right === 1 ? 'One to revisit.' : (total - right) + ' to revisit.'
   const missed = quiz.questions.map((q, i) => ({ q, i, a: answers[i] })).filter(x => !x.q.options[x.a]?.correct)
 
   return (
@@ -47,20 +51,22 @@ function Results({ quiz, n, answers, onRetry }) {
       <h1 className="qz-res-h display">{line}</h1>
       {best[n] && best[n].right > right && <p className="qz-best">Your best so far: {best[n].right} of {best[n].total}.</p>}
 
+      {missed.length > 0 && <p className="qz-best">Practice keeps your quiz score at {right} of {total}.</p>}
       <div className="qz-res-actions">
-        {right >= total * .6 ? (
-          <>
-            {nextQuiz && <Link to={`/quizzes/${nextQuiz}`} className="btn btn-primary">Lesson {nextQuiz} quiz <EntryMotif size={20} index={nextQuiz - 1} /></Link>}
-            <button className="btn btn-ghost" onClick={onRetry}>Try this quiz again</button>
-            <Link to={`/lessons/${n}`} className="btn btn-ghost">Study Lesson {n}</Link>
-          </>
-        ) : (
-          <>
-            <Link to={`/lessons/${n}`} className="btn btn-primary">Study Lesson {n} <EntryMotif size={20} index={n - 1} /></Link>
-            <button className="btn btn-ghost" onClick={onRetry}>Try this quiz again</button>
-            {nextQuiz && <Link to={`/quizzes/${nextQuiz}`} className="btn btn-ghost">Lesson {nextQuiz} quiz</Link>}
-          </>
+        {action === 'next' && (
+          nextQuiz
+            ? <Link to={`/lessons/${nextQuiz}`} className="btn btn-primary">Next lesson · {nextQuiz} <EntryMotif size={20} index={nextQuiz - 1} /></Link>
+            : <Link to="/lessons" className="btn btn-primary">Review all 52 lessons <EntryMotif size={20} index={n - 1} /></Link>
         )}
+        {action === 'study' && <Link to={`/lessons/${n}`} className="btn btn-primary">Study this lesson <EntryMotif size={20} index={n - 1} /></Link>}
+        {missed.length > 0 && (
+          <button className={action === 'practice' ? 'btn btn-primary' : 'btn btn-ghost'} onClick={onPractice}>
+            Retry missed {missed.length === 1 ? 'question' : 'questions'}
+          </button>
+        )}
+        {action !== 'study' && <Link to={`/lessons/${n}`} className="btn btn-ghost">Study Lesson {n}</Link>}
+        <button className="btn btn-ghost" onClick={onRetry}>Retake full quiz</button>
+        {nextQuiz && <Link to={`/quizzes/${nextQuiz}`} className="btn btn-ghost">Lesson {nextQuiz} quiz</Link>}
       </div>
 
       {missed.length > 0 && (
@@ -86,10 +92,27 @@ function Results({ quiz, n, answers, onRetry }) {
   )
 }
 
+function PracticeResults({ right, total, practice, onBack, onPractice, onRetry }) {
+  return (
+    <div className="qz-results" role="status">
+      <p className="qz-k">Practice complete</p>
+      <h1 className="qz-res-h display">{right} of {total} right</h1>
+      <p className="qz-best">Your full quiz score is still {practice.score}.</p>
+      <div className="qz-res-actions">
+        <button className="btn btn-primary" onClick={onBack}>Back to quiz result</button>
+        <button className="btn btn-ghost" onClick={onPractice}>Practise again</button>
+        <button className="btn btn-ghost" onClick={onRetry}>Retake full quiz</button>
+      </div>
+    </div>
+  )
+}
+
 export default function Quiz() {
   const { num } = useParams()
   const n = Number(num)
-  const quiz = quizzes[String(n)]
+  const fullQuiz = quizzes[String(n)]
+  const [practice, setPractice] = useState(null)
+  const quiz = practice ?? fullQuiz
   const lesson = chapters.find(c => c.chapter === n)
   useTitle(`Lesson ${n} quiz`)
   const [idx, setIdx] = useState(0)
@@ -115,10 +138,10 @@ export default function Quiz() {
     if (!answered) return
     if (idx + 1 >= total) {
       setFinished(true)
-      saveQuizScore(n, answers.filter((a, i) => quiz.questions[i].options[a]?.correct).length, total)
+      if (!practice) saveQuizScore(n, right, total)
       window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' })
     } else setIdx(idx + 1)
-  }, [answered, idx, total, n, answers, quiz, reduceMotion])
+  }, [answered, idx, total, n, right, practice, reduceMotion])
 
   useEffect(() => {
     const onKey = (e) => {
@@ -142,17 +165,44 @@ export default function Quiz() {
     )
   }
 
-  const retry = () => { setAnswers([]); setIdx(0); setFinished(false) }
+  // The original answers stay in source order. A retry only replaces the
+  // temporary round, so neither a full result nor a saved best can change.
+  const startRound = nextPractice => {
+    setPractice(nextPractice)
+    setAnswers([])
+    setIdx(0)
+    setFinished(false)
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }
+  const retry = () => startRound(null)
+  const practise = () => {
+    const original = practice?.original ?? answers
+    const questions = practiceQuestions(fullQuiz.questions, original)
+    startRound({
+      original,
+      questions,
+      score: (original.length - questions.length) + ' of ' + original.length,
+    })
+  }
+  const backToResult = () => {
+    setAnswers(practice.original)
+    setIdx(practice.original.length - 1)
+    setFinished(true)
+    setPractice(null)
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }
   const chosen = answered ? q.options[picked] : null
 
   return (
     <div className="qz">
       <div className="qz-top">
         <div className="qz-top-in">
-          <Link to={`/lessons/${n}`} className="qz-close" aria-label={`Leave quiz, back to Lesson ${n}`}>×</Link>
+          {practice
+            ? <button className="qz-close" onClick={backToResult} aria-label="Leave practice, back to quiz result">×</button>
+            : <Link to={`/lessons/${n}`} className="qz-close" aria-label={`Leave quiz, back to Lesson ${n}`}>×</Link>}
           <div className="qz-title">
-            <span className="qz-k">Lesson {n} quiz</span>
-            <span className="qz-t">{lesson?.title}</span>
+            <span className="qz-k">Lesson {n} {practice ? 'practice' : 'quiz'}</span>
+            <span className="qz-t">{practice ? 'Full quiz · ' + practice.score : lesson?.title}</span>
           </div>
           <div className="qz-segs" aria-label={`Question ${Math.min(idx + 1, total)} of ${total}`}>
             {quiz.questions.map((qq, i) => {
@@ -168,7 +218,10 @@ export default function Quiz() {
       <div className="qz-stage">
         <AnimatePresence mode="wait">
           {finished ? (
-            <Results key="res" quiz={quiz} n={n} answers={answers} onRetry={retry} />
+            practice
+              ? <PracticeResults key="practice-result" right={right} total={total} practice={practice}
+                  onBack={backToResult} onPractice={practise} onRetry={retry} />
+              : <Results key="res" quiz={quiz} n={n} answers={answers} onRetry={retry} onPractice={practise} />
           ) : (
             <Motion.div
               key={q.id}
@@ -187,7 +240,7 @@ export default function Quiz() {
               <div className="qz-foot" ref={footRef}>
                 <span className="qz-hint kbd-only">{answered ? <>Press <kbd>Enter</kbd> to continue</> : <>Press <kbd>A</kbd>–<kbd>D</kbd> to answer</>}</span>
                 <button className="btn btn-primary" onClick={next} disabled={!answered}>
-                  {idx + 1 >= total ? 'See your score' : 'Next question'} <span className="arr">→</span>
+                  {idx + 1 < total ? 'Next question' : practice ? 'See practice result' : 'See your score'} <span className="arr">→</span>
                 </button>
               </div>
             </Motion.div>

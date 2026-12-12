@@ -1,11 +1,13 @@
-import { Link, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { dictionaryPageMeta, STATIC_META } from '@app/seo/meta.js'
 import { DictionaryMissing, Neighbours, WordLinks } from '../components/DictionaryBits.jsx'
 import { COURSE_WORD_LABEL, courseWordFoundInNote } from '../lib/dictionary-course-words.js'
+import { searchAddress } from '../lib/dictionary-address.js'
 import { DICTIONARY } from '../lib/dictionary-data.js'
 import { usePageMeta } from '../lib/title.js'
 import '../styles/catalog.css'
 import '../styles/dictionary.css'
+import '../styles/dictionary-word.css'
 
 // /dictionary/<slug>: one page per plain spelling (plan 2026-11-18-dictionary-
 // search-and-word-pages). Rows that are typed the same share the page, each
@@ -37,6 +39,20 @@ function Entry({ entry, heading }) {
     <article className="dictionary-word-entry" aria-label={heading ? undefined : entry.display}>
       {heading && <h2 className="dictionary-word-heading to" lang="to">{entry.display}</h2>}
       {heading && <p className="dictionary-word-meaning">{entry.english}</p>}
+      {entry.examples.length > 0 && (
+        <section className="dictionary-examples" aria-label={`Sentences from ${entry.lesson.label}`}>
+          <h3 className="catalog-kicker">From {entry.lesson.label}</h3>
+          <ul>
+            {entry.examples.map(pair => (
+              <li key={pair.line} className="dictionary-pair">
+                <Sentence pair={pair} />
+                <span className="dictionary-pair-en">{pair.englishDisplay}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="dictionary-examples-note">Printed in the lesson. <Link to={entry.lesson.href}>Open Lesson {entry.lesson.number}</Link></p>
+        </section>
+      )}
       <dl className="dictionary-facts">
         {entry.partOfSpeech && <div><dt>Part of speech</dt><dd>{entry.partOfSpeech}</dd></div>}
         {entry.register && <div><dt>Label</dt><dd>{entry.register}</dd></div>}
@@ -58,25 +74,28 @@ function Entry({ entry, heading }) {
           <div><dt>English to Tongan</dt><dd>{entry.englishPages.map((page, index) => <span key={page.path}>{index > 0 && ', '}<Link to={page.path}>{page.headword}</Link></span>)}</dd></div>
         )}
       </dl>
-      {entry.examples.length > 0 && (
-        <section className="dictionary-examples" aria-label={`Sentences from ${entry.lesson.label}`}>
-          <h3 className="catalog-kicker">From {entry.lesson.label}</h3>
-          <ul>
-            {entry.examples.map(pair => (
-              <li key={pair.line} className="dictionary-pair">
-                <Sentence pair={pair} />
-                <span className="dictionary-pair-en">{pair.englishDisplay}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="dictionary-examples-note">Printed in the lesson. <Link to={entry.lesson.href}>Open {entry.lesson.label}</Link></p>
-        </section>
-      )}
     </article>
   )
 }
 
 const MISSING_META = { title: 'Not in the dictionary | Tongan Dictionary', description: STATIC_META['/dictionary'].description }
+
+function WordSearch() {
+  const navigate = useNavigate()
+  function search(event) {
+    event.preventDefault()
+    const query = event.currentTarget.elements.namedItem('word-lookup').value.trim()
+    if (query) navigate(searchAddress(query))
+  }
+
+  return (
+    <form className="word-lookup" role="search" aria-label="Dictionary" onSubmit={search}>
+      <input type="search" id="word-lookup" aria-label="Tongan or English" placeholder="Tongan or English"
+        autoComplete="off" autoCapitalize="none" spellCheck={false} enterKeyHint="search" required />
+      <button type="submit" className="btn btn-primary btn-sm">Search</button>
+    </form>
+  )
+}
 
 export default function DictionaryWord() {
   const { slug } = useParams()
@@ -91,7 +110,10 @@ export default function DictionaryWord() {
     <div className="catalog-page dictionary-catalog dictionary-word-page">
       <header className="catalog-hero band grain">
         <div className="wrap">
-          <p className="eyebrow"><Link to="/dictionary">Dictionary</Link><span aria-hidden="true">·</span><span>{onlyWordList ? 'Word list word' : onlyAdded ? 'Added word' : 'Tongan word'}</span></p>
+          <div className="word-lookup-row">
+            <p className="eyebrow"><Link to="/dictionary">Dictionary</Link><span aria-hidden="true">·</span><span>{onlyWordList ? 'Word list word' : onlyAdded ? 'Added word' : 'Tongan word'}</span></p>
+            <WordSearch key={slug} />
+          </div>
           <h1 className="display dictionary-word-title">
             {page.words.map((word, index) => (
               <span key={word}>{index > 0 && <span className="dictionary-word-sep" aria-hidden="true"> · </span>}<span className="to" lang="to">{word}</span></span>

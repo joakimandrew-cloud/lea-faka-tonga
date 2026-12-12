@@ -1,3 +1,4 @@
+import { countPdfTap, countEpubTap } from '../lib/course-events.js'
 import EntryMotif from '../components/EntryMotif.jsx'
 import { Link } from 'react-router-dom'
 import HomePatternBand from '../components/HomePatternBand.jsx'
@@ -33,8 +34,8 @@ export default function Help() {
           <h2 id="help-book-title">Download the course.</h2>
           <p>Free forever. Lifetime updates.</p>
           <div className="premium-reference-card-actions">
-            <a className="btn btn-ghost" href={PDF_URL} target="_blank" rel="noopener noreferrer">Download PDF <span aria-hidden="true">↗</span></a>
-            <a className="btn btn-ghost" href={EPUB_URL} target="_blank" rel="noopener noreferrer">Download EPUB <span aria-hidden="true">↗</span></a>
+            <a className="btn btn-ghost" href={PDF_URL} onClick={countPdfTap} target="_blank" rel="noopener noreferrer">Download PDF <span aria-hidden="true">↗</span></a>
+            <a className="btn btn-ghost" href={EPUB_URL} onClick={countEpubTap} target="_blank" rel="noopener noreferrer">Download EPUB <span aria-hidden="true">↗</span></a>
           </div>
         </section>
 

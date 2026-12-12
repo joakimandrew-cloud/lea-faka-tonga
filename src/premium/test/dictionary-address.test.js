@@ -62,7 +62,7 @@ test('no dictionary page reads or writes the query string', () => {
   assert.match('to={`/dictionary?q=${typed}`}', /[`'"][^`'"\n]*\?(?:q|letter)=/)
 })
 
-test('page counts are fired in three places and are given no search text; the one event is the failed search', () => {
+test('page counts are fired in three places and are given no search text; only failed searches and fixed course actions generate events', () => {
   // 1. The script tag: count.js counts the first load by itself, from
   //    location.pathname + location.search (or the canonical link) and q: location.search.
   const shell = source('../../../index.html')
@@ -76,16 +76,22 @@ test('page counts are fired in three places and are given no search text; the on
   assert.deepEqual(calls, ['goatcounter?.count?.({ path: location.pathname })'])
   assert.match(chrome, /\}, \[location\.pathname\]\)/, 'a change of fragment or query string alone fires no count')
   // 3. The partner redirect at /r/:slug, which counts its own click and is no dictionary route.
-  // 4. The one event: a dictionary search that settled and found nothing at all
+  // 4. A dictionary search that settled and found nothing at all
   //    (DECISIONS.md 2026-11-18, point 5), sent from dictionary-failed-search.js
   //    with a fixed event name, a filtered text and a fixed title. Its rules are
   //    tested in dictionary-failed-search.test.js.
+  // 5. Fixed course actions carry no search text or visitor data.
+  const taps = code('../lib/course-events.js')
+  assert.deepEqual(taps.match(/counter\.count\([^\n]*\)/g), [
+    "counter.count({ ...EVENTS[kind], event: true, referrer: '' })",
+  ])
+  assert.doesNotMatch(taps, /location\.(?:href|hash|pathname)|document\.|\.referrer/)
   // Nothing else in the app's source calls the counter.
   const callers = fs.readdirSync(new URL('../..', import.meta.url), { recursive: true })
     .filter(name => /\.(?:jsx?|mjs)$/.test(name) && !/(?:^|\/)test(?:-tools)?\/|\.test\.js$/.test(name))
     .filter(name => /goatcounter/i.test(code(`../../${name}`)))
     .sort()
-  assert.deepEqual(callers, ['components/RouteChrome.jsx', 'pages/PartnerRedirect.jsx', 'premium/lib/dictionary-failed-search.js'])
+  assert.deepEqual(callers, ['components/RouteChrome.jsx', 'pages/PartnerRedirect.jsx', 'premium/lib/course-events.js', 'premium/lib/dictionary-failed-search.js'])
   const event = code('../lib/dictionary-failed-search.js')
   assert.deepEqual(event.match(/counter\.count\([^\n]*\)/g), ['counter.count(event)'], 'one call, with the event failedSearchEvent() built')
   assert.match(event, /return text \? \{ path: `\$\{FAILED_SEARCH_EVENT\}\/\$\{text\}`, title: FAILED_SEARCH_TITLE, event: true \} : null/)

@@ -8,7 +8,7 @@
 .membership-notice summary::-webkit-details-marker { display: none; }
 .membership-notice summary::after { content: '⌄'; font-size: 20px; }
 .membership-notice details[open] summary::after { content: '⌃'; }
-.membership-notice__summary-short { display: none; }
+.membership-notice__summary-short, .membership-notice__price { display: none; }
 .membership-notice summary:focus-visible { outline: 3px solid #8dc1ff; outline-offset: 3px; }
 .membership-notice__panel { position: absolute; right: 0; top: calc(100% + 12px); width: min(400px, calc(100vw - 40px)); padding: 24px; color: #121212; background: #fff; border: 1px solid var(--line); box-shadow: 0 8px 28px #12121218; max-height: calc(var(--notice-viewport-h, 100dvh) - var(--hdr-top, 70px) - 24px); overflow: auto; overscroll-behavior: contain; }
 .membership-notice__panel p { margin: 0 0 16px; font: 450 14px/1.6 var(--f-ui); }
@@ -171,4 +171,44 @@ html[data-preview-notice] .wr-inner :is(.mobile-compass, .lx-bar, .qz-top) { tra
   .membership-end-offer--end .membership-end-offer__copy p { font-size: 14px; }
   .membership-end-offer--end .membership-end-offer__copy { padding-bottom: 4px; }
   .membership-finish { margin-top: 28px; font-size: 14px; }
+}
+
+/* On long reading pages the same native disclosure spans the scrolled row.
+   The short landscape layout above already fits its menu in a single row. */
+@media (max-width: 760px) and (min-height: 481px) {
+  .membership-notice[data-compact] .membership-notice__inner {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding-block: 0;
+  }
+  .membership-notice[data-compact] .membership-notice__heading { margin: 0; gap: 8px; }
+  .membership-notice[data-compact] :is(.membership-notice__body, .membership-notice__summary-full) { display: none; }
+  .membership-notice[data-compact] :is(.membership-notice__summary-short, .membership-notice__compact-copy) { display: block; }
+  .membership-notice[data-compact] .membership-notice__details { position: static; }
+  .membership-notice[data-compact] summary::before { content: ''; position: absolute; inset: 0; }
+  .membership-notice[data-compact] .membership-notice__panel { top: 100%; }
+}
+/* The course price replaces the availability line only on the compact phone row.
+   Keep the dictionary's free-access heading and the desktop notice unchanged. */
+@media (max-width: 760px) {
+  .membership-notice[data-compact] .membership-notice__availability { display: none; }
+  .membership-notice[data-compact] .membership-notice__price { display: inline; }
+}
+@media (max-width: 374px) {
+  .membership-notice[data-compact] .membership-notice__dictionary { display: none; }
+  .membership-notice[data-compact] .membership-notice__heading { gap: 4px; }
+  .membership-notice[data-compact] .membership-notice__heading strong { font-size: 14px; letter-spacing: .04em; }
+  .membership-notice[data-compact] summary { gap: 4px; }
+}
+@media (max-width: 374px) and (min-height: 481px) {
+  .membership-notice[data-compact] .membership-notice__inner { padding-inline: 12px; gap: 4px; }
+}
+/* Leave space for the menu button on short, narrow viewports. */
+@media (max-height: 480px) and (max-width: 424px) {
+  .membership-notice[data-compact] .membership-notice__inner { padding-left: 12px; padding-right: 60px; gap: 4px; }
+  .membership-notice[data-compact] .membership-notice__summary-short { display: none; }
+  .membership-notice[data-compact] summary::before { content: ''; position: absolute; inset: 0 60px 0 0; }
 }

@@ -21,17 +21,17 @@
       "key_rules": [
         {
           "rule": "Sentences always start with a tense marker",
-          "example_tongan": "Naʻa ku kai.",
+          "example_tongan": "Naʻá ku kai.",
           "example_english": "I ate."
         },
         {
           "rule": "The pronoun goes between the tense marker and the verb",
-          "example_tongan": "Naʻa ke inu.",
+          "example_tongan": "Naʻá ke inu.",
           "example_english": "Did you drink?"
         },
         {
           "rule": "Questions use the same word order: just change your intonation",
-          "example_tongan": "Naʻa ke mohe?",
+          "example_tongan": "Naʻá ke mohe?",
           "example_english": "Did you sleep?"
         }
       ],
@@ -43,11 +43,11 @@
         ],
         "rows": [
           [
-            "Naʻa ku",
+            "Naʻá ku",
             "I (past)"
           ],
           [
-            "Naʻa ke",
+            "Naʻá ke",
             "you (past)"
           ]
         ]
@@ -189,7 +189,7 @@
         },
         {
           "rule": "Bare-noun objects attach directly to the verb",
-          "example_tongan": "Naʻa ku kai mā.",
+          "example_tongan": "Naʻá ku kai mā.",
           "example_english": "I ate bread."
         }
       ],
@@ -224,7 +224,7 @@
       "key_rules": [
         {
           "rule": "Time words always go at the end of the sentence",
-          "example_tongan": "Naʻa ku mohe ʻaneafi.",
+          "example_tongan": "Naʻá ku mohe ʻaneafi.",
           "example_english": "I slept yesterday."
         },
         {
@@ -393,7 +393,7 @@
         },
         {
           "rule": "Ask where with ʻi fē",
-          "example_tongan": "Naʻa ke mohe ʻi fē?",
+          "example_tongan": "Naʻá ke mohe ʻi fē?",
           "example_english": "Where did you sleep?"
         },
         {
@@ -478,7 +478,7 @@
         },
         {
           "rule": "Before a person: ki → kia, mei → meia, ʻi → ʻia",
-          "example_tongan": "Naʻa ku lea kia Tēvita.",
+          "example_tongan": "Naʻá ku lea kia Tēvita.",
           "example_english": "I spoke to Tēvita."
         },
         {
@@ -555,7 +555,7 @@
         },
         {
           "rule": "E means \"the\" (definite); he after prepositions ʻi, ki, mei",
-          "example_tongan": "Naʻa ke kai e mā?",
+          "example_tongan": "Naʻá ke kai e mā?",
           "example_english": "Did you eat the bread?"
         },
         {
@@ -694,12 +694,12 @@
       "key_rules": [
         {
           "rule": "Mo + name means \"with\" (accompaniment)",
-          "example_tongan": "Naʻa ku ʻalu mo Sione.",
+          "example_tongan": "Naʻá ku ʻalu mo Sione.",
           "example_english": "I went with Sione."
         },
         {
           "rule": "Mo between names means \"and\"",
-          "example_tongan": "Naʻa ku lea kia Sione mo Mele.",
+          "example_tongan": "Naʻá ku lea kia Sione mo Mele.",
           "example_english": "I spoke to Sione and Mele."
         },
         {
@@ -760,7 +760,7 @@
       "key_rules": [
         {
           "rule": "Past \"when\": ʻanefē (goes where the time word answer would be)",
-          "example_tongan": "Naʻa ne tau mai ʻanefē?",
+          "example_tongan": "Naʻá ne tau mai ʻanefē?",
           "example_english": "When did he/she arrive?"
         },
         {
@@ -1054,7 +1054,7 @@
             "ʻOku ʻalu ʻa Sione. (Sione is going.)"
           ],
           [
-            "Naʻa ne kai. (He ate.)",
+            "Naʻá ne kai. (He ate.)",
             "Naʻe kai ʻa Sione. (Sione ate.)"
           ],
           [

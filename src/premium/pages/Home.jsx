@@ -1,3 +1,4 @@
+import { countPdfTap, countEpubTap, countStartTap } from '../lib/course-events.js'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PDF_URL, EPUB_URL } from '../components/Chrome.jsx'
@@ -20,7 +21,7 @@ import '../styles/home-colours.css'
 // practice preview (HomePracticePreview.jsx) are kept in the app, unused. To put the film back,
 // mount <HomeBlueprint /> in the sentence section and restore the .wr-home__film rules from app commit 312696e.
 function StartLesson({ children = 'Start Lesson 1, free' }) {
-  return <Link className="wr-home__button wr-home__button--primary wr-home__button--go" to="/lessons/1">{children} <span className="wr-home__go" aria-hidden="true">→</span></Link>
+  return <Link className="wr-home__button wr-home__button--primary wr-home__button--go" to="/lessons/1" onClick={countStartTap}>{children} <span className="wr-home__go" aria-hidden="true">→</span></Link>
 }
 
 export default function Home() {
@@ -46,7 +47,7 @@ export default function Home() {
               <p className="wr-home__access-note">All 52 lessons are open during the free preview.</p>
             </div>
             <p className="wr-home__book-route">
-              Prefer the book? <a href={PDF_URL}>Download the free PDF</a> or <a href={EPUB_URL}>EPUB</a>.
+              Prefer the book? <a href={PDF_URL} onClick={countPdfTap}>Download the free PDF</a> or <a href={EPUB_URL} onClick={countEpubTap}>EPUB</a>.
             </p>
           </div>
           <div className="wr-home__hero-visual">
@@ -122,7 +123,7 @@ export default function Home() {
           <div className="wr-home__free">
             <div className="wr-home__free-resources">
               <span>Always free:</span>
-              <span>The book</span><a href={PDF_URL}>PDF</a><a href={EPUB_URL}>EPUB</a>
+              <span>The book</span><a href={PDF_URL} onClick={countPdfTap}>PDF</a><a href={EPUB_URL} onClick={countEpubTap}>EPUB</a>
               <Link to="/dictionary">Dictionary</Link>
             </div>
             <p className="wr-home__lifetime-note">The book includes lifetime updates. {EXISTING_SUPPORTER_NOTICE}</p>

@@ -1,0 +1,37 @@
+/* Scope the lookup and reading order to Tongan entries. */
+.dictionary-word-page .word-lookup-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.dictionary-word-page .word-lookup-row .eyebrow { margin: 0; }
+.word-lookup { display: flex; gap: 8px; min-width: 0; width: min(100%, 410px); }
+.word-lookup input {
+  color: var(--ink);
+  background: var(--paper);
+  font: 450 16px/1.4 var(--f-ui);
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+.word-lookup input::placeholder { color: var(--muted); opacity: 1; }
+.word-lookup input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.word-lookup .btn { min-height: 44px; }
+.dictionary-word-page .dictionary-word-title .to { color: var(--red); font-style: italic; }
+.dictionary-word-page .dictionary-examples { margin: 0 0 24px; overflow-wrap: anywhere; }
+.dictionary-word-page .dictionary-examples ul { border-color: var(--red); }
+.dictionary-word-page .dictionary-examples-note a { min-height: 44px; }
+.dictionary-word-page .dictionary-pair-en { margin-top: 2px; }
+@media (max-width: 760px) {
+  .wr-inner .dictionary-word-page .catalog-hero { padding-block: 20px 24px; }
+  .dictionary-word-page .word-lookup-row { align-items: stretch; flex-direction: column; }
+  .dictionary-word-page .word-lookup { width: 100%; }
+  .dictionary-word-page .word-lookup .btn { padding-inline: 16px; }
+  .wr-inner .dictionary-word-page .catalog-hero .dictionary-word-title { margin-block: 18px 8px; }
+  .wr-inner .dictionary-word-page .catalog-body { padding-top: 24px; }
+}

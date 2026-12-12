@@ -1,3 +1,4 @@
+import { countPdfTap, countEpubTap, countStartTap } from '../lib/course-events.js'
 import EntryMotif from '../components/EntryMotif.jsx'
 import { Link } from 'react-router-dom'
 import { motion as Motion } from 'motion/react'
@@ -44,7 +45,7 @@ function LearnLink({ className = '' }) {
   const { done, last } = useProgress()
   const next = last ? (done.has(last) ? Math.min(52, last + 1) : last) : 1
   const label = !last ? 'Start Lesson 1, free' : done.has(last) ? `Start Lesson ${next}` : `Continue Lesson ${next}`
-  return <Link className={`mb-text-link ${className}`} to={`/lessons/${next}`}>{label} <EntryMotif size={18} index={next - 1} /></Link>
+  return <Link className={`mb-text-link ${className}`} to={`/lessons/${next}`} onClick={!last || done.has(last) ? countStartTap : undefined}>{label} <EntryMotif size={18} index={next - 1} /></Link>
 }
 
 // A decorative membership card: the offer as an object, carrying the four
@@ -154,7 +155,7 @@ export default function Membership() {
               return (
                 <li key={item.key}>
                   {item.book
-                    ? <a className="mb-figures__item" href={PDF_URL}>{body}</a>
+                    ? <a className="mb-figures__item" href={PDF_URL} onClick={countPdfTap}>{body}</a>
                     : <Link className="mb-figures__item" to={item.to}>{body}</Link>}
                 </li>
               )
@@ -186,7 +187,7 @@ export default function Membership() {
             <div className="mb-keep__col mb-keep__col--free">
               <h3>Free for everyone, member or not</h3>
               <ul className="mb-list">
-                <li>The complete book as a <a href={PDF_URL}>PDF</a> and <a href={EPUB_URL}>EPUB</a>: free forever, with lifetime updates.</li>
+                <li>The complete book as a <a href={PDF_URL} onClick={countPdfTap}>PDF</a> and <a href={EPUB_URL} onClick={countEpubTap}>EPUB</a>: free forever, with lifetime updates.</li>
                 <li><Link to="/dictionary">Dictionary search and definitions</Link>.</li>
               </ul>
             </div>
