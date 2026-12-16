@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { dictionaryPageMeta, STATIC_META } from '@app/seo/meta.js'
-import { DictionaryMissing, EntryRow, Neighbours } from '../components/DictionaryBits.jsx'
+import { DictionaryMissing, EntryRow, Neighbours, SiblingComparison } from '../components/DictionaryBits.jsx'
 import { DICTIONARY } from '../lib/dictionary-data.js'
 import { englishPageLead } from '../lib/dictionary-pages.js'
 import { usePageMeta } from '../lib/title.js'
@@ -83,7 +83,8 @@ export default function DictionaryEnglish() {
         <ul className="dictionary-list">
           {page.entries.map(entry => <EntryRow key={entry.id} entry={entry} />)}
         </ul>
-        <p className="dictionary-note">Open a word for its own page: its part of speech, the lesson that teaches it and sentences from that lesson. Supplemental words are in the course word list but not tied to one lesson.</p>
+        <SiblingComparison index={DICTIONARY} shown={page.entries} />
+        <p className="dictionary-note">Open a Tongan word to see its meanings and any lesson examples. A lesson link applies only to the meaning beside it.</p>
         <Neighbours
           tongan={false}
           previous={before ? { display: before.headword, path: before.path } : null}

@@ -18,7 +18,7 @@
 //   - a word that is part of a longer dictionary entry in that sentence
 //     (fale in fale mohe) belongs to the longer entry;
 //   - if another row on the same word page is also spelled in the sentence,
-//     nobody gets it;
+//     decline it unless that exact overlap and printed pair have been reviewed;
 //   - a phrase line that holds nothing but the word is a gloss, and is left out;
 //   - when the row's meaning has a plain English sense, a form of that sense
 //     must stand in the English printed with the sentence. A word can be
@@ -160,9 +160,9 @@ export function meaningShowsIn(senses, printedEnglish) {
 //          page; lesson is the teaching lesson's number, or null.
 // lessons: { [number]: markdown of book/Chapter-NN.md }
 // Returns  { [rowId]: [{ tongan, english, line, kind, at: [start, end] }] }
-export function selectExamples({ rows, lessons, max = MAX_EXAMPLES }) {
+export function selectExamples({ rows, lessons, max = MAX_EXAMPLES, reviewedOverlaps = [] }) {
   const known = rows
-    .map(row => ({ id: row.id, lesson: row.lesson, slug: wordSlug(row.tongan), words: rowWords(row.tongan), senses: plainSenses(row.tongan, row.english) }))
+    .map(row => ({ id: row.id, lesson: row.lesson, english: row.english, slug: wordSlug(row.tongan), words: rowWords(row.tongan), senses: plainSenses(row.tongan, row.english) }))
     .filter(row => row.words)
   const candidates = new Map()
 
@@ -178,7 +178,15 @@ export function selectExamples({ rows, lessons, max = MAX_EXAMPLES }) {
         if (hit.row.lesson !== lesson) continue
         // A phrase line that is only the word itself is its gloss, not a use of it.
         if (pair.kind === 'phrase' && tokens.length <= hit.length) continue
-        if (hits.some(other => other.row.id !== hit.row.id && other.row.slug === hit.row.slug)) continue
+        const overlaps = hits.filter(other => other.row.id !== hit.row.id && other.row.slug === hit.row.slug)
+        if (overlaps.length) {
+          const [peer] = overlaps
+          if (overlaps.length !== 1 || peer.start !== hit.start || peer.length !== hit.length) continue
+          const reviewed = reviewedOverlaps.some(rule => rule.lesson === lesson && rule.lines[pair.line] === pair.printed
+            && rule.owner === hit.row.id && rule.meaning === hit.row.english
+            && rule.other === peer.row.id && rule.otherMeaning === peer.row.english)
+          if (!reviewed) continue
+        }
         if (hit.row.senses.length && !meaningShowsIn(hit.row.senses, pair.english)) continue
         const list = candidates.get(hit.row.id) || []
         if (list.some(item => item.tongan === pair.tongan)) continue

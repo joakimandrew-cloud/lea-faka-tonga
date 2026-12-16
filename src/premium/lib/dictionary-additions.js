@@ -1,9 +1,9 @@
 // Added words and English search words (DECISIONS.md 2026-11-18, "The
 // dictionary grows by searched words on two sources").
 //
-//   src/premium/data/dictionary-additions.json     words beyond the lessons that
-//     people search for, each attested by at least two sources, with a meaning
-//     in our own words. Never in book-vocabulary.json.
+//   src/premium/data/dictionary-additions.json     additional meanings from
+//     searches and the first everyday group, each backed by two sources,
+//     written in our own words. Never in book-vocabulary.json.
 //   src/premium/data/dictionary-english-keys.json  English words people search
 //     for, tied to rows the dictionary already has. The row's displayed meaning
 //     never changes; the word only helps search find the row and gives the
@@ -21,7 +21,7 @@ import { foldSearchKey } from './course-dictionary.js'
 import { wordPagePath, wordSlug } from './dictionary-text.js'
 
 // The label an added word carries on its page and in results. Site copy.
-export const ADDED_WORD_LABEL = 'Added word, not taught in the lessons'
+export const ADDED_WORD_LABEL = 'Added meaning, not taught in the online lessons'
 
 export function additionRows(data) {
   return (Array.isArray(data?.entries) ? data.entries : []).filter(row => row && typeof row.tongan === 'string' && row.tongan.trim())

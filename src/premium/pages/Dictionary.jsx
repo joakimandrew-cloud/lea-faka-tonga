@@ -1,6 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { SearchRow } from '../components/DictionaryBits.jsx'
+import { SearchRow, SiblingComparison } from '../components/DictionaryBits.jsx'
 import { DICTIONARY_GROUPS, browseDictionary, searchDictionaryDetailed } from '../lib/course-dictionary.js'
 import { readSearchAddress, searchAddressHash } from '../lib/dictionary-address.js'
 import { BROWSE_ENTRIES as ENTRIES, DICTIONARY, SEARCH_ENTRIES } from '../lib/dictionary-data.js'
@@ -97,9 +97,9 @@ export default function Dictionary() {
     <div className="catalog-page dictionary-catalog">
       <header className="catalog-hero band grain">
         <div className="wrap">
-          <p className="eyebrow">Dictionary · The course word list</p>
+          <p className="eyebrow">Dictionary · Course and everyday words</p>
           <h1 className="display">Look up<br />a word.</h1>
-          <p>Search in Tongan or English, or browse by the first Tongan letter. You can type a word without its macrons or fakauʻa. Each word opens its own page, with its meaning, its part of speech and the lesson that teaches it.</p>
+          <p>Search in Tongan or English, or browse by the first Tongan letter. You can type a word without its macrons or fakauʻa. Open a word to see its meanings, parts of speech and any links to lessons.</p>
         </div>
       </header>
       <div className="wrap catalog-body">
@@ -156,7 +156,7 @@ export default function Dictionary() {
             : 'No words match.'}
         </p>
         {englishPage && (
-          <p className="dictionary-pointer">Every word with this meaning is on one page: <Link to={englishPage.path}>How to say {englishPage.headword} in Tongan</Link>.</p>
+          <p className="dictionary-pointer"><Link to={englishPage.path}>How to say {englishPage.headword} in Tongan</Link>.</p>
         )}
         <div id="dictionary-results">
           {nothing && suggestions.length > 0 ? (
@@ -170,7 +170,7 @@ export default function Dictionary() {
               <h2>No words match.</h2>
               <p>{letter
                 ? 'Choose another letter, or search in Tongan or English.'
-                : 'Try another spelling, or search in English. The dictionary holds the words the course teaches and the words of the word lists.'}</p>
+                : 'Try another spelling or search in the other language. You can leave out macrons and fakauʻa.'}</p>
               <button type="button" className="btn btn-primary" onClick={clear}>{letter ? 'Show all words' : 'Clear search'}</button>
             </div>
           ) : (
@@ -188,6 +188,7 @@ export default function Dictionary() {
                 </section>
               )}
               {matches.length > 0 && containing.length === 0 && <ul className="dictionary-list">{matches.map(entry => <SearchRow key={entry.id} entry={entry} />)}</ul>}
+              {searching && <SiblingComparison index={DICTIONARY} shown={matches} />}
               {partial.length > 0 && (
                 <section className="dictionary-group" aria-labelledby="dictionary-partial-title">
                   <h2 id="dictionary-partial-title" className="dictionary-group-title">Words that begin with or contain “{typed}”</h2>

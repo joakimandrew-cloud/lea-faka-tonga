@@ -60,7 +60,7 @@ import possessivesDoc from '../src/seo/pages/possessives.js'
 import koSentencesDoc from '../src/seo/pages/ko-sentences.js'
 import questionsDoc from '../src/seo/pages/questions.js'
 import { loadDictionaryIndex } from './lib/dictionary-data.mjs'
-import { ENGLISH_INDEX_HEADING, ENGLISH_INDEX_INTRO, ENGLISH_INDEX_PATH, englishIndexGroups, englishPageLead } from '../src/premium/lib/dictionary-pages.js'
+import { ENGLISH_INDEX_HEADING, ENGLISH_INDEX_INTRO, ENGLISH_INDEX_PATH, englishIndexGroups, englishPageLead, otherSiblingWords, SIBLING_HEADING } from '../src/premium/lib/dictionary-pages.js'
 import { COURSE_WORD_LABEL, courseWordFoundInNote } from '../src/premium/lib/dictionary-course-words.js'
 import { DICTIONARY_GROUPS, dictionaryBrowseKey } from '../src/premium/lib/course-dictionary.js'
 import {
@@ -411,10 +411,10 @@ function dictionaryEntryHtml(entry, several) {
   )
 }
 
-function dictionaryWordRootHtml(page) {
+function dictionaryWordRootHtml(page, index) {
   const several = page.entries.length > 1
   const lead = several
-    ? `${page.entries.length} entries are typed “${to(page.typed)}”. Each is shown with its own marks, meaning and lesson.`
+    ? `Compare the ${page.entries.length} entries below. Check the spelling and meaning of each one.`
     : esc(page.entries[0].english)
   const related =
     page.sameLesson
@@ -446,6 +446,7 @@ function dictionaryWordRootHtml(page) {
     `<h1 style="${H1_STYLE}">${page.words.map(to).join(' &middot; ')}</h1>` +
     `<p style="${P_STYLE}">${lead}</p>` +
     page.entries.map((e) => dictionaryEntryHtml(e, several)).join('') +
+    siblingComparisonHtml(index, page.entries) +
     related +
     `<p style="${P_STYLE}">${nav}</p>` +
     `</article>`
@@ -476,9 +477,8 @@ function dictionaryAnswerHtml(answer) {
   )
 }
 
-function dictionaryEnglishRootHtml(page, before, after) {
-  const lead = esc(englishPageLead(page))
-  const items = page.entries
+function dictionaryRowsHtml(entries) {
+  return entries
     .map((entry) => {
       const place = entry.lesson
         ? link(entry.lesson.href, esc(entry.lesson.label))
@@ -493,6 +493,18 @@ function dictionaryEnglishRootHtml(page, before, after) {
       )
     })
     .join('')
+}
+
+function siblingComparisonHtml(index, shown) {
+  const others = otherSiblingWords(index, shown)
+  if (!others.length) return ''
+  return `<section aria-labelledby="dictionary-siblings"><h2 id="dictionary-siblings" style="${H2_STYLE}">${esc(SIBLING_HEADING)}</h2>` +
+    `<ul style="${UL_STYLE}">${dictionaryRowsHtml(others)}</ul></section>`
+}
+
+function dictionaryEnglishRootHtml(page, before, after, index) {
+  const lead = esc(englishPageLead(page))
+  const items = dictionaryRowsHtml(page.entries)
   const nav = [
     before ? `Before: ${link(before.path, esc(before.headword))}` : '',
     link('/dictionary', 'Search the dictionary'),
@@ -511,7 +523,8 @@ function dictionaryEnglishRootHtml(page, before, after) {
       : '') +
     `<p style="${P_STYLE}">${lead}</p>` +
     `<ul style="${UL_STYLE}">${items}</ul>` +
-    `<p style="${P_STYLE}">Open a word for its own page: its part of speech, the lesson that teaches it and sentences from that lesson. Supplemental words are in the course word list but not tied to one lesson.</p>` +
+    siblingComparisonHtml(index, page.entries) +
+    `<p style="${P_STYLE}">Open a Tongan word to see its meanings and any lesson examples. A lesson link applies only to the meaning beside it.</p>` +
     `<p style="${P_STYLE}">${nav}</p>` +
     `</article>`
   )
@@ -536,7 +549,7 @@ function dictionaryHubRootHtml(index) {
     `<article style="${BLOCK_STYLE}">` +
     `<p style="${P_STYLE}">${link('/', esc(SITE_NAME))}</p>` +
     `<h1 style="${H1_STYLE}">Look up a word.</h1>` +
-    `<p style="${P_STYLE}">Search in Tongan or English, or browse by the first Tongan letter. You can type a word without its macrons or fakauʻa. Each word opens its own page, with its meaning, its part of speech and the lesson that teaches it.</p>` +
+    `<p style="${P_STYLE}">Search in Tongan or English, or browse by the first Tongan letter. You can type a word without its macrons or fakauʻa. Open a word to see its meanings, parts of speech and any links to lessons.</p>` +
     `<p style="${P_STYLE}">Looking for everyday words the lessons do not teach, such as parts of the body? ${link('/word-lists', 'See the word lists')}.</p>` +
     `<p style="${P_STYLE}">Starting from an English word? ${link(ENGLISH_INDEX_PATH, 'Browse English to Tongan, A to Z')}.</p>` +
     [...groups]
@@ -1238,7 +1251,7 @@ async function main() {
     ])
     await writeRoute(
       page.path,
-      renderPage(template, { title, description, urlPath: page.path, jsonLd, rootHtml: dictionaryWordRootHtml(page) })
+      renderPage(template, { title, description, urlPath: page.path, jsonLd, rootHtml: dictionaryWordRootHtml(page, dictionary) })
     )
     sitemapPaths.push(page.path)
     pages += 1
@@ -1254,7 +1267,7 @@ async function main() {
         { name: `How to say ${page.headword} in Tongan`, path: page.path },
       ]),
     ])
-    const rootHtml = dictionaryEnglishRootHtml(page, dictionary.english[at - 1], dictionary.english[at + 1])
+    const rootHtml = dictionaryEnglishRootHtml(page, dictionary.english[at - 1], dictionary.english[at + 1], dictionary)
     await writeRoute(page.path, renderPage(template, { title, description, urlPath: page.path, jsonLd, rootHtml }))
     sitemapPaths.push(page.path)
     pages += 1

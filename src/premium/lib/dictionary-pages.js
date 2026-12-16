@@ -335,6 +335,18 @@ export function buildDictionaryIndex({ vocabulary, wordLists, courseWords = null
   }
 }
 
+// The four sibling terms depend on whose sibling is meant. Keep comparisons
+// separate from matches so none becomes an unrestricted English synonym.
+const SIBLING_IDS = new Set(['add-0021', 'add-0022', 'add-0023', 'add-0024'])
+export const SIBLING_HEADING = 'Other words for siblings'
+export function otherSiblingWords(index, shown) {
+  // Lesson 17's general "sibling" may appear alongside the two age-specific
+  // terms. Compare the specific relationships without repeating direct hits.
+  if (!shown.length || !shown.every(entry => entry.id === 'book-v0244' || SIBLING_IDS.has(entry.id))) return []
+  const visible = new Set(shown.map(entry => entry.id))
+  return index.entries.filter(entry => SIBLING_IDS.has(entry.id) && !visible.has(entry.id))
+}
+
 // The page at a path, or null: /dictionary/<slug> or /dictionary/english/<slug>.
 export function dictionaryPageForPath(index, pathname) {
   const path = String(pathname || '').replace(/\/+$/, '')

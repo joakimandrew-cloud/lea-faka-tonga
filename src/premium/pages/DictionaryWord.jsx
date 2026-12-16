@@ -1,6 +1,6 @@
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { dictionaryPageMeta, STATIC_META } from '@app/seo/meta.js'
-import { DictionaryMissing, Neighbours, WordLinks } from '../components/DictionaryBits.jsx'
+import { DictionaryMissing, Neighbours, SiblingComparison, WordLinks } from '../components/DictionaryBits.jsx'
 import { COURSE_WORD_LABEL, courseWordFoundInNote } from '../lib/dictionary-course-words.js'
 import { searchAddress } from '../lib/dictionary-address.js'
 import { DICTIONARY } from '../lib/dictionary-data.js'
@@ -120,12 +120,13 @@ export default function DictionaryWord() {
             ))}
           </h1>
           {several
-            ? <p>{page.entries.length} entries are typed “{page.typed}”. Each is shown with its own marks, meaning and lesson.</p>
+            ? <p>Compare the {page.entries.length} entries below. Check the spelling and meaning of each one.</p>
             : <p className="dictionary-word-lead">{page.entries[0].english}</p>}
         </div>
       </header>
       <div className="wrap catalog-body">
         {page.entries.map(entry => <Entry key={entry.id} entry={entry} heading={several} />)}
+        <SiblingComparison index={DICTIONARY} shown={page.entries} />
         {page.sameLesson.map(group => (
           <section key={group.lesson.number} className="catalog-group dictionary-related" aria-labelledby={`same-lesson-${group.lesson.number}`}>
             <header>

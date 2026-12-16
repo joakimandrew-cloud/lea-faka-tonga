@@ -1,5 +1,5 @@
 {
-  "note": "Read by node scripts and tests only; never imported by the app, so nothing here is in what a browser loads (check:dictionary proves it against dist). It records why each added word, each course word and each English search word is in the dictionary (DECISIONS.md 2026-11-18): for an added word or a course word, the sources that attest it, as a citation and never a source's wording; for an English search word, the row's own meaning quoted from the data, or a source and a place in it. One row per source for each item is in audits/dictionary-search-2026-11-18/additions-evidence.tsv in the project folder.",
+  "note": "Node scripts and tests read this evidence separately from the data served to browsers. Each added meaning, including an everyday word, needs two supporting authorities. A course word needs the course and a confirming authority. An English lookup points to an existing meaning supported by the row itself or by a cited source. Entry positions below count from one.",
   "additions": [
     {
       "id": "add-0001",
@@ -70,6 +70,209 @@
       "sources": [
         "Churchward, Tongan Dictionary (1959), p. 51, headword fakakata",
         "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entries 668 and 708 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0011",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 549, headword ʻanga¹",
+        "Shumway, Intensive Course in Tongan, Word List D, p. 641, ʻanga"
+      ]
+    },
+    {
+      "id": "add-0012",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 196, headword fonu²",
+        "Shumway, Intensive Course in Tongan, Word List D, p. 642, fonu"
+      ]
+    },
+    {
+      "id": "add-0013",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 484, headword tofuaʻa",
+        "Shumway, Intensive Course in Tongan, Word List D, p. 641, tofuaʻa"
+      ]
+    },
+    {
+      "id": "add-0014",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 207, headword hakau",
+        "Shumway, Intensive Course in Tongan, Word List D, p. 641, hakau"
+      ]
+    },
+    {
+      "id": "add-0015",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 406, headword peau",
+        "Shumway, Intensive Course in Tongan, Word List D, p. 641, peau"
+      ]
+    },
+    {
+      "id": "add-0016",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 545, headword ʻakapulu",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 531 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0017",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 429, headword sikalamu",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, sikalamu"
+      ]
+    },
+    {
+      "id": "add-0018",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 545, headword ʻaka",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, ʻaka"
+      ]
+    },
+    {
+      "id": "add-0019",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 213, headword hapo¹",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 668, hapo"
+      ]
+    },
+    {
+      "id": "add-0020",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 460, headword tataʻo⁴",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, tataʻo"
+      ]
+    },
+    {
+      "id": "add-0021",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 512, headword tuofefine",
+        "Shumway, Intensive Course in Tongan, Word List H, p. 646, tuofefine"
+      ]
+    },
+    {
+      "id": "add-0022",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 512, headword tuongaʻane",
+        "Shumway, Intensive Course in Tongan, Word List H, p. 646, tuongaʻane"
+      ]
+    },
+    {
+      "id": "add-0023",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 474, headword taʻokete",
+        "Shumway, Intensive Course in Tongan, Word List H, p. 646, taʻokete"
+      ]
+    },
+    {
+      "id": "add-0024",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 475, headword tehina",
+        "Shumway, Intensive Course in Tongan, Word List H, p. 646, tehina"
+      ]
+    },
+    {
+      "id": "add-0025",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 563, headword ʻofefine",
+        "Shumway, Intensive Course in Tongan, Word List H, p. 646, ʻofefine"
+      ]
+    },
+    {
+      "id": "add-0026",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 106, headword fakatau³",
+        "Shumway, Intensive Course in Tongan, Word List G, p. 645, fakatau"
+      ]
+    },
+    {
+      "id": "add-0027",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 348, headword maʻamaʻa¹",
+        "Shumway, Intensive Course in Tongan, Word List G, p. 645, maʻamaʻa"
+      ]
+    },
+    {
+      "id": "add-0028",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 327, headword mamafa",
+        "Shumway, Intensive Course in Tongan, Word List G, p. 645, mamafa"
+      ]
+    },
+    {
+      "id": "add-0029",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 318, headword mahuʻinga",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1082 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0030",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 376, headword neesi",
+        "Shumway, Intensive Course in Tongan, Word List B, p. 636, neesi"
+      ]
+    },
+    {
+      "id": "add-0031",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 23, headword faitoʻo",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 836 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0032",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 360, headword mofi",
+        "Shumway, Intensive Course in Tongan, Word List B, p. 636, mofi"
+      ]
+    },
+    {
+      "id": "add-0033",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 407, headword peito",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 698, peito"
+      ]
+    },
+    {
+      "id": "add-0034",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 237, headword huʻakau",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 854 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0035",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 63, headword fakalongolongo",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 655, fakalongolongo"
+      ]
+    },
+    {
+      "id": "add-0036",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 136, headword falala",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 658, falala"
+      ]
+    },
+    {
+      "id": "add-0037",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 49, headword fakailifia",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 654, fakailifia"
+      ]
+    },
+    {
+      "id": "add-0038",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 331, headword manavasiʻi",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), adjectives, entry 253 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0039",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 352, headword meheka",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), adjectives, entry 201 counting from 1"
       ]
     }
   ],
@@ -2782,6 +2985,13 @@
         "Shumway, Intensive Course in Tongan, source-materials/Shumway/shumway_L000-L030.md:14",
         "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), phrases, entry 9 counting from 1"
       ]
+    },
+    {
+      "id": "cw-0358",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 309, headword mā²",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 149 counting from 1"
+      ]
     }
   ],
   "englishKeys": [
@@ -2821,6 +3031,14 @@
       "support": {
         "source": "Churchward, Tongan Dictionary (1959)",
         "location": "p. 802, English-Tongan headword thank you"
+      }
+    },
+    {
+      "english": "rugby",
+      "row": "add-0016",
+      "support": {
+        "source": "Shumway, Intensive Course in Tongan, Glossary and lesson vocabulary",
+        "location": "Glossary, p. 717, ʻakapulu (also shumway_L000-L030.md:828)"
       }
     }
   ]

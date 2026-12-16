@@ -72,7 +72,7 @@ export const STATIC_META = {
   },
   '/dictionary': {
     title: `Tongan Dictionary, Browse and Search | ${SITE_NAME}`,
-    description: 'Browse the course vocabulary by letter, including vowels beginning with fakauʻa, or search in Tongan and English.',
+    description: 'Browse course and everyday words by letter, including vowels beginning with fakauʻa, or search in Tongan and English.',
   },
   // The English A to Z (plan 2026-12-12-english-answer-pages, option A).
   '/dictionary/english': {
@@ -344,6 +344,10 @@ export function dictionaryWordDescription(page) {
     return clamp(parts.join(' '), 220)
   }
   const list = page.entries.map(entry => `${entry.display}: ${entry.english}`).join('; ')
+  if (page.words.length > 1 && page.entries.some(entry => entry.added)) {
+    // A new noun can share the address of a bound form such as -ʻanga.
+    return clamp(`Tongan dictionary, ${page.entries.length} entries. ${list}.`, 220)
+  }
   return clamp(`Tongan words typed “${page.typed}”, ${page.entries.length} entries. ${list}.`, 220)
 }
 
@@ -362,6 +366,9 @@ export function dictionaryEnglishDescription(page) {
   const words = [...new Set(page.entries.map(entry => entry.display))]
   const shown = words.slice(0, 5).join(', ')
   const more = words.length > 5 ? `, and ${words.length - 5} more` : ''
+  if (page.entries.some(entry => entry.added)) {
+    return clamp(`How to say “${page.headword}” in Tongan: ${shown}${more}. Each word shows its meaning and part of speech.`, 220)
+  }
   return clamp(`How to say “${page.headword}” in Tongan: ${shown}${more}. Each word shows its full meaning, its part of speech and the lesson that teaches it.`, 220)
 }
 

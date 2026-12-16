@@ -245,5 +245,10 @@ test('an English search word finds its row as a whole-word match, and the row sh
     assert.equal(found.matches[0].english, 'congratulations, worthy of praise')
   }
   assert.deepEqual(ids(searchDictionaryDetailed(plainEntries, 'thank you').matches), ['book-v0006'], 'without the tie, fakamālō answers')
-  assert.equal(entries.filter(entry => entry.searchWords).length, 4)
+  const rugby = searchDictionaryDetailed(entries, 'rugby')
+  assert.deepEqual(ids(rugby.matches), ['add-0016'])
+  assert.equal(rugby.matches[0].english, 'football')
+  assert.deepEqual(ids(searchDictionaryDetailed(plainEntries, 'rugby').matches), [])
+  assert.deepEqual(ids(searchDictionaryDetailed(plainEntries, 'football').matches), ['add-0016'])
+  assert.equal(entries.filter(entry => entry.searchWords).length, 5)
 })

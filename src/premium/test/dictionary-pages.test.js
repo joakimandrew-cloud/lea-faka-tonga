@@ -8,7 +8,7 @@ import {
 import { lessonExampleLines, meaningShowsIn, plainSenses, rowWords, selectExamples } from '../lib/dictionary-examples.js'
 import { ADDED_WORD_LABEL, englishKeyList } from '../lib/dictionary-additions.js'
 import { buildDictionaryIndex, deriveEnglishHeadwords, dictionaryPageForPath, ENGLISH_FROM_MEANING, ENGLISH_FROM_SEARCH_WORD, englishPageLead } from '../lib/dictionary-pages.js'
-import { englishSlug, normaliseSense, RESERVED_SLUGS, splitSenses, wordSlug } from '../lib/dictionary-text.js'
+import { englishSlug, markedKey, normaliseSense, RESERVED_SLUGS, splitSenses, wordSlug } from '../lib/dictionary-text.js'
 import { DICTIONARY_PAGE_PATH, DICTIONARY_TITLE_MAX, dictionaryPageMeta, dictionaryTitleArm, metaForPath, STATIC_META } from '../../seo/meta.js'
 
 // The dictionary's word pages and English pages (plan 2026-11-18-dictionary-
@@ -30,7 +30,7 @@ test('all 649 course rows, all 92 word-list rows, every course word and every ad
   assert.equal(vocabulary.length, 649)
   assert.equal(wordLists.entries.length, 92)
   assert.equal(wordLists.entries.filter(row => !row.course_id).length, 71)
-  assert.equal(additions.entries.length, 10)
+  assert.equal(additions.entries.length, 39)
   assert.ok(courseWords.entries.length > 0)
   const landings = new Map()
   for (const page of index.pages) for (const id of page.rowIds) landings.set(id, [...(landings.get(id) || []), page.slug])
@@ -403,14 +403,39 @@ test('titles and descriptions come from one function, hold the word, and are uni
 // cited in scripts/dictionary-evidence.json; one row per source is in
 // audits/dictionary-search-2026-11-18/additions-evidence.tsv in the project folder.
 test('the added words: their own data file, their own pages, a label, no lesson and no sentence', () => {
-  assert.deepEqual(additions.entries.map(row => [row.id, row.tongan]), [['add-0001', 'fakahela'], ['add-0002', 'fefeka'], ['add-0003', 'laveʻi'], ['add-0004', 'tupu'], ['add-0005', 'hengihengi'], ['add-0006', 'fononga'], ['add-0007', 'leʻo'], ['add-0008', 'tauʻatāina'], ['add-0009', 'vali'], ['add-0010', 'fakakata']])
+  assert.deepEqual(additions.entries.map(row => [row.id, row.tongan]), [
+    ['add-0001', 'fakahela'], ['add-0002', 'fefeka'], ['add-0003', 'laveʻi'],
+    ['add-0004', 'tupu'], ['add-0005', 'hengihengi'], ['add-0006', 'fononga'],
+    ['add-0007', 'leʻo'], ['add-0008', 'tauʻatāina'], ['add-0009', 'vali'],
+    ['add-0010', 'fakakata'], ['add-0011', 'ʻanga'], ['add-0012', 'fonu'],
+    ['add-0013', 'tofuaʻa'], ['add-0014', 'hakau'], ['add-0015', 'peau'],
+    ['add-0016', 'ʻakapulu'], ['add-0017', 'sikalamu'], ['add-0018', 'ʻaka'],
+    ['add-0019', 'hapo'], ['add-0020', 'tataʻo'], ['add-0021', 'tuofefine'],
+    ['add-0022', 'tuongaʻane'], ['add-0023', 'taʻokete'], ['add-0024', 'tehina'],
+    ['add-0025', 'ʻofefine'], ['add-0026', 'fakatau'], ['add-0027', 'maʻamaʻa'],
+    ['add-0028', 'mamafa'], ['add-0029', 'mahuʻinga'], ['add-0030', 'neesi'],
+    ['add-0031', 'faitoʻo'], ['add-0032', 'mofi'], ['add-0033', 'peito'],
+    ['add-0034', 'huʻakau'], ['add-0035', 'fakalongolongo'], ['add-0036', 'falala'],
+    ['add-0037', 'fakailifia'], ['add-0038', 'manavasiʻi'], ['add-0039', 'meheka'],
+  ])
   const labels = new Set(vocabulary.map(row => row.part_of_speech))
-  const taken = new Set([...vocabulary, ...wordLists.entries].map(row => row.id))
-  const spelled = new Set([...vocabulary, ...wordLists.entries].map(row => row.tongan.replace(/['‘’ʼ`ʻ]/g, "'").toLowerCase()))
+  const originalRows = [...vocabulary, ...wordLists.entries, ...courseWords.entries]
+  const taken = new Set(originalRows.map(row => row.id))
+  // Compare marks on both sides, including straight vs display apostrophes.
+  // Only these four additions may reuse an earlier exact spelling.
+  const otherSenses = {
+    'add-0026': ['book-v0296', 'buy', 'to sell'],
+    'add-0027': ['wl-body-046', 'lungs', 'cheap (low in price)'],
+    'add-0028': ['book-v0412', 'heavy', 'expensive (high in price)'],
+    'add-0029': ['cw-0286', 'important', 'price (of an item)'],
+  }
+  assert.equal(new Set(additions.entries.map(row => markedKey(row.tongan))).size, additions.entries.length)
   for (const row of additions.entries) {
     assert.match(row.id, /^add-\d{4}$/)
     assert.equal(taken.has(row.id), false)
-    assert.equal(spelled.has(row.tongan.toLowerCase()), false, `${row.tongan} is not already a row of the course list or a word list`)
+    const same = originalRows.filter(item => markedKey(item.tongan) === markedKey(row.tongan))
+    const allowed = otherSenses[row.id]
+    assert.deepEqual(same.map(item => [item.id, item.english, row.english]), allowed ? [allowed] : [], row.id)
     assert.ok(labels.has(row.part_of_speech), `${row.id}: "${row.part_of_speech}" is a label the course data already uses`)
     assert.ok(row.english && row.english.length <= 40, `${row.id} has a short meaning`)
     assert.deepEqual(Object.keys(row).sort(), ['english', 'id', 'part_of_speech', 'tongan'], `${row.id} holds only what its page shows`)
@@ -421,8 +446,11 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     // A Churchward headword may carry its homograph number or a note in brackets; an EALD citation names its part of speech and entry numbers.
     const namesWord = (cite) => cite.endsWith(` ${row.tongan}`) || new RegExp(` ${row.tongan}[¹²³⁴⁵]?(?: \\([^)]*\\))?$`).test(cite)
     for (const cite of sources) assert.ok(namesWord(cite) || /, (?:adjectives|nouns|verbs|phrases), entr(?:y|ies) \d/.test(cite), `${row.id}: "${cite}" names the word or the entries`)
-    for (const cite of sources) assert.match(cite, /^(?:Churchward, Tongan Dictionary \(1959\), p\. \d+|Shumway, Intensive Course in Tongan, Glossary, p\. \d+|EALD Bilingual Dictionary for ESL Beginners \(NSW Dept of Education, 2001\), )/, `${row.id}: a citation names the source and the place`)
-    assert.equal(vocabulary.some(item => item.id === row.id || item.tongan === row.tongan), false, 'an added word is never in book-vocabulary.json')
+    const authorities = sources.map(cite => cite.split(',')[0].split(' ')[0])
+    assert.ok(new Set(authorities).size >= 2, `${row.id} has two distinct authorities`)
+    for (const cite of sources) assert.match(cite, /^(?:Churchward, Tongan Dictionary \(1959\), p\. \d+|Shumway, Intensive Course in Tongan, (?:Glossary|Word List [A-K]), p\. \d+|EALD Bilingual Dictionary for ESL Beginners \(NSW Dept of Education, 2001\), )/, `${row.id}: a citation names the source and the place`)
+    assert.equal(vocabulary.some(item => item.id === row.id || (markedKey(item.tongan) === markedKey(row.tongan)
+      && item.english === row.english)), false, 'no added meaning duplicates a course row')
   }
   const fakahela = index.pageBySlug.get('fakahela')
   assert.deepEqual([fakahela.path, fakahela.words, fakahela.entries.length, fakahela.rowIds], ['/dictionary/fakahela', ['fakahela'], 1, ['add-0001']])
@@ -444,15 +472,20 @@ test('the added words: their own data file, their own pages, a label, no lesson 
   // fakahela is in the short half of the title test (plan 2026-12-11-search-console-opportunities, row 2).
   assert.equal(dictionaryTitleArm(fakahela), 'short')
   assert.equal(dictionaryPageMeta(fakahela).title, 'fakahela meaning | Tongan Dictionary')
-  assert.equal(dictionaryPageMeta(fakahela).description, 'fakahela in Tongan: tiring, wearying. Part of speech: adjective. Added word, not taught in the lessons.')
-  assert.equal(ADDED_WORD_LABEL, 'Added word, not taught in the lessons')
+  assert.equal(dictionaryPageMeta(fakahela).description, 'fakahela in Tongan: tiring, wearying. Part of speech: adjective. Added meaning, not taught in the online lessons.')
+  assert.equal(ADDED_WORD_LABEL, 'Added meaning, not taught in the online lessons')
   assert.doesNotMatch(ADDED_WORD_LABEL, /\u2014/)
   assert.ok(fakahela.previous && fakahela.next && fefeka.previous && fefeka.next)
-  // Without the file the index is the dictionary without the added words: each is a row and a page of its own.
-  const { additions: unused, ...rest } = readDictionarySources()
+  // Five addresses existed before the added rows, including the page for -ʻanga.
+  // The rugby key depends on its added row. Remove that tie only in this control.
+  const { additions: unused, englishKeys: originalKeys, ...base } = readDictionarySources()
+  const rest = { ...base, englishKeys: { keys: originalKeys.keys.filter(key => key.english !== 'rugby') } }
   assert.ok(unused)
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
-  assert.deepEqual([index.rowPage.size - without.rowPage.size, index.pages.length - without.pages.length], [additions.entries.length, additions.entries.length])
+  const shared = additions.entries.filter(row => without.pageBySlug.has(wordSlug(row.tongan)))
+  assert.deepEqual(shared.map(row => row.id), ['add-0011', ...Object.keys(otherSenses)])
+  assert.equal(index.rowPage.size - without.rowPage.size, additions.entries.length)
+  assert.equal(index.pages.length - without.pages.length, additions.entries.length - shared.length)
   // An id the dictionary already has is refused.
   assert.throws(() => buildDictionaryIndex({ ...rest, additions: { entries: [{ id: 'book-v0003', tongan: 'fakahela', english: 'x', part_of_speech: 'adjective' }] }, examples: storedExamples }), /already has/)
 })
@@ -462,15 +495,21 @@ test('the added words: their own data file, their own pages, a label, no lesson 
 // answer page (plan 2026-12-12-english-answer-pages).
 test('English search words are tied to rows the dictionary already has, each with its support, and change no meaning', () => {
   const list = englishKeyList(englishKeys)
-  assert.deepEqual(list.map(key => `${key.english} ${key.rowId}`), ['hi book-v0025', 'greeting book-v0025', 'bye book-v0002', 'bye book-v0035', 'thank you book-v0217'])
+  assert.deepEqual(list.map(key => `${key.english} ${key.rowId}`), ['hi book-v0025', 'greeting book-v0025', 'bye book-v0002', 'bye book-v0035', 'thank you book-v0217', 'rugby add-0016'])
   // The app's file holds the word and its row ids; the support of each tie is in the evidence file.
   assert.deepEqual(Object.keys(englishKeys), ['keys'])
   for (const key of englishKeys.keys) assert.deepEqual([Object.keys(key).sort(), key.rows.every(id => typeof id === 'string')], [['english', 'rows'], true])
   assert.deepEqual(evidence.englishKeys.map(item => `${item.english} ${item.row}`), list.map(key => `${key.english} ${key.rowId}`), 'every tie has its support recorded, and no other tie is recorded')
   for (const { english, rowId } of list) {
     const { support } = evidence.englishKeys.find(item => item.english === english && item.row === rowId)
-    const row = courseById.get(rowId)
-    assert.ok(row, `${english}: ${rowId} is a row of the course list`)
+    const row = english === 'rugby' ? additions.entries.find(item => item.id === rowId) : courseById.get(rowId)
+    assert.ok(row, `${english}: ${rowId} must be an admitted ${english === 'rugby' ? 'added' : 'course'} row`)
+    if (english === 'rugby') {
+      assert.equal(row.english, 'football')
+      assert.equal(support.source, 'Shumway, Intensive Course in Tongan, Glossary and lesson vocabulary')
+      assert.match(support.location, /Glossary, p\. 717, ʻakapulu/)
+      assert.deepEqual(index.englishBySlug.get('rugby').entries.map(item => item.id), ['add-0016'])
+    }
     assert.match(english, /^[a-z]+(?: [a-z]+){0,2}$/, `${english} is one to three plain words`)
     // The support: the row's own meaning, quoted exactly from the data, or a source and a place in it.
     if (support.meaning !== undefined) {
@@ -498,13 +537,15 @@ test('English search words are tied to rows the dictionary already has, each wit
   assert.equal(englishPageLead(index.englishBySlug.get('bye')), '2 words in the dictionary are given for “bye”. Each meaning is shown in full, so you can pick the word that fits.')
   assert.equal(englishPageLead(index.englishBySlug.get('hello')), 'One word in the dictionary has “hello” in its meaning.')
   assert.equal(dictionaryPageMeta(index.englishBySlug.get('hi')).title, 'How to say hi in Tongan | Lea Faka-Tonga')
-  // Without the file: no such pages, and six fewer than with the additions too.
+  // The word meanings alone give no page for any of the five lookup keys.
   // Without the search words the thank-you page is gone, so its answer goes too.
   const { englishKeys: unused, answers: unusedAnswers, ...rest } = readDictionarySources()
+  assert.ok(unusedAnswers)
   assert.ok(unused)
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
-  assert.deepEqual(['hi', 'greeting', 'bye', 'thank-you'].map(word => without.englishBySlug.has(word)), [false, false, false, false])
-  assert.equal(index.english.length - without.english.length, 4)
+  assert.deepEqual(index.english.filter(page => !without.englishBySlug.has(page.slug)).map(page => page.slug),
+    ['bye', 'greeting', 'hi', 'rugby', 'thank-you'])
+  assert.equal(index.english.length - without.english.length, 5)
   // A tie to a row that is not there is refused.
   assert.throws(() => buildDictionaryIndex({ ...rest, englishKeys: { keys: [{ english: 'hi', rows: ['book-v9999'] }] }, examples: storedExamples }), /not an entry/)
   assert.equal(vocabulary.some(row => /\bhi\b|\bbye\b/i.test(row.english)), false, 'book-vocabulary.json is not edited: no row has "hi" or "bye" as a word')

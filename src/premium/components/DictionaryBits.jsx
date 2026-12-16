@@ -1,6 +1,7 @@
 import { okinafy } from '@app/lib/okinafy.js'
 import { Link } from 'react-router-dom'
 import { searchAddress } from '../lib/dictionary-address.js'
+import { otherSiblingWords, SIBLING_HEADING } from '../lib/dictionary-pages.js'
 
 // Pieces shared by /dictionary, the word pages and the English pages
 // (plan 2026-11-18-dictionary-search-and-word-pages). Every Tongan string and
@@ -40,6 +41,17 @@ export function EntryRow({ entry }) {
         {entry.added && <span className="dictionary-lesson is-supplemental is-added">{entry.added.note}</span>}
       </span>
     </li>
+  )
+}
+
+export function SiblingComparison({ index, shown }) {
+  const others = otherSiblingWords(index, shown)
+  if (!others.length) return null
+  return (
+    <section className="dictionary-group" aria-labelledby="dictionary-siblings">
+      <h2 id="dictionary-siblings" className="dictionary-group-title">{SIBLING_HEADING}</h2>
+      <ul className="dictionary-list">{others.map(entry => <EntryRow key={entry.id} entry={entry} />)}</ul>
+    </section>
   )
 }
 

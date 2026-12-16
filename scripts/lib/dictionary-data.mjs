@@ -92,6 +92,26 @@ export function readLessons(root = APP_ROOT) {
   return lessons
 }
 
+// Four previously verified examples now have a second spelling-identical row.
+// These are checks on the exact lines in the book, never a source of examples.
+// Changing either meaning, the competing row, the line or its text cancels the match.
+const REVIEWED_OVERLAPS = [
+  {
+    owner: 'book-v0265', meaning: 'and (in compound numbers)', other: 'cw-0358', otherMeaning: 'bread',
+    lesson: 20,
+    lines: {
+      41: '*hongofulu mā taha*. eleven (ten and one)',
+      43: '*hongofulu mā fā*. fourteen (ten and four)',
+      60: '*teau nimangofulu mā ono*. one hundred and fifty-six',
+    },
+  },
+  {
+    owner: 'book-v0296', meaning: 'buy', other: 'add-0026', otherMeaning: 'to sell',
+    lesson: 21,
+    lines: { 82: "*'E lava 'e Pita 'o fakatau 'a e me'akái?* Can Pita buy the food?" },
+  },
+]
+
 // The example pairs, drawn fresh from the app's book copy.
 export function drawExamples(root = APP_ROOT) {
   const { vocabulary } = readDictionarySources(root)
@@ -105,7 +125,7 @@ export function drawExamples(root = APP_ROOT) {
   // A word with found_in is printed by no lesson page, so it takes no sentence (lesson null) and can only block one.
   for (const row of courseWordRows(courseWords)) rows.push({ id: row.id, tongan: row.tongan, english: row.english, lesson: row.found_in ? null : entryLesson({ chapter: row.lesson }) })
   for (const row of additions.entries) rows.push({ id: row.id, tongan: row.tongan, english: row.english, lesson: null })
-  return selectExamples({ rows, lessons: readLessons(root) })
+  return selectExamples({ rows, lessons: readLessons(root), reviewedOverlaps: REVIEWED_OVERLAPS })
 }
 
 // The index as the site builds it, from the files on disk.

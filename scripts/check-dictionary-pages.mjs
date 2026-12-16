@@ -55,7 +55,7 @@ import { DICTIONARY_GROUPS, foldSearchKey } from '../src/premium/lib/course-dict
 import { ADDED_WORD_LABEL, englishKeyList } from '../src/premium/lib/dictionary-additions.js'
 import { COURSE_WORD_FOUND_IN, COURSE_WORD_LABEL, courseWordFoundInNote } from '../src/premium/lib/dictionary-course-words.js'
 import { englishSlug } from '../src/premium/lib/dictionary-text.js'
-import { ENGLISH_INDEX_PATH } from '../src/premium/lib/dictionary-pages.js'
+import { ENGLISH_INDEX_PATH, SIBLING_HEADING } from '../src/premium/lib/dictionary-pages.js'
 import { ADDITIONS_FILE, APP_ROOT, COURSE_WORDS_FILE, ENGLISH_KEYS_FILE, chapterFile, evidenceStrings, lessonHoldsWord, loadDictionaryIndex, readDictionaryEvidence, readDictionarySources } from './lib/dictionary-data.mjs'
 
 const DIST = path.join(APP_ROOT, 'dist')
@@ -217,6 +217,30 @@ for (const { english, rowId } of keyList) {
 }
 counted('English search words tied to rows (word and row pairs)', keyList.length)
 none('each English search word has its page, listing the row with its meaning as the data has it', keyList.length, keyProblems)
+
+// The comparison belongs below the results. Derive expectations separately
+// from the rendering helper so a missing term or section fails this check.
+const siblingProblems = []
+const siblingRows = ['add-0021', 'add-0022', 'add-0023', 'add-0024']
+  .map(id => index.entries.find(entry => entry.id === id))
+const familyPages = ['tokoua', 'tuofefine', 'tuongaane', 'taokete', 'tehina'].map(slug => index.pageBySlug.get(slug))
+  .concat(['sibling', 'sister', 'brother', 'older-sibling', 'younger-sibling'].map(slug => index.englishBySlug.get(slug)))
+for (const page of familyPages) {
+  if (!page || siblingRows.includes(undefined)) { siblingProblems.push('missing sibling page or term'); continue }
+  const body = bodyOf(read(path.join(DIST, `${page.path}.html`)))
+  const groups = [...body.matchAll(/<section aria-labelledby="dictionary-siblings">([\s\S]*?)<\/section>/g)]
+  const comparison = groups[0]?.[1] || ''
+  const expected = siblingRows.filter(entry => !page.entries.includes(entry))
+  const items = [...comparison.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)].map(match => match[1])
+  if (groups.length !== 1 || !comparison.includes('>' + escHtml(SIBLING_HEADING) + '</h2>') || items.length !== expected.length) {
+    siblingProblems.push(`${page.path}: expected one sibling comparison with ${expected.length} other terms`)
+    continue
+  }
+  const missing = expected.filter(row => !items.some(item =>
+    item.includes(`href="${row.path}"`) && item.includes(`>${escHtml(row.display)}</a>`) && item.includes(escHtml(row.english))))
+  if (missing.length) siblingProblems.push(`${page.path}: missing link or restricted meaning for ${missing.map(row => row.id).join(', ')}`)
+}
+none('the Tongan and English sibling pages compare the other relationships separately', familyPages.length, siblingProblems)
 
 // ---- 2c. course words --------------------------------------------------------
 // Words the lessons use that the course word list leaves out: a page like a

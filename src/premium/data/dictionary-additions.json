@@ -59,6 +59,180 @@
       "tongan": "fakakata",
       "english": "funny, humorous; a joke, joking",
       "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0011",
+      "tongan": "ʻanga",
+      "english": "shark",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0012",
+      "tongan": "fonu",
+      "english": "turtle",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0013",
+      "tongan": "tofuaʻa",
+      "english": "whale",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0014",
+      "tongan": "hakau",
+      "english": "reef (coral visible at low tide)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0015",
+      "tongan": "peau",
+      "english": "wave (at sea)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0016",
+      "tongan": "ʻakapulu",
+      "english": "football",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0017",
+      "tongan": "sikalamu",
+      "english": "scrum (in rugby)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0018",
+      "tongan": "ʻaka",
+      "english": "to kick",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0019",
+      "tongan": "hapo",
+      "english": "catch (a ball)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0020",
+      "tongan": "tataʻo",
+      "english": "score a try (in rugby)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0021",
+      "tongan": "tuofefine",
+      "english": "sister (of a man or boy)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0022",
+      "tongan": "tuongaʻane",
+      "english": "brother (of a woman or girl)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0023",
+      "tongan": "taʻokete",
+      "english": "older sibling (of the same sex)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0024",
+      "tongan": "tehina",
+      "english": "younger sibling (of the same sex)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0025",
+      "tongan": "ʻofefine",
+      "english": "daughter (in relation to her father)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0026",
+      "tongan": "fakatau",
+      "english": "to sell",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0027",
+      "tongan": "maʻamaʻa",
+      "english": "cheap (low in price)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0028",
+      "tongan": "mamafa",
+      "english": "expensive (high in price)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0029",
+      "tongan": "mahuʻinga",
+      "english": "price (of an item)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0030",
+      "tongan": "neesi",
+      "english": "nurse (health worker)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0031",
+      "tongan": "faitoʻo",
+      "english": "medicine (a remedy)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0032",
+      "tongan": "mofi",
+      "english": "fever",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0033",
+      "tongan": "peito",
+      "english": "kitchen",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0034",
+      "tongan": "huʻakau",
+      "english": "milk (from a cow)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0035",
+      "tongan": "fakalongolongo",
+      "english": "to be quiet",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0036",
+      "tongan": "falala",
+      "english": "to trust (rely on someone)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0037",
+      "tongan": "fakailifia",
+      "english": "frightening",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0038",
+      "tongan": "manavasiʻi",
+      "english": "nervous (feeling anxious)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0039",
+      "tongan": "meheka",
+      "english": "jealous",
+      "part_of_speech": "adjective"
     }
   ]
 }
