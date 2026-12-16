@@ -17,6 +17,7 @@ again	again	cw-0040	again	meaning
 aggrieved	aggrieved	book-v0573	aggrieved	meaning
 ahead	ahead	book-v0517	ahead	meaning
 aimless	aimless	cw-0132	aimless	meaning
+airport	airport	add-0050	airport	meaning
 all	all	book-v0321 | cw-0247	all | all	meaning | meaning
 all-powerful	all-powerful	cw-0256	all-powerful	meaning
 allow	allow	book-v0479	allow	meaning
@@ -58,8 +59,10 @@ baby	baby	book-v0037	baby	meaning
 back	back	wl-body-014	back	meaning
 backbone	backbone	wl-body-032	backbone	meaning
 bad	bad	book-v0454	bad	meaning
+bag	bag	add-0060	bag	meaning
 bake	bake	book-v0040	bake	meaning
 banana	banana	book-v0283	banana	meaning
+bank	bank	add-0055	bank	meaning
 basket	basket	book-v0161	basket	meaning
 bathe	bathe	cw-0327	bathe	meaning
 be able	be-able	book-v0422	be able	meaning
@@ -104,6 +107,7 @@ bear with	bear-with	cw-0212	bear with	meaning
 beautiful	beautiful	book-v0622	beautiful	meaning
 because	because	book-v0337	because	meaning
 bed	bed	book-v0506	bed	meaning
+beef	beef	add-0062	beef	meaning
 before	before	book-v0517	before	meaning
 before anything else	before-anything-else	book-v0535	before anything else	meaning
 begin	begin	book-v0189	begin	meaning
@@ -115,6 +119,7 @@ beside	beside	book-v0502	beside	meaning
 bicker	bicker	cw-0198	bicker	meaning
 bicycle	bicycle	book-v0152	bicycle	meaning
 big	big	book-v0329	big	meaning
+bill	bill	add-0061	bill	meaning
 bird	bird	wl-animal-001	bird	meaning
 black	black	book-v0447	black	meaning
 blood	blood	wl-body-056	blood	meaning
@@ -125,6 +130,7 @@ board	board	book-v0192 | book-v0661	board | board	meaning | meaning
 boat	boat	book-v0154	boat	meaning
 body	body	book-v0038	body	meaning
 body hair	body-hair	wl-body-028	body hair	meaning
+boil	boil	add-0071	to boil	meaning
 book	book	book-v0175	book	meaning
 both	both	book-v0323	both	meaning
 bottom	bottom	wl-body-057	bottom	meaning
@@ -200,6 +206,7 @@ closed	closed	cw-0136	closed	meaning
 clothes	clothes	book-v0177 | book-v0233	clothes | clothes	meaning | meaning
 coat	coat	book-v0234	coat	meaning
 coconut	coconut	book-v0374	coconut	meaning
+coconut scraper	coconut-scraper	add-0067	coconut scraper	meaning
 cold	cold	book-v0098	cold	meaning
 collect	collect	book-v0640	collect	meaning
 collide	collide	cw-0204	collide	meaning
@@ -225,6 +232,7 @@ convey	convey	cw-0348	convey	meaning
 cook	cook	book-v0040 | book-v0636	cook | cook	meaning | meaning
 cooked	cooked	cw-0258	cooked	meaning
 cool	cool	cw-0259	cool	meaning
+corner	corner	add-0043	corner	meaning
 correct	correct	book-v0312 | book-v0408 | cw-0074	correct | to correct | correct	meaning | meaning | meaning
 correspond	correspond	cw-0207	correspond	meaning
 country	country	book-v0230	country	meaning
@@ -237,6 +245,7 @@ crown	crown	cw-0355	crown	meaning
 cry	cry	book-v0063	cry	meaning
 cup	cup	book-v0116	cup	meaning
 currently	currently	cw-0044	currently	meaning
+customer	customer	add-0058	customer	meaning
 cyclone	cyclone	book-v0665	cyclone	meaning
 daily	daily	book-v0398	daily	meaning
 dance	dance	book-v0231	dance	meaning
@@ -277,6 +286,7 @@ downward	downward	book-v0355	downward	meaning
 dream	dream	book-v0657	dream	meaning
 drink	drink	book-v0057	drink	meaning
 drink kava together	drink-kava-together	cw-0346	drink kava together	meaning
+drive	drive	add-0045	to drive	meaning
 duck	duck	wl-animal-005	duck	meaning
 dust	dust	cw-0156	dust	meaning
 dusty	dusty	cw-0157	dusty	meaning
@@ -288,6 +298,7 @@ ear	ear	book-v0045 | cw-0266	ear | ear	meaning | meaning
 early	early	book-v0444 | book-v0613	early | early	meaning | meaning
 early morning	early-morning	add-0005	early morning	meaning
 earth	earth	book-v0018	earth	meaning
+earth oven	earth-oven	add-0072	earth oven	meaning
 east	east	cw-0243	the east	meaning
 easy	easy	book-v0452	easy	meaning
 easy to obtain	easy-to-obtain	cw-0181	easy to obtain	meaning
@@ -335,6 +346,7 @@ familiar	familiar	book-v0402	familiar	meaning
 family	family	book-v0008	family	meaning
 far	far	book-v0411	far	meaning
 far from it	far-from-it	book-v0537	far from it	meaning
+fare	fare	add-0048	fare	meaning
 farm	farm	book-v0223	farm	meaning
 fast	fast	book-v0353	fast	meaning
 father	father	book-v0241	father	meaning
@@ -406,6 +418,7 @@ future	future	book-v0525	future	meaning
 game	game	book-v0176	game	meaning
 garden	garden	book-v0130	garden	meaning
 garment	garment	book-v0233	garment	meaning
+gasoline	gasoline	add-0047	gasoline	meaning
 gather	gather	book-v0640 | cw-0018	gather | gather	meaning | meaning
 gentle wind	gentle-wind	cw-0245	gentle wind	meaning
 get	get	cw-0076	get	meaning
@@ -425,6 +438,7 @@ goods	goods	book-v0249	goods	meaning
 govern	govern	book-v0427 | cw-0089	govern | govern	meaning | meaning
 grandchild	grandchild	book-v0030	grandchild	meaning
 grandparent	grandparent	book-v0020	grandparent	meaning
+grate	grate	add-0069	to grate	meaning
 green	green	book-v0456	green	meaning
 greeting	greeting	book-v0025	hello, greetings	search word
 greetings	greetings	book-v0025	greetings	meaning
@@ -479,6 +493,7 @@ hope	hope	book-v0437	hope	meaning
 horse	horse	wl-animal-011	horse	meaning
 hospital	hospital	book-v0007	hospital	meaning
 hot	hot	book-v0169	hot	meaning
+hour	hour	add-0053	hour	meaning
 house	house	book-v0126 | book-v0545	house | house	meaning | meaning
 how	how	book-v0137 | book-v0181 | book-v0182	how | how | how	meaning | meaning | meaning
 how exactly	how-exactly	book-v0180	how exactly	meaning
@@ -572,6 +587,7 @@ learn	learn	book-v0053	learn	meaning
 learn thoroughly	learn-thoroughly	cw-0214	learn thoroughly	meaning
 leave	leave	book-v0371	leave	meaning
 leave behind	leave-behind	cw-0131	leave behind	meaning
+left	left	add-0040	left	meaning
 leg	leg	book-v0511	leg	meaning
 legal	legal	cw-0143	legal	meaning
 lesson	lesson	book-v0256	lesson	meaning
@@ -604,6 +620,7 @@ look closely	look-closely	cw-0237	look closely	meaning
 look like	look-like	book-v0512	to look like	meaning
 loose	loose	cw-0132	loose	meaning
 lord	lord	book-v0324	lord	meaning
+lost	lost	add-0044	lost	meaning
 love	love	book-v0144	love	meaning
 love one another	love-one-another	book-v0589	love one another	meaning
 lower belly	lower-belly	wl-body-040	lower belly	meaning
@@ -629,6 +646,7 @@ manage	manage	book-v0216 | book-v0422 | cw-0089	manage | manage | manage	meaning
 manage with	manage-with	book-v0417	to manage with	meaning
 mango	mango	book-v0275	mango	meaning
 many	many	book-v0288 | book-v0386	many | many	meaning | meaning
+map	map	add-0052	map	meaning
 March	march	book-v0527	March	meaning
 market	market	book-v0493	market	meaning
 mat	mat	book-v0158	mat	meaning
@@ -643,6 +661,7 @@ mine	mine	cw-0097 | cw-0100 | cw-0117 | cw-0279	mine | mine | mine | mine	meanin
 minister	minister	book-v0326	minister	meaning
 minute	minute	book-v0276	minute	meaning
 miserable	miserable	book-v0623	miserable	meaning
+mix	mix	add-0070	to mix	meaning
 model	model	book-v0428	model	meaning
 moderately big	moderately-big	cw-0252	moderately big	meaning
 Monday	monday	book-v0099	Monday	meaning
@@ -715,6 +734,7 @@ one's	ones	cw-0280 | cw-0281 | cw-0282 | cw-0283	one's | one's | one's | one's	m
 one's best	ones-best	cw-0342	one's best	meaning
 one's own	ones-own	cw-0279	one's own	meaning
 oneself	oneself	cw-0284	oneself	meaning
+onion	onion	add-0064	onion	meaning
 only	only	book-v0070	only	meaning
 open	open	book-v0112 | book-v0399 | cw-0145	open | to open | open	meaning | meaning | meaning
 open officially	open-officially	cw-0149	open officially	meaning
@@ -728,6 +748,7 @@ our two	our-two	cw-0295 | cw-0312	our two | our two	meaning | meaning
 ours	ours	cw-0101 | cw-0102 | cw-0108 | cw-0109 | cw-0110 | cw-0111 | cw-0120 | cw-0121	ours | ours | ours | ours | ours | ours | ours | ours	meaning | meaning | meaning | meaning | meaning | meaning | meaning | meaning
 outback	outback	book-v0663	outback	meaning
 outside	outside	book-v0501	outside	meaning
+oven	oven	add-0072	oven	meaning
 over there	over-there	book-v0122	over there	meaning
 overcast	overcast	cw-0263	overcast	meaning
 oversleep	oversleep	book-v0602	oversleep	meaning
@@ -748,12 +769,18 @@ pay attention	pay-attention	book-v0494	pay attention	meaning
 pay for	pay-for	cw-0229	pay for	meaning
 peck once	peck-once	cw-0270	peck once	meaning
 peck repeatedly	peck-repeatedly	cw-0271	peck repeatedly	meaning
+peel	peel	add-0068	to peel	meaning
 peep	peep	cw-0237	peep	meaning
 people	people	book-v0390	people	meaning
+pepper	pepper	add-0073	pepper	meaning
 perhaps	perhaps	book-v0472 | book-v0476 | book-v0554	perhaps | perhaps | perhaps	meaning | meaning | meaning
+petrol	petrol	add-0047	petrol	meaning
+phone	phone	add-0057	phone	meaning
 piece	piece	book-v0272 | cw-0290	piece | piece	meaning | meaning
+pier	pier	add-0051	pier	meaning
 pig	pig	book-v0332	pig	meaning
 pillar	pillar	cw-0264	pillar	meaning
+pineapple	pineapple	add-0066	pineapple	meaning
 pit	pit	cw-0253	pit	meaning
 pitiable	pitiable	book-v0621	pitiable	meaning
 pity	pity	book-v0621 | cw-0159	pity | pity	meaning | meaning
@@ -766,6 +793,7 @@ plantation	plantation	book-v0130	plantation	meaning
 please	please	book-v0111 | book-v0215	please | please	meaning | meaning
 please tell me	please-tell-me	book-v0475	please tell me	meaning
 plural	plural	cw-0104 | cw-0113	plural | plural	meaning | meaning
+police station	police-station	add-0056	police station	meaning
 poor	poor	book-v0080	poor	meaning
 post	post	cw-0264	post	meaning
 powerful	powerful	cw-0255	powerful	meaning
@@ -816,13 +844,14 @@ respect	respect	cw-0345	respect	meaning
 respectful	respectful	cw-0345	respectful	meaning
 responsibility	responsibility	book-v0471 | book-v0546	responsibility | responsibility	meaning | meaning
 rest	rest	book-v0659	rest	meaning
+restaurant	restaurant	cw-0359	restaurant	meaning
 return	return	book-v0054 | cw-0080	return | return	meaning | meaning
 reveal	reveal	book-v0438	reveal	meaning
 rib	rib	wl-body-033	rib	meaning
 ribs	ribs	wl-body-033	ribs	meaning
 rice	rice	book-v0021	rice	meaning
 ride	ride	book-v0361	ride	meaning
-right	right	cw-0074	right	meaning
+right	right	cw-0074 | add-0041	right | right	meaning | meaning
 righteous	righteous	book-v0579	righteous	meaning
 ripe	ripe	book-v0612	ripe	meaning
 road	road	book-v0127	road	meaning
@@ -841,6 +870,7 @@ sacred	sacred	book-v0616 | cw-0268	sacred | sacred	meaning | meaning
 sad	sad	book-v0461 | cw-0289	sad | sad	meaning | meaning
 sail	sail	book-v0147	sail	meaning
 salary	salary	book-v0581	salary	meaning
+salesperson	salesperson	add-0059	salesperson	meaning
 salt	salt	book-v0027	salt	meaning
 same	same	book-v0345	same	meaning
 satisfied	satisfied	cw-0328 | cw-0349	satisfied | satisfied	meaning | meaning
@@ -877,6 +907,7 @@ shin	shin	wl-body-030	shin	meaning
 ship	ship	book-v0154	ship	meaning
 shirt	shirt	book-v0284	shirt	meaning
 shop	shop	book-v0503 | book-v0644	shop | shop	meaning | meaning
+shop assistant	shop-assistant	add-0059	shop assistant	meaning
 should	should	book-v0312	should	meaning
 should not	should-not	book-v0310	should not	meaning
 shoulder	shoulder	wl-body-063	shoulder	meaning
@@ -917,6 +948,7 @@ son	son	book-v0667	son	meaning
 sorrowful	sorrowful	cw-0289	sorrowful	meaning
 sorry	sorry	book-v0215	sorry	meaning
 sound	sound	add-0007	a sound	meaning
+sour	sour	add-0075	sour	meaning
 source of happiness	source-of-happiness	cw-0160	source of happiness	meaning
 source of strength	source-of-strength	cw-0178	a source of strength	meaning
 sow	sow	book-v0243	sow	meaning
@@ -947,6 +979,7 @@ storage place	storage-place	cw-0191	storage place	meaning
 store	store	book-v0503 | book-v0644 | cw-0146	store | store | store	meaning | meaning | meaning
 stork	stork	wl-animal-003	stork	meaning
 storm	storm	book-v0665	storm	meaning
+straight ahead	straight-ahead	add-0042	straight ahead	meaning
 straighten	straighten	book-v0408	to straighten	meaning
 strengthen	strengthen	book-v0404	to strengthen	meaning
 strong	strong	book-v0079	strong	meaning
@@ -966,6 +999,7 @@ suppose	suppose	book-v0440	suppose	meaning
 surface	surface	book-v0495	surface	meaning
 surpass	surpass	book-v0349	surpass	meaning
 sweat	sweat	cw-0187	sweat	meaning
+sweet	sweet	add-0074	sweet	meaning
 sweet potato	sweet-potato	book-v0190	sweet potato	meaning
 swim	swim	book-v0298	swim	meaning
 table	table	book-v0510 | book-v0549	table | table	meaning | meaning
@@ -975,13 +1009,16 @@ take care of	take-care-of	cw-0140	take care of	meaning
 take turns	take-turns	book-v0593	take turns	meaning
 tall	tall	book-v0330	tall	meaning
 taro	taro	book-v0082	taro	meaning
+taro leaves	taro-leaves	add-0063	taro leaves	meaning
 tasty	tasty	cw-0347	tasty	meaning
+taxi	taxi	add-0046	taxi	meaning
 tea	tea	book-v0083	tea	meaning
 teach	teach	book-v0005 | book-v0637	teach | teach	meaning | meaning
 teacher	teacher	book-v0157	teacher	meaning
 tear	tear	cw-0210	tear	meaning
 tears easily	tears-easily	cw-0176	tears easily	meaning
 teeth	teeth	book-v0033	teeth	meaning
+telephone	telephone	add-0057	telephone	meaning
 tell	tell	book-v0369	tell	meaning
 tell a lie	tell-a-lie	book-v0664	tell a lie	meaning
 ten	ten	book-v0274	ten	meaning
@@ -1022,6 +1059,7 @@ throat	throat	wl-body-048	throat	meaning
 throw	throw	book-v0364	throw	meaning
 Thursday	thursday	book-v0104	Thursday	meaning
 thus	thus	book-v0433	thus	meaning
+ticket	ticket	add-0049	ticket	meaning
 tidy up	tidy-up	book-v0418	tidy up	meaning
 time	time	book-v0285	time	meaning
 times	times	book-v0267	times	meaning
@@ -1034,6 +1072,7 @@ today	today	book-v0001	today	meaning
 toe	toe	wl-body-044	toe	meaning
 toenail	toenail	wl-body-052	toenail	meaning
 together	together	cw-0018	together	meaning
+tomato	tomato	add-0065	tomato	meaning
 tomorrow	tomorrow	book-v0095	tomorrow	meaning
 tongue	tongue	wl-body-020	tongue	meaning
 tonight	tonight	book-v0094	tonight	meaning
@@ -1099,7 +1138,7 @@ wash	wash	book-v0114 | book-v0420 | cw-0329	wash | wash | wash	meaning | meaning
 wash oneself	wash-oneself	cw-0327	wash oneself	meaning
 waste or spoil	waste-or-spoil	cw-0087	waste or spoil	meaning
 wasted	wasted	book-v0425	wasted	meaning
-watch	watch	book-v0424 | book-v0611 | cw-0236	watch | watch | watch	meaning | meaning | meaning
+watch	watch	book-v0424 | book-v0611 | cw-0236 | add-0054	watch | watch | watch | watch	meaning | meaning | meaning | meaning
 water	water	book-v0085	water	meaning
 wave	wave	add-0015	wave	meaning
 way	way	book-v0569	way	meaning
@@ -1121,6 +1160,7 @@ well-behaved	well-behaved	book-v0449	well-behaved	meaning
 well done	well-done	book-v0658	well done	meaning
 west	west	cw-0246	the west	meaning
 whale	whale	add-0013	whale	meaning
+wharf	wharf	add-0051	wharf	meaning
 whatever	whatever	book-v0381	whatever	meaning
 when	when	book-v0178 | book-v0179 | cw-0019	when | when | when	meaning | meaning | meaning
 where	where	book-v0121 | book-v0487	where | where	meaning | meaning

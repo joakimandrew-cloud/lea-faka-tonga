@@ -30,7 +30,7 @@ test('all 649 course rows, all 92 word-list rows, every course word and every ad
   assert.equal(vocabulary.length, 649)
   assert.equal(wordLists.entries.length, 92)
   assert.equal(wordLists.entries.filter(row => !row.course_id).length, 71)
-  assert.equal(additions.entries.length, 39)
+  assert.equal(additions.entries.length, 75)
   assert.ok(courseWords.entries.length > 0)
   const landings = new Map()
   for (const page of index.pages) for (const id of page.rowIds) landings.set(id, [...(landings.get(id) || []), page.slug])
@@ -399,9 +399,8 @@ test('titles and descriptions come from one function, hold the word, and are uni
 })
 
 // DECISIONS.md 2026-11-18, point 1: fakahela and fefeka, then the eight of plan
-// 2026-12-11-search-console-opportunities, row 4. The sources of each are
-// cited in scripts/dictionary-evidence.json; one row per source is in
-// audits/dictionary-search-2026-11-18/additions-evidence.tsv in the project folder.
+// 2026-12-11-search-console-opportunities, row 4, then the everyday groups.
+// Each addition has a record in scripts/dictionary-evidence.json.
 test('the added words: their own data file, their own pages, a label, no lesson and no sentence', () => {
   assert.deepEqual(additions.entries.map(row => [row.id, row.tongan]), [
     ['add-0001', 'fakahela'], ['add-0002', 'fefeka'], ['add-0003', 'laveʻi'],
@@ -417,25 +416,41 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     ['add-0031', 'faitoʻo'], ['add-0032', 'mofi'], ['add-0033', 'peito'],
     ['add-0034', 'huʻakau'], ['add-0035', 'fakalongolongo'], ['add-0036', 'falala'],
     ['add-0037', 'fakailifia'], ['add-0038', 'manavasiʻi'], ['add-0039', 'meheka'],
+    ['add-0040', 'toʻohema'], ['add-0041', 'toʻomataʻu'], ['add-0042', 'hangatonu'],
+    ['add-0043', 'tuliki'], ['add-0044', 'hē'], ['add-0045', 'fakaʻuli'],
+    ['add-0046', 'tekisī'], ['add-0047', 'penisini'], ['add-0048', 'totongi'],
+    ['add-0049', 'tikite'], ['add-0050', 'malaʻe vakapuna'], ['add-0051', 'uafu'],
+    ['add-0052', 'mape'], ['add-0053', 'houa'], ['add-0054', 'uasi'],
+    ['add-0055', 'pangikē'], ['add-0056', 'fale polisi'], ['add-0057', 'telefoni'],
+    ['add-0058', 'kasitomā'], ['add-0059', 'faifakatau'], ['add-0060', 'kato'],
+    ['add-0061', 'tohi moʻua'], ['add-0062', 'pulu'], ['add-0063', 'lū'],
+    ['add-0064', 'onioni'], ['add-0065', 'temata'], ['add-0066', 'fainā'],
+    ['add-0067', 'hakalo'], ['add-0068', 'tele'], ['add-0069', 'vau'],
+    ['add-0070', 'fio'], ['add-0071', 'fakalili'], ['add-0072', 'ʻumu'],
+    ['add-0073', 'pepa'], ['add-0074', 'melie'], ['add-0075', 'mahi'],
   ])
   const labels = new Set(vocabulary.map(row => row.part_of_speech))
   const originalRows = [...vocabulary, ...wordLists.entries, ...courseWords.entries]
   const taken = new Set(originalRows.map(row => row.id))
   // Compare marks on both sides, including straight vs display apostrophes.
-  // Only these four additions may reuse an earlier exact spelling.
+  // Only these reviewed meanings may reuse an earlier exact spelling.
   const otherSenses = {
-    'add-0026': ['book-v0296', 'buy', 'to sell'],
-    'add-0027': ['wl-body-046', 'lungs', 'cheap (low in price)'],
-    'add-0028': ['book-v0412', 'heavy', 'expensive (high in price)'],
-    'add-0029': ['cw-0286', 'important', 'price (of an item)'],
+    'add-0026': [['book-v0296', 'buy', 'to sell']],
+    'add-0027': [['wl-body-046', 'lungs', 'cheap (low in price)']],
+    'add-0028': [['book-v0412', 'heavy', 'expensive (high in price)']],
+    'add-0029': [['cw-0286', 'important', 'price (of an item)']],
+    'add-0044': [['book-v0122', 'over there', 'lost (to lose your way)']],
+    'add-0048': [['book-v0046', 'pay', 'fare (the cost of a journey)']],
+    'add-0060': [['book-v0161', 'basket', 'bag']],
+    'add-0062': [['book-v0333', 'cow', 'beef'], ['wl-animal-019', 'cow', 'beef']],
+    'add-0073': [['book-v0662', 'paper; a sheet of paper', 'pepper (seasoning)']],
   }
   assert.equal(new Set(additions.entries.map(row => markedKey(row.tongan))).size, additions.entries.length)
   for (const row of additions.entries) {
     assert.match(row.id, /^add-\d{4}$/)
     assert.equal(taken.has(row.id), false)
     const same = originalRows.filter(item => markedKey(item.tongan) === markedKey(row.tongan))
-    const allowed = otherSenses[row.id]
-    assert.deepEqual(same.map(item => [item.id, item.english, row.english]), allowed ? [allowed] : [], row.id)
+    assert.deepEqual(same.map(item => [item.id, item.english, row.english]), otherSenses[row.id] ?? [], row.id)
     assert.ok(labels.has(row.part_of_speech), `${row.id}: "${row.part_of_speech}" is a label the course data already uses`)
     assert.ok(row.english && row.english.length <= 40, `${row.id} has a short meaning`)
     assert.deepEqual(Object.keys(row).sort(), ['english', 'id', 'part_of_speech', 'tongan'], `${row.id} holds only what its page shows`)
@@ -476,7 +491,7 @@ test('the added words: their own data file, their own pages, a label, no lesson 
   assert.equal(ADDED_WORD_LABEL, 'Added meaning, not taught in the online lessons')
   assert.doesNotMatch(ADDED_WORD_LABEL, /\u2014/)
   assert.ok(fakahela.previous && fakahela.next && fefeka.previous && fefeka.next)
-  // Five addresses existed before the added rows, including the page for -ʻanga.
+  // The shared addresses include the page for -ʻanga.
   // The rugby key depends on its added row. Remove that tie only in this control.
   const { additions: unused, englishKeys: originalKeys, ...base } = readDictionarySources()
   const rest = { ...base, englishKeys: { keys: originalKeys.keys.filter(key => key.english !== 'rugby') } }

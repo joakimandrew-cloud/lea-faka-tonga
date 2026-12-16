@@ -16,7 +16,8 @@
 //     its Tongan stands in the sentence as whole words in exactly the printed
 //     spelling (a sentence-opening capital aside);
 //   - a word that is part of a longer dictionary entry in that sentence
-//     (fale in fale mohe) belongs to the longer entry;
+//     (fale in fale mohe) belongs to the longer entry, except when the lesson
+//     explicitly explains that component in a reviewed compound gloss;
 //   - if another row on the same word page is also spelled in the sentence,
 //     decline it unless that exact overlap and printed pair have been reviewed;
 //   - a phrase line that holds nothing but the word is a gloss, and is left out;
@@ -172,20 +173,26 @@ export function selectExamples({ rows, lessons, max = MAX_EXAMPLES, reviewedOver
       const tokens = tokenise(pair.tongan)
       const hits = []
       for (const row of known) for (const start of occurrences(tokens, row.words)) hits.push({ row, start, length: row.words.length })
-      const free = hits.filter(hit => !hits.some(other => other.row.id !== hit.row.id && other.length > hit.length
-        && other.start <= hit.start && other.start + other.length >= hit.start + hit.length))
-      for (const hit of free) {
+      const reviewed = (row, peer, component) => reviewedOverlaps.some(rule =>
+        rule.component === component && rule.lesson === lesson && rule.lines[pair.line] === pair.printed
+        && rule.owner === row.id && rule.meaning === row.english
+        && rule.other === peer.id && rule.otherMeaning === peer.english)
+      for (const hit of hits) {
         if (hit.row.lesson !== lesson) continue
         // A phrase line that is only the word itself is its gloss, not a use of it.
         if (pair.kind === 'phrase' && tokens.length <= hit.length) continue
+        const covering = hits.filter(other => other.row.id !== hit.row.id && other.length > hit.length
+          && other.start <= hit.start && other.start + other.length >= hit.start + hit.length)
+        if (covering.length) {
+          const [phrase] = covering
+          if (covering.length !== 1 || pair.kind !== 'phrase' || phrase.length !== tokens.length
+            || phrase.row.lesson !== lesson || !reviewed(hit.row, phrase.row, hit.row.words.join(' '))) continue
+        }
         const overlaps = hits.filter(other => other.row.id !== hit.row.id && other.row.slug === hit.row.slug)
         if (overlaps.length) {
           const [peer] = overlaps
           if (overlaps.length !== 1 || peer.start !== hit.start || peer.length !== hit.length) continue
-          const reviewed = reviewedOverlaps.some(rule => rule.lesson === lesson && rule.lines[pair.line] === pair.printed
-            && rule.owner === hit.row.id && rule.meaning === hit.row.english
-            && rule.other === peer.row.id && rule.otherMeaning === peer.row.english)
-          if (!reviewed) continue
+          if (!reviewed(hit.row, peer.row)) continue
         }
         if (hit.row.senses.length && !meaningShowsIn(hit.row.senses, pair.english)) continue
         const list = candidates.get(hit.row.id) || []

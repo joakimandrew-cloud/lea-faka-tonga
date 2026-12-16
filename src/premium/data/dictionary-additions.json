@@ -233,6 +233,222 @@
       "tongan": "meheka",
       "english": "jealous",
       "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0040",
+      "tongan": "toʻohema",
+      "english": "left (side)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0041",
+      "tongan": "toʻomataʻu",
+      "english": "right (side)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0042",
+      "tongan": "hangatonu",
+      "english": "straight ahead",
+      "part_of_speech": "adverb"
+    },
+    {
+      "id": "add-0043",
+      "tongan": "tuliki",
+      "english": "corner",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0044",
+      "tongan": "hē",
+      "english": "lost (to lose your way)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0045",
+      "tongan": "fakaʻuli",
+      "english": "to drive (a vehicle)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0046",
+      "tongan": "tekisī",
+      "english": "taxi",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0047",
+      "tongan": "penisini",
+      "english": "petrol, gasoline",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0048",
+      "tongan": "totongi",
+      "english": "fare (the cost of a journey)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0049",
+      "tongan": "tikite",
+      "english": "ticket (for a journey)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0050",
+      "tongan": "malaʻe vakapuna",
+      "english": "airport",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0051",
+      "tongan": "uafu",
+      "english": "wharf, pier (for boats)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0052",
+      "tongan": "mape",
+      "english": "map",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0053",
+      "tongan": "houa",
+      "english": "hour",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0054",
+      "tongan": "uasi",
+      "english": "watch (for telling the time)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0055",
+      "tongan": "pangikē",
+      "english": "bank (for money)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0056",
+      "tongan": "fale polisi",
+      "english": "police station",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0057",
+      "tongan": "telefoni",
+      "english": "telephone, phone",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0058",
+      "tongan": "kasitomā",
+      "english": "customer",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0059",
+      "tongan": "faifakatau",
+      "english": "salesperson (in a shop), shop assistant",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0060",
+      "tongan": "kato",
+      "english": "bag",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0061",
+      "tongan": "tohi moʻua",
+      "english": "bill (an account to pay)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0062",
+      "tongan": "pulu",
+      "english": "beef",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0063",
+      "tongan": "lū",
+      "english": "taro leaves (for cooking)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0064",
+      "tongan": "onioni",
+      "english": "onion",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0065",
+      "tongan": "temata",
+      "english": "tomato",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0066",
+      "tongan": "fainā",
+      "english": "pineapple",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0067",
+      "tongan": "hakalo",
+      "english": "coconut scraper (tool for grating)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0068",
+      "tongan": "tele",
+      "english": "to peel (using a knife)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0069",
+      "tongan": "vau",
+      "english": "to grate (in coarse shreds)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0070",
+      "tongan": "fio",
+      "english": "to mix (e.g. ingredients)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0071",
+      "tongan": "fakalili",
+      "english": "to boil (a liquid)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0072",
+      "tongan": "ʻumu",
+      "english": "oven (in the ground), earth oven",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0073",
+      "tongan": "pepa",
+      "english": "pepper (seasoning)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0074",
+      "tongan": "melie",
+      "english": "sweet (taste)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0075",
+      "tongan": "mahi",
+      "english": "sour (taste)",
+      "part_of_speech": "adjective"
     }
   ]
 }

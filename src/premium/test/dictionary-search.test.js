@@ -39,9 +39,10 @@ test('a marked word typed without macrons or fakauʻa is an exact match', () => 
   assert.equal(first('malo e lelei').id, 'book-v0025')
   assert.equal(first('tepile').id, 'book-v0510')
   assert.equal(first('aneafi').id, 'book-v0091')
-  // Typed with its marks, the marked word comes before its plain twin; typed plain, the plain word does.
-  assert.deepEqual(searchDictionary(entries, 'pulū').slice(0, 2).map(entry => entry.tongan), ['pulū', 'pulu'])
-  assert.deepEqual(searchDictionary(entries, 'pulu').slice(0, 2).map(entry => entry.tongan), ['pulu', 'pulū'])
+  // Both meanings of pulu belong together. Typing the macron puts pulū (blue) first.
+  const top = query => searchDictionary(entries, query).slice(0, 3).map(entry => [entry.tongan, entry.english])
+  assert.deepEqual(top('pulū'), [['pulū', 'blue'], ['pulu', 'cow'], ['pulu', 'beef']])
+  assert.deepEqual(top('pulu'), [['pulu', 'cow'], ['pulu', 'beef'], ['pulū', 'blue']])
   // A hyphen or a space more or less: book-v0397 faka-Tonga, book-v0460 loto lahi.
   assert.equal(first('fakatonga').id, 'book-v0397')
   assert.equal(first('lotolahi').id, 'book-v0460')

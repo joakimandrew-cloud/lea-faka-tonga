@@ -92,7 +92,8 @@ export function readLessons(root = APP_ROOT) {
   return lessons
 }
 
-// Four previously verified examples now have a second spelling-identical row.
+// The first three rules disambiguate identical spellings. The last preserves
+// the Lesson 6 example that explicitly explains fale within the compound.
 // These are checks on the exact lines in the book, never a source of examples.
 // Changing either meaning, the competing row, the line or its text cancels the match.
 const REVIEWED_OVERLAPS = [
@@ -109,6 +110,16 @@ const REVIEWED_OVERLAPS = [
     owner: 'book-v0296', meaning: 'buy', other: 'add-0026', otherMeaning: 'to sell',
     lesson: 21,
     lines: { 82: "*'E lava 'e Pita 'o fakatau 'a e me'akái?* Can Pita buy the food?" },
+  },
+  {
+    owner: 'book-v0662', meaning: 'paper; a sheet of paper', other: 'add-0073', otherMeaning: 'pepper (seasoning)',
+    lesson: 46,
+    lines: { 121: "*la'i pepa*. a sheet/piece of paper" },
+  },
+  {
+    owner: 'book-v0126', meaning: 'house, building', other: 'cw-0359', otherMeaning: 'restaurant',
+    lesson: 6, component: 'fale',
+    lines: { 56: '*fale kai*. cafe, restaurant (lit. "house eat," a building for eating)' },
   },
 ]
 
