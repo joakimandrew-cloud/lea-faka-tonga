@@ -65,10 +65,11 @@ backbone	backbone	wl-body-032	backbone	meaning
 bad	bad	book-v0454	bad	meaning
 bag	bag	add-0060	bag	meaning
 bake	bake	book-v0040	bake	meaning
+ball	ball	add-0155	ball	meaning
 banana	banana	book-v0283	banana	meaning
 bank	bank	add-0055	bank	meaning
 basket	basket	book-v0161	basket	meaning
-bat	bat	add-0150	bat	meaning
+bat	bat	add-0150 | add-0163	bat | bat	meaning | meaning
 bathe	bathe	cw-0327	bathe	meaning
 be able	be-able	book-v0422	be able	meaning
 be able to	be-able-to	book-v0294	be able to	meaning
@@ -191,6 +192,7 @@ celebration	celebration	book-v0649	celebration	meaning
 cent	cent	book-v0282	cent	meaning
 certain	certain	book-v0311	certain	meaning
 chair	chair	book-v0508	chair	meaning
+champion	champion	add-0168	champion	meaning
 chance	chance	book-v0666	chance	meaning
 chase	chase	cw-0274	chase	meaning
 chat	chat	book-v0441	chat	meaning
@@ -217,6 +219,7 @@ close	close	book-v0036 | book-v0119	close | close	meaning | meaning
 closed	closed	cw-0136	closed	meaning
 clothes	clothes	book-v0177 | book-v0233	clothes | clothes	meaning | meaning
 cloud	cloud	add-0134	cloud	meaning
+club	club	add-0153	club	meaning
 coat	coat	book-v0234	coat	meaning
 coconut	coconut	book-v0374	coconut	meaning
 coconut scraper	coconut-scraper	add-0067	coconut scraper	meaning
@@ -233,6 +236,7 @@ command	command	cw-0148	command	meaning
 communicate	communicate	book-v0594 | cw-0348	communicate | communicate	meaning | meaning
 companion	companion	book-v0596	companion	meaning
 compass	compass	add-0117	compass	meaning
+competition	competition	add-0154	competition	meaning
 complete	complete	add-0101	to complete	meaning
 concerning	concerning	book-v0170	concerning	meaning
 conch	conch	add-0118	conch	meaning
@@ -260,6 +264,8 @@ covered in sweat	covered-in-sweat	cw-0188	covered in sweat	meaning
 cow	cow	book-v0333	cow	meaning
 cowardly	cowardly	book-v0458	cowardly	meaning
 create	create	book-v0426	create	meaning
+cricket	cricket	add-0162	cricket	meaning
+cricket bat	cricket-bat	add-0163	bat (for cricket)	search word
 crown	crown	cw-0355	crown	meaning
 cry	cry	book-v0063	cry	meaning
 cup	cup	book-v0116	cup	meaning
@@ -301,6 +307,7 @@ do	do	book-v0229 | cw-0147	do | do	meaning | meaning
 do thus to	do-thus-to	book-v0434	do thus to	meaning
 do with school	do-with-school	cw-0078	to do with school	meaning
 doctor	doctor	book-v0227	doctor	meaning
+dodge	dodge	add-0156	to dodge	meaning
 dog	dog	book-v0254	dog	meaning
 dollar	dollar	book-v0240	dollar	meaning
 don't	dont	book-v0108	don't	meaning
@@ -468,6 +475,7 @@ go	go	book-v0052 | book-v0067	go | go	meaning | meaning
 go back	go-back	book-v0054	go back	meaning
 go fishing	go-fishing	add-0123	to go fishing	meaning
 go forward	go-forward	cw-0043	go forward	meaning
+goal	goal	add-0158	goal	meaning
 goat	goat	wl-animal-014	goat	meaning
 God	god	cw-0077	God	meaning
 good	good	book-v0078 | book-v0218	good | good	meaning | meaning
@@ -669,6 +677,7 @@ look closely	look-closely	cw-0237	look closely	meaning
 look like	look-like	book-v0512	to look like	meaning
 loose	loose	cw-0132	loose	meaning
 lord	lord	book-v0324	lord	meaning
+lose	lose	add-0167	to lose	meaning
 lost	lost	add-0044	lost	meaning
 love	love	book-v0144	love	meaning
 love one another	love-one-another	book-v0589	love one another	meaning
@@ -836,6 +845,7 @@ peck repeatedly	peck-repeatedly	cw-0271	peck repeatedly	meaning
 peel	peel	add-0068	to peel	meaning
 peep	peep	cw-0237	peep	meaning
 pen	pen	add-0109	pen	meaning
+penalty	penalty	add-0157	penalty	meaning
 people	people	book-v0390	people	meaning
 pepper	pepper	add-0073	pepper	meaning
 perhaps	perhaps	book-v0472 | book-v0476 | book-v0554	perhaps | perhaps | perhaps	meaning | meaning | meaning
@@ -857,6 +867,7 @@ place of learning	place-of-learning	book-v0567	place of learning	meaning
 plank	plank	book-v0192	plank	meaning
 plant	plant	book-v0243 | book-v0446 | book-v0550	plant | plant | plant	meaning | meaning | meaning
 plantation	plantation	book-v0130	plantation	meaning
+play	play	cw-0366	to play	meaning
 please	please	book-v0111 | book-v0215	please | please	meaning | meaning
 please tell me	please-tell-me	book-v0475	please tell me	meaning
 plural	plural	cw-0104 | cw-0113	plural | plural	meaning | meaning
@@ -870,11 +881,13 @@ prayer	prayer	book-v0174	prayer	meaning
 preach	preach	book-v0514	to preach	meaning
 prepare	prepare	book-v0429	prepare	meaning
 price	price	add-0029	price	meaning
+prize	prize	add-0169	prize	meaning
 problem	problem	book-v0393	problem	meaning
 prosperous	prosperous	book-v0466	prosperous	meaning
 provided that	provided-that	book-v0383	provided that	meaning
 publish	publish	book-v0608	publish	meaning
 pull	pull	cw-0209	pull	meaning
+punishment	punishment	add-0157	punishment	meaning
 pupil	pupil	book-v0568	pupil	meaning
 push	push	cw-0228	push	meaning
 put	put	book-v0358	put	meaning
@@ -885,6 +898,8 @@ put to sleep	put-to-sleep	cw-0082	put to sleep	meaning
 question	question	book-v0010	question	meaning
 quick to anger	quick-to-anger	cw-0167	quick to anger	meaning
 quite big	quite-big	cw-0252	quite big	meaning
+race	race	add-0165	to race	meaning
+racket	racket	add-0161	racket	meaning
 radio	radio	add-0111	radio	meaning
 rain	rain	book-v0166	rain	meaning
 raise	raise	cw-0211	raise	meaning
@@ -916,6 +931,7 @@ rest	rest	book-v0659	rest	meaning
 restaurant	restaurant	cw-0359	restaurant	meaning
 return	return	book-v0054 | cw-0080	return | return	meaning | meaning
 reveal	reveal	book-v0438	reveal	meaning
+reward	reward	add-0169	reward	meaning
 rib	rib	wl-body-033	rib	meaning
 ribs	ribs	wl-body-033	ribs	meaning
 rice	rice	book-v0021	rice	meaning
@@ -971,6 +987,7 @@ send back	send-back	cw-0080	send back	meaning
 separated	separated	book-v0601	separated	meaning
 September	september	book-v0531	September	meaning
 sermon	sermon	book-v0514	sermon	meaning
+serve	serve	add-0159	to serve	meaning
 set	set	book-v0358	set	meaning
 seven	seven	book-v0188	seven	meaning
 shallow	shallow	add-0129	shallow	meaning
@@ -1040,6 +1057,8 @@ spin	spin	cw-0241	spin	meaning
 spine	spine	wl-body-032	spine	meaning
 spleen	spleen	wl-body-019	spleen	meaning
 split	split	book-v0187	split	meaning
+sport	sport	add-0151 | book-v0176	sport | game	meaning | search word
+sports	sports	add-0151	sport	search word
 spring up	spring-up	add-0004	spring up	meaning
 stamp	stamp	add-0113	stamp	meaning
 stand	stand	book-v0047 | book-v0580	stand | stand	meaning | meaning
@@ -1100,6 +1119,7 @@ taxi	taxi	add-0046	taxi	meaning
 tea	tea	book-v0083	tea	meaning
 teach	teach	book-v0005 | book-v0637	teach | teach	meaning | meaning
 teacher	teacher	book-v0157	teacher	meaning
+team	team	add-0152	team	meaning
 tear	tear	cw-0210	tear	meaning
 tears easily	tears-easily	cw-0176	tears easily	meaning
 teeth	teeth	book-v0033	teeth	meaning
@@ -1107,6 +1127,8 @@ telephone	telephone	add-0057	telephone	meaning
 tell	tell	book-v0369	tell	meaning
 tell a lie	tell-a-lie	book-v0664	tell a lie	meaning
 ten	ten	book-v0274	ten	meaning
+tennis	tennis	add-0160	tennis	meaning
+tennis racket	tennis-racket	add-0161	racket (for tennis)	search word
 test	test	book-v0483	test	meaning
 thank	thank	book-v0006 | cw-0232	thank | thank	meaning | meaning
 thank you	thank-you	book-v0217	congratulations, worthy of praise	search word
@@ -1266,9 +1288,11 @@ who	who	book-v0206	who	meaning
 who knows	who-knows	book-v0554	who knows	meaning
 whoever	whoever	book-v0381	whoever	meaning
 whole	whole	cw-0247	whole	meaning
+wicket	wicket	add-0164	wicket	meaning
 wife	wife	book-v0048	wife	meaning
 wilderness	wilderness	book-v0553	wilderness	meaning
 will	will	book-v0163	will	meaning
+win	win	add-0166	to win	meaning
 windy	windy	book-v0167	windy	meaning
 wish for	wish-for	book-v0470	wish for	meaning
 with	with	book-v0416	with	meaning

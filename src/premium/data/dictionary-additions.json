@@ -899,6 +899,120 @@
       "tongan": "peka",
       "english": "flying fox, bat (animal)",
       "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0151",
+      "tongan": "sipoti",
+      "english": "sport",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0152",
+      "tongan": "timi",
+      "english": "team",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0153",
+      "tongan": "kalapu",
+      "english": "club (an association)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0154",
+      "tongan": "feʻauhi",
+      "english": "competition",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0155",
+      "tongan": "foʻi pulu",
+      "english": "ball (for sport)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0156",
+      "tongan": "kalo",
+      "english": "to dodge (move aside)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0157",
+      "tongan": "tautea",
+      "english": "penalty, punishment",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0158",
+      "tongan": "kolo",
+      "english": "goal (in football)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0159",
+      "tongan": "teka",
+      "english": "to serve (in tennis)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0160",
+      "tongan": "tenisi",
+      "english": "tennis",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0161",
+      "tongan": "pate",
+      "english": "racket (for tennis)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0162",
+      "tongan": "kilikiti",
+      "english": "cricket (the sport)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0163",
+      "tongan": "pate",
+      "english": "bat (for cricket)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0164",
+      "tongan": "kolo",
+      "english": "wicket (in cricket)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0165",
+      "tongan": "lova",
+      "english": "to race",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0166",
+      "tongan": "ikuna",
+      "english": "to win",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0167",
+      "tongan": "foʻi",
+      "english": "to lose (a contest)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0168",
+      "tongan": "hau",
+      "english": "champion",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0169",
+      "tongan": "pale",
+      "english": "prize, reward",
+      "part_of_speech": "noun"
     }
   ]
 }

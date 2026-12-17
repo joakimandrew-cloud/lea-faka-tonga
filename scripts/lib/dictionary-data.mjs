@@ -95,7 +95,7 @@ export function readLessons(root = APP_ROOT) {
 // These rules distinguish identical spellings in specific printed examples.
 // The Lesson 6 rule also keeps the line explaining fale in a compound.
 // These are checks on the exact lines in the book, never a source of examples.
-// Changing either meaning, the competing row, the line or its text cancels the match.
+// Changing any meaning, the competing rows, the line or its text cancels the match.
 const REVIEWED_OVERLAPS = [
   {
     owner: 'book-v0265', meaning: 'and (in compound numbers)', other: 'cw-0358', otherMeaning: 'bread',
@@ -148,6 +148,19 @@ const REVIEWED_OVERLAPS = [
     owner: 'book-v0193', meaning: 'month', other: 'cw-0364', otherMeaning: 'moon',
     lesson: 11,
     lines: { 169: "*'I he māhina feé?* In which month?" },
+  },
+  {
+    owner: 'book-v0128', meaning: 'town',
+    others: [
+      { id: 'add-0158', meaning: 'goal (in football)' },
+      { id: 'add-0164', meaning: 'wicket (in cricket)' },
+    ],
+    lesson: 6,
+    lines: {
+      34: "*Na'a mau ngāue 'i kolo.* We worked in town.",
+      86: "*'Oku mau ngāue 'i kolo.* We work in town.",
+      145: "*Na'á ku 'i kolo.* I was in town. (Lit. \"Was-I in town\")",
+    },
   },
 ]
 

@@ -106,12 +106,17 @@ test('plain forms share an address while marked spellings and earlier meanings s
 })
 
 test('the three alternate English lookups find the same senses and the same pages', () => {
-  for (const [q, id] of [['stream', 'add-0141'], ['lawn grass', 'add-0147'], ['bat', 'add-0150']]) {
+  for (const [q, id] of [['stream', 'add-0141'], ['lawn grass', 'add-0147']]) {
     assert.deepEqual(ids(q), [id])
     assert.equal(search(q).fallback, null)
     assert.equal(english(q).entries[0], word(id))
     assert.equal(search(q).matches[0].wordHref, word(id).path)
   }
+  // The animal remains the original English entry. Search also finds the cricket bat.
+  assert.deepEqual(ids('bat'), ['add-0163', 'add-0150'])
+  assert.equal(search('bat').fallback, null)
+  assert.deepEqual(english('bat').entries.map(entry => entry.id), ['add-0150', 'add-0163'])
+  assert.equal(search('bat').matches[1].wordHref, word('add-0150').path)
 })
 
 test('the sun credits its workbook, the moon and island credit the printed lesson, with no borrowed examples', () => {

@@ -30,7 +30,7 @@ test('all 649 course rows, all 92 word-list rows, every course word and every ad
   assert.equal(vocabulary.length, 649)
   assert.equal(wordLists.entries.length, 92)
   assert.equal(wordLists.entries.filter(row => !row.course_id).length, 71)
-  assert.equal(additions.entries.length, 150)
+  assert.equal(additions.entries.length, 169)
   assert.ok(courseWords.entries.length > 0)
   const landings = new Map()
   for (const page of index.pages) for (const id of page.rowIds) landings.set(id, [...(landings.get(id) || []), page.slug])
@@ -454,6 +454,13 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     ['add-0143', 'teleʻa'], ['add-0144', 'ʻoneʻone'], ['add-0145', 'mofuike'],
     ['add-0146', 'vaotā'], ['add-0147', 'musie'], ['add-0148', 'kaka'],
     ['add-0149', 'kakā'], ['add-0150', 'peka'],
+    ['add-0151', 'sipoti'], ['add-0152', 'timi'], ['add-0153', 'kalapu'],
+    ['add-0154', 'feʻauhi'], ['add-0155', 'foʻi pulu'], ['add-0156', 'kalo'],
+    ['add-0157', 'tautea'], ['add-0158', 'kolo'], ['add-0159', 'teka'],
+    ['add-0160', 'tenisi'], ['add-0161', 'pate'], ['add-0162', 'kilikiti'],
+    ['add-0163', 'pate'], ['add-0164', 'kolo'], ['add-0165', 'lova'],
+    ['add-0166', 'ikuna'], ['add-0167', 'foʻi'], ['add-0168', 'hau'],
+    ['add-0169', 'pale'],
   ])
   const labels = new Set(vocabulary.map(row => row.part_of_speech))
   const originalRows = [...vocabulary, ...wordLists.entries, ...courseWords.entries]
@@ -472,8 +479,11 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     'add-0073': [['book-v0662', 'paper; a sheet of paper', 'pepper (seasoning)']],
     'add-0097': [['book-v0640', 'collect, gather', 'to add (numbers)']],
     'add-0102': [['book-v0173', 'read', 'to count']],
+    'add-0158': [['book-v0128', 'town', 'goal (in football)']],
+    'add-0164': [['book-v0128', 'town', 'wicket (in cricket)']],
+    'add-0167': [['book-v0272', 'piece, individual item', 'to lose (a contest)']],
   }
-  // Only ʻuhila and mamaha have two added senses. Check every sense and its role.
+  // Check every repeated spelling, meaning and role in the additions.
   const spellings = Map.groupBy(additions.entries, row => markedKey(row.tongan))
   const repeated = [...spellings.values()].filter(group => group.length > 1)
   assert.deepEqual(repeated, [
@@ -484,6 +494,14 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     [
       { id: 'add-0129', tongan: 'mamaha', english: 'shallow (of water)', part_of_speech: 'adjective' },
       { id: 'add-0132', tongan: 'mamaha', english: 'low tide (the tide is out)', part_of_speech: 'verb' },
+    ],
+    [
+      { id: 'add-0158', tongan: 'kolo', english: 'goal (in football)', part_of_speech: 'noun' },
+      { id: 'add-0164', tongan: 'kolo', english: 'wicket (in cricket)', part_of_speech: 'noun' },
+    ],
+    [
+      { id: 'add-0161', tongan: 'pate', english: 'racket (for tennis)', part_of_speech: 'noun' },
+      { id: 'add-0163', tongan: 'pate', english: 'bat (for cricket)', part_of_speech: 'noun' },
     ],
   ])
   for (const row of additions.entries) {
@@ -539,7 +557,9 @@ test('the added words: their own data file, their own pages, a label, no lesson 
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
   const shared = additions.entries.filter(row => without.pageBySlug.has(wordSlug(row.tongan)))
   // Distinct marked forms can share an address, including ʻau/aʻu and tau/taʻu.
-  assert.deepEqual(shared.map(row => row.id), ['add-0011', ...Object.keys(otherSenses), 'add-0076', 'add-0087', 'add-0110', 'add-0119', 'add-0124'].sort())
+  assert.deepEqual(shared.map(row => row.id), [
+    'add-0011', ...Object.keys(otherSenses), 'add-0076', 'add-0087', 'add-0110', 'add-0119', 'add-0124', 'add-0168',
+  ].sort())
   assert.equal(index.rowPage.size - without.rowPage.size, additions.entries.length)
   // Kaka and kakā have distinct marks and share one address. Check this exact collision.
   const spellingsBySlug = Map.groupBy([...spellings.keys()], wordSlug)
@@ -560,6 +580,7 @@ test('English search words are tied to rows the dictionary already has, each wit
     'thank you book-v0217', 'rugby add-0016', 'postage stamp add-0113',
     'conch shell add-0118', 'ocean current add-0119', 'fishing add-0123',
     'fishing net add-0126', 'drop anchor add-0133', 'lawn grass add-0147',
+    'sport book-v0176', 'sports add-0151', 'tennis racket add-0161', 'cricket bat add-0163',
   ])
   // The app's file holds the word and its row ids; the support of each tie is in the evidence file.
   assert.deepEqual(Object.keys(englishKeys), ['keys'])
@@ -610,9 +631,11 @@ test('English search words are tied to rows the dictionary already has, each wit
   assert.ok(unused)
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
   assert.deepEqual(index.english.filter(page => !without.englishBySlug.has(page.slug)).map(page => page.slug),
-    ['bye', 'conch-shell', 'drop-anchor', 'fishing', 'fishing-net', 'greeting',
-      'hi', 'lawn-grass', 'ocean-current', 'postage-stamp', 'rugby', 'thank-you'])
-  assert.equal(index.english.length - without.english.length, 12)
+    ['bye', 'conch-shell', 'cricket-bat', 'drop-anchor', 'fishing', 'fishing-net', 'greeting',
+      'hi', 'lawn-grass', 'ocean-current', 'postage-stamp', 'rugby', 'sports', 'tennis-racket', 'thank-you'])
+  assert.equal(index.english.length - without.english.length, 15)
+  assert.deepEqual(without.englishBySlug.get('sport').entries.map(entry => entry.id), ['add-0151'])
+  assert.deepEqual(index.englishBySlug.get('sport').entries.map(entry => entry.id), ['add-0151', 'book-v0176'])
   // A tie to a row that is not there is refused.
   assert.throws(() => buildDictionaryIndex({ ...rest, englishKeys: { keys: [{ english: 'hi', rows: ['book-v9999'] }] }, examples: storedExamples }), /not an entry/)
   assert.equal(vocabulary.some(row => /\bhi\b|\bbye\b/i.test(row.english)), false, 'book-vocabulary.json is not edited: no row has "hi" or "bye" as a word')

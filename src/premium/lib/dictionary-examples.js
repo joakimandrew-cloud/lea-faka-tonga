@@ -173,10 +173,15 @@ export function selectExamples({ rows, lessons, max = MAX_EXAMPLES, reviewedOver
       const tokens = tokenise(pair.tongan)
       const hits = []
       for (const row of known) for (const start of occurrences(tokens, row.words)) hits.push({ row, start, length: row.words.length })
-      const reviewed = (row, peer, component) => reviewedOverlaps.some(rule =>
-        rule.component === component && rule.lesson === lesson && rule.lines[pair.line] === pair.printed
-        && rule.owner === row.id && rule.meaning === row.english
-        && rule.other === peer.id && rule.otherMeaning === peer.english)
+      const reviewed = (row, peers, component) => reviewedOverlaps.some(rule => {
+        if (rule.component !== component || rule.lesson !== lesson || rule.lines[pair.line] !== pair.printed
+          || rule.owner !== row.id || rule.meaning !== row.english) return false
+        // All the competing senses must be covered by one review of this printed line.
+        const expected = rule.others ?? [{ id: rule.other, meaning: rule.otherMeaning }]
+        return peers.length === expected.length && new Set(peers.map(hit => hit.row.id)).size === peers.length
+          && new Set(expected.map(item => item.id)).size === expected.length
+          && peers.every(hit => expected.some(item => item.id === hit.row.id && item.meaning === hit.row.english))
+      })
       for (const hit of hits) {
         if (hit.row.lesson !== lesson) continue
         // A phrase line that is only the word itself is its gloss, not a use of it.
@@ -186,13 +191,12 @@ export function selectExamples({ rows, lessons, max = MAX_EXAMPLES, reviewedOver
         if (covering.length) {
           const [phrase] = covering
           if (covering.length !== 1 || pair.kind !== 'phrase' || phrase.length !== tokens.length
-            || phrase.row.lesson !== lesson || !reviewed(hit.row, phrase.row, hit.row.words.join(' '))) continue
+            || phrase.row.lesson !== lesson || !reviewed(hit.row, [phrase], hit.row.words.join(' '))) continue
         }
         const overlaps = hits.filter(other => other.row.id !== hit.row.id && other.row.slug === hit.row.slug)
         if (overlaps.length) {
-          const [peer] = overlaps
-          if (overlaps.length !== 1 || peer.start !== hit.start || peer.length !== hit.length) continue
-          if (!reviewed(hit.row, peer.row)) continue
+          if (overlaps.some(peer => peer.start !== hit.start || peer.length !== hit.length)) continue
+          if (!reviewed(hit.row, overlaps)) continue
         }
         if (hit.row.senses.length && !meaningShowsIn(hit.row.senses, pair.english)) continue
         const list = candidates.get(hit.row.id) || []

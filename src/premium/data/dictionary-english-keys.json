@@ -47,6 +47,22 @@
     {
       "english": "lawn grass",
       "rows": ["add-0147"]
+    },
+    {
+      "english": "sport",
+      "rows": ["book-v0176"]
+    },
+    {
+      "english": "sports",
+      "rows": ["add-0151"]
+    },
+    {
+      "english": "tennis racket",
+      "rows": ["add-0161"]
+    },
+    {
+      "english": "cricket bat",
+      "rows": ["add-0163"]
     }
   ]
 }

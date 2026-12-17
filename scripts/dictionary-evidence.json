@@ -1054,6 +1054,140 @@
         "Shumway, Intensive Course in Tongan, Glossary, p. 698, peka",
         "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 85 counting from 1"
       ]
+    },
+    {
+      "id": "add-0151",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 432, headword sipoti",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1326 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0152",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 481, headword timi",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1440 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0153",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 248, headword kalapu¹",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 675, kalapu"
+      ]
+    },
+    {
+      "id": "add-0154",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 184, headword feʻauhi",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 662, feʻauhi"
+      ]
+    },
+    {
+      "id": "add-0155",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 421, headword pulu⁴, usual form foʻi pulu",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, foʻi pulu"
+      ]
+    },
+    {
+      "id": "add-0156",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 249, headword kalo",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, kalo"
+      ]
+    },
+    {
+      "id": "add-0157",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 730, headword penalty, noun tautea",
+        "Churchward, Tongan Dictionary (1959), p. 469, headword tautea",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, tautea"
+      ]
+    },
+    {
+      "id": "add-0158",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 270, headword kolo³",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 679, kolo"
+      ]
+    },
+    {
+      "id": "add-0159",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 476, headword teka¹",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, teka"
+      ]
+    },
+    {
+      "id": "add-0160",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 478, headword tenisi",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 708, tenisi"
+      ]
+    },
+    {
+      "id": "add-0161",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 404, headword pate³",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, pate"
+      ]
+    },
+    {
+      "id": "add-0162",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 264, headword kilikiti",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 325 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0163",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 404, headword pate³",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, pate"
+      ]
+    },
+    {
+      "id": "add-0164",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 270, headword kolo³",
+        "Shumway, Intensive Course in Tongan, Word List J, p. 648, kolo"
+      ]
+    },
+    {
+      "id": "add-0165",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 306, headword lova¹",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 685, lova"
+      ]
+    },
+    {
+      "id": "add-0166",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 240, headword ikuna",
+        "Shumway, Intensive Course in Tongan, Word List C, p. 638, ikuna"
+      ]
+    },
+    {
+      "id": "add-0167",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 197, headword foʻi²",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 664, foʻi"
+      ]
+    },
+    {
+      "id": "add-0168",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 213, headword hau⁴",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 668, hau"
+      ]
+    },
+    {
+      "id": "add-0169",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 400, headword pale¹",
+        "Shumway, Intensive Course in Tongan, Word List C, p. 639, pale"
+      ]
     }
   ],
   "courseWords": [
@@ -3823,6 +3957,13 @@
         "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 698 counting from 1",
         "Shumway, Intensive Course in Tongan, Glossary, p. 692, motu"
       ]
+    },
+    {
+      "id": "cw-0366",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 536, headword vaʻinga",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 715, vaʻinga"
+      ]
     }
   ],
   "englishKeys": [
@@ -3926,6 +4067,38 @@
       "support": {
         "source": "Churchward, Tongan Dictionary (1959)",
         "location": "p. 372, musie, grass of a lawn"
+      }
+    },
+    {
+      "english": "sport",
+      "row": "book-v0176",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 784, sport, vaʻinga. Also Lesson 27, comparison of study and sport"
+      }
+    },
+    {
+      "english": "sports",
+      "row": "add-0151",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 784, sports, sipoti"
+      }
+    },
+    {
+      "english": "tennis racket",
+      "row": "add-0161",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 404, pate³, tennis equipment"
+      }
+    },
+    {
+      "english": "cricket bat",
+      "row": "add-0163",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 404, pate³, cricket equipment"
       }
     }
   ]
