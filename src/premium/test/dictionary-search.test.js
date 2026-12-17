@@ -256,5 +256,22 @@ test('an English search word finds its row as a whole-word match, and the row sh
   assert.equal(postage.fallback, null)
   assert.equal(postage.matches[0].english, 'stamp (for postage)')
   assert.deepEqual(searchDictionaryDetailed(plainEntries, 'postage stamp').fallback?.words, ['stamp'])
-  assert.equal(entries.filter(entry => entry.searchWords).length, 6)
+  for (const [query, id, words] of [
+    ['conch shell', 'add-0118', ['conch']],
+    ['ocean current', 'add-0119', ['ocean', 'current']],
+    ['fishing net', 'add-0126', ['fishing', 'net']],
+    ['drop anchor', 'add-0133', ['anchor']],
+  ]) {
+    const result = searchDictionaryDetailed(entries, query)
+    assert.equal(result.matches[0].id, id, query)
+    assert.equal(result.fallback, null, query)
+    assert.deepEqual(searchDictionaryDetailed(plainEntries, query).fallback?.words, words, query)
+  }
+  // "Go fishing" already matches the single word. The key also gives "fishing"
+  // its own English page, and the action must still outrank the fishing net.
+  assert.deepEqual(ids(searchDictionaryDetailed(plainEntries, 'fishing').matches), ['add-0123'])
+  const fishing = searchDictionaryDetailed(entries, 'fishing')
+  assert.equal(fishing.fallback, null)
+  assert.deepEqual(ids(fishing.matches), ['add-0123', 'add-0126'])
+  assert.equal(entries.filter(entry => entry.searchWords).length, 11)
 })

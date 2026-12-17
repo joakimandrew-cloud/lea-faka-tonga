@@ -23,6 +23,26 @@
     {
       "english": "postage stamp",
       "rows": ["add-0113"]
+    },
+    {
+      "english": "conch shell",
+      "rows": ["add-0118"]
+    },
+    {
+      "english": "ocean current",
+      "rows": ["add-0119"]
+    },
+    {
+      "english": "fishing",
+      "rows": ["add-0123"]
+    },
+    {
+      "english": "fishing net",
+      "rows": ["add-0126"]
+    },
+    {
+      "english": "drop anchor",
+      "rows": ["add-0133"]
     }
   ]
 }

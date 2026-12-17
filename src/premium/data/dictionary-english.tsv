@@ -26,6 +26,7 @@ almighty	almighty	cw-0256	almighty	meaning
 almost	almost	book-v0351	almost	meaning
 although	although	book-v0380	although	meaning
 American	american	cw-0343	American	meaning
+anchor	anchor	add-0133	to anchor	meaning
 and	and	book-v0107 | book-v0222 | book-v0265	and | and | and	meaning | meaning | meaning
 and then	and-then	book-v0222	and then	meaning
 angle	angle	cw-0341	angle	meaning
@@ -129,6 +130,7 @@ blackboard	blackboard	add-0100	blackboard	meaning
 blood	blood	wl-body-056	blood	meaning
 blood-coloured	blood-coloured	cw-0272	blood-coloured	meaning
 blood vessel	blood-vessel	wl-body-029 | wl-body-035	blood vessel | blood vessel	meaning | meaning
+blowhole	blowhole	add-0114	blowhole	meaning
 blue	blue	book-v0023 | wl-colour-003	blue | blue	meaning | meaning
 board	board	book-v0192 | book-v0661	board | board	meaning | meaning
 boat	boat	book-v0154	boat	meaning
@@ -174,6 +176,7 @@ calf	calf	wl-body-018	calf	meaning
 call	call	book-v0262	call	meaning
 can	can	cw-0042	can	meaning
 can carry	can-carry	cw-0351	can carry	meaning
+canoe	canoe	add-0115	canoe	meaning
 car	car	book-v0482	car	meaning
 care for	care-for	book-v0211	care for	meaning
 careless	careless	cw-0144	careless	meaning
@@ -200,6 +203,7 @@ child	child	book-v0334	child	meaning
 children	children	book-v0208 | book-v0286	children | children	meaning | meaning
 chin	chin	wl-body-042	chin	meaning
 choose	choose	book-v0372	choose	meaning
+choppy	choppy	add-0116	choppy	meaning
 church	church	book-v0131	church	meaning
 church service	church-service	book-v0174	church service	meaning
 class	class	cw-0096	class	meaning
@@ -225,8 +229,11 @@ coming	coming	book-v0525	coming	meaning
 command	command	cw-0148	command	meaning
 communicate	communicate	book-v0594 | cw-0348	communicate | communicate	meaning | meaning
 companion	companion	book-v0596	companion	meaning
+compass	compass	add-0117	compass	meaning
 complete	complete	add-0101	to complete	meaning
 concerning	concerning	book-v0170	concerning	meaning
+conch	conch	add-0118	conch	meaning
+conch shell	conch-shell	add-0118	conch (the shell)	search word
 confirm	confirm	book-v0439	confirm	meaning
 confused	confused	book-v0618	confused	meaning
 congratulations	congratulations	book-v0217	congratulations	meaning
@@ -253,6 +260,7 @@ create	create	book-v0426	create	meaning
 crown	crown	cw-0355	crown	meaning
 cry	cry	book-v0063	cry	meaning
 cup	cup	book-v0116	cup	meaning
+current	current	add-0119	current	meaning
 currently	currently	cw-0044	currently	meaning
 customer	customer	add-0058	customer	meaning
 cyclone	cyclone	book-v0665	cyclone	meaning
@@ -266,6 +274,7 @@ death	death	cw-0138	death	meaning
 December	december	book-v0534	December	meaning
 decide upon	decide-upon	book-v0417	to decide upon	meaning
 decorate	decorate	cw-0093	decorate	meaning
+deep	deep	add-0120	deep	meaning
 deliver	deliver	cw-0348	deliver	meaning
 densely populated	densely-populated	cw-0169	densely populated	meaning
 desire	desire	book-v0470	desire	meaning
@@ -282,6 +291,7 @@ discuss	discuss	cw-0134	discuss	meaning
 dissatisfied	dissatisfied	book-v0543	dissatisfied	meaning
 distance	distance	book-v0406	to distance	meaning
 distant	distant	book-v0411	distant	meaning
+dive	dive	add-0121	to dive	meaning
 divide	divide	book-v0195	divide	meaning
 divide up completely	divide-up-completely	cw-0094	divide up completely	meaning
 do	do	book-v0229 | cw-0147	do | do	meaning | meaning
@@ -295,9 +305,11 @@ door	door	book-v0117	door	meaning
 dormitory	dormitory	book-v0145	dormitory	meaning
 downward	downward	book-v0355	downward	meaning
 dream	dream	book-v0657	dream	meaning
+drift	drift	add-0122	to drift	meaning
 drink	drink	book-v0057	drink	meaning
 drink kava together	drink-kava-together	cw-0346	drink kava together	meaning
 drive	drive	add-0045	to drive	meaning
+drop anchor	drop-anchor	add-0133	to anchor (a boat)	search word
 duck	duck	wl-animal-005	duck	meaning
 dust	dust	cw-0156	dust	meaning
 dusty	dusty	cw-0157	dusty	meaning
@@ -388,6 +400,8 @@ firm	firm	cw-0076	firm	meaning
 first	first	book-v0263 | book-v0444 | cw-0135	first | first | first	meaning | meaning | meaning
 first of all	first-of-all	book-v0535	first of all	meaning
 fish	fish	book-v0076	fish	meaning
+fishing	fishing	add-0123	to go fishing	search word
+fishing net	fishing-net	add-0126	net (for catching fish)	search word
 five	five	book-v0034	five	meaning
 fix	fix	book-v0401 | cw-0125	to fix | fix	meaning | meaning
 flee	flee	cw-0129	flee	meaning
@@ -444,6 +458,7 @@ give preference to	give-preference-to	cw-0235	give preference to	meaning
 give thanks	give-thanks	book-v0006	give thanks	meaning
 go	go	book-v0052 | book-v0067	go | go	meaning | meaning
 go back	go-back	book-v0054	go back	meaning
+go fishing	go-fishing	add-0123	to go fishing	meaning
 go forward	go-forward	cw-0043	go forward	meaning
 goat	goat	wl-animal-014	goat	meaning
 God	god	cw-0077	God	meaning
@@ -493,6 +508,7 @@ heron	heron	wl-animal-003	heron	meaning
 hers	hers	cw-0098 | cw-0105 | cw-0114 | cw-0118	hers | hers | hers | hers	meaning | meaning | meaning | meaning
 hesitate	hesitate	book-v0609	hesitate	meaning
 hi	hi	book-v0025	hello, greetings	search word
+high tide	high-tide	add-0124	high tide	meaning
 hinder	hinder	book-v0654	to hinder	meaning
 his	his	cw-0026 | cw-0098 | cw-0105 | cw-0114 | cw-0118 | cw-0151 | cw-0301 | cw-0311	his | his | his | his | his | his | his | his	meaning | meaning | meaning | meaning | meaning | meaning | meaning | meaning
 his or her	his-or-her	cw-0034 | cw-0064 | cw-0302 | cw-0321	his or her | his or her | his or her | his or her	meaning | meaning | meaning | meaning
@@ -644,6 +660,7 @@ lord	lord	book-v0324	lord	meaning
 lost	lost	add-0044	lost	meaning
 love	love	book-v0144	love	meaning
 love one another	love-one-another	book-v0589	love one another	meaning
+low tide	low-tide	add-0132	low tide	meaning
 lower belly	lower-belly	wl-body-040	lower belly	meaning
 lukewarm	lukewarm	cw-0257	lukewarm	meaning
 lungs	lungs	wl-body-046	lungs	meaning
@@ -670,6 +687,7 @@ many	many	book-v0288 | book-v0386	many | many	meaning | meaning
 map	map	add-0052	map	meaning
 March	march	book-v0527	March	meaning
 market	market	book-v0493	market	meaning
+mast	mast	add-0125	mast	meaning
 mat	mat	book-v0158	mat	meaning
 may	may	book-v0473 | book-v0485 | book-v0528 | cw-0042	may | may | May | may	meaning | meaning | meaning | meaning
 medicine	medicine	add-0031	medicine	meaning
@@ -714,6 +732,7 @@ nearly	nearly	book-v0351	nearly	meaning
 neck	neck	wl-body-011	neck	meaning
 need	need	book-v0159	need	meaning
 nervous	nervous	add-0038	nervous	meaning
+net	net	add-0126	net	meaning
 nevertheless	nevertheless	book-v0383	nevertheless	meaning
 new	new	book-v0248	new	meaning
 news	news	book-v0647	news	meaning
@@ -736,9 +755,11 @@ not yet	not-yet	book-v0305	not yet	meaning
 November	november	book-v0529	November	meaning
 now	now	book-v0043	now	meaning
 nurse	nurse	add-0030	nurse	meaning
+oar	oar	add-0127	oar	meaning
 observe	observe	book-v0424	observe	meaning
 occur	occur	book-v0639	occur	meaning
 ocean	ocean	book-v0132	ocean	meaning
+ocean current	ocean-current	add-0119	current (in the sea)	search word
 October	october	book-v0523	October	meaning
 of mine	of-mine	cw-0288	of mine	meaning
 of one's	of-ones	cw-0288	of one's	meaning
@@ -779,6 +800,7 @@ overcast	overcast	cw-0263	overcast	meaning
 oversleep	oversleep	book-v0602	oversleep	meaning
 overstay	overstay	cw-0221	overstay	meaning
 pack	pack	cw-0146	pack	meaning
+paddle	paddle	add-0127	paddle	meaning
 page	page	add-0108	page	meaning
 paint	paint	add-0009	to paint	meaning
 paper	paper	book-v0662	paper	meaning
@@ -892,6 +914,7 @@ room	room	book-v0236	room	meaning
 root	root	cw-0190	root	meaning
 rope	rope	book-v0641	rope	meaning
 rough	rough	cw-0155	rough	meaning
+row	row	add-0128	to row	meaning
 royal	royal	cw-0344	royal	meaning
 rubbish	rubbish	add-0095	rubbish	meaning
 rugby	rugby	add-0016	football	search word
@@ -932,10 +955,12 @@ September	september	book-v0531	September	meaning
 sermon	sermon	book-v0514	sermon	meaning
 set	set	book-v0358	set	meaning
 seven	seven	book-v0188	seven	meaning
+shallow	shallow	add-0129	shallow	meaning
 share	share	book-v0581	share	meaning
 shark	shark	add-0011	shark	meaning
 sheep	sheep	wl-animal-013	sheep	meaning
 sheet of paper	sheet-of-paper	book-v0662	a sheet of paper	meaning
+shellfish	shellfish	add-0130	shellfish	meaning
 shin	shin	wl-body-030	shin	meaning
 ship	ship	book-v0154	ship	meaning
 shirt	shirt	book-v0284	shirt	meaning
@@ -955,6 +980,7 @@ side	side	book-v0500	side	meaning
 since	since	book-v0519	since	meaning
 sinew	sinew	wl-body-064	sinew	meaning
 sing	sing	book-v0056	sing	meaning
+sink	sink	add-0131	to sink	meaning
 sister	sister	add-0021	sister	meaning
 sit	sit	book-v0062	sit	meaning
 sit down	sit-down	book-v0133	sit down	meaning

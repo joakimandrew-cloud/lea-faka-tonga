@@ -677,6 +677,126 @@
       "tongan": "sitapa",
       "english": "stamp (for postage)",
       "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0114",
+      "tongan": "pupuʻa",
+      "english": "blowhole (in a reef)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0115",
+      "tongan": "pōpao",
+      "english": "canoe",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0116",
+      "tongan": "hou",
+      "english": "choppy (of the sea)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0117",
+      "tongan": "kāpasa",
+      "english": "compass (for navigation)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0118",
+      "tongan": "keleʻa",
+      "english": "conch (the shell)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0119",
+      "tongan": "ʻau",
+      "english": "current (in the sea)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0120",
+      "tongan": "loloto",
+      "english": "deep (of water)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0121",
+      "tongan": "uku",
+      "english": "to dive (under water)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0122",
+      "tongan": "tēkina",
+      "english": "to drift (on the water)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0123",
+      "tongan": "toutai",
+      "english": "to go fishing",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0124",
+      "tongan": "tau",
+      "english": "high tide (the tide is fully in)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0125",
+      "tongan": "fanā",
+      "english": "mast (on a boat)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0126",
+      "tongan": "kupenga",
+      "english": "net (for catching fish)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0127",
+      "tongan": "fohe",
+      "english": "paddle, oar",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0128",
+      "tongan": "ʻaʻalo",
+      "english": "to row (a boat)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0129",
+      "tongan": "mamaha",
+      "english": "shallow (of water)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0130",
+      "tongan": "fingota",
+      "english": "shellfish (and other sea life)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0131",
+      "tongan": "ngoto",
+      "english": "to sink (in water)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0132",
+      "tongan": "mamaha",
+      "english": "low tide (the tide is out)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0133",
+      "tongan": "lī taula",
+      "english": "to anchor (a boat)",
+      "part_of_speech": "verb phrase"
     }
   ]
 }
