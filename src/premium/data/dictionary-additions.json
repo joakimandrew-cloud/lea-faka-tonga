@@ -449,6 +449,132 @@
       "tongan": "mahi",
       "english": "sour (taste)",
       "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0076",
+      "tongan": "koa",
+      "english": "soap",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0077",
+      "tongan": "taueli",
+      "english": "towel (also spelled tauveli)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0078",
+      "tongan": "tauveli",
+      "english": "towel (also spelled taueli)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0079",
+      "tongan": "kane",
+      "english": "bucket",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0080",
+      "tongan": "polosi",
+      "english": "brush (tool)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0081",
+      "tongan": "helu",
+      "english": "comb (for hair)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0082",
+      "tongan": "sioʻata",
+      "english": "mirror",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0083",
+      "tongan": "sū",
+      "english": "shoe",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0084",
+      "tongan": "piva",
+      "english": "skirt",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0085",
+      "tongan": "talausese",
+      "english": "trousers",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0086",
+      "tongan": "fakamalu",
+      "english": "umbrella",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0087",
+      "tongan": "kī",
+      "english": "key (for a lock)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0088",
+      "tongan": "ʻuhila",
+      "english": "electricity",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0089",
+      "tongan": "maama",
+      "english": "lamp",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0090",
+      "tongan": "pilo",
+      "english": "pillow",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0091",
+      "tongan": "molū",
+      "english": "soft (to the touch)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0092",
+      "tongan": "longoaʻa",
+      "english": "noisy",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0093",
+      "tongan": "faliki",
+      "english": "floor (of a room)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0094",
+      "tongan": "tafi",
+      "english": "to sweep (using a broom)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0095",
+      "tongan": "veve",
+      "english": "rubbish, garbage",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0096",
+      "tongan": "maha",
+      "english": "empty (no liquid left)",
+      "part_of_speech": "adjective"
     }
   ]
 }

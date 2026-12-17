@@ -30,7 +30,7 @@ test('all 649 course rows, all 92 word-list rows, every course word and every ad
   assert.equal(vocabulary.length, 649)
   assert.equal(wordLists.entries.length, 92)
   assert.equal(wordLists.entries.filter(row => !row.course_id).length, 71)
-  assert.equal(additions.entries.length, 75)
+  assert.equal(additions.entries.length, 96)
   assert.ok(courseWords.entries.length > 0)
   const landings = new Map()
   for (const page of index.pages) for (const id of page.rowIds) landings.set(id, [...(landings.get(id) || []), page.slug])
@@ -428,6 +428,13 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     ['add-0067', 'hakalo'], ['add-0068', 'tele'], ['add-0069', 'vau'],
     ['add-0070', 'fio'], ['add-0071', 'fakalili'], ['add-0072', 'ʻumu'],
     ['add-0073', 'pepa'], ['add-0074', 'melie'], ['add-0075', 'mahi'],
+    ['add-0076', 'koa'], ['add-0077', 'taueli'], ['add-0078', 'tauveli'],
+    ['add-0079', 'kane'], ['add-0080', 'polosi'], ['add-0081', 'helu'],
+    ['add-0082', 'sioʻata'], ['add-0083', 'sū'], ['add-0084', 'piva'],
+    ['add-0085', 'talausese'], ['add-0086', 'fakamalu'], ['add-0087', 'kī'],
+    ['add-0088', 'ʻuhila'], ['add-0089', 'maama'], ['add-0090', 'pilo'],
+    ['add-0091', 'molū'], ['add-0092', 'longoaʻa'], ['add-0093', 'faliki'],
+    ['add-0094', 'tafi'], ['add-0095', 'veve'], ['add-0096', 'maha'],
   ])
   const labels = new Set(vocabulary.map(row => row.part_of_speech))
   const originalRows = [...vocabulary, ...wordLists.entries, ...courseWords.entries]
@@ -498,7 +505,8 @@ test('the added words: their own data file, their own pages, a label, no lesson 
   assert.ok(unused)
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
   const shared = additions.entries.filter(row => without.pageBySlug.has(wordSlug(row.tongan)))
-  assert.deepEqual(shared.map(row => row.id), ['add-0011', ...Object.keys(otherSenses)])
+  // These spelling pairs share a URL and differ by their macron (koa/koā and kī/ki).
+  assert.deepEqual(shared.map(row => row.id), ['add-0011', ...Object.keys(otherSenses), 'add-0076', 'add-0087'])
   assert.equal(index.rowPage.size - without.rowPage.size, additions.entries.length)
   assert.equal(index.pages.length - without.pages.length, additions.entries.length - shared.length)
   // An id the dictionary already has is refused.

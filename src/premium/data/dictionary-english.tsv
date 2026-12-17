@@ -149,6 +149,8 @@ breeze	breeze	cw-0245	breeze	meaning
 bring	bring	cw-0046 | cw-0059	bring | bring	meaning | meaning
 brother	brother	add-0022	brother	meaning
 brown	brown	wl-colour-002	brown	meaning
+brush	brush	add-0080	brush	meaning
+bucket	bucket	add-0079	bucket	meaning
 build	build	book-v0191 | book-v0421	build | build	meaning | meaning
 building	building	book-v0126	building	meaning
 bundle	bundle	cw-0249	bundle	meaning
@@ -211,6 +213,7 @@ cold	cold	book-v0098	cold	meaning
 collect	collect	book-v0640	collect	meaning
 collide	collide	cw-0204	collide	meaning
 colour	colour	wl-colour-001	colour	meaning
+comb	comb	add-0081	comb	meaning
 come	come	book-v0055 | book-v0118 | cw-0226	come | come | come	meaning | meaning | meaning
 come loose	come-loose	cw-0219	come loose	meaning
 come off	come-off	cw-0219	come off	meaning
@@ -312,7 +315,9 @@ eighty	eighty	cw-0326	eighty	meaning
 elbow	elbow	wl-body-059	elbow	meaning
 elderly	elderly	book-v0031	elderly	meaning
 elders	elders	book-v0492	elders	meaning
+electricity	electricity	add-0088	electricity	meaning
 emphasize	emphasize	book-v0407	to emphasize	meaning
+empty	empty	add-0096	empty	meaning
 encourage	encourage	book-v0604	encourage	meaning
 end	end	book-v0499	end	meaning
 enjoy	enjoy	cw-0177	enjoy	meaning
@@ -378,6 +383,7 @@ five	five	book-v0034	five	meaning
 fix	fix	book-v0401 | cw-0125	to fix | fix	meaning | meaning
 flee	flee	cw-0129	flee	meaning
 flesh	flesh	wl-body-034	flesh	meaning
+floor	floor	add-0093	floor	meaning
 fly	fly	book-v0368 | cw-0172	fly | fly	meaning | meaning
 follow	follow	cw-0353	follow	meaning
 food	food	book-v0238 | cw-0291	food | food	meaning | meaning
@@ -416,6 +422,7 @@ fungus	fungus	cw-0267	fungus	meaning
 funny	funny	add-0010	funny	meaning
 future	future	book-v0525	future	meaning
 game	game	book-v0176	game	meaning
+garbage	garbage	add-0095	garbage	meaning
 garden	garden	book-v0130	garden	meaning
 garment	garment	book-v0233	garment	meaning
 gasoline	gasoline	add-0047	gasoline	meaning
@@ -559,6 +566,7 @@ just	just	book-v0070 | book-v0306 | cw-0074	just | just | just	meaning | meaning
 just fine	just-fine	cw-0357	just fine	meaning
 justified	justified	book-v0579	justified	meaning
 kava	kava	book-v0077	kava	meaning
+key	key	add-0087	key	meaning
 kick	kick	add-0018	to kick	meaning
 kill	kill	book-v0261	kill	meaning
 kin	kin	book-v0373	kin	meaning
@@ -571,6 +579,7 @@ knee	knee	wl-body-058	knee	meaning
 knife	knife	book-v0160	knife	meaning
 know	know	book-v0317	know	meaning
 ladder	ladder	book-v0580	ladder	meaning
+lamp	lamp	add-0089	lamp	meaning
 land	land	book-v0230	land	meaning
 last night	last-night	book-v0093	last night	meaning
 late	late	book-v0341	late	meaning
@@ -660,6 +669,7 @@ milk	milk	add-0034	milk	meaning
 mine	mine	cw-0097 | cw-0100 | cw-0117 | cw-0279	mine | mine | mine | mine	meaning | meaning | meaning | meaning
 minister	minister	book-v0326	minister	meaning
 minute	minute	book-v0276	minute	meaning
+mirror	mirror	add-0082	mirror	meaning
 miserable	miserable	book-v0623	miserable	meaning
 mix	mix	add-0070	to mix	meaning
 model	model	book-v0428	model	meaning
@@ -701,6 +711,7 @@ nine	nine	book-v0014	nine	meaning
 ninety	ninety	cw-0324	ninety	meaning
 no	no	book-v0049	no	meaning
 no wonder	no-wonder	book-v0538	no wonder	meaning
+noisy	noisy	add-0092	noisy	meaning
 nose	nose	book-v0016	nose	meaning
 nostril	nostril	wl-body-023	nostril	meaning
 not at all	not-at-all	book-v0536 | book-v0537	not at all | not at all	meaning | meaning
@@ -780,6 +791,7 @@ piece	piece	book-v0272 | cw-0290	piece | piece	meaning | meaning
 pier	pier	add-0051	pier	meaning
 pig	pig	book-v0332	pig	meaning
 pillar	pillar	cw-0264	pillar	meaning
+pillow	pillow	add-0090	pillow	meaning
 pineapple	pineapple	add-0066	pineapple	meaning
 pit	pit	cw-0253	pit	meaning
 pitiable	pitiable	book-v0621	pitiable	meaning
@@ -862,6 +874,7 @@ root	root	cw-0190	root	meaning
 rope	rope	book-v0641	rope	meaning
 rough	rough	cw-0155	rough	meaning
 royal	royal	cw-0344	royal	meaning
+rubbish	rubbish	add-0095	rubbish	meaning
 rugby	rugby	add-0016	football	search word
 run	run	book-v0060	run	meaning
 run away	run-away	cw-0129	run away	meaning
@@ -906,6 +919,7 @@ sheet of paper	sheet-of-paper	book-v0662	a sheet of paper	meaning
 shin	shin	wl-body-030	shin	meaning
 ship	ship	book-v0154	ship	meaning
 shirt	shirt	book-v0284	shirt	meaning
+shoe	shoe	add-0083	shoe	meaning
 shop	shop	book-v0503 | book-v0644	shop | shop	meaning | meaning
 shop assistant	shop-assistant	add-0059	shop assistant	meaning
 should	should	book-v0312	should	meaning
@@ -929,6 +943,7 @@ six	six	book-v0279	six	meaning
 sixty	sixty	cw-0325	sixty	meaning
 skilled	skilled	book-v0224	skilled	meaning
 skin	skin	wl-body-039	skin	meaning
+skirt	skirt	add-0084	skirt	meaning
 skull	skull	wl-body-050	skull	meaning
 sky	sky	book-v0022	sky	meaning
 sleep	sleep	book-v0061	sleep	meaning
@@ -939,6 +954,8 @@ small	small	book-v0205 | book-v0225 | book-v0328	small | small | small	meaning |
 smear	smear	add-0009	to smear	meaning
 smile	smile	book-v0610	smile	meaning
 snake	snake	wl-animal-007	snake	meaning
+soap	soap	add-0076	soap	meaning
+soft	soft	add-0091	soft	meaning
 soil	soil	book-v0018	soil	meaning
 some	some	book-v0156 | cw-0293	some | some	meaning | meaning
 something wrapped up	something-wrapped-up	cw-0249	something wrapped up	meaning
@@ -999,6 +1016,7 @@ suppose	suppose	book-v0440	suppose	meaning
 surface	surface	book-v0495	surface	meaning
 surpass	surpass	book-v0349	surpass	meaning
 sweat	sweat	cw-0187	sweat	meaning
+sweep	sweep	add-0094	to sweep	meaning
 sweet	sweet	add-0074	sweet	meaning
 sweet potato	sweet-potato	book-v0190	sweet potato	meaning
 swim	swim	book-v0298	swim	meaning
@@ -1082,10 +1100,12 @@ top	top	book-v0495	top	meaning
 torn	torn	book-v0599	torn	meaning
 touch	touch	cw-0227 | cw-0231 | add-0003	touch | touch | to touch	meaning | meaning | meaning
 toward	toward	book-v0138	toward	meaning
+towel	towel	add-0077 | add-0078	towel | towel	meaning | meaning
 town	town	book-v0128	town	meaning
 travel	travel	add-0006	to travel	meaning
 travel by sea	travel-by-sea	book-v0147	travel by sea	meaning
 tree	tree	book-v0446	tree	meaning
+trousers	trousers	add-0085	trousers	meaning
 truck	truck	book-v0148	truck	meaning
 true	true	book-v0648	true	meaning
 truly not	truly-not	cw-0165	truly not	meaning
@@ -1099,6 +1119,7 @@ turn	turn	book-v0115	turn	meaning
 turtle	turtle	add-0012	turtle	meaning
 twenty	twenty	book-v0293	twenty	meaning
 two	two	book-v0292 | book-v0323	two | the two	meaning | meaning
+umbrella	umbrella	add-0086	umbrella	meaning
 uncomfortable	uncomfortable	book-v0543	uncomfortable	meaning
 under	under	book-v0496	under	meaning
 underneath	underneath	book-v0496 | cw-0133	underneath | underneath	meaning | meaning

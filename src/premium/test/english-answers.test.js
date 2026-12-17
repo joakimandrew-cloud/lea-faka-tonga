@@ -84,12 +84,22 @@ test('Tongan between asterisks becomes its own segment, shown with the fakauʻa'
   assert.equal(sourceLesson('src/seo/pages/greetings.js:148'), null)
 })
 
-test('a long vowel under the definitive accent reads as its word, and only with the accent written', () => {
+test('the full dictionary recognises both lesson phrases and the doubled vowel in maama', () => {
   assert.deepEqual(unknownWords(index, 'poó ni'), [])
   assert.deepEqual(unknownWords(index, 'efiafí ni'), [])
-  assert.deepEqual(unknownWords(index, 'poo ni'), ['poo'])
-  // The fold never makes a word: an accented form of a root the dictionary lacks stays unknown.
-  assert.deepEqual(unknownWords(index, 'mōtaá'), ['mōtaá'])
-  // Only at the end of a word: a doubled vowel inside a word is not read as a long one.
-  assert.deepEqual(unknownWords(index, 'maáma'), ['maáma'])
+  assert.deepEqual(unknownWords(index, 'maama'), [])
+})
+
+test('a long vowel under the definitive accent reads as its word, and only with the accent written', () => {
+  // Use a fixed vocabulary so a direct match cannot mask a broken fold.
+  // The full dictionary now has maama (lamp) as well as mamā (light in weight).
+  const words = { entries: [{ tongan: 'pō' }, { tongan: 'ni' }, { tongan: 'mamā' }] }
+  assert.deepEqual(unknownWords(words, 'poó ni'), [])
+  assert.deepEqual(unknownWords(words, 'poo ni'), ['poo'])
+  // A missing root stays unknown, even under a final accent.
+  assert.deepEqual(unknownWords(words, 'mōtaá'), ['mōtaá'])
+  // The shorter form must be known for the mid-word case to test the boundary.
+  assert.deepEqual(unknownWords(words, 'mamā'), [])
+  assert.deepEqual(unknownWords(words, 'maáma'), ['maáma'])
+  assert.deepEqual(unknownWords(words, 'maáma'.normalize('NFD')), ['maáma'.normalize('NFD')])
 })
