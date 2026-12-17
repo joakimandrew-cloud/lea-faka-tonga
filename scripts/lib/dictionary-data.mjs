@@ -144,6 +144,11 @@ const REVIEWED_OVERLAPS = [
     lesson: 4,
     lines: { 26: "*Na'a mau ako lea 'anenai.* We studied language a little while ago." },
   },
+  {
+    owner: 'book-v0193', meaning: 'month', other: 'cw-0364', otherMeaning: 'moon',
+    lesson: 11,
+    lines: { 169: "*'I he māhina feé?* In which month?" },
+  },
 ]
 
 // The example pairs, drawn fresh from the app's book copy.

@@ -43,6 +43,10 @@
     {
       "english": "drop anchor",
       "rows": ["add-0133"]
+    },
+    {
+      "english": "lawn grass",
+      "rows": ["add-0147"]
     }
   ]
 }

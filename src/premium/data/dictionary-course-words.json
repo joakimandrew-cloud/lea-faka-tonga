@@ -2551,6 +2551,28 @@
       "part_of_speech": "noun",
       "lesson": 49,
       "found_in": "workbook"
+    },
+    {
+      "id": "cw-0363",
+      "tongan": "laʻā",
+      "english": "sun",
+      "part_of_speech": "noun",
+      "lesson": 14,
+      "found_in": "workbook"
+    },
+    {
+      "id": "cw-0364",
+      "tongan": "māhina",
+      "english": "moon",
+      "part_of_speech": "noun",
+      "lesson": 41
+    },
+    {
+      "id": "cw-0365",
+      "tongan": "motu",
+      "english": "island",
+      "part_of_speech": "noun",
+      "lesson": 38
     }
   ]
 }

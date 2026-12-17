@@ -933,6 +933,127 @@
         "Churchward, Tongan Dictionary (1959), p. 296, headword lī taula",
         "Shumway, Intensive Course in Tongan, Glossary, p. 683, lī taula"
       ]
+    },
+    {
+      "id": "add-0134",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 550, headword ʻao²",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 718, ʻao"
+      ]
+    },
+    {
+      "id": "add-0135",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 330, headword mana²",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1464 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0136",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 569, headword ʻuhila",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 775 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0137",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 540, headword viku",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), adjectives, entry 433 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0138",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 364, headword mōmoa¹",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), adjectives, entry 93 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0139",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 289, headword laʻalaʻā",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 416 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0140",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 408, headword pelepela",
+        "Shumway, Intensive Course in Tongan, Word List E, p. 643, pelepela"
+      ]
+    },
+    {
+      "id": "add-0141",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 531, headword vaitafe",
+        "Shumway, Intensive Course in Tongan, Word List E, p. 643, vaitafe",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1372 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0142",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 370, headword moʻunga¹",
+        "Shumway, Intensive Course in Tongan, Word List E, p. 643, moʻunga"
+      ]
+    },
+    {
+      "id": "add-0143",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 478, headword teleʻa",
+        "Shumway, Intensive Course in Tongan, Word List E, p. 643, teleʻa"
+      ]
+    },
+    {
+      "id": "add-0144",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 565, headword ʻoneʻone",
+        "Shumway, Intensive Course in Tongan, Word List E, p. 643, ʻoneʻone"
+      ]
+    },
+    {
+      "id": "add-0145",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 360, headword mofuike",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 692, mofuike"
+      ]
+    },
+    {
+      "id": "add-0146",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 535, headword vaotā",
+        "Shumway, Intensive Course in Tongan, Word List E, p. 643, vaotā"
+      ]
+    },
+    {
+      "id": "add-0147",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 372, headword musie",
+        "Shumway, Intensive Course in Tongan, Word List E, p. 643, musie"
+      ]
+    },
+    {
+      "id": "add-0148",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 245, headword kaka¹",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 675, kaka"
+      ]
+    },
+    {
+      "id": "add-0149",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 245, headword kakā³",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 675, kakā"
+      ]
+    },
+    {
+      "id": "add-0150",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 407, headword peka",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 698, peka",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 85 counting from 1"
+      ]
     }
   ],
   "courseWords": [
@@ -3679,6 +3800,29 @@
         "Churchward, Tongan Dictionary (1959), p. 415, headword pōpoaki",
         "Shumway, Intensive Course in Tongan, Glossary, p. 699, pōpoaki"
       ]
+    },
+    {
+      "id": "cw-0363",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 289, headword laʻā",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1395 counting from 1",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 682, laʻā"
+      ]
+    },
+    {
+      "id": "cw-0364",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 316, headword māhina",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 686, māhina"
+      ]
+    },
+    {
+      "id": "cw-0365",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 366, headword motu¹",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 698 counting from 1",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 692, motu"
+      ]
     }
   ],
   "englishKeys": [
@@ -3774,6 +3918,14 @@
       "support": {
         "source": "Churchward, Tongan Dictionary (1959)",
         "location": "p. 296, lī taula, dropping anchor"
+      }
+    },
+    {
+      "english": "lawn grass",
+      "row": "add-0147",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 372, musie, grass of a lawn"
       }
     }
   ]

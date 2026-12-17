@@ -337,9 +337,21 @@ test('the word page says "Used in" with the lesson link and the words after it, 
     assert.ok(foundInRows.length > 0, 'the file holds a workbook or quiz word')
     for (const row of foundInRows) {
       const page = show(row)
-      assert.match(page, new RegExp(`<dt>${COURSE_WORD_LABEL}</dt><dd><a href="/lessons/${row.lesson}"[^>]*>[^<]*</a> \\(in the ${row.found_in}\\)</dd>`), `${row.id}: the line names the lesson link and the ${row.found_in}`)
-      assert.equal(page.includes('From Lesson'), false, `${row.id}: no sentences`)
-      if (index.pageBySlug.get(index.rowPage.get(row.id)).entries.length === 1) assert.equal(page.includes('Taught in the same lesson'), false, `${row.id}: no same-lesson group`)
+      // A workbook word can share a page with a lesson word that has examples.
+      const onPage = index.pageBySlug.get(index.rowPage.get(row.id)).entries
+      const articles = page.match(/<article class="dictionary-word-entry"[^>]*>[\s\S]*?<\/article>/g) ?? []
+      assert.equal(articles.length, onPage.length)
+      const article = articles[onPage.findIndex(entry => entry.id === row.id)]
+      assert.match(article, new RegExp(`<dt>${COURSE_WORD_LABEL}</dt><dd><a href="/lessons/${row.lesson}"[^>]*>[^<]*</a> \\(in the ${row.found_in}\\)</dd>`), `${row.id}: the line names the lesson link and the ${row.found_in}`)
+      assert.equal(article.includes('From Lesson'), false, `${row.id}: no sentences`)
+      assert.equal(article.includes('dictionary-examples'), false, `${row.id}: no example block`)
+      for (const [i, entry] of onPage.entries()) {
+        assert.equal((articles[i].match(/class="dictionary-pair"/g) ?? []).length, entry.examples.length, entry.id)
+      }
+      if (onPage.length === 1) {
+        assert.equal(page.includes('From Lesson'), false, `${row.id}: no examples anywhere on a single-entry page`)
+        assert.equal(page.includes('Taught in the same lesson'), false, `${row.id}: no same-lesson group`)
+      }
     }
     // A lesson word reads as before, with nothing after the link.
     const lesson = lessonRows.find(row => index.pageBySlug.get(index.rowPage.get(row.id)).entries.length === 1)

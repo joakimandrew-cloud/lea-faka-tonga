@@ -261,6 +261,7 @@ test('an English search word finds its row as a whole-word match, and the row sh
     ['ocean current', 'add-0119', ['ocean', 'current']],
     ['fishing net', 'add-0126', ['fishing', 'net']],
     ['drop anchor', 'add-0133', ['anchor']],
+    ['lawn grass', 'add-0147', ['grass']],
   ]) {
     const result = searchDictionaryDetailed(entries, query)
     assert.equal(result.matches[0].id, id, query)
@@ -273,5 +274,5 @@ test('an English search word finds its row as a whole-word match, and the row sh
   const fishing = searchDictionaryDetailed(entries, 'fishing')
   assert.equal(fishing.fallback, null)
   assert.deepEqual(ids(fishing.matches), ['add-0123', 'add-0126'])
-  assert.equal(entries.filter(entry => entry.searchWords).length, 11)
+  assert.equal(entries.filter(entry => entry.searchWords).length, 12)
 })

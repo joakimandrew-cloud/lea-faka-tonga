@@ -68,6 +68,7 @@ bake	bake	book-v0040	bake	meaning
 banana	banana	book-v0283	banana	meaning
 bank	bank	add-0055	bank	meaning
 basket	basket	book-v0161	basket	meaning
+bat	bat	add-0150	bat	meaning
 bathe	bathe	cw-0327	bathe	meaning
 be able	be-able	book-v0422	be able	meaning
 be able to	be-able-to	book-v0294	be able to	meaning
@@ -210,10 +211,12 @@ class	class	cw-0096	class	meaning
 clean	clean	book-v0651	clean	meaning
 clear	clear	book-v0165 | book-v0395	clear | clear	meaning | meaning
 clever	clever	book-v0224	clever	meaning
+climb	climb	add-0148	to climb	meaning
 clock	clock	book-v0285	clock	meaning
 close	close	book-v0036 | book-v0119	close | close	meaning | meaning
 closed	closed	cw-0136	closed	meaning
 clothes	clothes	book-v0177 | book-v0233	clothes | clothes	meaning | meaning
+cloud	cloud	add-0134	cloud	meaning
 coat	coat	book-v0234	coat	meaning
 coconut	coconut	book-v0374	coconut	meaning
 coconut scraper	coconut-scraper	add-0067	coconut scraper	meaning
@@ -310,6 +313,8 @@ drink	drink	book-v0057	drink	meaning
 drink kava together	drink-kava-together	cw-0346	drink kava together	meaning
 drive	drive	add-0045	to drive	meaning
 drop anchor	drop-anchor	add-0133	to anchor (a boat)	search word
+drought	drought	add-0139	drought	meaning
+dry	dry	add-0138	dry	meaning
 duck	duck	wl-animal-005	duck	meaning
 dust	dust	cw-0156	dust	meaning
 dusty	dusty	cw-0157	dusty	meaning
@@ -322,6 +327,7 @@ early	early	book-v0444 | book-v0613	early | early	meaning | meaning
 early morning	early-morning	add-0005	early morning	meaning
 earth	earth	book-v0018	earth	meaning
 earth oven	earth-oven	add-0072	earth oven	meaning
+earthquake	earthquake	add-0145	earthquake	meaning
 east	east	cw-0243	the east	meaning
 easy	easy	book-v0452	easy	meaning
 easy to obtain	easy-to-obtain	cw-0181	easy to obtain	meaning
@@ -408,6 +414,7 @@ flee	flee	cw-0129	flee	meaning
 flesh	flesh	wl-body-034	flesh	meaning
 floor	floor	add-0093	floor	meaning
 fly	fly	book-v0368 | cw-0172	fly | fly	meaning | meaning
+flying fox	flying-fox	add-0150	flying fox	meaning
 follow	follow	cw-0353	follow	meaning
 food	food	book-v0238 | cw-0291	food | food	meaning | meaning
 foolish	foolish	book-v0618 | cw-0278	foolish | foolish	meaning | meaning
@@ -423,6 +430,7 @@ for them	for-them	cw-0333 | cw-0337	for them | for them	meaning | meaning
 for us	for-us	cw-0331 | cw-0334 | cw-0335 | cw-0338	for us | for us | for us | for us	meaning | meaning | meaning | meaning
 for you	for-you	cw-0051 | cw-0054 | cw-0332 | cw-0336	for you | for you | for you | for you	meaning | meaning | meaning | meaning
 forbidden	forbidden	cw-0268	forbidden	meaning
+forest	forest	add-0146	forest	meaning
 forgive	forgive	cw-0212	forgive	meaning
 form	form	book-v0660	form	meaning
 former	former	book-v0444	former	meaning
@@ -469,6 +477,7 @@ goods	goods	book-v0249	goods	meaning
 govern	govern	book-v0427 | cw-0089	govern | govern	meaning | meaning
 grandchild	grandchild	book-v0030	grandchild	meaning
 grandparent	grandparent	book-v0020	grandparent	meaning
+grass	grass	add-0147	grass	meaning
 grate	grate	add-0069	to grate	meaning
 green	green	book-v0456	green	meaning
 greeting	greeting	book-v0025	hello, greetings	search word
@@ -577,6 +586,7 @@ interior	interior	book-v0497 | book-v0552	interior | interior	meaning | meaning
 intestines	intestines	wl-body-049	intestines	meaning
 investigate	investigate	book-v0617	investigate	meaning
 is it really	is-it-really	book-v0475	is it really	meaning
+island	island	cw-0365	island	meaning
 it	it	book-v0136	it	meaning
 it is said	it-is-said	book-v0436	it is said	meaning
 its	its	cw-0026 | cw-0034 | cw-0098 | cw-0105 | cw-0118 | cw-0151	its | its | its | its | its | its	meaning | meaning | meaning | meaning | meaning | meaning
@@ -616,6 +626,7 @@ laugh slightly	laugh-slightly	book-v0610	laugh slightly	meaning
 laugh together	laugh-together	cw-0199	laugh together	meaning
 lava-lava	lava-lava	book-v0468	lava-lava	meaning
 lawful	lawful	cw-0143	lawful	meaning
+lawn grass	lawn-grass	add-0147	grass (as on a lawn)	search word
 lazy	lazy	book-v0295	lazy	meaning
 lead	lead	book-v0515 | book-v0615	lead | lead	meaning | meaning
 leaf of	leaf-of	cw-0153	the leaf of	meaning
@@ -636,6 +647,7 @@ lie down	lie-down	book-v0336 | cw-0048	lie down | lie down	meaning | meaning
 lift	lift	cw-0211	lift	meaning
 light	light	book-v0410	light	meaning
 lighten	lighten	book-v0405	to lighten	meaning
+lightning	lightning	add-0136	lightning	meaning
 like	like	book-v0299	like	meaning
 like that	like-that	book-v0490	like that	meaning
 like this	like-this	book-v0491	like this	meaning
@@ -709,6 +721,7 @@ Monday	monday	book-v0099	Monday	meaning
 money	money	book-v0240	money	meaning
 month	month	book-v0193	month	meaning
 monthly	monthly	book-v0403	monthly	meaning
+moon	moon	cw-0364	moon	meaning
 more	more	book-v0442 | cw-0040	more | more	meaning | meaning
 more so	more-so	book-v0346	more so	meaning
 morning	morning	book-v0281	morning	meaning
@@ -718,9 +731,11 @@ most	most	book-v0344 | book-v0445	most | most	meaning | meaning
 mostly	mostly	book-v0348	mostly	meaning
 mother	mother	book-v0228	mother	meaning
 mount	mount	book-v0361	mount	meaning
+mountain	mountain	add-0142	mountain	meaning
 mouse	mouse	wl-animal-004	mouse	meaning
 mouth	mouth	book-v0032	mouth	meaning
 much	much	book-v0386	much	meaning
+mud	mud	add-0140	mud	meaning
 muscle	muscle	wl-body-034 | wl-body-064	muscle | muscle	meaning | meaning
 must	must	book-v0311	must	meaning
 my	my	cw-0022 | cw-0023 | cw-0056 | cw-0060 | cw-0066 | cw-0100 | cw-0117 | cw-0294 | cw-0306 | cw-0314	my | my | my | my | my | my | my | my | my | my	meaning | meaning | meaning | meaning | meaning | meaning | meaning | meaning | meaning | meaning
@@ -807,6 +822,7 @@ paper	paper	book-v0662	paper	meaning
 parcel	parcel	cw-0249	parcel	meaning
 pardon	pardon	book-v0213	pardon	meaning
 parents	parents	book-v0643	parents	meaning
+parrot	parrot	add-0149	parrot	meaning
 part	part	cw-0290	part	meaning
 particularly	particularly	book-v0352	particularly	meaning
 past	past	book-v0245	past	meaning
@@ -907,6 +923,7 @@ ride	ride	book-v0361	ride	meaning
 right	right	cw-0074 | add-0041	right | right	meaning | meaning
 righteous	righteous	book-v0579	righteous	meaning
 ripe	ripe	book-v0612	ripe	meaning
+river	river	add-0141	river	meaning
 road	road	book-v0127	road	meaning
 roast	roast	book-v0655	to roast	meaning
 rock	rock	book-v0463	rock	meaning
@@ -929,6 +946,7 @@ salary	salary	book-v0581	salary	meaning
 salesperson	salesperson	add-0059	salesperson	meaning
 salt	salt	book-v0027	salt	meaning
 same	same	book-v0345	same	meaning
+sand	sand	add-0144	sand	meaning
 satisfied	satisfied	cw-0328 | cw-0349	satisfied | satisfied	meaning | meaning
 Saturday	saturday	book-v0103	Saturday	meaning
 say	say	book-v0369 | book-v0433	say | say	meaning | meaning
@@ -1045,6 +1063,7 @@ stork	stork	wl-animal-003	stork	meaning
 storm	storm	book-v0665	storm	meaning
 straight ahead	straight-ahead	add-0042	straight ahead	meaning
 straighten	straighten	book-v0408	to straighten	meaning
+stream	stream	add-0141	stream	meaning
 strengthen	strengthen	book-v0404	to strengthen	meaning
 strong	strong	book-v0079	strong	meaning
 strong-bodied	strong-bodied	book-v0464	strong-bodied	meaning
@@ -1055,6 +1074,7 @@ student	student	book-v0568	student	meaning
 study	study	book-v0053	study	meaning
 sugar	sugar	book-v0039	sugar	meaning
 suitable	suitable	book-v0652	suitable	meaning
+sun	sun	cw-0363	sun	meaning
 Sunday	sunday	book-v0102	Sunday	meaning
 sunny	sunny	book-v0097	sunny	meaning
 superb	superb	book-v0658	superb	meaning
@@ -1122,6 +1142,7 @@ three	three	book-v0290	three	meaning
 three hundred	three-hundred	cw-0041	three hundred	meaning
 throat	throat	wl-body-048	throat	meaning
 throw	throw	book-v0364	throw	meaning
+thunder	thunder	add-0135	thunder	meaning
 Thursday	thursday	book-v0104	Thursday	meaning
 thus	thus	book-v0433	thus	meaning
 ticket	ticket	add-0049	ticket	meaning
@@ -1185,6 +1206,7 @@ use	use	cw-0088	use	meaning
 useful	useful	cw-0123	useful	meaning
 useless	useless	book-v0541	useless	meaning
 utterly worthless	utterly-worthless	cw-0132	utterly worthless	meaning
+valley	valley	add-0143	valley	meaning
 vein	vein	wl-body-029 | wl-body-035	vein | vein	meaning | meaning
 very	very	book-v0068	very	meaning
 very big	very-big	book-v0443	very big	meaning
@@ -1227,6 +1249,7 @@ well	well	book-v0078 | book-v0218	well | well	meaning | meaning
 well-behaved	well-behaved	book-v0449	well-behaved	meaning
 well done	well-done	book-v0658	well done	meaning
 west	west	cw-0246	the west	meaning
+wet	wet	add-0137	wet	meaning
 whale	whale	add-0013	whale	meaning
 wharf	wharf	add-0051	wharf	meaning
 whatever	whatever	book-v0381	whatever	meaning

@@ -797,6 +797,108 @@
       "tongan": "lī taula",
       "english": "to anchor (a boat)",
       "part_of_speech": "verb phrase"
+    },
+    {
+      "id": "add-0134",
+      "tongan": "ʻao",
+      "english": "cloud (in the sky)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0135",
+      "tongan": "mana",
+      "english": "thunder",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0136",
+      "tongan": "ʻuhila",
+      "english": "lightning",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0137",
+      "tongan": "viku",
+      "english": "wet (soaked all over)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0138",
+      "tongan": "mōmoa",
+      "english": "dry (free of moisture)",
+      "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0139",
+      "tongan": "laʻalaʻā",
+      "english": "drought (a long time with little rain)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0140",
+      "tongan": "pelepela",
+      "english": "mud",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0141",
+      "tongan": "vaitafe",
+      "english": "river, stream",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0142",
+      "tongan": "moʻunga",
+      "english": "mountain",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0143",
+      "tongan": "teleʻa",
+      "english": "valley",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0144",
+      "tongan": "ʻoneʻone",
+      "english": "sand",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0145",
+      "tongan": "mofuike",
+      "english": "earthquake",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0146",
+      "tongan": "vaotā",
+      "english": "forest",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0147",
+      "tongan": "musie",
+      "english": "grass (as on a lawn)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0148",
+      "tongan": "kaka",
+      "english": "to climb",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0149",
+      "tongan": "kakā",
+      "english": "parrot",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0150",
+      "tongan": "peka",
+      "english": "flying fox, bat (animal)",
+      "part_of_speech": "noun"
     }
   ]
 }
