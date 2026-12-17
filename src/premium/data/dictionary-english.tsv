@@ -152,6 +152,7 @@ branched	branched	cw-0277	branched	meaning
 branching	branching	cw-0277	branching	meaning
 brave	brave	book-v0460	brave	meaning
 bread	bread	cw-0358	bread	meaning
+breadfruit	breadfruit	cw-0367	breadfruit	meaning
 break	break	cw-0087 | cw-0161 | cw-0175 | cw-0260 | cw-0261	break | break | break | break | break	meaning | meaning | meaning | meaning | meaning
 breeze	breeze	cw-0245	breeze	meaning
 bring	bring	cw-0046 | cw-0059	bring | bring	meaning | meaning
@@ -168,12 +169,15 @@ bus	bus	book-v0151	bus	meaning
 bush	bush	book-v0553 | book-v0663	bush | bush	meaning | meaning
 busy	busy	cw-0339	busy	meaning
 but	but	book-v0314 | book-v0315	but | but	meaning | meaning
+butter	butter	add-0183	butter	meaning
 buttocks	buttocks	wl-body-057	buttocks	meaning
 buy	buy	book-v0296	buy	meaning
 by and by	by-and-by	book-v0382	by and by	meaning
 by means of	by-means-of	book-v0416	by means of	meaning
 by what means	by-what-means	book-v0137	by what means	meaning
 bye	bye	book-v0002 | book-v0035	goodbye (to person leaving) | goodbye (to person staying)	search word | search word
+cabbage	cabbage	add-0174	cabbage	meaning
+cake	cake	add-0184	cake	meaning
 calf	calf	wl-body-018	calf	meaning
 call	call	book-v0262	call	meaning
 can	can	cw-0042	can	meaning
@@ -183,6 +187,7 @@ car	car	book-v0482	car	meaning
 care for	care-for	book-v0211	care for	meaning
 careless	careless	cw-0144	careless	meaning
 carelessness	carelessness	cw-0144	carelessness	meaning
+carrot	carrot	add-0175	carrot	meaning
 carry	carry	book-v0251 | book-v0360	carry | carry	meaning | meaning
 cassava	cassava	book-v0237	cassava	meaning
 cat	cat	wl-animal-010	cat	meaning
@@ -223,6 +228,7 @@ club	club	add-0153	club	meaning
 coat	coat	book-v0234	coat	meaning
 coconut	coconut	book-v0374	coconut	meaning
 coconut scraper	coconut-scraper	add-0067	coconut scraper	meaning
+coffee	coffee	add-0185	coffee	meaning
 cold	cold	book-v0098	cold	meaning
 collect	collect	book-v0640	collect	meaning
 collide	collide	cw-0204	collide	meaning
@@ -268,6 +274,7 @@ cricket	cricket	add-0162	cricket	meaning
 cricket bat	cricket-bat	add-0163	bat (for cricket)	search word
 crown	crown	cw-0355	crown	meaning
 cry	cry	book-v0063	cry	meaning
+cucumber	cucumber	add-0176	cucumber	meaning
 cup	cup	book-v0116	cup	meaning
 current	current	add-0119	current	meaning
 currently	currently	cw-0044	currently	meaning
@@ -294,6 +301,7 @@ did	did	book-v0164	did	meaning
 die	die	book-v0028 | cw-0138	die | die	meaning | meaning
 different	different	book-v0347 | book-v0383	different | different	meaning | meaning
 difficult	difficult	book-v0451	difficult	meaning
+dig	dig	add-0179	to dig	meaning
 dirty	dirty	cw-0275	dirty	meaning
 disaster	disaster	cw-0127	disaster	meaning
 discuss	discuss	cw-0134	discuss	meaning
@@ -314,6 +322,7 @@ don't	dont	book-v0108	don't	meaning
 door	door	book-v0117	door	meaning
 dormitory	dormitory	book-v0145	dormitory	meaning
 downward	downward	book-v0355	downward	meaning
+draw water	draw-water	add-0180	to draw water	meaning
 dream	dream	book-v0657	dream	meaning
 drift	drift	add-0122	to drift	meaning
 drink	drink	book-v0057	drink	meaning
@@ -420,6 +429,7 @@ fix	fix	book-v0401 | cw-0125	to fix | fix	meaning | meaning
 flee	flee	cw-0129	flee	meaning
 flesh	flesh	wl-body-034	flesh	meaning
 floor	floor	add-0093	floor	meaning
+flour	flour	add-0182	flour	meaning
 fly	fly	book-v0368 | cw-0172	fly | fly	meaning | meaning
 flying fox	flying-fox	add-0150	flying fox	meaning
 follow	follow	cw-0353	follow	meaning
@@ -451,6 +461,7 @@ frightening	frightening	add-0037	frightening	meaning
 frog	frog	wl-animal-015	frog	meaning
 from	from	book-v0141 | book-v0142 | book-v0143	from | from | from	meaning | meaning | meaning
 front	front	book-v0498	front	meaning
+fruit	fruit	add-0170	fruit	meaning
 full	full	cw-0328	full	meaning
 full effort	full-effort	cw-0342	full effort	meaning
 full of holes	full-of-holes	cw-0254	full of holes	meaning
@@ -485,6 +496,7 @@ goods	goods	book-v0249	goods	meaning
 govern	govern	book-v0427 | cw-0089	govern | govern	meaning | meaning
 grandchild	grandchild	book-v0030	grandchild	meaning
 grandparent	grandparent	book-v0020	grandparent	meaning
+grape	grape	add-0171	grape	meaning
 grass	grass	add-0147	grass	meaning
 grate	grate	add-0069	to grate	meaning
 green	green	book-v0456	green	meaning
@@ -507,6 +519,7 @@ hard	hard	book-v0079 | add-0002	hard | hard	meaning | meaning
 hard going	hard-going	cw-0155	hard going	meaning
 hard to get	hard-to-get	cw-0180	hard to get	meaning
 hard to obtain	hard-to-obtain	cw-0180	hard to obtain	meaning
+harvest	harvest	add-0181	to harvest	meaning
 hat	hat	book-v0242	hat	meaning
 have	have	cw-0076	have	meaning
 have difficulty	have-difficulty	cw-0158	have difficulty	meaning
@@ -827,6 +840,7 @@ pack	pack	cw-0146	pack	meaning
 paddle	paddle	add-0127	paddle	meaning
 page	page	add-0108	page	meaning
 paint	paint	add-0009	to paint	meaning
+papaya	papaya	add-0172	papaya	meaning
 paper	paper	book-v0662	paper	meaning
 parcel	parcel	cw-0249	parcel	meaning
 pardon	pardon	book-v0213	pardon	meaning
@@ -837,6 +851,7 @@ particularly	particularly	book-v0352	particularly	meaning
 past	past	book-v0245	past	meaning
 path	path	book-v0127	path	meaning
 pattern	pattern	book-v0428	pattern	meaning
+pawpaw	pawpaw	add-0172	papaya	search word
 pay	pay	book-v0046 | cw-0229	pay | pay	meaning | meaning
 pay attention	pay-attention	book-v0494	pay attention	meaning
 pay for	pay-for	cw-0229	pay for	meaning
@@ -875,6 +890,7 @@ police station	police-station	add-0056	police station	meaning
 poor	poor	book-v0080	poor	meaning
 post	post	cw-0264	post	meaning
 postage stamp	postage-stamp	add-0113	stamp (for postage)	search word
+potato	potato	add-0177	potato	meaning
 powerful	powerful	cw-0255	powerful	meaning
 pray for	pray-for	book-v0423 | cw-0086	pray for | pray for	meaning | meaning
 prayer	prayer	book-v0174	prayer	meaning
@@ -963,8 +979,10 @@ salesperson	salesperson	add-0059	salesperson	meaning
 salt	salt	book-v0027	salt	meaning
 same	same	book-v0345	same	meaning
 sand	sand	add-0144	sand	meaning
+sandwich	sandwich	add-0186	sandwich	meaning
 satisfied	satisfied	cw-0328 | cw-0349	satisfied | satisfied	meaning | meaning
 Saturday	saturday	book-v0103	Saturday	meaning
+sausage	sausage	add-0187	sausage	meaning
 say	say	book-v0369 | book-v0433	say | say	meaning | meaning
 say to	say-to	book-v0434	say to	meaning
 school	school	book-v0567	school	meaning
@@ -978,6 +996,7 @@ search together	search-together	book-v0590	search together	meaning
 section	section	cw-0250	section	meaning
 sections	sections	cw-0251	sections	meaning
 see	see	book-v0153	see	meaning
+seed	seed	add-0178	seed	meaning
 seem	seem	book-v0512 | book-v0513	to seem | to seem	meaning | meaning
 segment	segment	cw-0250	segment	meaning
 segments	segments	cw-0251	segments	meaning
@@ -1046,6 +1065,7 @@ son	son	book-v0667	son	meaning
 sorrowful	sorrowful	cw-0289	sorrowful	meaning
 sorry	sorry	book-v0215	sorry	meaning
 sound	sound	add-0007	a sound	meaning
+soup	soup	add-0188	soup	meaning
 sour	sour	add-0075	sour	meaning
 source of happiness	source-of-happiness	cw-0160	source of happiness	meaning
 source of strength	source-of-strength	cw-0178	a source of strength	meaning
@@ -1252,6 +1272,7 @@ waste or spoil	waste-or-spoil	cw-0087	waste or spoil	meaning
 wasted	wasted	book-v0425	wasted	meaning
 watch	watch	book-v0424 | book-v0611 | cw-0236 | add-0054	watch | watch | watch | watch	meaning | meaning | meaning | meaning
 water	water	book-v0085	water	meaning
+watermelon	watermelon	add-0173	watermelon	meaning
 wave	wave	add-0015	wave	meaning
 way	way	book-v0569	way	meaning
 we	we	cw-0002 | cw-0007 | cw-0013	we | we | we	meaning | meaning | meaning

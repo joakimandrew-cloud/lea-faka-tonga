@@ -30,7 +30,7 @@ test('all 649 course rows, all 92 word-list rows, every course word and every ad
   assert.equal(vocabulary.length, 649)
   assert.equal(wordLists.entries.length, 92)
   assert.equal(wordLists.entries.filter(row => !row.course_id).length, 71)
-  assert.equal(additions.entries.length, 169)
+  assert.equal(additions.entries.length, 188)
   assert.ok(courseWords.entries.length > 0)
   const landings = new Map()
   for (const page of index.pages) for (const id of page.rowIds) landings.set(id, [...(landings.get(id) || []), page.slug])
@@ -461,6 +461,13 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     ['add-0163', 'pate'], ['add-0164', 'kolo'], ['add-0165', 'lova'],
     ['add-0166', 'ikuna'], ['add-0167', 'foʻi'], ['add-0168', 'hau'],
     ['add-0169', 'pale'],
+    ['add-0170', 'foʻi ʻakau'], ['add-0171', 'kālepi'], ['add-0172', 'lesi'],
+    ['add-0173', 'meleni'], ['add-0174', 'kāpisi'], ['add-0175', 'kāloti'],
+    ['add-0176', 'kiukamipa'], ['add-0177', 'pateta'], ['add-0178', 'tenga'],
+    ['add-0179', 'keli'], ['add-0180', 'ʻutu'], ['add-0181', 'utu'],
+    ['add-0182', 'māhoaʻa'], ['add-0183', 'pata'], ['add-0184', 'keke'],
+    ['add-0185', 'kofi'], ['add-0186', 'sanuisi'], ['add-0187', 'sōsisi'],
+    ['add-0188', 'supo'],
   ])
   const labels = new Set(vocabulary.map(row => row.part_of_speech))
   const originalRows = [...vocabulary, ...wordLists.entries, ...courseWords.entries]
@@ -482,6 +489,7 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     'add-0158': [['book-v0128', 'town', 'goal (in football)']],
     'add-0164': [['book-v0128', 'town', 'wicket (in cricket)']],
     'add-0167': [['book-v0272', 'piece, individual item', 'to lose (a contest)']],
+    'add-0178': [['wl-body-054', 'thigh', 'seed']],
   }
   // Check every repeated spelling, meaning and role in the additions.
   const spellings = Map.groupBy(additions.entries, row => markedKey(row.tongan))
@@ -561,9 +569,9 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     'add-0011', ...Object.keys(otherSenses), 'add-0076', 'add-0087', 'add-0110', 'add-0119', 'add-0124', 'add-0168',
   ].sort())
   assert.equal(index.rowPage.size - without.rowPage.size, additions.entries.length)
-  // Kaka and kakā have distinct marks and share one address. Check this exact collision.
+  // Only these differently marked pairs of additions share an address.
   const spellingsBySlug = Map.groupBy([...spellings.keys()], wordSlug)
-  assert.deepEqual([...spellingsBySlug.values()].filter(forms => forms.length > 1), [['kaka', 'kakā']])
+  assert.deepEqual([...spellingsBySlug.values()].filter(forms => forms.length > 1), [['kaka', 'kakā'], ["'utu", 'utu']])
   const sharedSlugs = new Set(shared.map(row => wordSlug(row.tongan)))
   assert.equal(index.pages.length - without.pages.length, spellingsBySlug.size - sharedSlugs.size)
   // An id the dictionary already has is refused.
@@ -581,6 +589,7 @@ test('English search words are tied to rows the dictionary already has, each wit
     'conch shell add-0118', 'ocean current add-0119', 'fishing add-0123',
     'fishing net add-0126', 'drop anchor add-0133', 'lawn grass add-0147',
     'sport book-v0176', 'sports add-0151', 'tennis racket add-0161', 'cricket bat add-0163',
+    'pawpaw add-0172',
   ])
   // The app's file holds the word and its row ids; the support of each tie is in the evidence file.
   assert.deepEqual(Object.keys(englishKeys), ['keys'])
@@ -632,8 +641,8 @@ test('English search words are tied to rows the dictionary already has, each wit
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
   assert.deepEqual(index.english.filter(page => !without.englishBySlug.has(page.slug)).map(page => page.slug),
     ['bye', 'conch-shell', 'cricket-bat', 'drop-anchor', 'fishing', 'fishing-net', 'greeting',
-      'hi', 'lawn-grass', 'ocean-current', 'postage-stamp', 'rugby', 'sports', 'tennis-racket', 'thank-you'])
-  assert.equal(index.english.length - without.english.length, 15)
+      'hi', 'lawn-grass', 'ocean-current', 'pawpaw', 'postage-stamp', 'rugby', 'sports', 'tennis-racket', 'thank-you'])
+  assert.equal(index.english.length - without.english.length, 16)
   assert.deepEqual(without.englishBySlug.get('sport').entries.map(entry => entry.id), ['add-0151'])
   assert.deepEqual(index.englishBySlug.get('sport').entries.map(entry => entry.id), ['add-0151', 'book-v0176'])
   // A tie to a row that is not there is refused.

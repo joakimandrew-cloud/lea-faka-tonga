@@ -1188,6 +1188,139 @@
         "Churchward, Tongan Dictionary (1959), p. 400, headword pale¹",
         "Shumway, Intensive Course in Tongan, Word List C, p. 639, pale"
       ]
+    },
+    {
+      "id": "add-0170",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 197, headword foʻi ʻakau",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 664, foʻi ʻakau"
+      ]
+    },
+    {
+      "id": "add-0171",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 248, headword kālepi",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 589 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0172",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 292, headword lesi",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 683, lesi"
+      ]
+    },
+    {
+      "id": "add-0173",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 353, headword meleni",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1563 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0174",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 252, headword kāpisi",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 173 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0175",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 249, headword kāloti",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 195 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0176",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 266, headword kiukamipa",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 334 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0177",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 404, headword pateta",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1067 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0178",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 478, headword tenga¹",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1229 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0179",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 261, headword keli",
+        "Shumway, Intensive Course in Tongan, Word List E, p. 643, keli"
+      ]
+    },
+    {
+      "id": "add-0180",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 574, headword ʻutu¹",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 723, ʻutu"
+      ]
+    },
+    {
+      "id": "add-0181",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 527, headword utu¹",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 714, utu"
+      ]
+    },
+    {
+      "id": "add-0182",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 317, headword māhoaʻa³",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 686, māhoaʻa"
+      ]
+    },
+    {
+      "id": "add-0183",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 404, headword pata³",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 698, pata"
+      ]
+    },
+    {
+      "id": "add-0184",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 260, headword keke¹",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 177 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0185",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 268, headword kofi",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 265 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0186",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 425, headword sanuisi",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1204 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0187",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 435, headword sōsisi",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1207 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0188",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 436, headword supo",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1316 counting from 1"
+      ]
     }
   ],
   "courseWords": [
@@ -3964,6 +4097,13 @@
         "Churchward, Tongan Dictionary (1959), p. 536, headword vaʻinga",
         "Shumway, Intensive Course in Tongan, Glossary, p. 715, vaʻinga"
       ]
+    },
+    {
+      "id": "cw-0367",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 353, headword mei³",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 690, mei"
+      ]
     }
   ],
   "englishKeys": [
@@ -4099,6 +4239,14 @@
       "support": {
         "source": "Churchward, Tongan Dictionary (1959)",
         "location": "p. 404, pate³, cricket equipment"
+      }
+    },
+    {
+      "english": "pawpaw",
+      "row": "add-0172",
+      "support": {
+        "source": "Churchward, Tongan Dictionary (1959)",
+        "location": "p. 292, lesi, also given as pawpaw"
       }
     }
   ]

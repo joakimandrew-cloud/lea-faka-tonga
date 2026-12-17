@@ -1013,6 +1013,120 @@
       "tongan": "pale",
       "english": "prize, reward",
       "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0170",
+      "tongan": "foʻi ʻakau",
+      "english": "fruit (one piece)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0171",
+      "tongan": "kālepi",
+      "english": "grape",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0172",
+      "tongan": "lesi",
+      "english": "papaya",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0173",
+      "tongan": "meleni",
+      "english": "watermelon",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0174",
+      "tongan": "kāpisi",
+      "english": "cabbage",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0175",
+      "tongan": "kāloti",
+      "english": "carrot",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0176",
+      "tongan": "kiukamipa",
+      "english": "cucumber",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0177",
+      "tongan": "pateta",
+      "english": "potato",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0178",
+      "tongan": "tenga",
+      "english": "seed",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0179",
+      "tongan": "keli",
+      "english": "to dig (soil)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0180",
+      "tongan": "ʻutu",
+      "english": "to draw water",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0181",
+      "tongan": "utu",
+      "english": "to harvest (yams only)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0182",
+      "tongan": "māhoaʻa",
+      "english": "flour",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0183",
+      "tongan": "pata",
+      "english": "butter",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0184",
+      "tongan": "keke",
+      "english": "cake",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0185",
+      "tongan": "kofi",
+      "english": "coffee",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0186",
+      "tongan": "sanuisi",
+      "english": "sandwich",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0187",
+      "tongan": "sōsisi",
+      "english": "sausage",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0188",
+      "tongan": "supo",
+      "english": "soup",
+      "part_of_speech": "noun"
     }
   ]
 }

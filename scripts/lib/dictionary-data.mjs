@@ -162,6 +162,15 @@ const REVIEWED_OVERLAPS = [
       145: "*Na'á ku 'i kolo.* I was in town. (Lit. \"Was-I in town\")",
     },
   },
+  {
+    owner: 'book-v0141', meaning: 'from', other: 'cw-0367', otherMeaning: 'breadfruit',
+    lesson: 7,
+    lines: {
+      33: "*Na'á ku ha'u mei Fisi ki Tonga.* I came from Fiji to Tonga.",
+      35: "*Na'a mau 'alu mei 'api ki kolo 'aneafi.* We went from home to town yesterday.",
+      211: "*Na'á ke ha'u mei Fisi?* Did you come from Fiji?",
+    },
+  },
 ]
 
 // The example pairs, drawn fresh from the app's book copy.
