@@ -575,6 +575,108 @@
       "tongan": "maha",
       "english": "empty (no liquid left)",
       "part_of_speech": "adjective"
+    },
+    {
+      "id": "add-0097",
+      "tongan": "tānaki",
+      "english": "to add (numbers)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0098",
+      "tongan": "fika",
+      "english": "arithmetic",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0099",
+      "tongan": "fakapipiki",
+      "english": "to attach (by sticking)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0100",
+      "tongan": "palakipoe",
+      "english": "blackboard",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0101",
+      "tongan": "fakakakato",
+      "english": "to complete (a task)",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0102",
+      "tongan": "lau",
+      "english": "to count",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0103",
+      "tongan": "tesi",
+      "english": "desk",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0104",
+      "tongan": "tikisinale",
+      "english": "dictionary",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0105",
+      "tongan": "sila",
+      "english": "envelope",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0106",
+      "tongan": "fakahinohino",
+      "english": "to instruct",
+      "part_of_speech": "verb"
+    },
+    {
+      "id": "add-0107",
+      "tongan": "nusipepa",
+      "english": "newspaper",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0108",
+      "tongan": "peesi",
+      "english": "page (in a book)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0109",
+      "tongan": "peni",
+      "english": "pen (for writing)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0110",
+      "tongan": "ngofua",
+      "english": "permission",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0111",
+      "tongan": "letiō",
+      "english": "radio (a receiver)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0112",
+      "tongan": "lula",
+      "english": "ruler (for measuring)",
+      "part_of_speech": "noun"
+    },
+    {
+      "id": "add-0113",
+      "tongan": "sitapa",
+      "english": "stamp (for postage)",
+      "part_of_speech": "noun"
     }
   ]
 }

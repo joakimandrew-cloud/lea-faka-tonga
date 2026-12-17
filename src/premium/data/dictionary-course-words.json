@@ -2529,6 +2529,28 @@
       "english": "restaurant",
       "part_of_speech": "noun",
       "lesson": 6
+    },
+    {
+      "id": "cw-0360",
+      "tongan": "lea",
+      "english": "language",
+      "part_of_speech": "noun",
+      "lesson": 4
+    },
+    {
+      "id": "cw-0361",
+      "tongan": "tohi",
+      "english": "letter (correspondence)",
+      "part_of_speech": "noun",
+      "lesson": 12
+    },
+    {
+      "id": "cw-0362",
+      "tongan": "pōpoaki",
+      "english": "message",
+      "part_of_speech": "noun",
+      "lesson": 49,
+      "found_in": "workbook"
     }
   ]
 }

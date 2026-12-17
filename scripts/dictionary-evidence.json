@@ -673,6 +673,125 @@
         "Churchward, Tongan Dictionary (1959), p. 314, headword maha¹",
         "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), adjectives, entry 100 counting from 1"
       ]
+    },
+    {
+      "id": "add-0097",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 452, headword tānaki",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), verbs, entry 7 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0098",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 189, headword fika",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 662, fika"
+      ]
+    },
+    {
+      "id": "add-0099",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 93, headword fakapipiki",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 656, fakapipiki"
+      ]
+    },
+    {
+      "id": "add-0100",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 399, headword palakipoe",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 697, palakipoe"
+      ]
+    },
+    {
+      "id": "add-0101",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 50, headword fakakakato",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 654, fakakakato"
+      ]
+    },
+    {
+      "id": "add-0102",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 284, headword lau³",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 682, lau"
+      ]
+    },
+    {
+      "id": "add-0103",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 479, headword tesi",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 708, tesi"
+      ]
+    },
+    {
+      "id": "add-0104",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 481, headword tikisinale",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 383 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0105",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 429, headword sila³",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 454 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0106",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 44, headword fakahinohino",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 654, fakahinohino"
+      ]
+    },
+    {
+      "id": "add-0107",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 382, headword nusipepa",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 912 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0108",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 407, headword peesi¹",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 698, peesi"
+      ]
+    },
+    {
+      "id": "add-0109",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 408, headword peni²",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 993 counting from 1"
+      ]
+    },
+    {
+      "id": "add-0110",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 390, headword ngofua",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 696, ngofua"
+      ]
+    },
+    {
+      "id": "add-0111",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 292, headword letiō",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 683, letiō"
+      ]
+    },
+    {
+      "id": "add-0112",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 308, headword lula",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 685, lula"
+      ]
+    },
+    {
+      "id": "add-0113",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 433, headword sitapa",
+        "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1338 counting from 1"
+      ]
     }
   ],
   "courseWords": [
@@ -3398,6 +3517,27 @@
         "Churchward, Tongan Dictionary (1959), p. 137, headword fale kai",
         "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001), nouns, entry 1162 counting from 1"
       ]
+    },
+    {
+      "id": "cw-0360",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 289, headword lea",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 682, lea"
+      ]
+    },
+    {
+      "id": "cw-0361",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 485, headword tohi²",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 709, tohi"
+      ]
+    },
+    {
+      "id": "cw-0362",
+      "sources": [
+        "Churchward, Tongan Dictionary (1959), p. 415, headword pōpoaki",
+        "Shumway, Intensive Course in Tongan, Glossary, p. 699, pōpoaki"
+      ]
     }
   ],
   "englishKeys": [
@@ -3445,6 +3585,14 @@
       "support": {
         "source": "Shumway, Intensive Course in Tongan, Glossary and lesson vocabulary",
         "location": "Glossary, p. 717, ʻakapulu (also shumway_L000-L030.md:828)"
+      }
+    },
+    {
+      "english": "postage stamp",
+      "row": "add-0113",
+      "support": {
+        "source": "EALD Bilingual Dictionary for ESL Beginners (NSW Dept of Education, 2001)",
+        "location": "nouns, entry 1062 counting from 1, postage stamp"
       }
     }
   ]

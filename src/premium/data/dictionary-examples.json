@@ -6528,6 +6528,18 @@
      6
     ]
    }
+  ],
+  "cw-0360": [
+   {
+    "tongan": "Na'a mau ako lea 'anenai.",
+    "english": "We studied language a little while ago.",
+    "line": 26,
+    "kind": "sentence",
+    "at": [
+     13,
+     16
+    ]
+   }
   ]
  }
 }

@@ -30,7 +30,7 @@ test('all 649 course rows, all 92 word-list rows, every course word and every ad
   assert.equal(vocabulary.length, 649)
   assert.equal(wordLists.entries.length, 92)
   assert.equal(wordLists.entries.filter(row => !row.course_id).length, 71)
-  assert.equal(additions.entries.length, 96)
+  assert.equal(additions.entries.length, 113)
   assert.ok(courseWords.entries.length > 0)
   const landings = new Map()
   for (const page of index.pages) for (const id of page.rowIds) landings.set(id, [...(landings.get(id) || []), page.slug])
@@ -435,6 +435,12 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     ['add-0088', 'ʻuhila'], ['add-0089', 'maama'], ['add-0090', 'pilo'],
     ['add-0091', 'molū'], ['add-0092', 'longoaʻa'], ['add-0093', 'faliki'],
     ['add-0094', 'tafi'], ['add-0095', 'veve'], ['add-0096', 'maha'],
+    ['add-0097', 'tānaki'], ['add-0098', 'fika'], ['add-0099', 'fakapipiki'],
+    ['add-0100', 'palakipoe'], ['add-0101', 'fakakakato'], ['add-0102', 'lau'],
+    ['add-0103', 'tesi'], ['add-0104', 'tikisinale'], ['add-0105', 'sila'],
+    ['add-0106', 'fakahinohino'], ['add-0107', 'nusipepa'], ['add-0108', 'peesi'],
+    ['add-0109', 'peni'], ['add-0110', 'ngofua'], ['add-0111', 'letiō'],
+    ['add-0112', 'lula'], ['add-0113', 'sitapa'],
   ])
   const labels = new Set(vocabulary.map(row => row.part_of_speech))
   const originalRows = [...vocabulary, ...wordLists.entries, ...courseWords.entries]
@@ -451,6 +457,8 @@ test('the added words: their own data file, their own pages, a label, no lesson 
     'add-0060': [['book-v0161', 'basket', 'bag']],
     'add-0062': [['book-v0333', 'cow', 'beef'], ['wl-animal-019', 'cow', 'beef']],
     'add-0073': [['book-v0662', 'paper; a sheet of paper', 'pepper (seasoning)']],
+    'add-0097': [['book-v0640', 'collect, gather', 'to add (numbers)']],
+    'add-0102': [['book-v0173', 'read', 'to count']],
   }
   assert.equal(new Set(additions.entries.map(row => markedKey(row.tongan))).size, additions.entries.length)
   for (const row of additions.entries) {
@@ -499,14 +507,14 @@ test('the added words: their own data file, their own pages, a label, no lesson 
   assert.doesNotMatch(ADDED_WORD_LABEL, /\u2014/)
   assert.ok(fakahela.previous && fakahela.next && fefeka.previous && fefeka.next)
   // The shared addresses include the page for -ʻanga.
-  // The rugby key depends on its added row. Remove that tie only in this control.
+  // Leave out the two search keys tied to added meanings in this control.
   const { additions: unused, englishKeys: originalKeys, ...base } = readDictionarySources()
-  const rest = { ...base, englishKeys: { keys: originalKeys.keys.filter(key => key.english !== 'rugby') } }
+  const rest = { ...base, englishKeys: { keys: originalKeys.keys.filter(key => !['rugby', 'postage stamp'].includes(key.english)) } }
   assert.ok(unused)
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
   const shared = additions.entries.filter(row => without.pageBySlug.has(wordSlug(row.tongan)))
-  // These spelling pairs share a URL and differ by their macron (koa/koā and kī/ki).
-  assert.deepEqual(shared.map(row => row.id), ['add-0011', ...Object.keys(otherSenses), 'add-0076', 'add-0087'])
+  // In addition to the exact matches, shared addresses include marks (koa/koā, ki/kī) and a suffix (-ngofua).
+  assert.deepEqual(shared.map(row => row.id), ['add-0011', ...Object.keys(otherSenses), 'add-0076', 'add-0087', 'add-0110'].sort())
   assert.equal(index.rowPage.size - without.rowPage.size, additions.entries.length)
   assert.equal(index.pages.length - without.pages.length, additions.entries.length - shared.length)
   // An id the dictionary already has is refused.
@@ -518,15 +526,16 @@ test('the added words: their own data file, their own pages, a label, no lesson 
 // answer page (plan 2026-12-12-english-answer-pages).
 test('English search words are tied to rows the dictionary already has, each with its support, and change no meaning', () => {
   const list = englishKeyList(englishKeys)
-  assert.deepEqual(list.map(key => `${key.english} ${key.rowId}`), ['hi book-v0025', 'greeting book-v0025', 'bye book-v0002', 'bye book-v0035', 'thank you book-v0217', 'rugby add-0016'])
+  assert.deepEqual(list.map(key => `${key.english} ${key.rowId}`), ['hi book-v0025', 'greeting book-v0025', 'bye book-v0002', 'bye book-v0035', 'thank you book-v0217', 'rugby add-0016', 'postage stamp add-0113'])
   // The app's file holds the word and its row ids; the support of each tie is in the evidence file.
   assert.deepEqual(Object.keys(englishKeys), ['keys'])
   for (const key of englishKeys.keys) assert.deepEqual([Object.keys(key).sort(), key.rows.every(id => typeof id === 'string')], [['english', 'rows'], true])
   assert.deepEqual(evidence.englishKeys.map(item => `${item.english} ${item.row}`), list.map(key => `${key.english} ${key.rowId}`), 'every tie has its support recorded, and no other tie is recorded')
   for (const { english, rowId } of list) {
     const { support } = evidence.englishKeys.find(item => item.english === english && item.row === rowId)
-    const row = english === 'rugby' ? additions.entries.find(item => item.id === rowId) : courseById.get(rowId)
-    assert.ok(row, `${english}: ${rowId} must be an admitted ${english === 'rugby' ? 'added' : 'course'} row`)
+    const added = english === 'rugby' || english === 'postage stamp'
+    const row = added ? additions.entries.find(item => item.id === rowId) : courseById.get(rowId)
+    assert.ok(row, `${english}: ${rowId} must be an admitted ${added ? 'added' : 'course'} row`)
     if (english === 'rugby') {
       assert.equal(row.english, 'football')
       assert.equal(support.source, 'Shumway, Intensive Course in Tongan, Glossary and lesson vocabulary')
@@ -560,15 +569,15 @@ test('English search words are tied to rows the dictionary already has, each wit
   assert.equal(englishPageLead(index.englishBySlug.get('bye')), '2 words in the dictionary are given for “bye”. Each meaning is shown in full, so you can pick the word that fits.')
   assert.equal(englishPageLead(index.englishBySlug.get('hello')), 'One word in the dictionary has “hello” in its meaning.')
   assert.equal(dictionaryPageMeta(index.englishBySlug.get('hi')).title, 'How to say hi in Tongan | Lea Faka-Tonga')
-  // The word meanings alone give no page for any of the five lookup keys.
+  // The word meanings alone give no page for any of the six lookup keys.
   // Without the search words the thank-you page is gone, so its answer goes too.
   const { englishKeys: unused, answers: unusedAnswers, ...rest } = readDictionarySources()
   assert.ok(unusedAnswers)
   assert.ok(unused)
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
   assert.deepEqual(index.english.filter(page => !without.englishBySlug.has(page.slug)).map(page => page.slug),
-    ['bye', 'greeting', 'hi', 'rugby', 'thank-you'])
-  assert.equal(index.english.length - without.english.length, 5)
+    ['bye', 'greeting', 'hi', 'postage-stamp', 'rugby', 'thank-you'])
+  assert.equal(index.english.length - without.english.length, 6)
   // A tie to a row that is not there is refused.
   assert.throws(() => buildDictionaryIndex({ ...rest, englishKeys: { keys: [{ english: 'hi', rows: ['book-v9999'] }] }, examples: storedExamples }), /not an entry/)
   assert.equal(vocabulary.some(row => /\bhi\b|\bbye\b/i.test(row.english)), false, 'book-vocabulary.json is not edited: no row has "hi" or "bye" as a word')

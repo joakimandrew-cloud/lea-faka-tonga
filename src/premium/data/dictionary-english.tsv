@@ -5,6 +5,7 @@ about	about	book-v0170 | book-v0356	about | about	meaning | meaning
 absolutely	absolutely	book-v0350 | cw-0017	absolutely | absolutely	meaning | meaning
 absolutely all	absolutely-all	cw-0248	absolutely all	meaning
 accustomed	accustomed	book-v0402	accustomed	meaning
+add	add	add-0097	to add	meaning
 admirable	admirable	book-v0622	admirable	meaning
 aeroplane	aeroplane	book-v0155	aeroplane	meaning
 affect	affect	add-0003	to affect	meaning
@@ -40,6 +41,7 @@ appear	appear	cw-0162	appear	meaning
 appearance	appearance	cw-0163	appearance	meaning
 April	april	book-v0522	April	meaning
 area	area	book-v0389	area	meaning
+arithmetic	arithmetic	add-0098	arithmetic	meaning
 armpit	armpit	wl-body-024	armpit	meaning
 around	around	book-v0356	around	meaning
 arrive	arrive	book-v0194 | book-v0216 | book-v0480	arrive | arrive | arrive	meaning | meaning | meaning
@@ -54,6 +56,7 @@ at all	at-all	cw-0017	at all	meaning
 at liberty	at-liberty	add-0008	at liberty	meaning
 at what time	at-what-time	book-v0183	at what time	meaning
 at will	at-will	book-v0638	at will	meaning
+attach	attach	add-0099	to attach	meaning
 August	august	book-v0521	August	meaning
 baby	baby	book-v0037	baby	meaning
 back	back	wl-body-014	back	meaning
@@ -122,6 +125,7 @@ big	big	book-v0329	big	meaning
 bill	bill	add-0061	bill	meaning
 bird	bird	wl-animal-001	bird	meaning
 black	black	book-v0447	black	meaning
+blackboard	blackboard	add-0100	blackboard	meaning
 blood	blood	wl-body-056	blood	meaning
 blood-coloured	blood-coloured	cw-0272	blood-coloured	meaning
 blood vessel	blood-vessel	wl-body-029 | wl-body-035	blood vessel | blood vessel	meaning | meaning
@@ -221,6 +225,7 @@ coming	coming	book-v0525	coming	meaning
 command	command	cw-0148	command	meaning
 communicate	communicate	book-v0594 | cw-0348	communicate | communicate	meaning | meaning
 companion	companion	book-v0596	companion	meaning
+complete	complete	add-0101	to complete	meaning
 concerning	concerning	book-v0170	concerning	meaning
 confirm	confirm	book-v0439	confirm	meaning
 confused	confused	book-v0618	confused	meaning
@@ -238,6 +243,7 @@ cool	cool	cw-0259	cool	meaning
 corner	corner	add-0043	corner	meaning
 correct	correct	book-v0312 | book-v0408 | cw-0074	correct | to correct | correct	meaning | meaning | meaning
 correspond	correspond	cw-0207	correspond	meaning
+count	count	add-0102	to count	meaning
 country	country	book-v0230	country	meaning
 courageous	courageous	book-v0462	courageous	meaning
 covered in sweat	covered-in-sweat	cw-0188	covered in sweat	meaning
@@ -263,7 +269,9 @@ decorate	decorate	cw-0093	decorate	meaning
 deliver	deliver	cw-0348	deliver	meaning
 densely populated	densely-populated	cw-0169	densely populated	meaning
 desire	desire	book-v0470	desire	meaning
+desk	desk	add-0103	desk	meaning
 details	details	cw-0182	details	meaning
+dictionary	dictionary	add-0104	dictionary	meaning
 did	did	book-v0164	did	meaning
 die	die	book-v0028 | cw-0138	die | die	meaning | meaning
 different	different	book-v0347 | book-v0383	different | different	meaning | meaning
@@ -324,6 +332,7 @@ enjoy	enjoy	cw-0177	enjoy	meaning
 enough	enough	book-v0652	enough	meaning
 enter	enter	book-v0362	enter	meaning
 enter together	enter-together	cw-0196	enter together	meaning
+envelope	envelope	add-0105	envelope	meaning
 especially	especially	book-v0352	especially	meaning
 estimate	estimate	cw-0233	estimate	meaning
 European	european	cw-0083	European	meaning
@@ -546,6 +555,7 @@ initial	initial	cw-0135	initial	meaning
 injured	injured	cw-0130	injured	meaning
 inland	inland	book-v0552	inland	meaning
 inside	inside	book-v0497	inside	meaning
+instruct	instruct	add-0106	to instruct	meaning
 intend	intend	cw-0234	intend	meaning
 interior	interior	book-v0497 | book-v0552	interior | interior	meaning | meaning
 intestines	intestines	wl-body-049	intestines	meaning
@@ -581,6 +591,7 @@ know	know	book-v0317	know	meaning
 ladder	ladder	book-v0580	ladder	meaning
 lamp	lamp	add-0089	lamp	meaning
 land	land	book-v0230	land	meaning
+language	language	cw-0360	language	meaning
 last night	last-night	book-v0093	last night	meaning
 late	late	book-v0341	late	meaning
 later on	later-on	book-v0520	later on	meaning
@@ -603,6 +614,7 @@ lesson	lesson	book-v0256	lesson	meaning
 lest	lest	book-v0478	lest	meaning
 let	let	book-v0479	let	meaning
 let alone	let-alone	book-v0488	let alone	meaning
+letter	letter	cw-0361	letter	meaning
 lie	lie	book-v0664	lie	meaning
 lie down	lie-down	book-v0336 | cw-0048	lie down | lie down	meaning | meaning
 lift	lift	cw-0211	lift	meaning
@@ -663,6 +675,7 @@ may	may	book-v0473 | book-v0485 | book-v0528 | cw-0042	may | may | May | may	mea
 medicine	medicine	add-0031	medicine	meaning
 meet	meet	book-v0504 | cw-0128	meet | meet	meaning | meaning
 meeting	meeting	cw-0018	meeting	meaning
+message	message	cw-0362	message	meaning
 method	method	book-v0569	method	meaning
 midday	midday	book-v0273	midday	meaning
 milk	milk	add-0034	milk	meaning
@@ -704,6 +717,7 @@ nervous	nervous	add-0038	nervous	meaning
 nevertheless	nevertheless	book-v0383	nevertheless	meaning
 new	new	book-v0248	new	meaning
 news	news	book-v0647	news	meaning
+newspaper	newspaper	add-0107	newspaper	meaning
 next	next	book-v0525	next	meaning
 night	night	book-v0100	night	meaning
 nighttime	nighttime	book-v0280	nighttime	meaning
@@ -765,6 +779,7 @@ overcast	overcast	cw-0263	overcast	meaning
 oversleep	oversleep	book-v0602	oversleep	meaning
 overstay	overstay	cw-0221	overstay	meaning
 pack	pack	cw-0146	pack	meaning
+page	page	add-0108	page	meaning
 paint	paint	add-0009	to paint	meaning
 paper	paper	book-v0662	paper	meaning
 parcel	parcel	cw-0249	parcel	meaning
@@ -782,9 +797,11 @@ peck once	peck-once	cw-0270	peck once	meaning
 peck repeatedly	peck-repeatedly	cw-0271	peck repeatedly	meaning
 peel	peel	add-0068	to peel	meaning
 peep	peep	cw-0237	peep	meaning
+pen	pen	add-0109	pen	meaning
 people	people	book-v0390	people	meaning
 pepper	pepper	add-0073	pepper	meaning
 perhaps	perhaps	book-v0472 | book-v0476 | book-v0554	perhaps | perhaps | perhaps	meaning | meaning | meaning
+permission	permission	add-0110	permission	meaning
 petrol	petrol	add-0047	petrol	meaning
 phone	phone	add-0057	phone	meaning
 piece	piece	book-v0272 | cw-0290	piece | piece	meaning | meaning
@@ -808,6 +825,7 @@ plural	plural	cw-0104 | cw-0113	plural | plural	meaning | meaning
 police station	police-station	add-0056	police station	meaning
 poor	poor	book-v0080	poor	meaning
 post	post	cw-0264	post	meaning
+postage stamp	postage-stamp	add-0113	stamp (for postage)	search word
 powerful	powerful	cw-0255	powerful	meaning
 pray for	pray-for	book-v0423 | cw-0086	pray for | pray for	meaning | meaning
 prayer	prayer	book-v0174	prayer	meaning
@@ -829,6 +847,7 @@ put to sleep	put-to-sleep	cw-0082	put to sleep	meaning
 question	question	book-v0010	question	meaning
 quick to anger	quick-to-anger	cw-0167	quick to anger	meaning
 quite big	quite-big	cw-0252	quite big	meaning
+radio	radio	add-0111	radio	meaning
 rain	rain	book-v0166	rain	meaning
 raise	raise	cw-0211	raise	meaning
 rank	rank	book-v0580	rank	meaning
@@ -876,6 +895,7 @@ rough	rough	cw-0155	rough	meaning
 royal	royal	cw-0344	royal	meaning
 rubbish	rubbish	add-0095	rubbish	meaning
 rugby	rugby	add-0016	football	search word
+ruler	ruler	add-0112	ruler	meaning
 run	run	book-v0060	run	meaning
 run away	run-away	cw-0129	run away	meaning
 run together	run-together	cw-0201	run together	meaning
@@ -977,6 +997,7 @@ spine	spine	wl-body-032	spine	meaning
 spleen	spleen	wl-body-019	spleen	meaning
 split	split	book-v0187	split	meaning
 spring up	spring-up	add-0004	spring up	meaning
+stamp	stamp	add-0113	stamp	meaning
 stand	stand	book-v0047 | book-v0580	stand | stand	meaning | meaning
 stand firm	stand-firm	cw-0220	stand firm	meaning
 standing-place	standing-place	cw-0192	standing-place	meaning

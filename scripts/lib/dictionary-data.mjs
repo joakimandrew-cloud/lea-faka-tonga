@@ -92,8 +92,8 @@ export function readLessons(root = APP_ROOT) {
   return lessons
 }
 
-// The first three rules disambiguate identical spellings. The last preserves
-// the Lesson 6 example that explicitly explains fale within the compound.
+// These rules distinguish identical spellings in specific printed examples.
+// The Lesson 6 rule also keeps the line explaining fale in a compound.
 // These are checks on the exact lines in the book, never a source of examples.
 // Changing either meaning, the competing row, the line or its text cancels the match.
 const REVIEWED_OVERLAPS = [
@@ -120,6 +120,29 @@ const REVIEWED_OVERLAPS = [
     owner: 'book-v0126', meaning: 'house, building', other: 'cw-0359', otherMeaning: 'restaurant',
     lesson: 6, component: 'fale',
     lines: { 56: '*fale kai*. cafe, restaurant (lit. "house eat," a building for eating)' },
+  },
+  {
+    owner: 'book-v0640', meaning: 'collect, gather', other: 'add-0097', otherMeaning: 'to add (numbers)',
+    lesson: 26,
+    lines: { 137: "*Na'a nau tānaki 'a e pa'angá ma'a Tēvita.* They collected money for Tēvita." },
+  },
+  {
+    owner: 'book-v0173', meaning: 'read', other: 'add-0102', otherMeaning: 'to count',
+    lesson: 10,
+    lines: {
+      149: "*Na'á ke lau kau ki he akó?* Did you read about the school?",
+      151: "*Na'á ku lau ha tohi kau ki Tongá.* I read a book about Tonga.",
+    },
+  },
+  {
+    owner: 'book-v0175', meaning: 'book; write', other: 'cw-0361', otherMeaning: 'letter (correspondence)',
+    lesson: 10,
+    lines: { 151: "*Na'á ku lau ha tohi kau ki Tongá.* I read a book about Tonga." },
+  },
+  {
+    owner: 'cw-0360', meaning: 'language', other: 'book-v0059', otherMeaning: 'speak',
+    lesson: 4,
+    lines: { 26: "*Na'a mau ako lea 'anenai.* We studied language a little while ago." },
   },
 ]
 
