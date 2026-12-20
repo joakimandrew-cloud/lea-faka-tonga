@@ -183,6 +183,7 @@ export default function Membership() {
                 <li>The audio for every Tongan example, including sentences and exercises.</li>
                 <li>One payment at today’s price, with no renewals.</li>
               </ul>
+              <Link className="mb-text-link" to="/terms">Course and membership terms</Link>
             </div>
             <div className="mb-keep__col mb-keep__col--free">
               <h3>Free for everyone, member or not</h3>

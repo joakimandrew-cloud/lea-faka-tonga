@@ -155,3 +155,10 @@
   .ftr--compact .ftr-col:nth-child(4) { grid-column: 2; grid-row: 3; }
   .ftr--compact .ftr-col a { min-height: 44px; min-width: 44px; font-size: 14px; }
 }
+
+.ftr-colophon { flex-wrap: wrap; }
+.ftr-info { display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: .95rem; text-transform: none; letter-spacing: normal; }
+.ftr-info a { display: inline-flex; align-items: center; min-height: 44px; color: white; text-decoration: underline; text-underline-offset: .2em; }
+.ftr-info a:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+.route-loading { min-height: 50vh; padding-block: 12vh; font-size: 1.25rem; font-weight: 600; }
+.route-loading::before { content: ''; display: inline-block; margin-right: .8em; width: .65em; height: .65em; background: var(--red); transform: rotate(45deg); }

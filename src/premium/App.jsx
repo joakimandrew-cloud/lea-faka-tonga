@@ -31,6 +31,7 @@ const DictionaryEnglish = lazy(() => import('./pages/DictionaryEnglish.jsx'))
 // The English A to Z (plan 2026-12-12-english-answer-pages).
 const DictionaryEnglishIndex = lazy(() => import('./pages/DictionaryEnglishIndex.jsx'))
 const WordLists = lazy(() => import('./pages/WordLists.jsx'))
+const Information = lazy(() => import('./pages/Information.jsx'))
 const ReportIssue = lazy(() => import('./pages/ReportIssue.jsx'))
 const Keepers = lazy(() => import('./pages/Keepers.jsx'))
 const GrandmotherQuiz = lazy(() => import('./pages/GrandmotherQuiz.jsx'))
@@ -93,7 +94,7 @@ function Page({ children, still = false }) {
       exit={still ? undefined : { opacity: 0, y: -8 }}
       transition={{ duration: .45, ease: [.16, 1, .3, 1] }}
     >
-      <PageErrorBoundary><Suspense fallback={<div style={{ minHeight: '100vh' }} />}>{children}</Suspense></PageErrorBoundary>
+      <PageErrorBoundary><Suspense fallback={<div className="wrap route-loading" role="status">Loading…</div>}>{children}</Suspense></PageErrorBoundary>
     </Motion.main>
   )
 }
@@ -146,6 +147,9 @@ export default function App() {
           <Route path="/help" element={<Page><Help /></Page>} />
           {/* /start-here was retired on 2026-11-19; anyone who kept the address starts at Lesson 1. */}
           <Route path="/start-here" element={<LegacyRedirect to="/lessons/1" />} />
+          <Route path="/privacy" element={<Page><Information /></Page>} />
+          <Route path="/contact" element={<Page><Information /></Page>} />
+          <Route path="/terms" element={<Page><Information /></Page>} />
           <Route path="/report" element={<Page><ReportIssue /></Page>} />
           <Route path="/support" element={<Page><Membership /></Page>} />
           <Route path="/keepers" element={<Page><Keepers /></Page>} />

@@ -31,7 +31,11 @@ export function clamp(text, max) {
 // Static routes. Hidden routes (/hero-lab, /scrub, /hero-scrub, /r/:slug) are
 // absent from this map on purpose: they are never prerendered, never listed in
 // the sitemap, and robots.txt disallows them.
+import { information } from '../premium/lib/information.js'
+
 export const STATIC_META = {
+  ...Object.fromEntries(Object.entries(information).map(([path, { title, description }]) =>
+    [path, { title: title + ' | ' + SITE_NAME, description }])),
   '/': {
     // The name with the domain beside it, because other products carry the
     // name and none can carry the domain (ruled 2026-10-10, DECISIONS.md,

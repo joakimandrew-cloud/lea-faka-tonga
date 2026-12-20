@@ -4,7 +4,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTitle } from '../lib/title.js'
 import '../styles/services.css'
 
-const CONTACT_EMAIL = 'joakimandrew@gmail.com'
+import { CONTACT_EMAIL, submitCorrection } from '../lib/contact.js'
 const CORRECTION_ENDPOINT = 'ce1f8abf-810e-4362-b811-710f307a78a1'
 
 const EMPTY = { where: '', issue: '', fix: '', name: '', email: '', website: '' }
@@ -76,9 +76,7 @@ export default function ReportIssue() {
       try {
         setSending(true)
         setFailed(false)
-        const res = await fetch(url, { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
-        const data = await res.json().catch(() => ({}))
-        if (!res.ok || data.success === false) throw new Error('submit rejected')
+        await submitCorrection(url, fd)
         setSentVia('endpoint')
         setSent(true)
       } catch {
@@ -193,7 +191,7 @@ export default function ReportIssue() {
 
               {failed && (
                 <div className="report-error" role="alert" tabIndex={-1} ref={errorRef}>
-                  <p>We could not send that. Your text is still here. Try again, or open it in your mail app.</p>
+                  <p>We could not confirm delivery. Your text is still here. Try again, or open it in your mail app.</p>
                   <a href={mailtoHref()}>Open it in my mail app →</a>
                 </div>
               )}
@@ -202,8 +200,7 @@ export default function ReportIssue() {
                 {sending ? 'Sending…' : failed ? 'Try again →' : 'Send it to us →'}
               </button>
               <p className="report-fineprint">
-                No account, no sign-in. Your report comes straight to us and we read every one. Your email,
-                if you leave one, is only used to reply and never shared.
+                Web3Forms forwards your report to us. We use your email only to reply. <Link to="/privacy">Privacy</Link>
               </p>
             </form>
           ) : (

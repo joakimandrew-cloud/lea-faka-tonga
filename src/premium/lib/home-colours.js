@@ -1,11 +1,20 @@
 export const HOME_COLOUR_STORAGE_KEY = 'lft-home-colour'
 export const DEFAULT_HOME_COLOUR = 'red'
 
+// The full-size lossless originals remain available to the social card build.
+function coverSources(id) {
+  const file = width => `/covers/2026-10-19-textured/home-v1/${id}-${width}.webp`
+  return {
+    cover: file(720),
+    coverSet: [330, 480, 720, 990].map(width => `${file(width)} ${width}w`).join(', '),
+  }
+}
+
 export const HOME_COLOURS = Object.freeze([
   {
     id: 'red',
     label: 'Red',
-    cover: '/covers/2026-10-19-textured/cover-red-3d.webp',
+    ...coverSources('red'),
     width: 1129,
     height: 1541,
     alt: 'The red Lea Faka-Tonga book, shown standing upright',
@@ -13,7 +22,7 @@ export const HOME_COLOURS = Object.freeze([
   {
     id: 'black',
     label: 'Black',
-    cover: '/covers/2026-10-19-textured/cover-black-3d.webp',
+    ...coverSources('black'),
     width: 1073,
     height: 1465,
     alt: 'The black Lea Faka-Tonga book, shown standing upright',
@@ -21,7 +30,7 @@ export const HOME_COLOURS = Object.freeze([
   {
     id: 'blue',
     label: 'Blue',
-    cover: '/covers/2026-10-19-textured/cover-blue-3d.webp',
+    ...coverSources('blue'),
     width: 1073,
     height: 1465,
     alt: 'The blue Lea Faka-Tonga book, shown standing upright',
@@ -29,7 +38,7 @@ export const HOME_COLOURS = Object.freeze([
   {
     id: 'white',
     label: 'White',
-    cover: '/covers/2026-10-19-textured/cover-white-3d.webp',
+    ...coverSources('white'),
     width: 1073,
     height: 1465,
     alt: 'The white Lea Faka-Tonga book, shown standing upright',

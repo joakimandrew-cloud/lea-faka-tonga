@@ -77,6 +77,8 @@ import {
 } from './lib/served-paragraphs.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+import { createCards } from './social-cards.mjs'
+let socialCards
 const DIST = path.join(ROOT, 'dist')
 
 const esc = (s) =>
@@ -226,7 +228,10 @@ function graph(nodes) {
 const NO_INDEX = new Set(['/support'])
 
 function headFor({ title, description, urlPath, ogType, jsonLd, canonicalPath }) {
-  const url = `${SITE_URL}${urlPath}`
+  const card = socialCards.get(urlPath) || socialCards.get('/' + urlPath.split('/')[1])
+  const image = card ? SITE_URL + card.path : OG_IMAGE
+  const imageAlt = card?.alt || OG_IMAGE_ALT
+  const url = SITE_URL + urlPath
   // A page whose content also answers at another URL points its canonical at
   // that one, so the pair is read as a single page rather than as duplicates.
   const canonical = `${SITE_URL}${canonicalPath || urlPath}`
@@ -239,16 +244,16 @@ function headFor({ title, description, urlPath, ogType, jsonLd, canonicalPath })
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${esc(url)}" />`,
-    `<meta property="og:image" content="${esc(OG_IMAGE)}" />`,
+    `<meta property="og:image" content="${esc(image)}" />`,
     `<meta property="og:image:type" content="image/png" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="${esc(OG_IMAGE_ALT)}" />`,
+    `<meta property="og:image:alt" content="${esc(imageAlt)}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(description)}" />`,
-    `<meta name="twitter:image" content="${esc(OG_IMAGE)}" />`,
-    `<meta name="twitter:image:alt" content="${esc(OG_IMAGE_ALT)}" />`,
+    `<meta name="twitter:image" content="${esc(image)}" />`,
+    `<meta name="twitter:image:alt" content="${esc(imageAlt)}" />`,
   ]
   if (jsonLd) {
     // A literal </script> inside the JSON would close the tag early.
@@ -650,6 +655,16 @@ function docBlockHtml(block) {
   return ''
 }
 
+import { information } from '../src/premium/lib/information.js'
+
+function informationHtml(page) {
+  if (!page) return
+  const sections = page.sections.map(([heading, body, label, href]) =>
+    '<section><h2>' + esc(heading) + '</h2><p>' + esc(body) + '</p>' +
+    (href ? '<a href="' + esc(href) + '">' + esc(label) + '</a>' : '') + '</section>')
+  return '<main><h1>' + esc(page.title) + '</h1>' + sections.join('') + '</main>'
+}
+
 function docRootHtml(doc) {
   return (
     `<article style="${BLOCK_STYLE}">` +
@@ -895,6 +910,7 @@ function sameText(a, b) {
 async function main() {
   const template = cleanTemplate(await readFile(path.join(DIST, 'index.html'), 'utf-8'))
   const chapters = JSON.parse(await readFile(path.join(ROOT, 'src/data/chapters.json'), 'utf-8'))
+  socialCards = await createCards(ROOT, DIST, chapters)
   const total = chapters.length
   const quizzes = JSON.parse(await readFile(path.join(ROOT, 'src/data/quizzes.json'), 'utf-8'))
 
@@ -1074,7 +1090,7 @@ async function main() {
         : urlPath === '/charts' ? renderChartsHub()
           : urlPath === '/topics' ? renderTopicsHub()
             : undefined
-    const rootHtml = docRoot || hubRoot || (urlPath === '/support' ? supportRootHtml()
+    const rootHtml = informationHtml(information[urlPath]) || docRoot || hubRoot || (urlPath === '/support' ? supportRootHtml()
       : urlPath === '/dictionary' ? dictionaryHubRootHtml(dictionary)
         : urlPath === ENGLISH_INDEX_PATH ? dictionaryEnglishIndexRootHtml(dictionary) : servedRootHtml(urlPath))
     await writeRoute(

@@ -107,7 +107,15 @@ export default function Home() {
           </p>
           <div className="wr-home__hero-visual">
             <figure className="wr-home__hero-book">
-              <img src={colour.cover} alt={colour.alt} width={colour.width} height={colour.height} />
+              <img
+                sizes="(max-width: 760px) 240px, 330px"
+                srcSet={colour.coverSet}
+                src={colour.cover}
+                alt={colour.alt}
+                width={colour.width}
+                height={colour.height}
+                fetchPriority="high"
+              />
             </figure>
             <HomeColourPicker value={colour.id} onChange={chooseHomeColour} />
           </div>

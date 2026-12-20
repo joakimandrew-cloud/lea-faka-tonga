@@ -244,6 +244,11 @@ export function Footer() {
         </div>
       </div>
       <div className="wrap ftr-colophon">
+        <nav className="ftr-info" aria-label="Contact and policies">
+          <Link to="/contact">Contact</Link>
+          <Link to="/privacy">Privacy</Link>
+          <Link to="/terms">Terms</Link>
+        </nav>
         <span>Lea Faka-Tonga · First Edition · 2026 · Corrected in the open</span>
         {/* Owner request, 2026-09-27: no farewell/sign-off in the footer. */}
       </div>

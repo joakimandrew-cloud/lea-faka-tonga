@@ -1,3 +1,4 @@
+import { CONTACT_EMAIL } from './contact.js'
 // Public offer. The item was checked on Buy Me a Coffee on 30 September 2026:
 // fixed at US$35, no amount field (Member-Records.md, the item check). A future membership
 // promise, not an access gate on today's preview.
@@ -14,7 +15,7 @@ export const MEMBERSHIP_RECORD_NOTICE = 'Buy Me a Coffee keeps a record of your 
 // Andrew's confirmation (Member-Records.md, the route and process sections); the process has not been
 // tried. The address is written once here and the sentence is built from it, so
 // changing the address is this one edit (plus the Buy Me a Coffee item text).
-export const MEMBERSHIP_RECOVERY_EMAIL = 'joakimandrew@gmail.com'
+export const MEMBERSHIP_RECOVERY_EMAIL = CONTACT_EMAIL
 export const MEMBERSHIP_RECOVERY_BEFORE = 'If the email you used at checkout changes, write to '
 export const MEMBERSHIP_RECOVERY_AFTER = ' from the address you use now. Include the email you used at checkout, even if you can no longer open it, the name you gave, roughly when you paid, the amount, and the Buy Me a Coffee receipt or its transaction ID if you still have it. We look for your payment with those details and reply to your new address.'
 export const MEMBERSHIP_RECOVERY_NOTICE = MEMBERSHIP_RECOVERY_BEFORE + MEMBERSHIP_RECOVERY_EMAIL + MEMBERSHIP_RECOVERY_AFTER
