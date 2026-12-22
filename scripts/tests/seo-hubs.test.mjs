@@ -6,7 +6,7 @@ import { test } from 'vitest'
 import chapters from '../../src/data/chapters.json' with { type: 'json' }
 import referenceCharts from '../../src/data/reference-charts.js'
 import { TOPIC_PAGES } from '../../src/lib/topic-pages.js'
-import { AUDIO_PROGRESS, BEGINNER_PATH, CHARTS_HUB, HOME_HUB } from '../../src/seo/learning-paths.js'
+import { AUDIO_PROGRESS, CHARTS_HUB, COURSE_CLOSING, HOME_HUB, REFERENCE_LINKS } from '../../src/seo/learning-paths.js'
 import { STATIC_META } from '../../src/seo/meta.js'
 import {
   escapeHtml,
@@ -33,15 +33,14 @@ test('hub HTML escapes content and produces one meaningful H1 per route', () => 
   }
 })
 
-test('home static content uses the visible beginner pathway and honest audio status', () => {
+test('home static content keeps the closing heading, every reference page and the honest audio status', () => {
   const html = renderHomeHub()
   assert.ok(html.includes(escapeHtml(HOME_HUB.heading.join(' '))))
-  assert.ok(html.includes(escapeHtml(BEGINNER_PATH.heading)))
+  assert.ok(html.includes(escapeHtml(COURSE_CLOSING.heading)))
   assert.ok(html.includes(escapeHtml(AUDIO_PROGRESS)))
   assert.match(html, /All 52 lessons are open during the free preview\./)
-  for (const step of BEGINNER_PATH.steps) {
-    for (const item of step.links) assert.ok(html.includes(`href="${item.to}"`), item.to)
-  }
+  assert.deepEqual(REFERENCE_LINKS.map(item => item.to), ['/dictionary', '/word-lists', '/alphabet', '/greetings', '/topics', '/charts', '/questions'])
+  for (const to of ['/lessons/1', '/lessons', ...REFERENCE_LINKS.map(item => item.to)]) assert.ok(html.includes(`href="${to}"`), to)
   assert.doesNotMatch(html, /audio is available|audio is complete|release date is/iu)
 })
 

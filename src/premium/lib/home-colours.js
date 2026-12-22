@@ -1,14 +1,13 @@
 export const HOME_COLOUR_STORAGE_KEY = 'lft-home-colour'
 export const DEFAULT_HOME_COLOUR = 'red'
 
-// The full-size lossless originals remain available to the social card build.
-function coverSources(id) {
-  const file = width => `/covers/2026-10-19-textured/home-v1/${id}-${width}.webp`
-  return {
-    cover: file(720),
-    coverSet: [330, 480, 720, 990].map(width => `${file(width)} ${width}w`).join(', '),
-  }
-}
+// The page shows a lighter file at the original's full pixel size, and a click opens the approved original (Andrew, 2026-12-22).
+// The home-v1 copies, resized in advance, are not used: they lost paper grain and fine line on high-density screens.
+// Made with cwebp 1.6.0: -q 95 -m 6 -sharp_yuv -alpha_q 100, no resizing.
+const coverSources = id => ({
+  original: `/covers/2026-10-19-textured/cover-${id}-3d.webp`,
+  cover: `/covers/2026-10-19-textured/home-v2/${id}.webp`,
+})
 
 export const HOME_COLOURS = Object.freeze([
   {

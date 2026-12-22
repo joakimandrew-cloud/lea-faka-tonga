@@ -59,13 +59,16 @@ test('every stage starts closed and the stages list all 52 lessons once, in orde
   })
 })
 
-test('the phone opening is Lesson 1\'s own sentence with its parts named, and one closing button belongs to each width', async () => {
+test('the phone opening is Lesson 1\'s own sentence with its parts named, and the page closes on one heading and one button', async () => {
   await withHome(async html => {
     const opening = html.split('class="wr-home__hero-sentence"')[1].split('<div class="wr-home__hero-action"')[0]
     assert.equal(text(opening.slice(1)), 'Tense marker Naʻá Pronoun ke Verb kai. You ate.')
-    const closing = html.split('class="wr-home__closing-phone"')
+    const closing = html.split('class="learning-paths"')
     assert.equal(closing.length, 2)
-    assert.ok(closing[1].indexOf('wr-home__button--go') < closing[1].indexOf('class="learning-paths"'), 'phones reach the button before the reference links')
+    assert.equal(text(closing[1].slice(closing[1].indexOf('>') + 1)), 'Learn Tongan, step by step. Start Lesson 1, free → All 52 lessons are open during the free preview.')
+    assert.equal((closing[1].match(/<a /g) || []).length, 1, 'the footer below lists the pages, so the closing section lists none')
+    assert.equal(html.split('there is no release date yet').length, 2, 'the audio has no date, said once')
+    assert.ok(html.indexOf('there is no release date yet') > html.indexOf('class="wr-home__access"') && html.indexOf('there is no release date yet') < html.indexOf('class="learning-paths"'), 'and said where membership is sold')
   })
 })
 
@@ -89,8 +92,22 @@ test('the page has no film, no slides, no moving preview and no em dash, and ope
     assert.doesNotMatch(html, /wr-home__film|wr-home__coursemap|practice-showcase|home-pattern-band|aria-roledescription="carousel"/)
     assert.doesNotMatch(html, /—/)
     const buttons = [...html.matchAll(/<a class="wr-home__button wr-home__button--primary wr-home__button--go" href="([^"]+)"/g)].map(match => match[1])
-    assert.deepEqual(buttons, ['/lessons/1', '/lessons/1', '/lessons/1'], 'the opening button and the two closing placements, all to Lesson 1')
+    assert.deepEqual(buttons, ['/lessons/1', '/lessons/1'], 'the opening button and the closing one, both to Lesson 1')
     assert.doesNotMatch(html, /Welcome back|wr-home__other-ways/)
     assert.equal((html.match(/name="home-colour"/g) || []).length, 4, 'the four colour choices remain')
+  })
+})
+
+test('the book shown is the lighter file in every colour, and it opens the approved original', async () => {
+  await withHome(async (html, server) => {
+    const { HOME_COLOURS } = await server.ssrLoadModule('/src/premium/lib/home-colours.js')
+    assert.equal(HOME_COLOURS.length, 4)
+    for (const { id, cover, original } of HOME_COLOURS) {
+      assert.equal(cover, `/covers/2026-10-19-textured/home-v2/${id}.webp`)
+      assert.equal(original, `/covers/2026-10-19-textured/cover-${id}-3d.webp`)
+    }
+    assert.match(html, /<a [^>]*href="[^"]*cover-red-3d.webp"[^>]*aria-label="View the full-size red book cover"[^>]*><img /)
+    assert.match(html, /<img src="[^"]*home-v2\/red.webp"/)
+    assert.doesNotMatch(html, /home-v1/)
   })
 })

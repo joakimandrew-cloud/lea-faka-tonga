@@ -8,6 +8,7 @@ import { supportUrl } from '@app/lib/partner-link.js'
 import HomePatternBand from './HomePatternBand.jsx'
 import MembershipNotice from './MembershipNotice.jsx'
 import { leaveFromTop, useResume } from '../lib/resume.js'
+import { REFERENCE_LINKS } from '@app/seo/learning-paths.js'
 
 const NAV = [
   { to: '/lessons', label: 'Lessons' },
@@ -225,9 +226,10 @@ export function Footer() {
           <Link to="/games">Games</Link>
           <Link to="/quizzes">Quizzes</Link>
           <Link to="/cards">Flip cards</Link>
-          <Link to="/dictionary">Dictionary</Link>
-          <Link to="/topics">Topic guides</Link>
-          <Link to="/charts">Grammar charts</Link>
+        </div>
+        <div className="ftr-col">
+          <h2>Reference</h2>
+          {REFERENCE_LINKS.map(item => <Link key={item.to} to={item.to}>{item.label}</Link>)}
         </div>
         <div className="ftr-col">
           <h2>The book</h2>

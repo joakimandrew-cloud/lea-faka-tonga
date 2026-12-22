@@ -1,15 +1,7 @@
 .learning-paths { padding-block: var(--wr-section); background: var(--wr-wash); }
-.learning-paths__steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 64px); margin: 0; padding: 0; list-style: none; }
-.learning-paths__step { min-width: 0; display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
-.learning-paths__number { display: none; }
-.learning-paths__step h3 { margin: 0 0 8px; font-size: 24px; line-height: 1; }
-.learning-paths__step > p { margin: 0 0 16px; color: var(--wr-muted); font-size: 17px; line-height: 1.5; }
-.learning-paths__links { display: grid; align-self: start; border-bottom: 1px solid #d9d9d5; }
-.learning-paths__links a { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #d9d9d5; color: var(--wr-ink); font-size: 16px; font-weight: 600; text-decoration: none; }
-.learning-paths__links a > span { color: var(--wr-red); font-size: 20px; }
-.learning-paths__links a:hover { color: var(--wr-red); }
-.learning-paths .learning-paths__audio { max-width: 720px; margin: 24px 0 0; color: var(--wr-muted); font-size: 14px; line-height: 1.5; }
+.learning-paths h2 { margin-bottom: 32px; font-size: clamp(44px, 4.6vw, 68px); line-height: .96; text-wrap: balance; }
 
-@media (max-width: 900px) {
-  .learning-paths__steps { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+@media (max-width: 760px) {
+  .learning-paths { padding-block: 48px; }
+  .learning-paths h2 { margin-bottom: 24px; font-size: clamp(38px, 10.6vw, 48px); }
 }

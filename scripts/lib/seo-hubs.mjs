@@ -2,9 +2,10 @@ import referenceCharts from '../../src/data/reference-charts.js'
 import { TOPIC_PAGES, QUESTIONS_PAGE } from '../../src/lib/topic-pages.js'
 import {
   AUDIO_PROGRESS,
-  BEGINNER_PATH,
+  COURSE_CLOSING,
   CHARTS_HUB,
   HOME_HUB,
+  REFERENCE_LINKS,
 } from '../../src/seo/learning-paths.js'
 
 export function escapeHtml(value) {
@@ -31,13 +32,7 @@ function shell(content) {
 }
 
 export function renderHomeHub() {
-  const steps = BEGINNER_PATH.steps.map(step => (
-    `<li>` +
-    `<h2 style="${H2_STYLE}">${escapeHtml(step.number)} · ${escapeHtml(step.title)}</h2>` +
-    `<p style="${P_STYLE}">${escapeHtml(step.text)}</p>` +
-    `<p style="${P_STYLE}">${step.links.map(item => link(item.to, item.label)).join(' &middot; ')}</p>` +
-    `</li>`
-  )).join('')
+  const references = REFERENCE_LINKS.map(item => `<li>${link(item.to, item.label)}</li>`).join('')
 
   return shell(
     `<article>` +
@@ -48,10 +43,10 @@ export function renderHomeHub() {
     `<p style="${P_STYLE}">${link('/downloads/Lea-Faka-Tonga.pdf', 'Download the free PDF')} &middot; ` +
     `${link('/downloads/Lea-Faka-Tonga.epub', 'Download the free EPUB')}</p>` +
     `<section aria-labelledby="static-learning-paths">` +
-    `<p style="${P_STYLE}">${escapeHtml(BEGINNER_PATH.eyebrow)}</p>` +
-    `<h2 id="static-learning-paths" style="${H2_STYLE}">${escapeHtml(BEGINNER_PATH.heading)}</h2>` +
-    `<p style="${P_STYLE}">${escapeHtml(BEGINNER_PATH.lead)}</p>` +
-    `<ol style="${LIST_STYLE}">${steps}</ol>` +
+    `<h2 id="static-learning-paths" style="${H2_STYLE}">${escapeHtml(COURSE_CLOSING.heading)}</h2>` +
+    `<p style="${P_STYLE}">${link('/lessons/1', 'Start Lesson 1')} &middot; ${link('/lessons', 'All 52 lessons')}</p>` +
+    `<h2 style="${H2_STYLE}">Reference</h2>` +
+    `<ul style="${LIST_STYLE}">${references}</ul>` +
     `<p style="${P_STYLE}">${escapeHtml(AUDIO_PROGRESS)}</p>` +
     `</section>` +
     `</article>`

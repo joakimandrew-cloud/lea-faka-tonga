@@ -14,7 +14,7 @@ import { SLIDES } from '../lib/home-sentences.js'
 import { getHomeColour, readHomeColour, saveHomeColour } from '../lib/home-colours.js'
 import { EXISTING_SUPPORTER_NOTICE, LIFETIME_MEMBERSHIP_URL } from '../lib/membership-offer.js'
 import DATA from '@app/data/sentence-frame-data.js'
-import { HOME_HUB } from '@app/seo/learning-paths.js'
+import { AUDIO_NO_DATE, HOME_HUB } from '@app/seo/learning-paths.js'
 import '../styles/white-red-home.css'
 import '../styles/home-slides.css'
 import '../styles/home-course.css'
@@ -107,15 +107,23 @@ export default function Home() {
           </p>
           <div className="wr-home__hero-visual">
             <figure className="wr-home__hero-book">
-              <img
-                sizes="(max-width: 760px) 240px, 330px"
-                srcSet={colour.coverSet}
-                src={colour.cover}
-                alt={colour.alt}
-                width={colour.width}
-                height={colour.height}
-                fetchPriority="high"
-              />
+              <a
+                className="wr-home__cover-link"
+                href={colour.original}
+                aria-label={`View the full-size ${colour.id} book cover`}
+              >
+                <img
+                  src={colour.cover}
+                  alt={colour.alt}
+                  width={colour.width}
+                  height={colour.height}
+                  fetchPriority="high"
+                />
+                <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                  <circle cx="14" cy="14" r="7" />
+                  <path d="m19 19 6 6M11 14h6m-3-3v6" />
+                </svg>
+              </a>
             </figure>
             <HomeColourPicker value={colour.id} onChange={chooseHomeColour} />
           </div>
@@ -160,7 +168,7 @@ export default function Home() {
               </div>
               <ul aria-label="What you keep">
                 <li><span aria-hidden="true">✓</span><div><h3>The complete website</h3><p>52 lessons, drills, quizzes and flip cards.</p></div></li>
-                <li><span aria-hidden="true">✓</span><div><h3>Future audio included</h3><p>Every Tongan example, sentence and exercise.</p></div></li>
+                <li><span aria-hidden="true">✓</span><div><h3>Future audio included</h3><p>Every Tongan example, sentence and exercise. {AUDIO_NO_DATE}</p></div></li>
                 <li><span aria-hidden="true">✓</span><div><h3>Your membership for life</h3><p>Keep access after the free preview ends.</p></div></li>
               </ul>
               <Link className="wr-home__more" to="/support">What membership includes <span aria-hidden="true">›</span></Link>
@@ -194,8 +202,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Phones close on the main button before the reference links; wider screens keep it after them. One of the two shows. */}
-      <div className="wr-home__closing-phone"><div className="wr-home__col"><Closing resume={resume} /></div></div>
       <LearningPaths><Closing resume={resume} /></LearningPaths>
     </div>
   )

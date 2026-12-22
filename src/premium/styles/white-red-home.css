@@ -118,7 +118,13 @@ a:hover > .wr-home__more { color: var(--wr-red-deep); text-decoration: underline
 .wr-home__book-route a:hover { color: var(--wr-red); }
 .wr-home__hero-visual { min-width: 0; }
 .wr-home__hero-book { margin: 0 0 16px; }
-.wr-home__hero-book img { display: block; width: min(100%, 330px); height: auto; margin: 0 auto; filter: drop-shadow(0 28px 24px rgba(0, 0, 0, .16)); }
+.wr-home__cover-link { position: relative; display: block; width: min(100%, 330px); margin: 0 auto; cursor: zoom-in; }
+.wr-home__cover-link svg {
+  position: absolute; top: 0; right: -12px; background: white; color: #171717;
+  border-radius: 50%; box-shadow: 0 1px 6px #0003;
+}
+.wr-home__cover-link:is(:hover, :focus-visible) svg { background: #171717; color: white; }
+.wr-home__hero-book img { display: block; width: 100%; height: auto; filter: drop-shadow(0 28px 24px rgba(0, 0, 0, .16)); }
 
 /* Sections */
 .wr-home__sentence,
@@ -164,9 +170,8 @@ a:hover > .wr-home__more { color: var(--wr-red-deep); text-decoration: underline
 .wr-home__free-resources a:hover { color: var(--wr-red); }
 .wr-home__lifetime-note { margin: 0; color: var(--wr-muted); font-size: 14px; line-height: 1.5; }
 
-/* The page ends on the same action it opens with; on phones that comes before the reference links, so one of the two shows. */
-.wr-home__closing-phone { display: none; }
-.wr-home__closing { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 24px; }
+/* The page ends on the same action it opens with. */
+.wr-home__closing { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
 
 @media (max-width: 900px) {
   .wr-home__split { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -190,10 +195,8 @@ a:hover > .wr-home__more { color: var(--wr-red-deep); text-decoration: underline
   .wr-home__hero-action,
   .wr-home__closing { flex-direction: column; align-items: stretch; gap: 12px; }
   .wr-home__hero-inner > .wr-home__book-route { margin: 24px 0 40px; text-align: left; }
-  .wr-home__closing-phone { display: block; padding-block: 0 48px; background: var(--home-sentence, #fff); }
-  .wr-home__closing { margin-top: 0; }
-  .learning-paths .wr-home__closing { display: none; }
-  .wr-home__hero-book img { width: min(64%, 240px); filter: drop-shadow(0 16px 14px rgba(0, 0, 0, .16)); }
+  .wr-home__cover-link { width: min(64%, 240px); }
+  .wr-home__hero-book img { filter: drop-shadow(0 16px 14px rgba(0, 0, 0, .16)); }
   .wr-home__section-intro { margin-bottom: 32px; }
   .wr-home__section-intro h2 { margin-bottom: 16px; font-size: clamp(38px, 10.6vw, 48px); }
   .wr-home__section-intro > p:last-child { font-size: 17px; }
