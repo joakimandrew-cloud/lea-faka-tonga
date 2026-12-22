@@ -147,6 +147,8 @@ export default function App() {
           <Route path="/help" element={<Page><Help /></Page>} />
           {/* /start-here was retired on 2026-11-19; anyone who kept the address starts at Lesson 1. */}
           <Route path="/start-here" element={<LegacyRedirect to="/lessons/1" />} />
+          {/* The membership page is /support; /membership is the address people guess. */}
+          <Route path="/membership" element={<LegacyRedirect to="/support" />} />
           <Route path="/privacy" element={<Page><Information /></Page>} />
           <Route path="/contact" element={<Page><Information /></Page>} />
           <Route path="/terms" element={<Page><Information /></Page>} />

@@ -17,7 +17,7 @@ export const COURSE_FIGURES = [
   // Entries, not distinct headwords: phrases and separate senses count one each (645 distinct Tongan
   // forms). 601 entries belong to 51 lessons (1 to 52, none for 15); 48 are supplemental (chapter 0).
   { key: 'words', value: 649, label: 'vocabulary entries, as flip cards and in the dictionary', to: '/cards' },
-  // public/downloads/Lea-Faka-Tonga.pdf: 674 pages (pdfinfo, 29 September 2026). The test reads
+  // public/downloads/Lea-Faka-Tonga.pdf: 690 pages (pdfinfo, 20 December 2026). The test reads
   // the PDF's page tree, so rebuilding the book fails the test until this is updated.
-  { key: 'book-pages', value: 674, label: 'pages in the free book', book: true },
+  { key: 'book-pages', value: 690, label: 'pages in the free book', book: true },
 ]

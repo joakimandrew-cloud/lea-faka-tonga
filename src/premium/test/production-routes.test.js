@@ -139,7 +139,7 @@ test('premium routes mechanically cover every clean production route and prerend
   assert.deepEqual(missingGenerated, [], `prerender routes missing from premium router: ${missingGenerated.join(', ')}`)
 
   for (const route of Object.values(BESPOKE)) assert.equal(covered(route), true, `bespoke route retained: ${route}`)
-  for (const route of ['/reciprocity', '/emotional-article', '/definiteness-flip', '/start-here']) {
+  for (const route of ['/reciprocity', '/emotional-article', '/definiteness-flip', '/start-here', '/membership']) {
     assert.equal(covered(route), true, `legacy redirect retained: ${route}`)
   }
 
