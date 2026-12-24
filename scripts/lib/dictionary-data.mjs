@@ -168,11 +168,82 @@ const REVIEWED_OVERLAPS = [
     },
   },
   {
-    owner: 'book-v0141', meaning: 'from', other: 'cw-0367', otherMeaning: 'breadfruit',
+    owner: 'book-v0141', meaning: 'from',
+    others: [
+      { id: 'cw-0367', meaning: 'breadfruit' },
+      { id: 'cw-0376', meaning: 'almost, nearly (lighter form of meimei)' },
+    ],
     lesson: 7,
     lines: {
       35: "*Na'a mau 'alu mei 'api ki kolo 'aneafi.* We went from home to town yesterday.",
       213: "*Na'á ke ha'u mei Fisi?* Did you come from Fiji?",
+    },
+  },
+  {
+    owner: 'book-v0243', meaning: 'plant, sow', other: 'cw-0370', otherMeaning: 'to fall',
+    lesson: 17,
+    lines: {
+      138: "*Ko e fai 'eku tō mānioke.* I am planting cassava. (Lit. \"It is the doing of my planting cassava.\") (*tō* = plant; *mānioke* = cassava)",
+      139: "*Ko e fai 'eku tō kumala.* I am planting sweet potato. (Lit. \"It is the doing of my planting sweet potato.\")",
+    },
+  },
+  {
+    owner: 'book-v0435', meaning: 'so! (discovery)', other: 'cw-0371', otherMeaning: 'to hit, strike, chop',
+    lesson: 34,
+    lines: {
+      160: "*Tā ne 'ikai té ke 'alu.* So you did not go after all.",
+      162: "*Tā 'oku mo'oni.* So it is true. (I see now that it is true.)",
+    },
+  },
+  {
+    owner: 'book-v0054', meaning: 'return, go back', other: 'cw-0373', otherMeaning: 'also, too (as well)',
+    lesson: 1,
+    lines: {
+      118: "*Na'á ku foki.* I returned.",
+    },
+  },
+  {
+    owner: 'book-v0497', meaning: 'inside, interior', other: 'cw-0374', otherMeaning: 'to want, be willing',
+    lesson: 40,
+    lines: {
+      13: "*'i he loto katō*. inside the basket (Lit. \"at the interior basket\")",
+      21: "*'i loto falé*. inside the house",
+      46: "*Na'e tuku 'a e helé 'i loto falé.* The knife was put inside the house.",
+    },
+  },
+  {
+    owner: 'book-v0111', meaning: 'please', other: 'cw-0375', otherMeaning: 'front, ahead of (as in ki muʻa)',
+    lesson: 5,
+    lines: {
+      119: "*Ha'u mu'a!* Please come!",
+      127: "*Nofo mu'a!* Please stay!",
+      129: "*Mou ō mu'a!* Please go! (for a group of three or more)",
+    },
+  },
+  {
+    owner: 'cw-0370', meaning: 'to fall', other: 'book-v0243', otherMeaning: 'plant, sow',
+    lesson: 27,
+    lines: {
+      160: "*Na'á ku meimei tō 'anepō.* I almost fell last night. (this *tō* means \"fall\", a different sense from Lesson 17's *tō* \"plant\")",
+    },
+  },
+  {
+    owner: 'cw-0373', meaning: 'also, too (as well)', other: 'book-v0054', otherMeaning: 'return, go back',
+    lesson: 30,
+    lines: {
+      132: "*'Ilonga ha kolo 'oku mau 'i ai, 'oku 'i ai foki mo e 'Otuá.* Whatever town we are in, God is also there.",
+    },
+  },
+  {
+    owner: 'cw-0376', meaning: 'almost, nearly (lighter form of meimei)',
+    others: [
+      { id: 'book-v0141', meaning: 'from' },
+      { id: 'cw-0367', meaning: 'breadfruit' },
+    ],
+    lesson: 27,
+    lines: {
+      164: "*Kuó ne mei foki mai.* He has nearly come back.",
+      166: "*Kuo mei 'osi 'a e ngāué.* The work is almost finished.",
     },
   },
 ]

@@ -6500,6 +6500,40 @@
      16
     ]
    }
+  ],
+  "cw-0373": [
+   {
+    "tongan": "'Ilonga ha kolo 'oku mau 'i ai, 'oku 'i ai foki mo e 'Otuá.",
+    "english": "Whatever town we are in, God is also there.",
+    "line": 132,
+    "kind": "sentence",
+    "at": [
+     43,
+     47
+    ]
+   }
+  ],
+  "cw-0376": [
+   {
+    "tongan": "Kuó ne mei foki mai.",
+    "english": "He has nearly come back.",
+    "line": 164,
+    "kind": "sentence",
+    "at": [
+     7,
+     10
+    ]
+   },
+   {
+    "tongan": "Kuo mei 'osi 'a e ngāué.",
+    "english": "The work is almost finished.",
+    "line": 166,
+    "kind": "sentence",
+    "at": [
+     4,
+     7
+    ]
+   }
   ]
  }
 }

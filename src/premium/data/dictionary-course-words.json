@@ -2566,6 +2566,69 @@
       "english": "breadfruit",
       "part_of_speech": "noun",
       "lesson": 35
+    },
+    {
+      "id": "cw-0368",
+      "tongan": "puke",
+      "english": "to grab, hold, seize",
+      "part_of_speech": "verb",
+      "lesson": 33
+    },
+    {
+      "id": "cw-0369",
+      "tongan": "talavou",
+      "english": "handsome, good-looking",
+      "part_of_speech": "adjective",
+      "lesson": 27
+    },
+    {
+      "id": "cw-0370",
+      "tongan": "tō",
+      "english": "to fall",
+      "part_of_speech": "verb",
+      "lesson": 27
+    },
+    {
+      "id": "cw-0371",
+      "tongan": "tā",
+      "english": "to hit, strike, chop",
+      "part_of_speech": "verb",
+      "lesson": 33
+    },
+    {
+      "id": "cw-0372",
+      "tongan": "siʻi",
+      "english": "small",
+      "part_of_speech": "adjective",
+      "lesson": 16
+    },
+    {
+      "id": "cw-0373",
+      "tongan": "foki",
+      "english": "also, too (as well)",
+      "part_of_speech": "particle",
+      "lesson": 30
+    },
+    {
+      "id": "cw-0374",
+      "tongan": "loto",
+      "english": "to want, be willing",
+      "part_of_speech": "verb",
+      "lesson": 36
+    },
+    {
+      "id": "cw-0375",
+      "tongan": "muʻa",
+      "english": "front, ahead of (as in ki muʻa)",
+      "part_of_speech": "spatial noun",
+      "lesson": 22
+    },
+    {
+      "id": "cw-0376",
+      "tongan": "mei",
+      "english": "almost, nearly (lighter form of meimei)",
+      "part_of_speech": "adverb",
+      "lesson": 27
     }
   ]
 }

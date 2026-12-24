@@ -15,6 +15,7 @@ afternoon	afternoon	book-v0269	afternoon	meaning
 afterward	afterward	book-v0518	afterward	meaning
 again	again	cw-0040	again	meaning
 ahead	ahead	book-v0517	ahead	meaning
+ahead of	ahead-of	cw-0375	ahead of	meaning
 aimless	aimless	cw-0132	aimless	meaning
 airport	airport	add-0050	airport	meaning
 all	all	book-v0321 | cw-0247	all | all	meaning | meaning
@@ -22,7 +23,8 @@ all-powerful	all-powerful	cw-0256	all-powerful	meaning
 all the more	all-the-more	book-v0346	all the more	meaning
 allow	allow	book-v0479	allow	meaning
 almighty	almighty	cw-0256	almighty	meaning
-almost	almost	book-v0351	almost	meaning
+almost	almost	book-v0351 | cw-0376	almost | almost	meaning | meaning
+also	also	cw-0373	also	meaning
 although	although	book-v0380	although	meaning
 American	american	cw-0343	American	meaning
 anchor	anchor	add-0133	to anchor	meaning
@@ -99,6 +101,7 @@ be tired	be-tired	book-v0645	be tired	meaning
 be understandable	be-understandable	book-v0149	be understandable	meaning
 be well	be-well	book-v0029	be well	meaning
 be well known	be-well-known	cw-0166	be well known	meaning
+be willing	be-willing	cw-0374	be willing	meaning
 be windy	be-windy	book-v0167	be windy	meaning
 beach	beach	book-v0505	beach	meaning
 bear	bear	book-v0360	bear	meaning
@@ -204,6 +207,7 @@ child	child	book-v0334	child	meaning
 children	children	book-v0208 | book-v0286	children | children	meaning | meaning
 chin	chin	wl-body-042	chin	meaning
 choose	choose	book-v0372	choose	meaning
+chop	chop	cw-0371	chop	meaning
 choppy	choppy	add-0116	choppy	meaning
 church	church	book-v0131	church	meaning
 church service	church-service	book-v0174	church service	meaning
@@ -380,6 +384,7 @@ eye each other	eye-each-other	cw-0238	eye each other	meaning
 eyebrow	eyebrow	wl-body-036	eyebrow	meaning
 eyes	eyes	wl-body-012	eyes	meaning
 face	face	wl-body-012	face	meaning
+fall	fall	cw-0370	to fall	meaning
 fallen apart	fallen-apart	book-v0603	fallen apart	meaning
 familiarize	familiarize	book-v0402	familiarize	meaning
 family	family	book-v0008	family	meaning
@@ -451,7 +456,7 @@ friendly	friendly	cw-0225	friendly	meaning
 frightening	frightening	add-0037	frightening	meaning
 frog	frog	wl-animal-015	frog	meaning
 from	from	book-v0141 | book-v0142 | book-v0143	from | from | from	meaning | meaning | meaning
-front	front	book-v0498	front	meaning
+front	front	book-v0498 | cw-0375	front | front	meaning | meaning
 fruit	fruit	add-0170	fruit	meaning
 full	full	cw-0328	full	meaning
 full effort	full-effort	cw-0342	full effort	meaning
@@ -483,10 +488,12 @@ goal	goal	add-0158	goal	meaning
 goat	goat	wl-animal-014	goat	meaning
 God	god	cw-0077	God	meaning
 good	good	book-v0078 | book-v0218	good | good	meaning | meaning
+good-looking	good-looking	cw-0369	good-looking	meaning
 good-natured	good-natured	book-v0449	good-natured	meaning
 goodbye	goodbye	book-v0002 | book-v0035	goodbye | goodbye	meaning | meaning
 goods	goods	book-v0249	goods	meaning
 govern	govern	book-v0427 | cw-0089	govern | govern	meaning | meaning
+grab	grab	cw-0368	to grab	meaning
 grandchild	grandchild	book-v0030	grandchild	meaning
 grandparent	grandparent	book-v0020	grandparent	meaning
 grape	grape	add-0171	grape	meaning
@@ -505,6 +512,7 @@ habitually	habitually	book-v0069	habitually	meaning
 hair	hair	book-v0024	hair	meaning
 half	half	cw-0142	half	meaning
 hand	hand	book-v0239	hand	meaning
+handsome	handsome	cw-0369	handsome	meaning
 happen	happen	book-v0639	happen	meaning
 happy	happy	book-v0072	happy	meaning
 harbour mutual ill-will	harbour-mutual-ill-will	cw-0198	harbour mutual ill-will	meaning
@@ -536,8 +544,9 @@ hinder	hinder	book-v0654	to hinder	meaning
 his	his	cw-0026 | cw-0098 | cw-0105 | cw-0114 | cw-0118 | cw-0151 | cw-0301 | cw-0311	his | his | his | his | his | his | his | his	meaning | meaning | meaning | meaning | meaning | meaning | meaning | meaning
 his or her	his-or-her	cw-0034 | cw-0064 | cw-0302 | cw-0321	his or her | his or her | his or her | his or her	meaning | meaning | meaning | meaning
 history	history	book-v0171	history	meaning
-hit	hit	cw-0091	hit	meaning
+hit	hit	cw-0091 | cw-0371	hit | to hit	meaning | meaning
 hoe	hoe	book-v0232	hoe	meaning
+hold	hold	cw-0368	hold	meaning
 hold fast	hold-fast	cw-0217	hold fast	meaning
 hold up	hold-up	cw-0265	hold up	meaning
 hole	hole	cw-0253	hole	meaning
@@ -756,7 +765,7 @@ navel	navel	wl-body-053	navel	meaning
 near	near	book-v0036	near	meaning
 near or far	near-or-far	book-v0199	near or far	meaning
 near you	near-you	cw-0003	near you	meaning
-nearly	nearly	book-v0351	nearly	meaning
+nearly	nearly	book-v0351 | cw-0376	nearly | nearly	meaning | meaning
 neck	neck	wl-body-011	neck	meaning
 need	need	book-v0159	need	meaning
 nervous	nervous	add-0038	nervous	meaning
@@ -992,6 +1001,7 @@ seed	seed	add-0178	seed	meaning
 seem	seem	book-v0512 | book-v0513	to seem | to seem	meaning | meaning
 segment	segment	cw-0250	segment	meaning
 segments	segments	cw-0251	segments	meaning
+seize	seize	cw-0368	seize	meaning
 sell	sell	add-0026	to sell	meaning
 send	send	cw-0058	send	meaning
 send back	send-back	cw-0080	send back	meaning
@@ -1044,7 +1054,7 @@ sleep	sleep	book-v0061	sleep	meaning
 sleep too long	sleep-too-long	book-v0602	sleep too long	meaning
 sleeping-place	sleeping-place	cw-0183	sleeping-place	meaning
 sleepy	sleepy	book-v0297	sleepy	meaning
-small	small	book-v0205 | book-v0225 | book-v0328	small | small | small	meaning | meaning | meaning
+small	small	book-v0205 | book-v0225 | book-v0328 | cw-0372	small | small | small | small	meaning | meaning | meaning | meaning
 smear	smear	add-0009	to smear	meaning
 smile	smile	book-v0610	smile	meaning
 snake	snake	wl-animal-007	snake	meaning
@@ -1099,6 +1109,7 @@ straight ahead	straight-ahead	add-0042	straight ahead	meaning
 straighten	straighten	book-v0408	to straighten	meaning
 stream	stream	add-0141	stream	meaning
 strengthen	strengthen	book-v0404	to strengthen	meaning
+strike	strike	cw-0371	strike	meaning
 strong	strong	book-v0079	strong	meaning
 strong-bodied	strong-bodied	book-v0464	strong-bodied	meaning
 strong wind	strong-wind	cw-0244	strong wind	meaning
@@ -1197,7 +1208,7 @@ tomato	tomato	add-0065	tomato	meaning
 tomorrow	tomorrow	book-v0095	tomorrow	meaning
 tongue	tongue	wl-body-020	tongue	meaning
 tonight	tonight	book-v0094	tonight	meaning
-too	too	book-v0443	too	meaning
+too	too	book-v0443 | cw-0373	too | too	meaning | meaning
 tool	tool	book-v0547	tool	meaning
 tooth	tooth	book-v0033	tooth	meaning
 top	top	book-v0495	top	meaning
@@ -1260,7 +1271,7 @@ wait	wait	book-v0509	wait	meaning
 wait too long	wait-too-long	cw-0223	wait too long	meaning
 wake up	wake-up	book-v0357	wake up	meaning
 walk	walk	book-v0646	walk	meaning
-want	want	book-v0159	want	meaning
+want	want	book-v0159 | cw-0374	want | to want	meaning | meaning
 want to	want-to	book-v0113	want to	meaning
 warm	warm	book-v0650	warm	meaning
 wash	wash	book-v0114 | book-v0420 | cw-0329	wash | wash | wash	meaning | meaning | meaning

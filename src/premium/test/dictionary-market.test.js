@@ -82,11 +82,12 @@ test('all 20 market, garden and everyday food meanings have direct results, prec
 })
 
 test('breadfruit is the Lesson 35 noun and the Lesson 7 examples still illustrate from', () => {
-  const [from, fruit] = index.pageBySlug.get('mei').entries
+  const [from, almost, fruit] = index.pageBySlug.get('mei').entries
+  assert.deepEqual([almost.id, almost.english, almost.lesson.number], ['cw-0376', 'almost, nearly (lighter form of meimei)', 27])
   assert.deepEqual([from.id, from.english, from.lesson.number], ['book-v0141', 'from', 7])
   assert.deepEqual([fruit.id, fruit.english, fruit.lesson.href], ['cw-0367', 'breadfruit', '/lessons/35'])
-  assert.deepEqual(ids('mei'), [from.id, fruit.id, 'book-v0186'])
-  assert.deepEqual(ids('almost'), ['book-v0351'])
+  assert.deepEqual(ids('mei'), [from.id, fruit.id, almost.id, 'book-v0186'])
+  assert.deepEqual(ids('almost'), ['book-v0351', almost.id])
   assert.equal(word('book-v0351').display, 'meimei')
   assert.match(lessons[27].split('\n')[373], /mei.*almost/)
   assert.match(lessons[35].split('\n')[105], /mei.*breadfruit tree.*mei.*a breadfruit/)
@@ -101,7 +102,7 @@ test('breadfruit is the Lesson 35 noun and the Lesson 7 examples still illustrat
   for (const [id] of cases) assert.equal(pairs[id], undefined)
 })
 
-test('the reviewed mei example is tied to its line, lesson and exactly two meanings', () => {
+test('the two-meaning mei fixture rejects a third meaning or a changed lesson or line', () => {
   const a = { ...word('book-v0141'), lesson: 7 }
   const b = { ...word('cw-0367'), lesson: 35 }
   const lines = lessons[7].split('\n')
