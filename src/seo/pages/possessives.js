@@ -132,7 +132,7 @@ export default {
     {
       k: 'ex',
       items: [
-        { ton: 'Ko fē hona kote?', en: 'Where are their coats (the two of them)?' },
+        { ton: 'Ko fē hona koté?', en: 'Where are their coats (the two of them)?' },
         { ton: 'Kuo ngalo homa kote.', en: 'We (he and I) have forgotten our coats.' },
       ],
     },
@@ -141,8 +141,8 @@ export default {
     {
       k: 'p',
       text:
-        '*\'Eku tokoni* is "my helping", the help I give. *Hoku tokoni* is "my being helped", ' +
-        'the help given to me. Same English word "my", opposite roles, and that is the ' +
+        '*\'Eku taki* is "my leading", the leading I do. *Hoku taki* is "my being led", ' +
+        'the leading done to me. Same English word "my", opposite roles, and that is the ' +
         'principle the two classes are built on: the ʻe-class marks the possessor as the doer, ' +
         'and the ho-class marks the possessor as the receiver.',
     },
@@ -150,9 +150,9 @@ export default {
       k: 'table',
       headers: ['ʻE-class (doer)', 'Ho-class (receiver)'],
       rows: [
-        ['*\'eku tokoni* my helping', '*hoku tokoni* my being helped'],
+        ['*\'eku taki* my leading', '*hoku taki* my being led'],
         ['*\'ene fili* his choosing', '*hono fili* his being chosen'],
-        ['*\'ene tohi* his writing', '*hono tohi* his being written about'],
+        ['*\'ene taki* his leading', '*hono taki* his being led'],
       ],
     },
     {
@@ -167,8 +167,8 @@ export default {
       items: [
         { ton: '\'Eku vala.', en: 'The clothes I make (I act on them).' },
         { ton: 'Hoku vala.', en: 'The clothes I wear (they cover me).' },
-        { ton: '\'Ene hiva.', en: 'The song he sings (he produces it).' },
-        { ton: 'Hono hiva.', en: 'The song sung about him (it is about him).' },
+        { ton: '\'Ene talanoa.', en: 'The story which he tells (he produces it).' },
+        { ton: 'Hono talanoa.', en: 'The story told about him (it is about him).' },
       ],
     },
     {
@@ -205,8 +205,8 @@ export default {
     {
       k: 'p',
       text:
-        'The distinction shows up most sharply with abstract nouns. *Ko e tokoni \'a e faiako* ' +
-        'is the help the teacher gives, and *ko e tokoni \'o e fonua* is the help the country ' +
+        'The distinction shows up most sharply with abstract nouns. *Ko e taki \'a e faiakó* ' +
+        'is the guidance the teacher gives, and *ko e taki \'o e fonuá* is the guidance the country ' +
         'receives. The teacher produces it; the country is on the other end of it.',
     },
 
@@ -303,8 +303,8 @@ export default {
       k: 'ex',
       items: [
         { ton: 'mei he\'eku tamaí', en: 'from my father' },
-        { ton: 'ki he \'ene faiakó', en: 'to his teacher' },
-        { ton: '\'e he \'enau mātu\'á', en: 'by their parents' },
+        { ton: 'ki he\'ene faiakó', en: 'to his teacher' },
+        { ton: '\'e he\'enau mātu\'á', en: 'by their parents' },
       ],
     },
     {

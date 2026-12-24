@@ -177,7 +177,9 @@ function exampleFailures(examples, readChapter) {
       pairs += 1
       const printed = (lines[pair.line - 1] || '').trim()
       const expected = pair.kind === 'sentence' ? `*${pair.tongan}* ${pair.english}` : `*${pair.tongan}*. ${pair.english}`
-      if (printed !== expected) failures.push(`${id}: ${chapterFile(row.chapter)}:${pair.line} does not print the pair "${expected}"`)
+      // The lesson may close the line with a note on its new words, (*fakatau* = buy).
+      const wordNote = printed.startsWith(`${expected} (*`) && /^ \(\*[^*()]+\* = [^()]+\)$/.test(printed.slice(expected.length))
+      if (printed !== expected && !wordNote) failures.push(`${id}: ${chapterFile(row.chapter)}:${pair.line} does not print the pair "${expected}"`)
       if (body >= 0 && pair.line > body) failures.push(`${id}: line ${pair.line} is outside the lesson body`)
       const word = pair.tongan.slice(pair.at[0], pair.at[1])
       const spelled = word.replace(/['‘’ʼ`ʻ]/g, "'")
@@ -227,7 +229,7 @@ test('the generated files are what the generator makes from the data and the boo
 // really prints (no Tongan is written for a test; the first assertion below
 // finds every line in book/). The rows are real rows of the data.
 const PRINTED = {
-  fale: "*'Oku 'i ai ha fo'i moli 'i fale?* Is there an orange in the house?",
+  fale: '*Té u \'alu ki he fale.* I will go to the house.',
   faleAccent: "*Na'á ke langa fēfee'i 'a e falé?* How did you build the house? (Lit. You built how the house?)",
   hiva: "*'Oku tau hiva.* We sing. (All of us, including you.)",
   faleMohe: "*Na'á ku mohe 'i fale mohe.* I slept in the dormitory.",
@@ -235,7 +237,6 @@ const PRINTED = {
   koIaAll: '*Ko ia pē.* That is all.',
   koIaTherefore: "*Ko ia, 'oku totonu ke ke nofo 'i 'api.* Therefore, you should stay at home.",
   uha: "*'Oku 'ikai ke 'uha.* It is not raining.",
-  tone: "*Na'á ke kai?* ↗ Did you eat?",
   inlineGloss: "*'Okú ke ngāue 'i ngoue* *(plantation)?* Do you work in the plantation?",
   arrow: '*fále* → *falé na* ("that house, near you")',
   ika1: "*Na'á ku kai ika pē.* I just ate fish.",
@@ -243,8 +244,14 @@ const PRINTED = {
   ika3: "*'Oku ou fiema'u ha ika.* I want some fish.",
   ika4: "*Na'e 'ikai te mau kai ika 'anepō.* We did not eat fish last night.",
   toluPhrase: "*ha tohi 'e tolu*. three books",
-  toluSentence: "*Ko e tamaiki 'e toko tolu.* Three children.",
   bareWord: "*tu'unga*. stand, ladder, or (figuratively) rank, status",
+}
+
+// Two shapes of line the book no longer prints as they stand here, kept because the rules still have to hold for them.
+const SHAPES = {
+  tone: "*Na'á ke kai?* ↗ Did you eat?",
+  toluSentence: "*Ko e tamaiki 'e toko tolu.* Three children.",
+  wordNote: "*Ko e tamaiki 'e toko tolu.* Three children. (*tamaiki* = children)",
 }
 
 test('no sentence beats a wrong one: the selection rules, on lines the book prints', () => {
@@ -290,13 +297,16 @@ test('no sentence beats a wrong one: the selection rules, on lines the book prin
   assert.deepEqual(Object.keys(pick([rain], [PRINTED.uha])), [rain.id])
   assert.deepEqual(pick([rain], [PRINTED.hiva], [PRINTED.uha]), {}, 'nothing after Words to Learn is read')
   assert.equal(lessonExampleLines(`${PRINTED.fale}\n`).length, 0, 'a line outside an examples block is not a pair')
-  assert.equal(lessonExampleLines(`::: {.examples}\n${PRINTED.tone}\n${PRINTED.inlineGloss}\n${PRINTED.arrow}\n:::\n`).length, 0)
+  assert.equal(lessonExampleLines(`::: {.examples}\n${SHAPES.tone}\n${PRINTED.inlineGloss}\n${PRINTED.arrow}\n:::\n`).length, 0)
 
   // At most three, whole sentences before phrases, in the lesson's order.
   const fish = rowOf('ika', 'fish')
   assert.deepEqual(pick([fish], [PRINTED.ika1, PRINTED.ika2, PRINTED.ika3, PRINTED.ika4])[fish.id].map(pair => pair.tongan), [PRINTED.ika1, PRINTED.ika2, PRINTED.ika3].map(tonganOf))
   const three = rowOf('tolu', 'three')
-  assert.deepEqual(pick([three], [PRINTED.toluPhrase, PRINTED.toluSentence])[three.id].map(pair => pair.kind), ['sentence', 'phrase'])
+  assert.deepEqual(pick([three], [PRINTED.toluPhrase, SHAPES.toluSentence])[three.id].map(pair => pair.kind), ['sentence', 'phrase'])
+  // A closing note on the lesson's new words is set aside; any other closing note keeps the line out.
+  assert.deepEqual(pick([three], [SHAPES.wordNote])[three.id].map(pair => pair.english), ['Three children.'])
+  assert.deepEqual(pick([three], [`${SHAPES.toluSentence} (see *kau* in Lesson 25)`]), {})
 
   // A phrase line that is only the word itself is a gloss, not a use.
   assert.deepEqual(pick([rowOf("tu'unga", 'stand, ladder; rank, status')], [PRINTED.bareWord]), {})
@@ -383,14 +393,14 @@ test('titles and descriptions come from one function, hold the word, and are uni
   for (const title of Object.values(STATIC_META).map(item => item.title)) assert.equal(titles.has(title), false)
   // The title test (plan 2026-12-11-search-console-opportunities, row 2): the half a page is in is fixed by its address.
   assert.deepEqual(['akonga', 'ulu', 'toko'].map(slug => dictionaryTitleArm(index.pageBySlug.get(slug))), ['meaning', 'short', 'meaning'])
-  assert.equal(dictionaryPageMeta(index.pageBySlug.get('akonga')).title, 'ākonga meaning: student, pupil | Tongan Dictionary')
+  assert.equal(dictionaryPageMeta(index.pageBySlug.get('akonga')).title, 'ākonga meaning: disciple | Tongan Dictionary')
   assert.equal(dictionaryPageMeta(index.pageBySlug.get('ulu')).title, 'ʻulu meaning | Tongan Dictionary')
   const fits = index.pages.filter(page => page.kind !== 'english' && page.words.length === 1 && `${page.words[0]} meaning: ${[...new Set(page.entries.map(entry => entry.english))].join('; ')} | Tongan Dictionary`.length <= DICTIONARY_TITLE_MAX)
   const shortHalf = fits.filter(page => dictionaryTitleArm(page) === 'short').length
   assert.ok(shortHalf > fits.length * 0.4 && shortHalf < fits.length * 0.6, `the two halves are near even: ${shortHalf} of ${fits.length}`)
   for (const page of fits) assert.equal(dictionaryPageMeta(page).title.includes(' meaning: '), dictionaryTitleArm(page) === 'meaning', page.path)
   assert.equal(dictionaryPageMeta(index.pageBySlug.get('a')).title, 'ʻa, ā, ʻā, -a meaning | Tongan Dictionary')
-  assert.equal(dictionaryPageMeta(index.pageBySlug.get('faifekau')).description, 'faifekau in Tongan: minister. Part of speech: noun. Taught in Lesson 25: Plural Markers.')
+  assert.equal(dictionaryPageMeta(index.pageBySlug.get('faifekau')).description, 'faifekau in Tongan: minister (of religion). Part of speech: noun. Taught in Lesson 25: Plural Markers.')
   // In the browser the word data is not in the first bundle: the page owns its title.
   assert.equal(metaForPath('/dictionary/ulu').pageOwned, true)
   assert.equal(metaForPath('/dictionary/english/house').pageOwned, true)
@@ -476,19 +486,19 @@ test('the added words: their own data file, their own pages, a label, no lesson 
   // Only these reviewed meanings may reuse an earlier exact spelling.
   const otherSenses = {
     'add-0026': [['book-v0296', 'buy', 'to sell']],
-    'add-0027': [['wl-body-046', 'lungs', 'cheap (low in price)']],
+    'add-0027': [['book-v0410', 'light (weight)', 'cheap (low in price)'], ['wl-body-046', 'lungs', 'cheap (low in price)']],
     'add-0028': [['book-v0412', 'heavy', 'expensive (high in price)']],
     'add-0029': [['cw-0286', 'important', 'price (of an item)']],
-    'add-0044': [['book-v0122', 'over there', 'lost (to lose your way)']],
+    'add-0044': [['book-v0122', 'over there, or wherever the speaker points (near or far)', 'lost (to lose your way)']],
     'add-0048': [['book-v0046', 'pay', 'fare (the cost of a journey)']],
     'add-0060': [['book-v0161', 'basket', 'bag']],
     'add-0062': [['book-v0333', 'cow', 'beef'], ['wl-animal-019', 'cow', 'beef']],
-    'add-0073': [['book-v0662', 'paper; a sheet of paper', 'pepper (seasoning)']],
+    'add-0073': [['book-v0662', 'paper', 'pepper (seasoning)']],
     'add-0097': [['book-v0640', 'collect, gather', 'to add (numbers)']],
     'add-0102': [['book-v0173', 'read', 'to count']],
     'add-0158': [['book-v0128', 'town', 'goal (in football)']],
     'add-0164': [['book-v0128', 'town', 'wicket (in cricket)']],
-    'add-0167': [['book-v0272', 'piece, individual item', 'to lose (a contest)']],
+    'add-0167': [['book-v0272', 'single, individual item', 'to lose (a contest)']],
     'add-0178': [['wl-body-054', 'thigh', 'seed']],
   }
   // Check every repeated spelling, meaning and role in the additions.
@@ -579,13 +589,13 @@ test('the added words: their own data file, their own pages, a label, no lesson 
 })
 
 // DECISIONS.md 2026-11-18, point 2: "hi" and "greeting" for book-v0025, "bye"
-// for book-v0002 and book-v0035. "thank you" for book-v0217 came with its
-// answer page (plan 2026-12-12-english-answer-pages).
+// for book-v0002 and book-v0035. "thank you" needs no tie since 2026-12-24: the
+// meaning of mālō has it.
 test('English search words are tied to rows the dictionary already has, each with its support, and change no meaning', () => {
   const list = englishKeyList(englishKeys)
   assert.deepEqual(list.map(key => `${key.english} ${key.rowId}`), [
     'hi book-v0025', 'greeting book-v0025', 'bye book-v0002', 'bye book-v0035',
-    'thank you book-v0217', 'rugby add-0016', 'postage stamp add-0113',
+    'rugby add-0016', 'postage stamp add-0113',
     'conch shell add-0118', 'ocean current add-0119', 'fishing add-0123',
     'fishing net add-0126', 'drop anchor add-0133', 'lawn grass add-0147',
     'sport book-v0176', 'sports add-0151', 'tennis racket add-0161', 'cricket bat add-0163',
@@ -634,15 +644,15 @@ test('English search words are tied to rows the dictionary already has, each wit
   assert.equal(englishPageLead(index.englishBySlug.get('hello')), 'One word in the dictionary has “hello” in its meaning.')
   assert.equal(dictionaryPageMeta(index.englishBySlug.get('hi')).title, 'How to say hi in Tongan | Lea Faka-Tonga')
   // These headwords require their explicit lookup keys.
-  // Without the search words the thank-you page is gone, so its answer goes too.
+  // The written answers lean on them too, so they are left out as well.
   const { englishKeys: unused, answers: unusedAnswers, ...rest } = readDictionarySources()
   assert.ok(unusedAnswers)
   assert.ok(unused)
   const without = buildDictionaryIndex({ ...rest, examples: storedExamples })
   assert.deepEqual(index.english.filter(page => !without.englishBySlug.has(page.slug)).map(page => page.slug),
     ['bye', 'conch-shell', 'cricket-bat', 'drop-anchor', 'fishing', 'fishing-net', 'greeting',
-      'hi', 'lawn-grass', 'ocean-current', 'pawpaw', 'postage-stamp', 'rugby', 'sports', 'tennis-racket', 'thank-you'])
-  assert.equal(index.english.length - without.english.length, 16)
+      'hi', 'lawn-grass', 'ocean-current', 'pawpaw', 'postage-stamp', 'rugby', 'sports', 'tennis-racket'])
+  assert.equal(index.english.length - without.english.length, 15)
   assert.deepEqual(without.englishBySlug.get('sport').entries.map(entry => entry.id), ['add-0151'])
   assert.deepEqual(index.englishBySlug.get('sport').entries.map(entry => entry.id), ['add-0151', 'book-v0176'])
   // A tie to a row that is not there is refused.

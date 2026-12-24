@@ -45,7 +45,7 @@
     },
     {
       "drillId": "ai-substitution",
-      "after": "the-noun-particle-ai"
+      "after": "the-noun-substitute-ai"
     }
   ],
   "8": [
@@ -77,11 +77,11 @@
   "11": [
     {
       "drillId": "question-word-picker",
-      "after": "all-question-words-so-far"
+      "after": "question-words-so-far"
     },
     {
       "drillId": "qa-match",
-      "after": "all-question-words-so-far"
+      "after": "question-words-so-far"
     }
   ],
   "12": [
@@ -175,7 +175,7 @@
   "22": [
     {
       "drillId": "aspect-picker",
-      "after": "all-aspect-markers-together"
+      "after": "all-the-markers-together"
     }
   ],
   "23": [
@@ -185,7 +185,7 @@
     },
     {
       "drillId": "negative-obligation",
-      "after": "all-obligation-patterns"
+      "after": "the-main-obligation-patterns"
     }
   ],
   "24": [

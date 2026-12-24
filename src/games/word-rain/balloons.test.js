@@ -73,7 +73,7 @@ describe('Word Balloons: notes stay with the meaning', () => {
 
   it('lalahi says it is the plural of lahi, with the fakauʻa in a Tongan note', () => {
     expect(byKey('lalahi').full).toContain('plural of lahi')
-    expect(byKey('ō').full).toBe('go (plural of ʻalu)')
+    expect(byKey('ō').full).toBe('go (plural of ʻalu, for two or more people)')
     expect(byKey('ō').full).not.toContain("'")
   })
 

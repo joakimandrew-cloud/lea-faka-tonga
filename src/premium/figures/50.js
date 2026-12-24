@@ -21,10 +21,10 @@ export const F50_1 = {
         pron: [face('nau', 'pronoun')],
         verb: [face('tuli', 'verb'), face('tūli', 'verb')],
         verb2: [face('tuli', 'verb'), face('tūli', 'verb')],
-        rest: [face('ʻo aʻu ki he vao', 'quiet')],
+        rest: [face('ʻo aʻu ki he vaó', 'quiet')],
       },
       before: null,
-      after: { say: 'Naʻa nau tūli tūli ʻo aʻu ki he vao.', en: 'They chased and chased all the way to the bush.' },
+      after: { say: 'Naʻa nau tūli tūli ʻo aʻu ki he vaó.', en: 'They chased and chased all the way to the bush.' },
       states: [
         [['tense', 0], ['pron', 0], ['verb', 0], ['rest', 0]],
         [['tense', 0], ['pron', 0], ['verb', 0], ['verb2', 0], ['rest', 0]],
@@ -36,7 +36,7 @@ export const F50_1 = {
         { kind: 'en' },
       ],
       alt: [
-        '*Naʻa nau tūli tūli ʻo aʻu ki he vao.* They chased and chased all the way to the bush.',
+        '*Naʻa nau tūli tūli ʻo aʻu ki he vaó.* They chased and chased all the way to the bush.',
         'The original verb *tuli* (to chase) has its penultimate vowel *u* lengthened to *ū* when repeated: *tūli tūli*. This lengthening signals that the chasing went on for a long time, not just that it happened twice.',
       ],
     },
@@ -77,7 +77,7 @@ export const OPENING = {
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
   { to: 'ʻoku lahilahi pē', en: 'it is just moderately big' },
-  { to: 'ʻOku ʻuliʻuli ʻa e langi hé.', en: 'The sky over there is black.' },
+  { to: 'ʻOku ʻuliʻuli ʻa e langí.', en: 'The sky is black.' },
   { to: 'ʻOku fakapotopoto ʻa e faiakó.', en: 'The teacher is wise.' },
 ]
 

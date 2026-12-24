@@ -25,7 +25,7 @@ function localScene(key, prep, plain, accented, lines) {
     beats: [{ kind: 'add', tile: 'he', roll: 'noun', to: 1 }],
     alt: [
       `*${lines[0].say}* (${lines[0].en}) vs. *${lines[1].say}* (${lines[1].en}).`,
-      'When they take an article and the definitive accent, they become common nouns with a more specific meaning.',
+      'When they take an article and the definitive accent, they become common nouns.',
     ],
   }
 }
@@ -39,8 +39,8 @@ export const F46_1 = {
   after: { section: 'personal-and-local-nouns', block: b => b.type === 'examples' },
   scenes: [
     localScene('tahi', 'ki', 'tahi', 'tahí', [
-      { say: 'ki tahi', en: 'to sea, generally' },
-      { say: 'ki he tahí', en: 'to the sea, a specific body of water' },
+      { say: 'ki tahi', en: 'to (the) sea; local use' },
+      { say: 'ki he tahí', en: 'to the sea; common-noun use' },
     ]),
     localScene('loto', 'ʻi', 'loto', 'lotó', [
       { say: 'ʻi loto', en: 'inside' },
@@ -74,7 +74,7 @@ export const F46_2 = {
   kind: 'row',
   types: ['swap'],
   title: 'The possessive class signals the difference',
-  after: { section: 'verbal-nouns-as-a-noun-class', block: b => b.type === 'p' && b.text.startsWith('The possessive class') },
+  after: { section: 'verbal-nouns-as-a-noun-class', block: b => b.type === 'p' && b.text.startsWith('The ho-class can mark') },
   scenes: [
     possScene('taki', 'taki', 'verbal noun', [
       { say: 'ʻene taki', en: 'his leading' },
@@ -152,7 +152,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'ʻOkú ne ʻita ʻia Tēvita.', en: 'He is angry at Tēvita.' },
   { to: 'ki Vavaʻu', en: 'to Vavaʻu' },
-  { to: 'ki tahi', en: 'to sea, generally' },
+  { to: 'ki tahi', en: 'to (the) sea; local use' },
 ]
 
 export const FIGURES = [F46_1, F46_2, F46_3]

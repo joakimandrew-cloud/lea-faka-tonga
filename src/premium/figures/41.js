@@ -1,6 +1,6 @@
 // Lesson 41's figures, as data. Every Tongan and English string is copied from
 // book/Chapter-41.md at origin/main, as the site renders it (straight ' to U+02BB),
-// with its stress accents and macrons kept. Note ʻOkú ne but ʻOku lāʻā.
+// with its stress accents and macrons kept. Note ʻOkú ne but ʻOku laʻā.
 // No figure for verbs or nouns used as adjectives or adverbs, fai, ʻai, ngali, ngalingali,
 // Words to Learn or Exercises: each is a definition with examples, or its table already
 // shows the point. A ngali and ngalingali pair would differ in more than the word.
@@ -39,10 +39,10 @@ export const F41_1 = {
   kind: 'row',
   types: ['add', 'swap'],
   title: 'Weather words: after a tense marker, a verb',
-  after: { section: 'nouns-used-as-verbs', block: b => b.type === 'p' && b.text.startsWith('Weather and nature') },
+  after: { section: 'nouns-used-as-verbs', block: b => b.type === 'p' && b.text.startsWith('Some nouns, including') },
   scenes: [
     weatherScene('uha', 'ʻuha', 'rain', 'Naʻe', 'Naʻe ʻuha.', 'It rained.'),
-    weatherScene('laa', 'lāʻā', 'sun', 'ʻOku', 'ʻOku lāʻā.', 'It is sunny.'),
+    weatherScene('laa', 'laʻā', 'sun', 'ʻOku', 'ʻOku laʻā.', 'It is sunny.'),
     weatherScene('matangi', 'matangi', 'wind', 'ʻE', 'ʻE matangi.', 'It will be windy.'),
   ],
 }
@@ -91,7 +91,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'Naʻe ʻuha ʻanepō.', en: 'It rained last night.' },
   { to: 'ha loki mohe', en: 'a bedroom (a room for sleeping)' },
-  { to: 'Naʻa mau fai lotu.', en: 'We prayed.' },
+  { to: 'Naʻa mau fai ʻemau lotú.', en: 'We prayed.' },
   { to: 'ʻOku ngalingali ʻe ʻuha he ʻahó ni.', en: 'It looks like it will rain today.' },
 ]
 

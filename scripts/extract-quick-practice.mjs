@@ -40,6 +40,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { acceptedOptions } from './lib/accepted-options.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const BOOK_DIR = path.resolve(__dirname, '..', '..', 'book')
@@ -176,23 +177,13 @@ function collectItalics(s) {
 function trySharedMcq(head, pairs) {
   const opts = collectItalics(head)
   if (opts.length < 2) return null
-  const optNorm = opts.map(normForCmp)
+  const options = opts.map((o) => `*${o}*`)
   const out = []
   for (const p of pairs) {
     if (!p.answer) return null
-    const ansNorm = collectItalics(p.answer).map(normForCmp)
-    // Fall back to the whole answer when it carries no italics.
-    if (ansNorm.length === 0) ansNorm.push(normForCmp(p.answer))
-    const hit = optNorm.filter((o) => ansNorm.includes(o))
-    const uniq = [...new Set(hit)]
-    if (uniq.length !== 1) return null
-    const correct = opts[optNorm.indexOf(uniq[0])]
-    out.push({
-      prompt: p.prompt,
-      answer: p.answer,
-      options: opts.map((o) => `*${o}*`),
-      correct: `*${correct}*`,
-    })
+    const [correct, ...also] = acceptedOptions(p, options)
+    if (!correct) return null
+    out.push({ prompt: p.prompt, answer: p.answer, options, correct, ...(also.length ? { alsoCorrect: also } : {}) })
   }
   return out
 }
@@ -268,7 +259,7 @@ function extractChapter(chapter, md) {
       type,
       items: items.map((it, i) => {
         const out = { id: `ch${chapter}-qp-${slug}-${i + 1}`, prompt: it.prompt, answer: it.answer }
-        if (it.options) { out.options = it.options; out.correct = it.correct }
+        if (it.options) { out.options = it.options; out.correct = it.correct; if (it.alsoCorrect) out.alsoCorrect = it.alsoCorrect }
         return out
       }),
     })

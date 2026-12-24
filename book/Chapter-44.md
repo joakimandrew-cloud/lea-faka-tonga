@@ -1,6 +1,6 @@
 # Lesson 44: The Definitive Accent System
 
-Lesson 18: Definiteness and the Definitive Accent introduced the basic stress shift. This lesson shows the full system: how it works with nested phrases, dropped openings, opening phrases that carry the accent, and long vowels under stress.
+Lesson 18: Definiteness and the Definitive Accent introduced the basic stress shift. This lesson shows the fuller system: how it works with nested phrases, dropped openings, opening phrases that carry the accent, and long vowels under stress.
 
 ---
 
@@ -11,7 +11,7 @@ Lesson 18: Definiteness and the Definitive Accent showed three levels of specifi
 Consider these three sentences:
 
 ::: {.examples}
-*Na'á ku fa'o ia ki ha puha.* I put it into a box. (Some box or other.)
+*Na'á ku fa'o ia ki ha puha.* I put it into a box. (Some box or other.) (*fa'o* = put in, pack)
 
 *Na'á ku fa'o ia ki he puha.* I put it into a box. (One particular box.)
 
@@ -22,11 +22,11 @@ The three levels are:
 
 | Level | Article | Accent? | Meaning |
 |---|---|---|---|
-| Indefinite | *ha* | No | Any one, not specific |
-| Semi-definite | *e* / *he* | No | One particular thing, but not singled out for the listener |
-| Definite | *e* / *he* | Yes | The specific one both speaker and listener know |
+| Indefinite | *ha* | As a rule, no | Any one, not specific |
+| Semi-definite | *e* / *he* | No | One particular thing, or sometimes one particular kind of thing, but not singled out for the listener |
+| Definite | *e* / *he* | Yes | This or that one, or the thing (or kind of thing) already mentioned |
 
-The indefinite form with *ha* is vague: it refers not to one particular thing but to something or anything of the kind indicated. The semi-definite form with *e* or *he* (without accent) is not vague: the speaker has a particular thing in mind. The definite form adds the final step: it refers specifically to this or that, to the thing already mentioned or already known.
+The indefinite form with *ha* is vague: it refers not to one particular thing but to something or anything of the kind indicated. The semi-definite form with *e* or *he* (without accent) is not vague: the speaker has a particular thing, or sometimes a particular kind of thing, in mind. The definite form adds the final step: it refers specifically to this or that, or to the thing, or kind of thing, already mentioned.
 
 ---
 
@@ -37,21 +37,21 @@ The indefinite form with *ha* is vague: it refers not to one particular thing bu
 The three-level system extends to possessive pronouns. Compare:
 
 ::: {.examples}
-*'Oku 'ikai ke 'i ai ha'anau me'akaí.* They have no food. (Indefinite: *ha'anau*.)
+*'Oku 'ikai ke 'i ai ha'anau me'akai.* They have no food. (Indefinite: *ha'anau*.)
 
-*Na'a nau 'omai 'enau me'akai.* They brought their food. (Semi-definite: *'enau*, no accent.)
+*Na'a nau 'omai 'enau me'akai.* They brought their own food. (Semi-definite: *'enau*, no accent.)
 
 *'Oku fu'u si'i 'enau me'akaí.* Their food is insufficient. (Definite: *'enau* with accent on the last vowel of the group.)
 :::
 
-The indefinite form *ha'anau* signals "any food of theirs" or "no food of theirs." The semi-definite form *'enau* (without accent) signals "their particular food." The definite form *'enau ... me'akaí* (with accent) signals "that specific food we are talking about."
+The indefinite form *ha'anau* signals "any food of theirs" or, with *'ikai*, "no food of theirs." The semi-definite form *'enau* (without accent) signals "their particular food." The definite form *'enau ... me'akaí* (with accent) signals "that specific food we are talking about."
 
 #### When English shows no difference, Tongan does
 
 English speakers often map *e*/*he* to "the" and *ha* to "a." This flattens Tongan's three levels into two. But consider:
 
 ::: {.examples}
-*Na'á ku misi 'anepō 'oku ou to'o hoku fo'i nifo.* I dreamt last night that I took out one of my teeth.
+*Na'á ku misi 'anepō 'oku ou ta'aki hoku fo'i nifo.* I dreamt last night that I pulled out (*ta'aki*) one of my teeth. (*misi* = dream; *nifo* = tooth)
 :::
 
 The speaker uses *hoku* (semi-definite), not *haku* (indefinite), because the dream was about one particular tooth. English cannot easily show this distinction. Tongan marks it with the possessive form.
@@ -70,7 +70,7 @@ The choice between *hatau* and *hotau* depends on how definite the speaker's tho
 
 ### The definitive accent at group end
 
-The basic rule, introduced in Lesson 18: Definiteness and the Definitive Accent, is this: when a noun group is definite, stress falls on the very last vowel of the entire group. As the group grows longer, the accent moves with it.
+The basic rule, introduced in Lesson 18: Definiteness and the Definitive Accent, is this: when a noun group is definite, stress usually falls on the very last vowel of the entire group. As the group grows longer, the accent moves with it.
 
 | Tongan | English |
 |---|---|
@@ -87,7 +87,7 @@ The same principle applies to other nouns. The word *loki* *(room)* extends the 
 | *'i he loki mohé* | in the bedroom |
 | *'i he loki mohe fo'oú* | in the new bedroom |
 
-The core noun is *fale* or *loki*. Each qualifier (*ako*, *motu'a*, *fo'ou*, *mohe*) extends the group, and the accent travels to the end. Think of the whole group as a single pronunciation unit: the accent always caps it off.
+The core noun is *fale* or *loki*. Each qualifier (*ako*, *motu'a*, *fo'ou*, *mohe*) extends the group, and the accent travels to the end. Think of the whole group as a single pronunciation unit: the accent usually caps it off.
 
 Three more examples show the accent on different nouns:
 
@@ -96,7 +96,7 @@ Three more examples show the accent on different nouns:
 *'Oku lahi 'a e kavengá* *(responsibility).* The responsibility is great.
 
 ::: {.examples}
-*Na'e 'alu 'a e tangata mo 'ene me'angāue fo'oú.* The man went with his new tool.
+*Na'e 'alu 'a e tangatá mo 'ene me'angāue fo'oú.* The man went with his new tool.
 :::
 
 This holds even when a relative clause extends the group:
@@ -107,9 +107,9 @@ This holds even when a relative clause extends the group:
 
 The accent falls on *ai* because the relative clause *kuo nau fakataha ai* is part of the noun group headed by *fale*.
 
-#### Adverbs do not extend the group
+#### Adverbs that go with the verb do not extend the group
 
-Not every word that follows a noun belongs to the noun group. Adverbs qualify the verb, not the noun, so the accent does not move onto them.
+Not every word that follows a noun belongs to the noun group. An adverb that qualifies the verb, not the noun, stands outside the group, so the accent does not move onto it.
 
 ::: {.examples}
 *Na'á ke 'alu ki he fakatahá 'aneafi?* Did you go to the meeting yesterday?
@@ -139,7 +139,7 @@ Now *na'e fai 'aneafi* is an adjectival clause qualifying *fakataha*, and the ac
 
 Two accents appear. The smaller group inside is *e faiako* (the teacher), and its accent falls on *faiakó*. The larger group runs all the way from *e 'uhinga* to *au* (it's the whole "the reason why the teacher was angry with me"), and its accent lands on the final *aú*. Each accent marks the end of its own group.
 
-In this example, both groups are definite and each has its own definitive accent. An inner group can instead be indefinite or semi-definite; its final accent may then be used or omitted.
+In this example, both groups are definite and each has its own definitive accent. An inner group can instead be indefinite or semi-definite. When such a group comes last in a larger group that is definite, the final accent is sometimes used and sometimes left out.
 
 When the smaller group falls at the very end of the larger one, a single accent does the job for both:
 
@@ -171,13 +171,13 @@ Compare the non-cleft version:
 
 Here *ngāué* takes the accent simply as the last word of its own definite noun group. Nothing is being dropped.
 
-The same pattern appears in sentences expressing "it is … that":
+The same pattern appears in other types of sentence, such as "that is why":
 
 ::: {.examples}
 *Ko ia 'oku ou pehē ai 'e aú, 'oku totonu ke fai leva 'a e ngāué.* That is why I say the work ought to be done at once.
 :::
 
-The accent on *aú* marks the end of the dropped opening "[the reason] for which I say."
+The accent on *aú* marks the end of the whole group, "[the reason] for which I say," whose opening is dropped.
 
 ---
 
@@ -189,7 +189,7 @@ The accent on *aú* marks the end of the dropped opening "[the reason] for which
 
 Without the accent on *'alú*, *Ko ho'o 'alu ki fē?* would be a casual question. With the accent, it becomes more deliberate: "Where, specifically, is it that you are going?" The opening *ho'o 'alu* (your going) is functioning here as a definite reference: it picks out a specific thing the rest of the sentence asks about, and because that reference is definite, its last vowel takes the accent.
 
-This pattern extends from single phrases to whole clauses. When a sentence opens by establishing a definite reference (a specific person, thing, place, time, or moment) and then says something about it, the opening element takes the definitive accent, even though it isn't the grammatical subject.
+This pattern extends from single phrases to whole clauses. When a sentence opens by establishing a definite reference (a specific person, thing, place, time, or moment) and then says something about it, the opening element, as a rule, takes the definitive accent, even though it isn't the grammatical subject.
 
 #### Phrasal examples
 
@@ -203,7 +203,7 @@ In each case, the opening phrase (*'eku 'alu*, *'ene 'ita*) presents something d
 
 #### Clausal examples
 
-The same principle extends to whole clauses. When an opening clause establishes a definite time, situation, or circumstance, its final vowel takes the accent.
+The same principle extends to whole clauses. When an opening clause establishes a definite time, situation, or circumstance, its final vowel, as a rule, takes the accent.
 
 ::: {.examples}
 *Na'á ku 'alu atú, kuo 'osi 'a e fakatahá.* When I arrived, the meeting was over.
@@ -212,7 +212,7 @@ The same principle extends to whole clauses. When an opening clause establishes 
 The first clause *Na'á ku 'alu atu* ends with the accented *atú*. This signals that the clause presents a definite moment in time: "When I arrived" is established as a definite reference point, and the rest of the sentence says what was true at that moment.
 
 ::: {.examples}
-*Pongipongi haké, kuo fekau mai ke mau ō.* As soon as morning came, we were told to go.
+*Pongipongi haké, kuo fekau mai ke mau ō.* As soon as morning came, we were told to go. (*fekau* = order, command)
 :::
 
 The clause *Pongipongi hake* ends with *haké*, marking the dawn as a definite moment. The perfect tense *kuo* in the second clause adds a sense of immediacy: no sooner had morning come than the order arrived.
@@ -226,7 +226,7 @@ The first clause, ending in *kimautolú*, presents a definite fact (what he said
 Even conditional clauses can take this accent when placed first:
 
 ::: {.examples}
-*Kapau 'oku te'eki té ke 'alú, fei mo 'alu.* If you have not yet gone, go at once.
+*Kapau 'oku te'eki té ke 'alú, fei mo 'alu.* If you have not yet gone, go at once. (*fei mo* = be quick and)
 :::
 
 The conditional clause is treated as presenting a definite situation, and *'alú* is accented accordingly.
@@ -235,21 +235,21 @@ The conditional clause is treated as presenting a definite situation, and *'alú
 
 ### Definitive accent for emphasis on directional adverbs
 
-The directional adverbs *mai* (hither), *atu* (away), *hake* (up), *hifo* (down), and others can take the definitive accent in commands and requests for special emphasis.
+The directional adverbs (the directional particles of Lesson 28) *mai* (hither), *atu* (away), *ange* (toward a third person), *hake* (up), and *hifo* (down) can take the definitive accent in commands and requests for special emphasis.
 
 | Normal | Emphatic |
 |---|---|
 | *'Alu hifo.* (Come down.) | *'Alu hifó.* (Come down, I say.) |
-| *'Alu atu 'o vakai.* (Go and look.) | *'Alu atú 'o vakai.* (Go and look, will you.) |
+| *'Alu atu 'o vakai.* (Go and look. *vakai* = look at) | *'Alu atú 'o vakai.* (Go and look, will you.) |
 | *To'o mai ho koté.* (Hand me your coat.) | *To'o maí ho koté.* (Hand me your coat, now.) |
 
-When a directional adverb is emphasized this way and is followed by a pronoun or a phrase ending in a pronoun, that pronoun also takes a definitive accent:
+When a directional adverb is emphasized this way and is followed by a pronoun that is the object of the verb, or by an adverbial phrase ending in a pronoun, that pronoun also takes a definitive accent:
 
 ::: {.examples}
 *To'o maí iá.* Hand that to me. (emphatic)
 :::
 
-This emphatic use is limited to directional adverbs. It does not occur with verbs like *ha'u* or compound verbs like *'omai* where the adverb is already built into the verb.
+This emphatic use appears to be limited to directional adverbs. It does not occur with verbs like *ha'u* or compound verbs like *'omai* where the adverb is already built into the verb.
 
 ---
 
@@ -257,9 +257,9 @@ This emphatic use is limited to directional adverbs. It does not occur with verb
 
 Lesson 18: Definiteness and the Definitive Accent noted that when a long vowel receives the definitive accent, it expands into a double vowel.
 
-Tongan does not stress a long vowel. When stress is pushed onto one, by the definitive accent, by a suffix, or by the enclitic *ni*, the vowel splits into two short vowels, and the stress lands on the second. The first three examples show a suffix or *ni* doing it:
+As a general rule, a long vowel does not stand where a normal vowel would take the main stress. When stress is pushed onto one, by the definitive accent, by a suffix, or by the enclitic *ni*, the vowel, as a rule, splits into two short vowels, and the stress lands on the second. The first three examples show a suffix or *ni* doing it:
 
-*hū* (to go in) → the verb stem *huufi* (to open officially, with suffix *-fi*)
+*hū* (to go in) → *huúfi* (to open officially, with suffix *-fi*)
 *fakahā* (to show) → *fakahaá'i* (to show, with suffix *-'i*)
 *pō* (night) → *poó ni* (this night)
 With the definitive accent itself: *hū* → *huú*, *fakahā* → *fakahaá*, *pō* → *poó*.
@@ -288,6 +288,7 @@ When stress moves further along, the double vowel contracts back to a normal lon
 | *kavenga* | noun | burden (also: load, responsibility) |
 | *nifo* | noun | tooth |
 | *misi* | noun/verb | dream; to dream |
+| *ta'aki* | verb | pull out, uproot |
 
 ---
 
@@ -300,9 +301,9 @@ Judge the phrase containing ha, e/he, or a possessive.
 1. *Na'á ne kumi ha tohi.*
 2. *Na'á ne lau 'a e tohi.*
 3. *Na'á ne lau 'a e tohí.*
-4. *'Oku 'i ai hatau ngāue ke fai.*
-5. *'Oku 'i ai hotau ngāue ke fai.*
-6. *'Oku fu'u faingata'a hotau ngāué.*
+4. *'Oku 'i ai ha'atau ngāue ke fai.*
+5. *'Oku 'i ai 'etau ngāue ke fai.*
+6. *'Oku fu'u faingata'a 'etau ngāué.*
 
 #### Exercise 2: Place the definitive accent
 
@@ -316,9 +317,9 @@ Rewrite each sentence, adding the definitive accent (acute mark on the final vow
 
 #### Exercise 3: Groups within groups
 
-Each sentence contains two noun groups. Identify them and place the definitive accent at the end of each.
+Each sentence has one or more noun groups inside a larger one. Identify them and place the definitive accent at the end of each. When two groups end on the same word, one accent serves both.
 
-1. *Ko e ha 'a e 'uhinga na'e lea ai 'a e faiako kiate au?* (Why did the teacher speak to me?)
+1. *Ko e hā 'a e 'uhinga na'e lea ai 'a e faiako kiate au?* (Why did the teacher speak to me?)
 2. *Ko e hā 'a e me'a na'e 'omai 'e he tangata ki he fale?* (What did the man bring to the house?)
 
 #### Exercise 4: Phrasal and clausal accents
@@ -353,9 +354,9 @@ For each word, write the form that appears when the definitive accent falls on t
 1. Indefinite (*ha tohi*)
 2. Semi-definite (*'a e tohi*, no accent)
 3. Definite (*e tohí*, with accent)
-4. Indefinite (*hatau ngāue*)
-5. Semi-definite (*hotau ngāue*, no accent)
-6. Definite (*hotau ngāué*, with accent)
+4. Indefinite (*ha'atau ngāue*)
+5. Semi-definite (*'etau ngāue*, no accent)
+6. Definite (*'etau ngāué*, with accent)
 
 #### Exercise 2
 
@@ -367,14 +368,14 @@ For each word, write the form that appears when the definitive accent falls on t
 
 #### Exercise 3
 
-1. Inner group: *'a e faiakó*; outer group: *e 'uhinga na'e lea ai 'a e faiakó kiate aú* → *Ko e hā 'a e 'uhinga na'e lea ai 'a e faiakó kiate aú?*
-2. Inner group: *'e he tangatá*; outer group: *e me'a na'e 'omai 'e he tangatá ki he falé* → *Ko e hā 'a e me'a na'e 'omai 'e he tangatá ki he falé?*
+1. Inner group: *e faiakó*; outer group: *e 'uhinga na'e lea ai 'a e faiakó kiate aú* → *Ko e hā 'a e 'uhinga na'e lea ai 'a e faiakó kiate aú?*
+2. Inner groups: *he tangatá* and *he falé*; outer group: *e me'a na'e 'omai 'e he tangatá ki he falé* → *Ko e hā 'a e me'a na'e 'omai 'e he tangatá ki he falé?*
 
 #### Exercise 4
 
 1. *Ko 'eku 'alú ki Nuku'alofa.*
 2. *Ko 'ene 'ofá ki he fānaú.*
-3. *Na'á ku 'alu atú, kuo 'osi 'a e me'akaí.*
+3. *Na'á ku 'alu atú, kuo 'osi 'a e me'akaí.* (or *a'u atú* for *'alu atú*)
 
 #### Exercise 5
 

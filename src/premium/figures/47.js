@@ -31,8 +31,8 @@ export const F47_1 = {
           row: [{ slot: true, form: face('Ka', 'quiet', 'conjunction') }, face('haʻu', 'verb'), face('ʻa', 'focus'), { ...face('Siale,', 'noun'), ring: true, label: 'noun' }, face('peá ke tala ki ai.', 'quiet')],
         },
         {
-          lane: 1, say: 'Ka ke ka fakaʻosi hoʻo ngāue, té ke fiefia lahi.', en: 'Whenever you finish your work, you will be very happy.',
-          row: [face('Ka', 'quiet', 'conjunction'), { ...face('ke', 'pronoun'), ring: true, label: 'pronoun' }, { slot: true, form: face('ka', 'tense', 'future tense marker') }, face('fakaʻosi', 'verb'), face('hoʻo ngāue, té ke fiefia lahi.', 'quiet')],
+          lane: 1, say: 'Ka ke ka fakaʻosi hoʻo ngāué, té ke fiefia lahi.', en: 'Whenever you finish your work, you will be very happy.',
+          row: [face('Ka', 'quiet', 'conjunction'), { ...face('ke', 'pronoun'), ring: true, label: 'pronoun' }, { slot: true, form: face('ka', 'tense', 'future tense marker') }, face('fakaʻosi', 'verb'), face('hoʻo ngāué, té ke fiefia lahi.', 'quiet')],
         },
       ],
     },
@@ -52,7 +52,7 @@ export const F47_1 = {
   ],
   alt: [
     'Noun subject: *ka* appears once, directly before the verb. *Ka haʻu ʻa Siale, peá ke tala ki ai.* When Siale comes, tell him. *Ka puke ʻa Mele, peá ke tala mai.* If Mele gets sick, tell me.',
-    'Pronoun subject: the pronoun sits between the conjunction *ka* and a second *ka*, the future tense marker. *Ka ke ka fakaʻosi hoʻo ngāue, té ke fiefia lahi.* Whenever you finish your work, you will be very happy. *Ka nau ka lea mai, té u tala kiate kinautolu.* If they speak to me, I will tell them.',
+    'Pronoun subject: the pronoun sits between the conjunction *ka* and a second *ka*, the future tense marker. *Ka ke ka fakaʻosi hoʻo ngāué, té ke fiefia lahi.* Whenever you finish your work, you will be very happy. *Ka nau ka lea mai, té u tala kiate kinautolu.* If they speak to me, I will tell them.',
   ],
 }
 
@@ -143,7 +143,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'Ka haʻu ʻa Siale, peá ke tala ki ai.', en: 'When Siale comes, tell him.' },
   { to: 'Ka ne u feinga, naʻá ku lava.', en: 'Had I tried, I would have succeeded.' },
-  { to: 'Ka ne ʻikai ʻa Mele, ʻoku ʻikai lava e ngāué.', en: 'If it were not for Mele, the work could not be done.' },
+  { to: 'Ka ne ʻikai ʻa Mele, ʻoku ʻikai lava ʻa e ngāué.', en: 'If it were not for Mele, the work could not be done.' },
 ]
 
 export const FIGURES = [F47_1, F47_2, F47_3]

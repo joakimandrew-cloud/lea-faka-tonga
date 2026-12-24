@@ -159,7 +159,7 @@ export default {
       k: 'ex',
       items: [
         {
-          ton: 'Mālō \'etau lava ki he pongipongi ni.',
+          ton: 'Mālō \'etau lava ki he pongipongí ni.',
           en: 'Good morning. (Literally "Congratulations on our surviving to this morning.")',
         },
       ],
@@ -251,8 +251,8 @@ export default {
     {
       k: 'ex',
       items: [
-        { ton: 'Fakamolemole, ha\'u ki heni.', en: 'Excuse me, come here.' },
-        { ton: 'Kātaki, nofo hē.', en: 'Please, sit over there.' },
+        { ton: 'Fakamolemole \'o ha\'u ki heni.', en: 'Excuse me, come here.' },
+        { ton: 'Kātaki \'o nofo hē.', en: 'Please, sit over there.' },
         { ton: 'Kātaki!', en: 'Sorry.' },
       ],
     },
@@ -290,7 +290,7 @@ export default {
     {
       k: 'ex',
       items: [
-        { ton: 'Ko hai ho hingoa?', en: 'What is your name? (Literally "Who is your name?")' },
+        { ton: 'Ko hai ho hingoā?', en: 'What is your name? (Literally "Who is your name?")' },
         { ton: 'Ko Sione au.', en: 'I am Sione.' },
         { ton: 'Ko ho ta\'u fiha eni?', en: 'How old are you? (Literally "Is your year how-many this?")' },
         { ton: 'Ko hoku ta\'u uofulu eni.', en: 'I am twenty years old.' },
@@ -317,7 +317,7 @@ export default {
         { ton: '\'Io, mālō e lelei!', en: 'Hello.' },
         { ton: 'Fēfē hake?', en: 'How are you?' },
         { ton: 'Sai pē!', en: 'Just fine.' },
-        { ton: 'Ko hai ho hingoa?', en: 'What is your name?' },
+        { ton: 'Ko hai ho hingoā?', en: 'What is your name?' },
         { ton: 'Ko Mele au.', en: 'I am Mele.' },
         { ton: 'Ko ho ta\'u fiha eni?', en: 'How old are you?' },
         { ton: 'Ko hoku ta\'u uofulu eni.', en: 'I am twenty.' },

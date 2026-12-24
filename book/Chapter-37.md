@@ -1,18 +1,18 @@
 # Lesson 37: Postposed Possessives
 
-Possessives so far have been preposed: *'eku tohi* (my book), *'ene tohi* (his book). This lesson introduces possessive pronouns that go after the noun, used to emphasize ownership: "That book is MINE."
+Possessives so far have been preposed: *'eku tohi* (my book), *'ene tohi* (his book). This lesson introduces possessive pronouns that go after the noun, in general used to emphasize ownership: "That book is MINE."
 
 ---
 
 ### Postposed possessives: 'e-class
 
-The 'e-class preposed possessives (*'eku*, *ho'o*, *'ene*...) express who acts upon or controls something. The postposed 'e-class forms carry the same meaning, but they follow the noun and add emphasis to the possessor.
+The 'e-class preposed possessives (*'eku*, *ho'o*, *'ene*...) express who acts upon or controls something. The postposed 'e-class forms carry the same meaning, but they follow the noun and, in general, add emphasis to the possessor.
 
 ::: {.examples}
-*Ko e kato ia 'a'aku.* That basket is mine.
+*Ko e kato ia 'a'aku.* That basket is mine. (Lit. "That is a basket of mine": *ia* by itself is "that".)
 :::
 
-The word *'a'aku* means "mine" in the 'e-class. It is built from two parts: the possessive preposition *'a* (marking 'e-class), reduplicated, plus the pronoun. Think of *'a'aku* as "of-of-me," stressing that the thing belongs to the speaker.
+The word *'a'aku* means "mine" in the 'e-class. It is built from two parts: the possessive preposition *'a* (marking 'e-class), reduplicated, plus the pronoun. Think of *'a'aku* as "of-of-me."
 
 The singular forms:
 
@@ -83,10 +83,10 @@ The dual and plural forms:
 | *'onautolu* | theirs (plural) |
 
 ::: {.examples}
-*Ko e fatongia ia 'omautolu.* That responsibility is ours (exclusive).
+*Ko e fatongia ia 'omautolu.* That responsibility is ours (exclusive). (*fatongia* = responsibility, duty)
 :::
 
-> *Note:* The choice between 'e-class and ho-class follows the same rules taught in earlier lessons. Use 'e-class (*'a'aku*, *'a'au*...) for things you control or act upon (food, money, tools, animals). Use ho-class (*'o'oku*, *'o'ou*...) for things that shelter or define you (house, clothes, body parts, relatives).
+> *Note:* The choice between 'e-class and ho-class follows the same rules taught in earlier lessons. As a rule, use 'e-class (*'a'aku*, *'a'au*...) for things you control or act upon (food, money, most tools, animals), and ho-class (*'o'oku*, *'o'ou*...) for things that shelter or define you (house, clothes, body parts, most relatives). The exceptions you met earlier still apply: father, mother, children (*fānau*) and grandparents are 'e-class. New here: a few tools are ho-class, such as *toki* (axe), *huo* (spade) and *kupenga* (fishing-net).
 
 ---
 
@@ -107,7 +107,7 @@ To ask "whose?" with a ho-class noun, use *'o hai*:
 
 *Ko e vaka eni 'o hai?* Whose boat is this?
 
-*Ko e fatongia 'o hai ke fakama'a e 'apī?* Whose responsibility is it to clean the yard?
+*Ko e fatongia 'o hai ke fakama'a 'a e 'apī?* Whose responsibility is it to clean the yard? (*fakama'a* = clean; *'api* = home, here the ground around it, the yard)
 :::
 
 The *hai* is the interrogative word "who." Combined with the possessive preposition (*'a* or *'o*), it asks who the possessor is.
@@ -127,9 +127,9 @@ The *hai* is the interrogative word "who." Combined with the possessive preposit
 *Hono soté 'ona.* HIS shirt (not anyone else's).
 :::
 
-A noun can carry both a preposed and a postposed possessive at the same time. In the first sentence, *hono* alone tells you the shirt is his. In the second, the postposed *'ona* (the short form of *'o'ona*) repeats that ownership and pushes the stress onto the owner. Use this when the question on the table is *whose*, not *what*. The postposed half (*'ona*, *'aku*, *'au*, and so on) is called a *pronominal adjective*, because it sits after the noun the way an adjective does.
+A noun can carry both a preposed and a postposed possessive at the same time. In the first sentence, *hono* alone tells you the shirt is his. In the second, the postposed *'ona* (the short form of *'o'ona*) repeats that ownership and pushes the stress onto the owner. Use this when the question on the table is *whose*, not *what*. *Pronominal adjective* is another name for all the postposed possessives in this lesson, long and short, because like most adjectives they come after the noun.
 
-> *Note:* The shorter forms (*'aku*, *'au*, *'ana*, *'oku*, *'ou*, *'ona*) drop the reduplicated syllable. They are interchangeable with the longer forms in most contexts; when a possessive is already in front of the noun and you are tacking another on for emphasis, the shorter form is more common.
+> *Note:* The shorter forms (*'aku*, *'au*, *'ana*, *'oku*, *'ou*, *'ona*) drop the reduplicated syllable. The short and long forms are sometimes, but not always, interchangeable. After a noun that already has a possessive in front of it, the short form adds emphasis, as above, while the long form in that position gives the sense 'own' (his own shirt).
 
 ::: {.examples}
 *'Eku pa'angá 'aku.* MY money (emphasizing that it is mine).
@@ -137,7 +137,7 @@ A noun can carry both a preposed and a postposed possessive at the same time. In
 *Ho'o tohí 'au.* YOUR book (emphasizing that it is yours).
 :::
 
-The definitive accent in *hono soté* falls on the last vowel before the postposed form, as it does for any definite noun.
+The definitive accent in *hono soté* falls on the noun, before the short postposed form. This is an exception: normally the accent moves to the last word of the whole noun group, and it does so with the long forms: *hono sote 'o'oná* (his own shirt).
 
 ---
 
@@ -216,29 +216,29 @@ The shorter forms work the same way:
 5. *Ko e vala ia 'o'ou.*
 6. *Hono valá 'ona.*
 7. *Ko e me'a ia 'amautolu.*
-8. *Ko e fatongia 'o hai ke kuki e me'akai?*
+8. *Ko e fatongia 'o hai ke ngaohi 'a e me'akaí?*
 
 #### Exercise 2: Translate English to Tongan
 
-1. That mat is mine. ('e-class)
+1. That mat is mine (I made it). ('e-class)
 2. Whose house is this?
 3. This is hers. ('e-class, predicative)
 4. HIS book. (pronominal adjective, emphasizing possessor)
 5. The money is yours. (predicative)
 6. That basket is theirs (plural). ('e-class)
 7. Whose clothes are these?
-8. The boat is ours (exclusive). (ho-class)
+8. That boat is ours (exclusive plural). (ho-class)
 
 #### Exercise 3: Choose the correct class
 
 Fill in the blank with the correct postposed possessive ('e-class or ho-class).
 
-1. Ko e pa'anga ia _____. (mine)
-2. Ko e fale ia _____. (yours, sg.)
-3. Ko e fanga sipi ia _____. (his)
-4. Ko e kofu ia _____. (hers)
-5. Ko e tohi ia _____. (ours, excl. plural)
-6. Ko e vaka ia _____. (theirs, plural)
+1. *Ko e pa'anga ia* _____. (mine)
+2. *Ko e fale ia* _____. (yours, sg.)
+3. *Ko e fanga sipi ia* _____. (his; *sipi* = sheep)
+4. *Ko e kofu ia* _____. (hers)
+5. *Ko e tohi ia* _____. (ours, excl. plural)
+6. *Ko e vaka ia* _____. (theirs, plural)
 
 #### Exercise 4: Rewrite with pronominal adjective for emphasis
 
@@ -274,7 +274,7 @@ Example: *Ko e tohi eni 'a hai?* → *Ko e tohi ia 'a'aku.*
 5. Those clothes are yours.
 6. HIS clothes (emphatic).
 7. That thing is ours (exclusive).
-8. Whose responsibility is it to cook the food?
+8. Whose responsibility is it to prepare the food?
 
 #### Exercise 2
 
@@ -282,7 +282,7 @@ Example: *Ko e tohi eni 'a hai?* → *Ko e tohi ia 'a'aku.*
 2. *Ko e fale eni 'o hai?*
 3. *'Oku 'a'ana eni.*
 4. *'Ene tohí 'ana.*
-5. *'Oku 'a'au e pa'angá.*
+5. *'Oku 'a'au 'a e pa'angá.*
 6. *Ko e kato ia 'anautolu.*
 7. *Ko e vala eni 'o hai?*
 8. *Ko e vaka ia 'omautolu.*

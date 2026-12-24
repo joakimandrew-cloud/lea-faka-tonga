@@ -1,11 +1,12 @@
 import chapterOne from '@book/Chapter-01.md?raw'
+import { rightPick } from '../../lib/exercise-marking.js'
 
 const EXPECTED_ITEMS = {
-  'ch1-ex4-1': { prompt: "*Na'a ___ kai.* (I ate.)", options: ['*ke*', '*ku*'], correct: '*ku*', answer: '*ku*' },
-  'ch1-ex4-2': { prompt: "*Na'a ___ inu?* (Did you drink?)", options: ['*ke*', '*ku*'], correct: '*ke*', answer: '*ke*' },
-  'ch1-ex4-3': { prompt: "*Na'a ___ mohe.* (I slept.)", options: ['*ke*', '*ku*'], correct: '*ku*', answer: '*ku*' },
-  'ch1-ex4-4': { prompt: "*Na'a ___ lea?* (Did you speak?)", options: ['*ke*', '*ku*'], correct: '*ke*', answer: '*ke*' },
-  'ch1-ex4-5': { prompt: "*Na'a ___ ha'u.* (I came.)", options: ['*ke*', '*ku*'], correct: '*ku*', answer: '*ku*' },
+  'ch1-ex4-1': { prompt: "*Na'á ___ kai.* (I ate.)", options: ['*ke*', '*ku*'], correct: '*ku*', answer: '*ku*' },
+  'ch1-ex4-2': { prompt: "*Na'á ___ inu.* (You drank.)", options: ['*ke*', '*ku*'], correct: '*ke*', answer: '*ke*' },
+  'ch1-ex4-3': { prompt: "*Na'á ___ mohe.* (I slept.)", options: ['*ke*', '*ku*'], correct: '*ku*', answer: '*ku*' },
+  'ch1-ex4-4': { prompt: "*Na'á ___ lea?* (Did you speak?)", options: ['*ke*', '*ku*'], correct: '*ke*', answer: '*ke*' },
+  'ch1-ex4-5': { prompt: "*Na'á ___ ha'u.* (I came.)", options: ['*ke*', '*ku*'], correct: '*ku*', answer: '*ku*' },
 }
 
 const EXPECTED_MAPPING = [
@@ -59,7 +60,7 @@ export function sourceFeedbackFor(ex, item, tries, source = chapterOne) {
   if (!sourceItem || itemIdentity(sourceItem) !== itemIdentity(item)) return null
   const mapping = chapterOnePronounMapping(source)
   if (!mapping) return null
-  const solved = tries.includes(item.correct)
+  const solved = rightPick(item, tries) !== null
   return {
     kind: solved ? 'correct' : 'retry',
     message: solved ? null : genericMcqHint(item),

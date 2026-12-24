@@ -12,6 +12,7 @@ import { McqPresentation, Prompt } from './Exercises.jsx'
 import { exerciseProgressFromSnapshot, initialExerciseSnapshot, writeExerciseSnapshot } from '../../lib/exercise-progress.js'
 import { activeSourceFeedbackFor } from '../../lib/exercise-feedback.js'
 import { MatchingItems } from './MatchingItems.jsx'
+import { rightPick } from '../../../lib/exercise-marking.js'
 
 function RevealRow({ item, n, record, current, onChange, onSkip }) {
   const open = record?.open === true
@@ -50,7 +51,7 @@ function RevealRow({ item, n, record, current, onChange, onSkip }) {
 function isAnswered(item, record) {
   if (!record) return false
   if (record.kind === 'reveal') return record.self !== null && record.self !== undefined
-  if (record.kind === 'mcq') return (record.tries || []).includes(item.correct)
+  if (record.kind === 'mcq') return rightPick(item, record.tries) !== null
   return false
 }
 
@@ -112,7 +113,7 @@ function SetItems({ ex, snapshot, setSnapshot, compact, onDone, onNext, hasNext 
 }
 
 function McqRow({ ex, item, n, current, tries, activeItemId, onInteract, onTriesChange, onSkip }) {
-  const solved = tries.includes(item.correct)
+  const solved = rightPick(item, tries) !== null
   const pick = option => {
     if (solved || tries.includes(option)) return
     onInteract(item.id)

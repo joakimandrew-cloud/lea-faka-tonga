@@ -23,18 +23,18 @@ export const F26_1 = {
         good: [face('ʻOku lelei', 'quiet')],
         sub: [face('ke', 'quiet')],
         pron: [face('ke', 'pronoun')],
-        verb: [face('fufulu', 'verb')],
+        verb: [face('fō', 'verb')],
         rest: [face('leva ʻa e valá', 'quiet')],
       },
-      before: { say: 'ʻOku lelei ke fufulu leva ʻa e valá.', en: 'The clothes had better be washed at once.' },
-      after: { say: 'ʻOku lelei ke ke fufulu leva ʻa e valá.', en: 'You had better wash the clothes at once.' },
+      before: { say: 'ʻOku lelei ke fō leva ʻa e valá.', en: 'The clothes had better be washed at once.' },
+      after: { say: 'ʻOku lelei ke ke fō leva ʻa e valá.', en: 'You had better wash the clothes at once.' },
       states: [
         [['good', 0], ['sub', 0], ['verb', 0], ['rest', 0]],
         [['good', 0], ['sub', 0], ['pron', 0], ['verb', 0], ['rest', 0]],
       ],
       beats: [{ kind: 'add', tile: 'pron', to: 1 }, { kind: 'en' }],
       alt: [
-        '*ʻOku lelei ke fufulu leva ʻa e valá.* The clothes had better be washed at once. becomes *ʻOku lelei ke ke fufulu leva ʻa e valá.* You had better wash the clothes at once.',
+        '*ʻOku lelei ke fō leva ʻa e valá.* The clothes had better be washed at once. becomes *ʻOku lelei ke ke fō leva ʻa e valá.* You had better wash the clothes at once.',
         'The first *ke* is the subordinator; the second is the pronoun "you."',
       ],
     },
@@ -54,7 +54,7 @@ export const F26_2 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Does the second part give a purpose or a reason?',
-  after: { section: 'he-for-because', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('hela')) },
+  after: { section: 'he-for-because', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('hela')) },
   lanes: [
     { label: 'A purpose', forms: ['ke'] },
     { label: 'A reason or explanation', forms: ['he'] },
@@ -138,7 +138,7 @@ export const F26_4 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Which “for”? Look at the thing given or intended',
-  after: { section: 'maa-and-moo-for-someones-benefit', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('tānaki')) },
+  after: { section: 'maa-and-moo-for-someones-benefit', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('tānaki')) },
   lanes: [
     { label: 'ʻe-class: acted on or controlled', forms: ['maʻa'] },
     { label: 'ho-class: characterizes or shelters', forms: ['moʻo'] },
@@ -147,23 +147,23 @@ export const F26_4 = {
     {
       key: 'money-house',
       cases: [
-        forCase(0, 'maʻa', 'Naʻa nau tānaki', 'ʻa e paʻangá', 'Tēvita', 'Naʻa nau tānaki ʻa e paʻangá maʻa Tēvita.', 'They collected money for Tēvita.'),
-        forCase(1, 'moʻo', 'Naʻa nau langa', 'ʻa e falé', 'Mele', 'Naʻa nau langa ʻa e falé moʻo Mele.', 'They built a house for Mele.'),
+        forCase(0, 'maʻa', 'Naʻa nau tānaki', 'ʻa e paʻanga', 'Tēvita', 'Naʻa nau tānaki ʻa e paʻanga maʻa Tēvita.', 'They collected money for Tēvita.'),
+        forCase(1, 'moʻo', 'Naʻa nau langa', 'ʻa e falé', 'Mele', 'Naʻa nau langa ʻa e falé moʻo Mele.', 'They built the house for Mele.'),
       ],
     },
     {
-      key: 'fish-boat',
+      key: 'fish-house',
       cases: [
         forCase(0, 'maʻa', 'Ko e kato', 'ika', 'Tēvita', 'Ko e kato ika eni maʻa Tēvita.', 'This basket of fish is for Tēvita.', 'eni'),
-        forCase(1, 'moʻou', 'ʻOku langa', 'e vaká', null, 'ʻOku langa e vaká moʻou?', 'Is the boat being built for you?'),
+        forCase(1, 'moʻou', 'ʻOku langa', 'ʻa e falé', null, 'ʻOku langa ʻa e falé moʻou?', 'Is the house being built for you?'),
       ],
     },
   ],
   alt: [
     'Fish is food, *ʻe*-class, so *maʻa*: *Ko e kato ika eni maʻa Tēvita.* This basket of fish is for Tēvita.',
-    'A boat carries a person, ho-class, so *moʻo*: *ʻOku langa e vaká moʻou?* Is the boat being built for you?',
-    'Money is *ʻe*-class, so *maʻa*: *Naʻa nau tānaki ʻa e paʻangá maʻa Tēvita.* They collected money for Tēvita.',
-    'A house is ho-class, so *moʻo*: *Naʻa nau langa ʻa e falé moʻo Mele.* They built a house for Mele.',
+    'A house shelters a person, ho-class, so *moʻou*, "for you": *ʻOku langa ʻa e falé moʻou?* Is the house being built for you?',
+    'Money is *ʻe*-class, so *maʻa*: *Naʻa nau tānaki ʻa e paʻanga maʻa Tēvita.* They collected money for Tēvita.',
+    'A house is ho-class, so *moʻo*: *Naʻa nau langa ʻa e falé moʻo Mele.* They built the house for Mele.',
   ],
 }
 
@@ -200,7 +200,7 @@ export const F26_5 = {
   kind: 'row',
   types: ['drop', 'swap'],
   title: 'A name stands apart, a pronoun combines',
-  after: { section: 'maa-and-moo-for-someones-benefit', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('onau')) },
+  after: { section: 'maa-and-moo-for-someones-benefit', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('onau')) },
   scenes: [
     pronounScene('kato', 'Ko e kato ika eni', 'maʻa', 'Tēvita', 'maʻaku',
       { say: 'Ko e kato ika eni maʻa Tēvita.', en: 'This basket of fish is for Tēvita.' },
@@ -219,7 +219,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'Té u kole kia Mele ke ne haʻu.', en: 'I will ask Mele to come.' },
   { to: 'ʻOku ou ʻalu ki ʻapi, he ʻoku ou helaʻia.', en: 'I am going home, because I am tired.' },
-  { to: 'Naʻa nau tānaki ʻa e paʻangá maʻa Tēvita.', en: 'They collected money for Tēvita.' },
+  { to: 'Naʻa nau tānaki ʻa e paʻanga maʻa Tēvita.', en: 'They collected money for Tēvita.' },
 ]
 
 export const FIGURES = [F26_1, F26_2, F26_3, F26_4, F26_5]

@@ -14,24 +14,26 @@ Tongan uses the word *ke* to introduce a part of the sentence that depends on th
 *Té u kole kia Mele ke ne ha'u.* I will ask Mele to come. (Lit. "I will ask to Mele that she come")
 :::
 
-The main clause (*Té u kole kia Mele*) can stand alone. The *ke* clause (*ke ne ha'u*) cannot: it tells you the purpose of asking.
+The main clause (*Té u kole kia Mele*) can stand alone. The *ke* clause (*ke ne ha'u*) cannot: it tells you what Mele is asked to do.
 
-After *ke*, pronouns take the same forms as after tense markers: *ke u* (that I), *ke ke* (that you), *ke ne* (that he/she), *ke nau* (that they).
+After *ke*, pronouns take the same forms as after *kuo* and *te*: *ke u* (that I), *ke ke* (that you), *ke ne* (that he/she), *ke nau* (that they).
 
 ::: {.examples}
 *Kuo nau ō mai ke lau 'a e tohí.* They have come to read the book.
 :::
 
-When the *ke* clause states a general fact rather than an action by a specific person, no pronoun is needed:
+The pronoun after *ke* may be left out when it is clear who acts, as in the example above (the actor is *nau*, they), or when nobody in particular is named as the one to act:
 
 ::: {.examples}
-*'Oku lelei ke fufulu leva 'a e valá.* The clothes had better be washed at once. (Lit. "It is good that wash immediately the clothes")
+*'Oku lelei ke fō leva 'a e valá.* The clothes had better be washed at once. (Lit. "It is good that wash immediately the clothes")
 :::
 
-Adding a pronoun assigns the action to a specific person:
+*Fō* means "to wash (clothes)".
+
+Adding a pronoun repeats or names the actor:
 
 ::: {.examples}
-*'Oku lelei ke ke fufulu leva 'a e valá.* You had better wash the clothes at once.
+*'Oku lelei ke ke fō leva 'a e valá.* You had better wash the clothes at once.
 :::
 
 The doubled *ke ke* is correct. The first *ke* is the subordinator; the second is the pronoun "you."
@@ -40,8 +42,8 @@ The doubled *ke ke* is correct. The first *ke* is the subordinator; the second i
 |---|---|
 | *Té u kole kia Mele ke ne ha'u.* | I will ask Mele to come. |
 | *Kuo nau ō mai ke lau 'a e tohí.* | They have come to read the book. |
-| *'Oku lelei ke fufulu leva 'a e valá.* | The clothes had better be washed at once. |
-| *'Oku lelei ke ke fufulu leva 'a e valá.* | You had better wash the clothes at once. |
+| *'Oku lelei ke fō leva 'a e valá.* | The clothes had better be washed at once. |
+| *'Oku lelei ke ke fō leva 'a e valá.* | You had better wash the clothes at once. |
 
 > *Note:* The obligation patterns *'oku totonu ke* (should) and *kuo pau ke* (must) already use this *ke*. Those patterns are specific cases of subordination: the *ke* clause depends on the main clause for its meaning.
 
@@ -49,9 +51,9 @@ The doubled *ke ke* is correct. The first *ke* is the subordinator; the second i
 
 ### *he*: for, because
 
-The word *he* introduces a reason or explanation for the preceding statement. It sits between two clauses, connecting them.
+The word *he* introduces a reason or explanation for the preceding statement. In the examples below it sits between two clauses, connecting them.
 
-*Tōmui* *(late)*.
+*Tōmui* *(late)*. *Hoko* *(happen, occur)*.
 
 ::: {.examples}
 *'Okú ke tōmui, he kuo 'osi hoko.* You are late, for it has already happened.
@@ -69,7 +71,7 @@ The first clause states the situation (*'Okú ke tōmui*). The second clause, in
 
 ### *koe'uhi*: because, in order that
 
-*Koe'uhi* is a more emphatic way to express "because" or "in order that." It introduces both reasons and purposes. Where *he* is light and conversational, *koe'uhi* carries more weight.
+*Koe'uhi* is another way to express "because", and with *ke* it means "in order that." It introduces both reasons and purposes.
 
 *Faiako* *(teacher)*.
 
@@ -93,15 +95,15 @@ Here *koe'uhi ke* means "in order to" or "so that." The *ke* introduces the purp
 
 #### Dropping *koe'uhi*
 
-In everyday speech, *koe'uhi* is frequently dropped before *ko* and *ke*. The meaning stays the same.
+*Koe'uhi* is often dropped before *ko* and *ke*. The meaning stays the same.
 
 *Té u foki koe'uhi ko Mele.* → *Té u foki ko Mele.* I will return for Mele's sake.
 
 *Na'á ku lea koe'uhi ke mahino kiate kinautolu.* → *Na'á ku lea ke mahino kiate kinautolu.* I spoke so that they would understand.
 
-Both the full and short forms are correct. The short form is more common in conversation.
+Both the full and short forms are correct. With *ke*, the short form is the usual one.
 
-> *Note:* *Koe'uhi* can also be dropped before *na'a* when *na'a* means "lest" or "perhaps," a meaning covered in Lesson 38: Warnings, Hopes, Permissions, and Uncertainty.
+> *Note:* *Koe'uhi* can also be dropped before *na'a* when *na'a* means "lest." Lesson 38: Warnings, Hopes, Permissions, and Uncertainty covers *na'a* in full, including its other meaning, "perhaps."
 
 ---
 
@@ -111,17 +113,19 @@ English uses a single word "for" when saying something benefits someone. Tongan 
 
 *Ma'a* is used when the benefit involves an 'e-class item (something the recipient acts on or controls). *Mo'o* is used when it involves a ho-class item (something that characterizes or shelters the recipient).
 
-*Langa* *(build)*.
+*Langa* *(build)*. *Tānaki* *(collect, gather)*.
 
 ::: {.examples}
 *Ko e kato ika eni ma'a Tēvita.* This basket of fish is for Tēvita.
 :::
 
-Fish is food ('e-class: you eat it), so *ma'a* is used.
+Fish is food ('e-class: you eat it), so *ma'a* is used. *Eni* is the plain form of *'eni* (this), the word you met in Lesson 12.
 
 ::: {.examples}
-*'Oku langa e vaká mo'ou?* Is the boat being built for you?
+*'Oku langa 'a e falé mo'ou?* Is the house being built for you?
 :::
+
+*Mo'ou* is *mo'o* combined with "you" (one person): "for you". The pronoun forms for one person and for three or more are listed below, under *ma'a* and *mo'o* with pronouns.
 
 A boat carries a person (ho-class: it acts on you), so *mo'o* is used.
 
@@ -129,14 +133,15 @@ The distinction follows the same rule as 'e-class and ho-class possessives:
 
 | *ma'a* ('e-class) | *mo'o* (ho-class) |
 |---|---|
-| food (you eat it) | house (it shelters you) |
+| most food (you eat it) | house (it shelters you) |
 | money (you spend it) | boat (it carries you) |
-| clothes (you wear them) | land (it characterizes you) |
+| most tools, such as a knife (you use them) | clothes (you wear them) |
+| | land (it supports you) |
 
 ::: {.examples}
-*Na'a nau tānaki 'a e pa'angá ma'a Tēvita.* They collected money for Tēvita.
+*Na'a nau tānaki 'a e pa'anga ma'a Tēvita.* They collected money for Tēvita.
 
-*Na'a nau langa 'a e falé mo'o Mele.* They built a house for Mele.
+*Na'a nau langa 'a e falé mo'o Mele.* They built the house for Mele.
 :::
 
 When the class is uncertain, *ma'a* is the safer choice.
@@ -145,7 +150,7 @@ When the class is uncertain, *ma'a* is the safer choice.
 
 #### *ma'a* and *mo'o* with pronouns
 
-When the beneficiary is a pronoun rather than a name or noun, *ma'a* and *mo'o* combine with postposed possessive pronoun forms.
+When the beneficiary is a pronoun rather than a name or noun, *ma'a* and *mo'o* combine with postposed possessive pronoun forms. (These are forms such as *'a'aku* and *'o'oku* "mine", taught in full in Lesson 37; for now learn the table below as it stands.)
 
 | 'e-class | ho-class | English |
 |---|---|---|
@@ -155,9 +160,9 @@ When the beneficiary is a pronoun rather than a name or noun, *ma'a* and *mo'o* 
 | *ma'atautolu* | *mo'otautolu* | for us (incl.) |
 | *ma'amautolu* | *mo'omautolu* | for us (excl.) |
 | *ma'amoutolu* | *mo'omoutolu* | for you (pl.) |
-| *ma'anautolu* | *mo'onautolu* | for them |
+| *ma'anautolu* | *mo'onautolu* | for them (three or more) |
 
-The pattern is consistent: replace the *'a* of the possessive with *ma'a*, and the *'o* with *mo'o*.
+The pattern is consistent: replace the *'a* or *'a'a* at the front of the possessive with *ma'a*, and the *'o* or *'o'o* with *mo'o*.
 
 ::: {.examples}
 *Ko e kato ika eni ma'aku.* This basket of fish is for me.
@@ -183,12 +188,14 @@ The pattern is consistent: replace the *'a* of the possessive with *ma'a*, and t
 | *ma'atautolu* | beneficiary pronoun ('e-class) | for us (inclusive) |
 | *ma'amautolu* | beneficiary pronoun ('e-class) | for us (exclusive) |
 | *ma'amoutolu* | beneficiary pronoun ('e-class) | for you (plural) |
-| *ma'anautolu* | beneficiary pronoun ('e-class) | for them |
+| *ma'anautolu* | beneficiary pronoun ('e-class) | for them (three or more) |
 | *mo'oku* | beneficiary pronoun (ho-class) | for me |
 | *mo'ou* | beneficiary pronoun (ho-class) | for you |
 | *mo'ona* | beneficiary pronoun (ho-class) | for him/her |
 | *mo'otautolu* | beneficiary pronoun (ho-class) | for us (inclusive) |
-| *mo'onautolu* | beneficiary pronoun (ho-class) | for them |
+| *mo'omautolu* | beneficiary pronoun (ho-class) | for us (exclusive) |
+| *mo'omoutolu* | beneficiary pronoun (ho-class) | for you (plural) |
+| *mo'onautolu* | beneficiary pronoun (ho-class) | for them (three or more) |
 
 **New vocabulary** (memorize these meanings):
 
@@ -198,6 +205,7 @@ The pattern is consistent: replace the *'a* of the possessive with *ma'a*, and t
 | *hoko* | verb | happen, occur |
 | *tōmui* | adjective | late |
 | *tānaki* | verb | collect, gather |
+| *fō* | verb | wash (clothes) |
 
 ---
 
@@ -205,12 +213,12 @@ The pattern is consistent: replace the *'a* of the possessive with *ma'a*, and t
 
 #### Exercise 1: Translate Tongan to English
 
-1. *Kuo nau ō mai ke nau fufulu 'a e valá.*
+1. *Kuo nau ō mai ke nau fō 'a e valá.*
 2. *'Oku ou 'alu ki 'api, he 'oku ou hela'ia.*
 3. *Ko e fala eni ma'a Siale.*
-4. *'Oku langa e vaká mo'ou?*
+4. *'Oku langa 'a e falé mo'ou?*
 5. *'Okú ne 'alu koe'uhi ke ne sio ki he faiakó.*
-6. *Na'a nau tānaki 'a e pa'angá ma'ana.*
+6. *Na'a nau tānaki 'a e pa'anga ma'ana.*
 7. *'Oua té ke 'alu, he 'oku 'uha.*
 8. *Kuo pau ke ke ako.*
 
@@ -226,17 +234,17 @@ The pattern is consistent: replace the *'a* of the possessive with *ma'a*, and t
 #### Exercise 3: Choose *ma'a* or *mo'o*
 
 1. *Ko e ika eni \_\_\_ Mele.* (fish)
-2. *'Oku langa e falé \_\_\_ Sione.* (house)
-3. *Na'a nau tānaki 'a e pa'angá \_\_\_ e kau tamaikí.* (money)
+2. *'Oku langa 'a e falé \_\_\_ Sione.* (house)
+3. *Na'a nau tānaki 'a e pa'anga \_\_\_ e fanga tamaikí.* (money)
 4. *Ko e ki'i vaka eni \_\_\_ Tēvita.* (boat)
-5. *'Ave e valá \_\_\_ Siale.* (clothes)
+5. *'Ave 'a e valá \_\_\_ Siale.* (clothes)
 6. *Ko e tohi eni \_\_\_ Sēmisi.* (book)
 
-#### Exercise 4: Translate English to Tongan
+#### Exercise 4: Translate English to Tongan ("they" and "them" mean three or more people)
 
 1. I will ask Sione to come.
 2. They collected money for Mele.
-3. Is the boat being built for you?
+3. Is the house being built for you?
 4. Do not sing, because he is sleeping.
 5. You should study.
 6. This basket of fish is for them.
@@ -251,8 +259,8 @@ The pattern is consistent: replace the *'a* of the possessive with *ma'a*, and t
 
 1. They have come to wash the clothes.
 2. I am going home, because I am tired.
-3. This mat is for Siale.
-4. Is the boat being built for you?
+3. This mat is for Siale. (or: This is a mat for Siale.)
+4. Is the house being built for you?
 5. He/she is going in order to see the teacher.
 6. They collected money for him/her.
 7. Do not go, because it is raining.
@@ -262,7 +270,7 @@ The pattern is consistent: replace the *'a* of the possessive with *ma'a*, and t
 
 1. *koe'uhi ke* (or *ke*)
 2. *he*
-3. *ke*
+3. *ke* (or *koe'uhi ke*)
 4. *he*
 5. *ke* (or *koe'uhi ke*)
 6. *he*
@@ -273,16 +281,16 @@ The pattern is consistent: replace the *'a* of the possessive with *ma'a*, and t
 2. *mo'o* (house shelters, ho-class)
 3. *ma'a* (money is controlled, 'e-class)
 4. *mo'o* (boat carries, ho-class)
-5. *ma'a* (clothes are worn/controlled, 'e-class)
+5. *mo'o* (clothes are worn, ho-class)
 6. *ma'a* (book is read/acted upon, 'e-class)
 
 #### Exercise 4
 
 1. *Té u kole kia Sione ke ne ha'u.*
-2. *Na'a nau tānaki 'a e pa'angá ma'a Mele.*
-3. *'Oku langa e vaká mo'ou?*
+2. *Na'a nau tānaki 'a e pa'anga ma'a Mele.*
+3. *'Oku langa 'a e falé mo'ou?*
 4. *'Oua té ke hiva, he 'okú ne mohe.*
 5. *'Oku totonu ke ke ako.*
 6. *Ko e kato ika eni ma'anautolu.*
 7. *'Okú ne lele, he 'okú ne tōmui.*
-8. *Kuo nau ō mai ke kai 'a e iká.*
+8. *Kuo nau ō mai ke kai 'a e iká.* (or with *ke nau*, as in Exercise 1 item 1)

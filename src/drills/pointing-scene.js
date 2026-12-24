@@ -33,7 +33,7 @@ export const POINTING_ITEMS = [
   },
   {
     sourceLine: 69,
-    tongan: "Ko ho'o kató ena 'i he loki.",
+    tongan: "Ko ho'o kató ena 'i he lokí.",
     english: 'There (near you) is your basket in the room.',
     answer: 'listener',
     why: 'Ena refers to what is near the listener.',

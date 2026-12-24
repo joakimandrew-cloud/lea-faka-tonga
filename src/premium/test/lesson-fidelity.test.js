@@ -17,104 +17,13 @@ import { parseLessonContent, plainInline } from '../lib/lesson-content.js'
 
 const app = cwd()
 const inventory = JSON.parse(fs.readFileSync(path.join(app, 'src/premium/test/fixtures/Source-Inventory.json')))
-// Andrew approved this exact Lesson 4 correction and test update on 2026-10-02.
-// Keep the original oracle frozen; amend only the rejected form and its glosses.
-const lesson4 = inventory.lessons.find(lesson => lesson.chapter === 4)
-const approvedText = [
-  ['Tongan has three ways to say "tonight," and the choice depends on when you are speaking.', 'Tongan has two ways to say "tonight," and the choice depends on when you are speaking.'],
-  ["Both 'apō and 'apōni look ahead to a night that has not started. Once night has arrived, neither form fits.", "'Apō looks ahead to a night that has not started. Once night has arrived, it no longer fits."],
-  ["Treat 'apōni and he poó ni as alternatives you should recognise when you hear them.", "Treat he poó ni as the alternative you should recognise when you hear it."],
-]
-for (const [before, after] of approvedText) {
-  const matches = lesson4.semanticBlocks.filter(block => block.text.includes(before))
-  assert.equal(matches.length, 1, `one frozen Lesson 4 passage matches ${before}`)
-  matches[0].text = matches[0].text.replace(before, after)
-}
-const removedBlocks = lesson4.semanticBlocks.filter(block => /^(Adding ni gives 'apōni|::: \{\.examples\}\nTé ta 'alu 'apōni\?)/.test(block.text))
-assert.equal(removedBlocks.length, 2, 'only the rejected explanation and example are removed')
-lesson4.semanticBlocks = lesson4.semanticBlocks.filter(block => !removedBlocks.includes(block))
-let clarifiedGlosses = 0
-for (const block of lesson4.semanticBlocks.filter(block => block.kind === 'table')) {
-  for (const row of block.rows) {
-    if (row.includes("'apō") && row.at(-1) === 'tonight') {
-      row[row.length - 1] = 'tonight (said during the day)'
-      clarifiedGlosses += 1
-    }
-  }
-}
-assert.equal(clarifiedGlosses, 3, 'all three Lesson 4 glosses retain the speaking-time condition')
-assert.equal(createHash('sha256').update(fs.readFileSync(path.join(app, 'book/Chapter-04.md'))).digest('hex'),
-  'e48c19fdd7e0b97da413e21677699779a1e026032bd54b5b7a6e41716677417f', 'Lesson 4 matches the exact approved correction')
-
-// Andrew approved the R-4 fixture text edits (Lesson 20 He tolú and Lesson 44
-// fakahaá'i) and Option B on 2026-10-05. Keep those reviewed fixture bytes frozen.
-// Amend Lesson 44 only in memory using the 12 accepted Chapter44-Trace operations.
-const lesson44 = inventory.lessons.find(lesson => lesson.chapter === 44)
-const approvedLesson44Text = [
-  ["N-042", "Lesson 18: Definiteness and the Definitive Accent showed three levels of specificity. Here is the system in full.", "Lesson 18: Definiteness and the Definitive Accent showed three levels of specificity."],
-  ["J-004", "The indefinite form ha'anau signals \"any provisions of theirs\" or \"no provisions of theirs.\" The semi-definite form 'enau (without accent) signals \"their particular provisions.\" The definite form 'enau ... me'akaí (with accent) signals \"those specific provisions we are talking about.\"", "The indefinite form ha'anau signals \"any food of theirs\" or \"no food of theirs.\" The semi-definite form 'enau (without accent) signals \"their particular food.\" The definite form 'enau ... me'akaí (with accent) signals \"that specific food we are talking about.\""],
-  ["D-124b@part-D:234", "Na'e 'alu e tangata mo 'ene me'angāue fo'oú. The man went with his new tool.", "Na'e 'alu 'a e tangata mo 'ene me'angāue fo'oú. The man went with his new tool."],
-  ["P2-C-OTHER-021", "A noun group can contain another noun group inside it. Each one is definite on its own, and each gets its own definitive accent.", "In this example, both groups are definite and each has its own definitive accent. An inner group can instead be indefinite or semi-definite; its final accent may then be used or omitted."],
-  ["N-044", "Lesson 18: Definiteness and the Definitive Accent noted that when a long vowel receives the definitive accent, it expands into a double vowel. Here is how that works.", "Lesson 18: Definiteness and the Definitive Accent noted that when a long vowel receives the definitive accent, it expands into a double vowel."],
-  ["D-082@part-D:183", "Tongan does not stress long vowels under the definitive accent. When the accent would force stress onto a long vowel, the vowel splits into two short vowels, and the stress lands on the second.", "Tongan does not stress a long vowel. When stress is pushed onto one, by the definitive accent, by a suffix, or by the enclitic ni, the vowel splits into two short vowels, and the stress lands on the second. The first three examples show a suffix or ni doing it:"],
-  ["D-082@part-D:184", "pō (night) → poó ni (this night)", "pō (night) → poó ni (this night)\nWith the definitive accent itself: hū → huú, fakahā → fakahaá, pō → poó."],
-  ["N-045", " This distinction is useful to know but rarely causes confusion in practice.", ""],
-]
-for (const [id, before, after] of approvedLesson44Text) {
-  const matches = lesson44.semanticBlocks.filter(block => block.text.includes(before))
-  assert.equal(matches.length, 1, `${id}: one frozen Lesson 44 passage matches`)
-  assert.equal(matches[0].text.split(before).length - 1, 1, `${id}: one occurrence`)
-  matches[0].text = matches[0].text.replace(before, after)
-}
-const removedLesson44Blocks = lesson44.semanticBlocks.filter(block =>
-  block.kind === 'paragraph' && block.text === "The difference between indefinite and semi-definite is subtle but real. Two patterns make it visible.")
-assert.equal(removedLesson44Blocks.length, 1, 'N-043: only the approved paragraph is removed')
-lesson44.semanticBlocks = lesson44.semanticBlocks.filter(block => !removedLesson44Blocks.includes(block))
-const approvedLesson44Cells = [
-  ["D-124e@part-D:338", "puhá", "box (accent example)", "box (accent example; word from Lesson 40)"],
-  ["D-124e@part-D:339", "tēpilé", "table (accent example)", "table (accent example; word from Lesson 40)"],
-  ["D-124e@part-D:340", "falé", "house (accent example)", "house (accent example; word from Lesson 6)"],
-]
-for (const [id, word, before, after] of approvedLesson44Cells) {
-  const matches = lesson44.semanticBlocks.filter(block => block.kind === 'table')
-    .flatMap(block => block.rows.filter(row => row[0] === word && row[2] === before))
-  assert.equal(matches.length, 1, `${id}: one frozen Lesson 44 table cell matches`)
-  matches[0][2] = after
-}
-assert.equal(createHash('sha256').update(fs.readFileSync(path.join(app, 'book/Chapter-44.md'))).digest('hex'),
-  'c44682cf57a2691d3d11a1da1a44289c2512d7af331e24f409f7907b4dcd1aad', 'Lesson 44 matches the exact approved root copy')
-
-// Andrew approved bringing Lesson 14's time-of-day line to the root copy on
-// 2026-12-12 ("go with your recs", plans/2026-12-12-english-answer-pages.md):
-// efiafí ni and poó ni with the definitive accent, as the 2026-10-02 book source
-// review printed them. Keep the frozen oracle; amend only that sentence in memory.
-const lesson14 = inventory.lessons.find(lesson => lesson.chapter === 14)
-const approvedLesson14Text = [
-  ['substitute efiafi ni (this afternoon) or pō ni (this night) for pongipongi ni.', 'substitute efiafí ni (this afternoon) or poó ni (this night) for pongipongi ni (this morning; pongipongi = morning).'],
-]
-for (const [before, after] of approvedLesson14Text) {
-  const matches = lesson14.semanticBlocks.filter(block => block.text.includes(before))
-  assert.equal(matches.length, 1, `one frozen Lesson 14 passage matches ${before}`)
-  matches[0].text = matches[0].text.replace(before, after)
-}
-assert.equal(createHash('sha256').update(fs.readFileSync(path.join(app, 'book/Chapter-14.md'))).digest('hex'),
-  'c0342d1fd4f42f351a8d9dbb63c746b3151d1a81cfb8c13f6543fe3817f681bf', 'Lesson 14 matches the exact approved root line')
+// Andrew approved the December 2026 course corrections in all 52 lessons on
+// 2026-12-24 (audits/course-audit-2026-12/). The fixture was made afresh that day
+// from the corrected lessons by its own independent reader, source-inventory.mjs,
+// so the amendments that once stood here for Lessons 4, 14 and 44 are inside it.
 
 const quickPractice = JSON.parse(fs.readFileSync(path.join(app, 'src/data/quick-practice.json')))
 const drillMap = JSON.parse(fs.readFileSync(path.join(app, 'src/data/drill-map.json')))
-// The September 26 teaching oracle stays frozen. These two exact source hashes
-// approve only the Lesson 39 pointing pilot added on September 30.
-const approvedPracticeHashes = {
-  // 2026-11-26 drills earn their place (Andrew's ruling, plans/2026-11-26-drills-earn-their-place.md): ten drills move to the anchor after their teaching.
-  'src/data/drill-map.json': '930419396f16a1468550c26f00dec7fe8d2cca715c535d6e8c9500b7f84596bc',
-  'src/drills/registry.js': '7258b27368ce76bfa4a67e1b3f872b4f113705aed4f6f37aac99ddbf16658a30',
-  // 2026-11-19 dictionary repairs (Andrew's ruling, plans/2026-11-19-dictionary-repairs.md): faama, where/which, laise.
-  'src/data/book-vocabulary.json': '7fc530f7fdfe0774484ea3c6114c4dfd19fba44592372776a131f81577d855fe',
-  // 2026-11-19 site agrees with the repairs (Andrew's ruling, plans/2026-11-19-site-agrees-with-repairs.md): hoosi, faama, the -tolu forms.
-  'src/data/book-exercises.json': '47a115ff6acf812429d52df5a2e50c02fa5514da8be3dfca442b013edd8970eb',
-  'src/data/quick-practice.json': '3641735ca78858ba2b42c45e857654fe176fe9c557e3d1afa63b94c3a81c28bf',
-  'src/data/quizzes.json': 'e255d7bb309e1547f1bbbb446f6c0d03e24a735624b2e274593e766840fda20c'
-}
 const productionExamples = unified().use(remarkParse).use(remarkGfm).use(remarkDirective).use(remarkExamples)
 const sha256 = file => createHash('sha256').update(fs.readFileSync(path.join(app, file))).digest('hex')
 
@@ -297,8 +206,8 @@ test('all 52 lessons preserve production paragraph and example-pair structure', 
   assert.ok(lesson7.blocks.some(block => block.type === 'examples' && block.pairs.some(pair => pair.tongan?.includes("Té ke 'alu ki Vava'u?")) && block.pairs.some(pair => pair.tongan?.includes("'Io, té u 'alu ki ai."))), 'Lesson 7 adjacent question and answer stay distinct')
   assert.ok(lesson17.blocks.some(block => block.type === 'examples' && block.pairs.some(pair => pair.tongan?.includes("Ko ho'o huo?")) && block.pairs.some(pair => pair.tongan?.includes("Ko ho'o ako?"))), 'Lesson 17 adjacent examples stay distinct')
   assert.ok(lesson46.blocks.some(block => block.type === 'examples' && block.pairs.some(pair => !pair.english && pair.line?.includes('ki tahi') && pair.line.includes('ki he tahí'))), 'Lesson 46 lowercase annotation remains a Tongan-only line')
-  assert.equal(fallbackLines, 148, 'all 148 fallback example lines retain source Markdown')
-  assert.deepEqual(totals, { paragraphs: 1488, pairBlocks: 3, exampleBlocks: 703, translatedLines: 1101, tonganOnlyLines: 148 })
+  assert.equal(fallbackLines, 155, 'all 155 fallback example lines retain source Markdown')
+  assert.deepEqual(totals, { paragraphs: 1517, pairBlocks: 1, exampleBlocks: 704, translatedLines: 1088, tonganOnlyLines: 155 })
 })
 
 test('all 52 lessons retain the ordered reading text and structural data from the frozen oracle', () => {
@@ -342,10 +251,10 @@ test('all 52 lessons retain the ordered reading text and structural data from th
     cells += actualTables.flat(2).length
   }
 
-  assert.deepEqual({ quickCount, drillCount, tables, cells }, { quickCount: 15, drillCount: 74, tables: 305, cells: 5453 })
+  assert.deepEqual({ quickCount, drillCount, tables, cells }, { quickCount: 15, drillCount: 74, tables: 305, cells: 5478 })
   for (const source of Object.values(inventory.sources)) {
     const relative = source.path.replace(/^lea-faka-tonga-app\//, '')
-    assert.equal(sha256(relative), approvedPracticeHashes[relative] ?? source.sha256, `${relative} matches its approved source snapshot`)
+    assert.equal(sha256(relative), source.sha256, `${relative} matches its approved source snapshot`)
   }
 })
 
@@ -388,7 +297,8 @@ test('the actual lesson and prompt renderers retain all 52 lessons and every exe
 
       if (expected.chapter === 1) {
         assert.match(html, /href="\/lessons\/2"/, 'restored Lesson 1 prose keeps its Lesson 2 cross-reference link')
-        assert.match(html, /<span lang="to" class="to "><span>Naʻá ku kai\.<\/span><\/span><span> \(stress: na-<\/span><strong class="md-b"><span>ʻa<\/span><\/strong><span>-ku kai\)<\/span>/, 'Lesson 1 fallback example keeps the source bold stress mark outside the Tongan span')
+        const stress = html.slice(html.indexOf('(stress: ') - 80, html.indexOf('(stress: ') + 200)
+        assert.match(stress, /<span lang="to" class="to "><span>Naʻá ku kai\.<\/span><\/span><span> \(stress: <\/span>.*na-.*<strong class="md-b"><span>ʻa<\/span><\/strong>.*-ku kai/, `Lesson 1 keeps the bold stress mark: ${stress}`)
         const section = id => {
           const start = parsed.blocks.findIndex(block => block.type === 'h2' && block.id === id)
           const end = parsed.blocks.findIndex((block, index) => index > start && (block.type === 'h2' || block.type === 'exercises-slot'))
@@ -438,11 +348,11 @@ test('the actual lesson and prompt renderers retain all 52 lessons and every exe
       const blankCount = (item.prompt.match(/(?:\\?_){3,}/g) || []).length
       assert.equal((html.match(/data-blank=""/g) || []).length, blankCount, `${item.id} rendered blank count`)
       assert.equal(compactText(visibleText(html)), compactText(plainInline(item.prompt)), `${item.id} rendered prompt text`)
-      if (item.id === 'ch1-ex4-1') assert.match(html, /Naʻa/, 'Tongan around a blank keeps display fakauʻa')
+      if (item.id === 'ch1-ex4-1') assert.match(html, /Naʻá/, 'Tongan around a blank keeps display fakauʻa')
     }
     assert.ok(renderedBlocks > 1_000, 'all lesson blocks passed through the actual renderer')
     assert.equal(assembledGroups, 97, 'all source vocabulary groups passed through the assembled table renderer')
-    assert.equal(allExerciseItems.length, 1605)
+    assert.equal(allExerciseItems.length, 1589)
   } finally {
     await server.close()
   }

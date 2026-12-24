@@ -87,7 +87,8 @@ for (const name of wanted) {
   const chapterFile = path.join(app, 'book', `Chapter-${nn}.md`)
   if (!fs.existsSync(chapterFile)) { fail('book', `book/Chapter-${nn}.md is missing`); continue }
   const markdown = fs.readFileSync(chapterFile, 'utf8')
-  const book = bookText(markdown)
+  // The lessons explain a new word inside a sentence (*mei Fisi* *(Fiji)* *ki Tonga*). A figure may leave that out.
+  const book = `${bookText(markdown)}\n${bookText(markdown.replace(/\s\*\([^()*]*\)\*/g, ''))}`
   const parsed = parseLessonContent(markdown, { chapter: n, quickPractices: quickPractice[String(n)] || [], drillAnchors: drillMap[String(n)] || [], slugify })
   const sections = groupSections(parsed.blocks)
   const meta = chapters.find(c => c.chapter === n)

@@ -234,7 +234,7 @@ test('malformed, mismatched, server, blocked, and quota storage fail closed', ()
     ...chapterOneExercise,
     items: chapterOneExercise.items.map((item, index) => index === 0 ? { ...item, answer: `${item.answer} changed` } : item),
   }
-  assert.deepEqual(readExerciseState(changedExercise, storage), { state: {}, total: 5 }, 'source signature mismatch drops the set')
+  assert.deepEqual(readExerciseState(changedExercise, storage), { state: { [chapterOneExercise.items[0].id]: true }, total: 5 }, 'a corrected explanation keeps the answer to the same question')
 
   const blocked = { getItem: () => { throw new Error('blocked') }, setItem: () => { throw new Error('blocked') }, removeItem: () => { throw new Error('blocked') } }
   assert.deepEqual(readExerciseState(chapterOneExercise, blocked), { state: {}, total: 5 })
@@ -244,4 +244,55 @@ test('malformed, mismatched, server, blocked, and quota storage fail closed', ()
   assert.equal(EXERCISE_STATE_VERSION, 1)
   assert.equal(EXERCISE_STORAGE_KEY, 'lft-premium-exercises-v1')
   assert.deepEqual(readExerciseState(chapterOneExercise, null), { state: {}, total: 5 }, 'explicit absent or server storage is empty')
+})
+
+// The course corrections of 2026-12-24: a saved answer stays wherever the question is still the same question.
+test('answers saved before a correction carry over question by question', () => {
+  const saved = (ex, items) => {
+    const storage = memoryStorage()
+    writeExerciseSnapshot(ex, { ...emptyExerciseSnapshot(ex), items }, storage)
+    return storage
+  }
+  const mcq = { id: 'x-ex1', type: 'mcq', items: [
+    { id: 'x-ex1-1', prompt: "*Na'á ku ___ kolo.* (to)", options: ['ki', 'mei', "'i"], correct: 'ki', answer: '*ki*' },
+    { id: 'x-ex1-2', prompt: 'Pick the word for water.', options: ['vai', 'ika'], correct: 'vai', answer: '*vai*' },
+    { id: 'x-ex1-3', prompt: 'Which one is dry land?', options: ['tahi', 'fonua'], correct: 'fonua', answer: '*fonua*' },
+  ] }
+  const store = saved(mcq, {
+    'x-ex1-1': { kind: 'mcq', tries: ['mei', 'ki'] },
+    'x-ex1-2': { kind: 'mcq', tries: ['vai'] },
+    'x-ex1-3': { kind: 'mcq', tries: ['tahi', 'fonua'] },
+  })
+  const corrected = { ...mcq, items: [
+    { ...mcq.items[0], alsoCorrect: ['mei'] },
+    { ...mcq.items[1], prompt: 'Pick the word for salt water at the beach.', options: ['tahi', 'ika'], correct: 'tahi' },
+    { ...mcq.items[2], prompt: 'Which one is the dry land?' },
+  ] }
+  const after = readExerciseSnapshot(corrected, store)
+  assert.deepEqual(after.items['x-ex1-1'].tries, ['mei'], 'an option that is right today counts from the try that chose it')
+  assert.equal(after.items['x-ex1-2'], undefined, 'a different question starts fresh')
+  assert.deepEqual(after.items['x-ex1-3'].tries, ['tahi', 'fonua'], 'a reworded question keeps its tries')
+  assert.deepEqual(readExerciseState(corrected, store).state, { 'x-ex1-1': true, 'x-ex1-3': false })
+
+  const typed = { id: 'x-ex2', type: 'translate_to_tongan', items: [
+    { id: 'x-ex2-1', prompt: 'We went.', answer: "*Na'a mau ō.*" },
+    { id: 'x-ex2-2', prompt: 'They sang.', answer: "*Na'a nau hiva.*" },
+    { id: 'x-ex2-3', prompt: 'It is sunny.', answer: "*'Oku lā'ā.*" },
+    { id: 'x-ex2-4', prompt: 'I drank.', answer: "*Na'á ku inu.*" },
+  ] }
+  const self = Object.fromEntries(typed.items.map(item => [item.id, { kind: 'reveal', open: true, self: true }]))
+  const typedStore = saved(typed, self)
+  const typedCorrected = { ...typed, items: [
+    { ...typed.items[0], prompt: 'We (three or more, not including you) went.' },
+    { ...typed.items[1], answer: "*Na'a nau hiva.* (or *Na'a nau hiva kinautolu.*)" },
+    { ...typed.items[2], answer: "*'Oku la'ā.*" },
+  ] }
+  assert.deepEqual(Object.keys(readExerciseSnapshot(typedCorrected, typedStore).items), ['x-ex2-1', 'x-ex2-2'],
+    'the same answer, or one with another right answer added, stands; a corrected answer is asked again, and a removed question is dropped')
+
+  const broken = saved(typed, self)
+  const root = JSON.parse(broken.getItem(EXERCISE_STORAGE_KEY))
+  root.sets['x-ex2'].signature = 'not a set'
+  broken.setItem(EXERCISE_STORAGE_KEY, JSON.stringify(root))
+  assert.deepEqual(readExerciseSnapshot(typedCorrected, broken).items, {}, 'an unreadable record gives a fresh set, never an error')
 })

@@ -102,7 +102,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'ʻOku ngāue taʻe totongi ʻa Sēmisi.', en: 'Sēmisi is working without pay.' },
   { to: 'ʻOku taʻe feʻunga ʻene ngāué.', en: 'His work is inadequate.' },
-  { to: 'ʻE ʻikai té u taʻe fai e ngāué ni.', en: 'I will certainly do this work.' },
+  { to: 'ʻE ʻikai té u taʻe fai ʻa e ngāué ni.', en: 'I will certainly do this work.' },
   { to: 'Neʻineʻi tangi ʻa Seini he naʻe puké.', en: 'No wonder Seini cried, she was sick.' },
 ]
 

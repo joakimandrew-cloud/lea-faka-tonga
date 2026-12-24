@@ -42,7 +42,7 @@ export const F3_2 = {
   kind: 'row',
   types: ['add'],
   title: 'Most modifiers go after the word they modify',
-  after: { section: 'modifiers', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('ita lahi')) },
+  after: { section: 'modifiers', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('ita lahi')) },
   scenes: [
     {
       key: 'hiva-lelei',
@@ -137,7 +137,7 @@ export const F3_4 = {
   kind: 'row',
   types: ['add'],
   title: 'The modifier goes after the compound',
-  after: { section: 'verb-object-compounds', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('kai ika pē')) },
+  after: { section: 'verb-object-compounds', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('kai ika pē')) },
   scenes: [
     compoundScene('kai-ika-lahi', 'Naʻa', 'nau', 'kai ika', 'lahi', 'modifier', 'Naʻa nau kai ika lahi.', 'They ate a lot of fish.'),
     compoundScene('kai-ika-pe', 'Naʻá', 'ku', 'kai ika', 'pē', 'limiter', 'Naʻá ku kai ika pē.', 'I just ate fish.'),
@@ -150,7 +150,7 @@ export const F3_5 = {
   kind: 'row',
   types: ['add'],
   title: '*Faʻa* goes before the verb',
-  after: { section: 'faa', block: b => b.type === 'p' && b.text.startsWith('The pattern: TM') },
+  after: { section: 'faa', block: b => b.type === 'p' && b.text.startsWith('The pattern: tense marker') },
   scenes: [
     {
       key: 'faa-hiva',

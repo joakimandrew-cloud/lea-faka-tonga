@@ -75,7 +75,7 @@ export const F19_2 = {
   kind: 'fork',
   types: ['fork'],
   title: '*ʻe* or *ʻe he*? Look at the doer',
-  after: { section: 'common-noun-subjects-e-he', block: b => b.type === 'p' && b.text.includes('follows the same pattern') },
+  after: { section: 'definite-common-noun-subjects-e-he', block: b => b.type === 'p' && b.text.includes('follows the same pattern') },
   lanes: [
     { label: 'A proper noun', forms: ['ʻe'] },
     { label: 'A common noun', forms: ['ʻe he'] },
@@ -92,13 +92,13 @@ export const F19_2 = {
       key: 'sione',
       cases: [
         doerCase(0, 'ʻe', 'Naʻe', 'lau', 'Sione', 'ʻa e tohí', 'Naʻe lau ʻe Sione ʻa e tohí.', 'Sione read the book.'),
-        doerCase(1, 'ʻe he', 'Naʻe', 'tohi', 'tamasiʻí', 'ʻa e tohí', 'Naʻe tohi ʻe he tamasiʻí ʻa e tohí.', 'The boy wrote the book.'),
+        doerCase(1, 'ʻe he', 'Naʻe', 'lau', 'tamasiʻí', 'ʻa e tohí', 'Naʻe lau ʻe he tamasiʻí ʻa e tohí.', 'The boy read the book.'),
       ],
     },
   ],
   alt: [
     'A proper noun: *ʻe* stands alone. *Naʻe ʻave ʻe Pita ʻa Mele.* Pita took Mele. *Naʻe lau ʻe Sione ʻa e tohí.* Sione read the book.',
-    'A common noun: *ʻe he*. *Kuo fai ʻe he faiakó ʻa e lesoní?* Has the teacher given the lesson? *Naʻe tohi ʻe he tamasiʻí ʻa e tohí.* The boy wrote the book.',
+    'A common noun: *ʻe he*. *Kuo fai ʻe he faiakó ʻa e lesoní?* Has the teacher given the lesson? *Naʻe lau ʻe he tamasiʻí ʻa e tohí.* The boy read the book.',
   ],
 }
 
@@ -114,13 +114,13 @@ export const F19_3 = {
       key: 'kai',
       tiles: {
         tense: [face('Naʻe', 'tense')],
-        verb: [face('kai ma', 'verb'), face('kai', 'verb')],
+        verb: [face('kai mā', 'verb'), face('kai', 'verb')],
         marker: [face('ʻa', 'focus'), face('ʻe', 'quiet', AGENT)],
         noun: [face('Sione', 'noun', 'subject')],
-        object: [face('ʻa e mā', 'focus')],
+        object: [face('ʻa e maá', 'focus')],
       },
-      before: { say: 'Naʻe kai ma ʻa Sione.', en: 'Sione ate bread.' },
-      after: { say: 'Naʻe kai ʻe Sione ʻa e mā.', en: 'Sione ate the bread.' },
+      before: { say: 'Naʻe kai mā ʻa Sione.', en: 'Sione ate bread.' },
+      after: { say: 'Naʻe kai ʻe Sione ʻa e maá.', en: 'Sione ate the bread.' },
       states: [
         [['tense', 0], ['verb', 0], ['marker', 0], ['noun', 0]],
         [['tense', 0], ['verb', 1], ['marker', 0], ['noun', 0], ['object', 0]],
@@ -132,9 +132,9 @@ export const F19_3 = {
         { kind: 'en' },
       ],
       alt: [
-        '*Naʻe kai ma ʻa Sione.* Sione ate bread. becomes *Naʻe kai ʻe Sione ʻa e mā.* Sione ate the bread.',
-        '*kai ma* (eat bread) acts as a single intransitive verb, and the subject marker is *ʻa*.',
-        '*e mā* (the bread) is a separate, definite object, and the subject marker switches to *ʻe*.',
+        '*Naʻe kai mā ʻa Sione.* Sione ate bread. becomes *Naʻe kai ʻe Sione ʻa e maá.* Sione ate the bread.',
+        '*kai mā* (eat bread) acts as a single intransitive verb, and the subject marker is *ʻa*.',
+        '*e maá* (the bread) is a separate, definite object, and the subject marker switches to *ʻe*.',
       ],
     },
     {
@@ -190,10 +190,10 @@ export const F19_4 = {
   kind: 'row',
   types: ['drop'],
   title: 'The *ʻe* phrase leaves',
-  after: { section: 'saying-who-did-it-or-leaving-it-out', block: b => b.type === 'p' && b.text.startsWith('To leave the doer out') },
+  after: { section: 'saying-who-did-it-or-leaving-it-out', block: b => b.type === 'p' && b.text.includes('To leave the doer out') },
   scenes: [
     doerOut('sione', 'Naʻe', 'langa', 'ʻe Sione', 'ʻa e falé', 'Naʻe langa ʻe Sione ʻa e falé.', 'Sione built the house.', 'Naʻe langa ʻa e falé.', 'The house was built.'),
-    doerOut('kuli', 'Kuo', 'kai', 'ʻe he kulī', 'ʻa e moá', 'Kuo kai ʻe he kulī ʻa e moá.', 'The dog has eaten the chicken.', 'Kuo kai ʻa e moá.', 'The chicken has been eaten.'),
+    doerOut('kuli', 'Kuo', 'kai', 'ʻe he kulií', 'ʻa e moá', 'Kuo kai ʻe he kulií ʻa e moá.', 'The dog has eaten the chicken.', 'Kuo kai ʻa e moá.', 'The chicken has been eaten.'),
   ],
 }
 
@@ -203,7 +203,7 @@ export const F19_5 = {
   kind: 'row',
   types: ['swap', 'move'],
   title: 'A singular pronoun object drops *ʻa* and usually comes before the *ʻe* phrase',
-  after: { section: 'postposed-pronouns-as-transitive-objects', block: b => b.type === 'p' && b.text.startsWith('The pronoun object usually follows') },
+  after: { section: 'postposed-pronouns-as-transitive-objects', block: b => b.type === 'p' && b.text.includes('The pronoun object usually follows') },
   scenes: [
     {
       key: 'ia',
@@ -310,7 +310,7 @@ export const OPENING = {
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
   { to: 'Naʻe lau ʻe Sione ʻa e tohí.', en: 'Sione read the book.' },
-  { to: 'Naʻe kai ma ʻa Sione.', en: 'Sione ate bread.' },
+  { to: 'Naʻe kai mā ʻa Sione.', en: 'Sione ate bread.' },
   { to: 'Naʻe langa ʻa e falé.', en: 'The house was built.' },
 ]
 

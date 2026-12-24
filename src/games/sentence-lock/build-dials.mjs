@@ -158,7 +158,7 @@ export function tongueState(words, roles, index, stateWords, meaningsOf = () => 
   if (roles[j] === 'adjective') return true
   return meaningsOf(words[j]).some(m => /^be\b/i.test(String(m).trim()))
 }
-const FUTURE_CUE = /\b(will|shall|tomorrow|later|soon|tonight|next|going to|about to|until|when)\b/i
+const FUTURE_CUE = /\b(will|shall|tomorrow|later|soon|tonight|next|going to(?! (?:town|school|church|work|the|a)\b)|about to|until|when)\b/i
 /** English "is/are/am (adverb) -ing" with no future cue: ("Who is coming?"). */
 export function progressiveEnglish(english) {
   const e = String(english ?? '')
@@ -397,6 +397,8 @@ export function buildDials({ bank, vocabulary, wordLists, possessives, equivalen
       const state = stateEnglish(clauseEnglish(s.english, s.words, s.roles, index))
         || (rightPresentOrPerfect && tongueState(s.words, s.roles, index, tables.stateWords, w => cardsOf(foldKey(w)).map(c => c.english)))
       const noFuture = progressiveEnglish(s.english) && rRow.tense !== 'future'
+      // The other way round: "Are you going to town?" is in the book with the future marker, and the present one says it too.
+      const noPresent = progressiveEnglish(s.english) && rRow.tense === 'future'
       const group = t => (state && (t === 'present' || t === 'perfect') ? 'present' : t)
       const byTense = new Map()
       for (const r of tenseRows) {
@@ -411,6 +413,7 @@ export function buildDials({ bank, vocabulary, wordLists, possessives, equivalen
         if (dropped.has(foldKey(r.word))) { rule('not settled by the book'); continue }
         if (nextIsPronoun ? elsewhereForms.has(r.key) : beforePronounForms.has(r.key)) { rule('form of another position'); continue }
         if (noFuture && r.tense === 'future') { rule('future'); continue }
+        if (noPresent && r.tense === 'present') { rule('present'); continue }
         if (!byTense.has(group(r.tense))) byTense.set(group(r.tense), [])
         byTense.get(group(r.tense)).push({ row: r, form, pref: needAccent && accented ? 0 : 1, r: rv })
       }

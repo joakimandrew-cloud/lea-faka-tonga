@@ -1,6 +1,6 @@
 # Lesson 11: Question Words
 
-Beyond yes/no questions and location questions with *fē*, this lesson adds question words for asking where from, when, at what time, and how. Each question word sits where the answer would go.
+Beyond yes/no questions and location questions with *fē*, this lesson adds question words for asking where from, when, at what time, and how. In sentences with a pronoun, each one sits where the answer would go.
 
 ---
 
@@ -11,7 +11,7 @@ Two location phrases are already familiar:
 ::: {.examples}
 *Na'á ke nofo 'i fē?* Where did you stay?
 
-*Té ke lele ki fē?* Where are you running to?
+*Té ke lele ki fē?* Where will you run to?
 :::
 
 The preposition *mei* (from) forms a third: *mei fē* (where from).
@@ -22,7 +22,7 @@ The preposition *mei* (from) forms a third: *mei fē* (where from).
 *Na'á ku ha'u mei Fisi.* I came from Fiji.
 :::
 
-Each phrase pairs a preposition with *fē* (where). The question sits where the answer goes:
+Each phrase pairs a preposition with *fē* (where). In a sentence with a pronoun, the question sits where the answer goes:
 
 | Question | Asks about | Sample answer |
 |---|---|---|
@@ -38,7 +38,7 @@ Each phrase pairs a preposition with *fē* (where). The question sits where the 
 *Na'á ne tau mai 'anefē?* When did he/she arrive?
 :::
 
-The word *'anefē* asks "when" about something that already happened. The verb *tau mai* *(arrive)* is new here. It works like any intransitive verb in the pattern you know.
+The word *'anefē* asks "when" about something that already happened. The verb *tau mai* *(arrive, especially by sea or air)* is new here. It works like the other verbs you know that take no object.
 
 *'Anefē* sits after the verb, in the same position as past time words like *'aneafi* (yesterday) and *'anepō* (last night). The answer fills the same slot:
 
@@ -57,7 +57,7 @@ Because *'anefē* asks about the past, it pairs with the past tense marker *na'a
 ### When (Future): *'afē*
 
 ::: {.examples}
-*Te mau ha'u 'afē?* When will we come?
+*Te mau ō mai 'afē?* When will we come?
 :::
 
 The word *'afē* asks "when" about something that has not happened yet. It fills the same slot as future time words like *'apongipongi* (tomorrow) and *'apō* (tonight):
@@ -72,25 +72,27 @@ The verb *foki* *(return)* was introduced back in Lesson 1. The word *mai* after
 *Te mau foki 'apongipongi.* We will return tomorrow.
 :::
 
-> *Note:* A third word, *fakakū*, can mean "when" for any time, past or future. You may hear it in conversation. *'Anefē* and *'afē* are far more common.
+> *Note:* A third word, *fakakū*, can mean "when" for any time, past or future. It usually refers to the near future or the recent past.
 
 ---
 
 ### At What Time: *fiha*
 
 ::: {.examples}
-*Te tau kamata ako he fiha?* When shall we start studying? (Lit. "at what number?")
+*Te tau kamata ako he fihá?* When shall we start studying? (Lit. "at what number?")
 :::
 
-The word *fiha* asks "how many" or "at what time." In time expressions, it combines with *he* (the definite article you learned in Lesson 8: Articles) and a clock number.
+The word *fiha* asks "how many" or "at what time." In time expressions, it follows *he* (the definite article you learned in Lesson 8: Articles) and stands where the answer has the clock number.
 
-The verbs *kamata* *(begin)* and *ako* *(study)* are new. The answer to a *fiha* question gives a specific time:
+The verb *kamata* *(begin)* is new; *ako* *(study)* is the verb from Lesson 1. A *fiha* question about time is usually answered with a specific time:
 
 ::: {.examples}
-*Tau kamata he valu.* We will start at eight.
+*Tau kamata he valú.* Let's start at eight.
 :::
 
-*Fiha* also carries the broader meaning "how many" and "how much." That use expands in Lesson 20: Numbers and Time, which covers counting, quantities, and prices.
+*Tau* with no tense marker proposes a shared action: 'let's'.
+
+Here *valu* *(eight)* is the clock number. *Fiha* also carries the broader meaning "how many" and "how much." That use expands in Lesson 20: Numbers and Time, which covers counting, quantities, and prices.
 
 ---
 
@@ -116,7 +118,7 @@ This is broader than *hā* (by what means), which you learned earlier for asking
 
 ---
 
-### All Question Words So Far
+### Question Words So Far
 
 | Tongan | English |
 |---|---|
@@ -137,33 +139,37 @@ This is broader than *hā* (by what means), which you learned earlier for asking
 *'Okú ke ngāue hā?* What work do you do? (Lit. You work what?)
 :::
 
-The interrogative *hā* *(what, what kind)* can appear after the verb or noun it questions, in a postposed position. This differs from the *ko e hā* constructions introduced earlier.
+The question word *hā* *(what, what kind)* can appear after the verb or noun it questions, in a postposed position. This differs from the *ko e hā* questions you will learn in Lessons 12 and 13.
 
 ::: {.examples}
 *'Okú ke siasi hā?* What church do you belong to?
 
-*'Okú ke faiako hā?* What do you teach?
+*'Okú ke faiako hā?* What do you teach? (*Faiako* "teacher" is also a verb, "teach".)
 :::
 
-The postposed *hā* produces a more casual, conversational question than *ko e hā 'a e siasi 'okú ke kau ki ai?* (What church do you belong to?), which is more formal.
+The postposed *hā* produces a more casual, conversational question than *ko e hā 'a e siasi 'okú ke kau ki ai?* (What church do you belong to?), which is more formal. (*Ko* introduces the thing asked about, here *e hā* "what"; Lesson 12 teaches it. *Kau ki ai* means "belong to it".)
 
-As a verbal equivalent, *hā* can stand alone after a tense marker, meaning "why?" or "what's wrong?":
+*Hā* can also be the verb of the sentence itself, standing alone after a tense marker, meaning "why?" or "what's wrong?":
 
 ::: {.examples}
-*Na'e hā?* Why not? (Lit. It was what?)
+*Na'e hā?* Why not? (in reply to "I was not able to go." Lit. It was what?)
 
 *'Oku hā?* What's wrong with it? (Lit. It is what?)
 :::
+
+These questions have no pronoun: when the verb has no object and it is clear who or what is meant, Tongan often leaves out *ne* ("he, she, it"); Lesson 15 explains this.
 
 ---
 
 ### Postposed *fē* (which)
 
 ::: {.examples}
-*Ko e fale fē na'á ke nofo ai?* Which house did you live in?
+*Ko e fale fē na'á ke nofo aí?* Which house did you live in?
 :::
 
-The interrogative *fē* *(which)* can appear after a noun as an adjective. The noun + *fē* combination asks the listener to specify which one.
+*Ko* here introduces the phrase being asked about, *e fale fē* "which house"; the *ko* pattern is taught in Lesson 12. *Ai* after the verb points back to the house ("in it"); Lesson 39 teaches this use.
+
+The question word *fē* *(which)* can appear after a noun as an adjective. The noun + *fē* combination asks the listener to specify which one.
 
 ::: {.examples}
 *'I he māhina feé?* In which month?
@@ -171,7 +177,7 @@ The interrogative *fē* *(which)* can appear after a noun as an adjective. The n
 *'A e hele feé?* Which knife?
 :::
 
-When *fē* appears as a common noun with the definite article, it means "which one" as a standalone question:
+The noun *māhina* *(month)* is new. When *fē* stands on its own as a noun after the definite article, it means "which one" as a standalone question:
 
 ::: {.examples}
 *'A e feé?* Which one?
@@ -179,7 +185,7 @@ When *fē* appears as a common noun with the definite article, it means "which o
 *Ki he feé?* Into which one?
 :::
 
-> *Note:* The definitive accent appears on *fē* when it is definite (*feé*), following the standard rules for definite noun phrases.
+> *Note:* In the four questions above, *fē* is the last word of a definite phrase, so it takes the definitive accent (*feé*). When more words follow, as in *Ko e fale fē* at the start of this section, *fē* stays plain. Lesson 18 teaches this accent.
 
 ---
 
@@ -189,7 +195,7 @@ When *fē* appears as a common noun with the definite article, it means "which o
 *Na'á ke langa fēfee'i 'a e falé?* How did you build the house? (Lit. You built how the house?)
 :::
 
-The transitive form *fēfee'i* adds the suffix *-'i* to *fēfē* (how). Where *fēfē* asks about a state or condition (*'Oku fēfē?* = How is it?), *fēfee'i* asks about the manner of doing something to an object.
+The verb *langa* *(build)* is new. The transitive form *fēfee'i* adds the suffix *-'i* to *fēfē* (how). *Fēfē* can ask about a state or condition (*'Oku fēfē?* = How is it?) or, as shown above, about manner; *fēfee'i* asks about the manner of doing something to an object.
 
 ::: {.examples}
 *Na'á ke fahi fēfee'i 'a e laupapá?* How did you split the board?
@@ -197,7 +203,7 @@ The transitive form *fēfee'i* adds the suffix *-'i* to *fēfē* (how). Where *f
 *Té ke vahe fēfee'i 'a e kumalá?* How are you going to divide up the sweet potatoes?
 :::
 
-The related form *fakafēfee'i* is more deliberate, requesting a precise or detailed answer:
+New words: *fahi* *(split)*, *laupapa* *(board, plank)*, *vahe* *(divide)* and *kumala* *(sweet potato)*. The related form *fakafēfee'i* is more deliberate, requesting a precise or detailed answer:
 
 ::: {.examples}
 *Te mau langa fakafēfee'i 'a e falé?* Just how are we to build the house? (Please give detailed instructions.)
@@ -218,6 +224,8 @@ The related form *fakafēfee'i* is more deliberate, requesting a precise or deta
 | *'afē* | question word | when (future) |
 | *fiha* | question word | how many, at what time |
 | *fēfē* | question word | how, in what state |
+| *hā* | question word | what, what kind (also "by what means" (Lesson 7)) |
+| *fē* | question word | which (also "where" (Lesson 6)) |
 | *fēfee'i* | transitive question word | how (manner of doing to something) |
 | *fakafēfee'i* | intensive question word | how exactly |
 | *mai* | directional particle | toward the speaker |
@@ -227,7 +235,7 @@ The related form *fakafēfee'i* is more deliberate, requesting a precise or deta
 
 | Tongan | Type | English |
 |--------|------|---------|
-| *tau mai* | verb phrase | arrive |
+| *tau mai* | verb phrase | arrive (esp. by sea or air) |
 | *kamata* | verb | begin, start |
 | *langa* | verb | build |
 | *fahi* | verb | split |
@@ -248,7 +256,7 @@ The related form *fakafēfee'i* is more deliberate, requesting a precise or deta
 2. *Na'á ke nofo 'i fē 'anepō?*
 3. *Na'á ke ha'u mei fē?*
 4. *'Okú ke fēfē?*
-5. *Te tau kamata ngāue he fiha?*
+5. *Te tau kamata ngāue he fihá?*
 6. *Na'á ne foki mai 'anefē?*
 
 #### Exercise 2: Translate into Tongan
@@ -256,9 +264,9 @@ The related form *fakafēfee'i* is more deliberate, requesting a precise or deta
 1. Where did you sleep last night?
 2. When are you going?
 3. Where did you come from?
-4. When will they return?
+4. When will they (three or more) return?
 5. How are you?
-6. When did they begin?
+6. When did they (three or more) begin?
 
 #### Exercise 3: Fill in the blank with the correct question word. The English meaning is given
 
@@ -274,7 +282,7 @@ The related form *fakafēfee'i* is more deliberate, requesting a precise or deta
 a. *Té ke 'alu ki fē?*
 b. *Na'á ke ha'u mei fē?*
 c. *Na'á ke foki 'anefē?*
-d. *Té ke kamata he fiha?*
+d. *Té ke kamata he fihá?*
 e. *Na'á ke mohe 'i fē?*
 
 1. *Na'á ku ha'u mei Tonga.*
@@ -323,8 +331,8 @@ e. *Na'á ke mohe 'i fē?*
 1. *Na'á ke mohe 'i fē 'anepō?*
 2. *Té ke 'alu 'afē?*
 3. *Na'á ke ha'u mei fē?*
-4. *Te nau foki mai 'afē?*
-5. *'Okú ke fēfē?*
+4. *Te nau foki mai 'afē?* (or *foki* alone)
+5. *'Okú ke fēfē?* (or *Fēfē hake?*)
 6. *Na'a nau kamata 'anefē?*
 
 #### Exercise 3
@@ -332,7 +340,7 @@ e. *Na'á ke mohe 'i fē?*
 1. *'i fē*
 2. *'afē*
 3. *mei fē*
-4. *he fiha*
+4. *he fihá*
 5. *fēfē*
 6. *'anefē*
 
@@ -347,15 +355,15 @@ e: 5
 #### Exercise 5
 
 1. *hā*
-2. *fē*
+2. *feé*
 3. *hā*
-4. *fē*
+4. *feé*
 5. *hā*
-6. *fē*
+6. *feé*
 7. *hā*
-8. *fē*
+8. *feé*
 9. *hā*
-10. *fē*
+10. *feé*
 
 #### Exercise 6
 
@@ -363,5 +371,5 @@ e: 5
 2. In which month did you go?
 3. What work does he do?
 4. What do you teach?
-5. Why not?
+5. Why not? (or What was wrong?)
 6. How did you build the house?

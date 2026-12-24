@@ -114,7 +114,7 @@ export const F9_3 = {
   kind: 'fork',
   types: ['fork'],
   title: '*ʻikai te* or *ʻikai ke*?',
-  after: { section: 'when-there-is-no-pronoun-ikai-ke', block: b => b.type === 'p' && b.text.startsWith('The rule:') },
+  after: { section: 'when-there-is-no-pronoun-ikai-ke', block: b => b.type === 'p' && b.text.startsWith('The usual rule:') },
   lanes: [
     { label: 'Before a pronoun', forms: ['ʻikai te'] },
     { label: 'Directly before a verb', forms: ['ʻikai ke'] },
@@ -171,19 +171,19 @@ export const F9_4 = {
   kind: 'row',
   types: ['add'],
   title: 'Where *loko* sits',
-  after: { section: 'softening-a-negative-loko', block: b => b.type === 'p' && b.text.startsWith('The pattern is always') },
+  after: { section: 'softening-a-negative-loko', block: b => b.type === 'p' && b.text.startsWith('In these examples the pattern is') },
   scenes: [
     {
       key: 'ika',
-      tiles: { tense: [face('ʻOku', 'tense')], neg: [neg('ʻikai ke')], loko: [face('loko', 'particle', 'modifier')], verb: [face('lelei', 'verb')], rest: [face('ʻa e ika', 'quiet')] },
+      tiles: { tense: [face('ʻOku', 'tense')], neg: [neg('ʻikai ke')], loko: [face('loko', 'particle', 'modifier')], verb: [face('lelei', 'verb')], rest: [face('ʻa e iká', 'quiet')] },
       before: null,
-      after: { say: 'ʻOku ʻikai ke loko lelei ʻa e ika.', en: 'The fish is not too good.' },
+      after: { say: 'ʻOku ʻikai ke loko lelei ʻa e iká.', en: 'The fish is not too good.' },
       states: [
         [['tense', 0], ['neg', 0], ['verb', 0], ['rest', 0]],
         [['tense', 0], ['neg', 0], ['loko', 0], ['verb', 0], ['rest', 0]],
       ],
       beats: [{ kind: 'add', tile: 'loko', to: 1 }, { kind: 'en' }],
-      alt: ['*ʻOku ʻikai ke loko lelei ʻa e ika.* The fish is not too good.', 'The pattern is always: negative + *ke* + *loko* + verb.'],
+      alt: ['*ʻOku ʻikai ke loko lelei ʻa e iká.* The fish is not too good.', 'The pattern is always: negative + *ke* + *loko* + verb.'],
     },
     {
       key: 'ngaue',

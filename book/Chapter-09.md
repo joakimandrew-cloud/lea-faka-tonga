@@ -1,6 +1,6 @@
 # Lesson 9: The Negative
 
-Every sentence so far has been a positive statement. This lesson introduces *'ikai*, the Tongan word for "not."
+Apart from the *'oua* prohibitions of Lesson 5, every sentence so far has been positive. This lesson introduces *'ikai*, the main Tongan word for "not" in statements. (In prohibitions such as "don't", Tongan uses *'oua* instead, as in Lesson 5.)
 
 ---
 
@@ -19,7 +19,7 @@ To negate a sentence that has a pronoun subject, place *'ikai te* between the te
 
 After *te*, the first-person singular pronoun is *u*. This is the same form you already use with the future tense marker: *té u 'alu* (I will go). All other pronouns keep their usual forms.
 
-The *te* in *'ikai te* is not the future tense marker. It is a connecting word that appears only in the negative pattern, before a pronoun. It has no English translation on its own. Even though this *te* is not the future tense marker, the stress rule from Lesson 2 still applies: *te* joins with a one-syllable pronoun as one pronounced unit, and the acute accent marks the shifted stress. That is why this book writes *'ikai té u*, *'ikai té ke*, and *'ikai té ne*.
+The *te* in *'ikai te* is not the future tense marker. It is a connecting word that appears in the negative pattern, before a pronoun. It has no English translation on its own. Even though this *te* is not the future tense marker, the stress rule from Lesson 2 still applies: *te* joins with a one-syllable pronoun as one pronounced unit, and the acute accent marks the shifted stress. That is why this book writes *'ikai té u*, *'ikai té ke*, and *'ikai té ne*.
 
 Compare a question with its negative answer:
 
@@ -29,7 +29,7 @@ Compare a question with its negative answer:
 *'Oku 'ikai té u fiekaia.* I am not hungry.
 :::
 
-All the adjectives you already know (*fiefia*, *hela'ia*, *'ita*, *fiekaia*) negate the same way, because adjectives fill the verb slot in Tongan. Three more adjectives follow the same pattern: *puke* *(sick)*, *vela* *(hot)*, and *'afua* *(fine, clear weather)*.
+The adjectives for feelings you already know (*fiefia*, *hela'ia*, *'ita*, *fiekaia*) negate the same way, because adjectives fill the verb slot in Tongan. So does *puke* *(sick)*.
 
 *'Oku 'ikai té u puke* *(sick).* I am not sick.
 
@@ -51,7 +51,7 @@ All the adjectives you already know (*fiefia*, *hela'ia*, *'ita*, *fiekaia*) neg
 
 ### Negation Across Tenses
 
-The negative pattern works in all three tenses. The tense marker changes, but *'ikai te* stays the same:
+The negative pattern works in the present, past and future. The tense marker changes, but *'ikai te* stays the same:
 
 | Tense | Negative | English |
 |---|---|---|
@@ -80,9 +80,9 @@ More examples across tenses:
 *'Oku 'ikai té ne ngāue mālohi.* He does not work hard.
 :::
 
-The verb *ngāue* *(to work)* is intransitive, like the verbs you already know.
+The verb *ngāue* *(to work)* is used here without an object.
 
-> *Note:* You may hear *he 'ikai te* in place of *'e 'ikai te* in future negatives. This form gives stronger emphasis to the denial. Both forms mean the same thing.
+> *Note:* You may hear *he 'ikai te* in place of *'e 'ikai te* in future negatives. Both forms mean the same thing. Shumway suggests *he* may give the negative greater emphasis; Churchward says it is apparently used for ease of pronunciation.
 
 ---
 
@@ -102,7 +102,7 @@ To negate this kind of sentence, use *'ikai ke* (not *'ikai te*):
 *Na'e 'ikai ke matangi 'anepō.* It was not windy last night.
 :::
 
-The rule: *'ikai te* appears before a pronoun. *'Ikai ke* appears directly before a verb. This mirrors the split you already know in tense markers: one form before pronouns (*na'a*, *te*), another elsewhere (*na'e*, *'e*).
+The usual rule: *'ikai te* appears before a pronoun. *'Ikai ke* appears directly before a verb, though the *ke* is sometimes left out. This mirrors the split you already know in tense markers: one form before pronouns (*na'a*, *te*), another elsewhere (*na'e*, *'e*).
 
 ::: {.examples}
 *'Oku 'ikai ke 'uha.* It is not raining.
@@ -110,7 +110,7 @@ The rule: *'ikai te* appears before a pronoun. *'Ikai ke* appears directly befor
 
 The word *'uha* *(to rain)* is another weather verb with no pronoun subject.
 
-The word *momoko* *(cold)* works the same way, along with *vela* *(hot)* and *'afua* *(fine, clear)*.
+The word *momoko* *(cold)* works the same way, and so do two new weather words, *vela* *(hot)* and *'afua* *(fine, clear)*.
 
 ::: {.examples}
 *'E 'ikai ke momoko 'apongipongi.* It will not be cold tomorrow.
@@ -141,14 +141,16 @@ On its own, *'Ikai* is a complete negative response, the counterpart of *'Io* (y
 The preposed modifier *loko* appears after a negative to weaken it. Where *'ikai* alone means "not," adding *loko* produces "not too" or "not particularly."
 
 ::: {.examples}
-*'Oku 'ikai ke loko lelei 'a e ika.* The fish is not too good.
+*'Oku 'ikai ke loko lelei 'a e iká.* The fish is not too good.
 
 *'Oku 'ikai ke loko momoko.* It is not too cold.
 
 *Na'e 'ikai ke loko lelei 'emau ngāué.* Our work was not too good.
 :::
 
-The pattern is always: negative + *ke* + *loko* + verb. Without the negative, *loko* does not appear.
+In the first and third examples the thing described comes after the verb (*'a e iká*, *'emau ngāué*), so *'ikai ke* is used because no pronoun follows; this noun-subject order is taught in Lesson 15. *'Emau* means "our" (not including you); Lesson 17 teaches it.
+
+In these examples the pattern is: negative + *ke* + *loko* + verb. Without the negative, *loko* does not appear.
 
 ---
 
@@ -163,10 +165,10 @@ Where *loko* softens a negative, *teitei* intensifies it. Combined with a negati
 
 *Na'e 'ikai té u teitei kai.* I absolutely did not eat.
 
-*He 'ikai té ke teitei mohe.* You are certainly not sleeping.
+*He 'ikai té ke teitei mohe.* You will certainly not sleep.
 :::
 
-The pattern: negative + TM + pronoun + *teitei* + verb. In this "at all / certainly not" sense, *teitei* always sits inside a negative.
+The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / certainly not" sense, *teitei* sits inside a negative.
 
 ---
 
@@ -183,7 +185,7 @@ The pattern: negative + TM + pronoun + *teitei* + verb. In this "at all / certai
 
 | Tongan | Type | English |
 |--------|------|---------|
-| *matangi* | adjective | windy |
+| *matangi* | verb | be windy |
 | *'uha* | verb | rain |
 | *puke* | adjective | sick |
 | *'afua* | adjective | fine, clear (weather) |
@@ -206,8 +208,8 @@ The pattern: negative + TM + pronoun + *teitei* + verb. In this "at all / certai
 
 1. I am not tired.
 2. He was not happy yesterday.
-3. We will not go to Vava'u.
-4. They are not angry.
+3. We (three or more, not including you) will not go to Vava'u.
+4. They (three or more) are not angry.
 5. It was not cold last night.
 6. You will not eat fish tomorrow.
 
@@ -238,7 +240,7 @@ The pattern: negative + TM + pronoun + *teitei* + verb. In this "at all / certai
 2. *'E 'ikai te mau kai ika 'i fale kai 'apō.*
 3. *'Oku 'ikai te nau nofo 'i Vava'u mo Tēvita.*
 4. *Na'e 'ikai ke matangi lahi 'anepō.*
-5. *'E 'ikai té ne ha'u mei Fisi 'apongipongi.*
+5. *'E 'ikai té ne ha'u mei Fisi* *(Fiji)* *'apongipongi.*
 
 #### Exercise 6: Translate into Tongan using *loko* or *teitei*
 
@@ -264,7 +266,7 @@ The pattern: negative + TM + pronoun + *teitei* + verb. In this "at all / certai
 
 1. *'Oku 'ikai té u hela'ia.*
 2. *Na'e 'ikai té ne fiefia 'aneafi.*
-3. *'E 'ikai te mau 'alu ki Vava'u.*
+3. *'E 'ikai te mau 'alu ki Vava'u.* (or *'E 'ikai te mau ō ki Vava'u.*)
 4. *'Oku 'ikai te nau 'ita.*
 5. *Na'e 'ikai ke momoko 'anepō.*
 6. *'E 'ikai té ke kai ika 'apongipongi.*

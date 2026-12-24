@@ -129,17 +129,6 @@
       "*ke*"
     ]
   },
-  "ch10-ex3": {
-    "interaction": "mcq",
-    "mode": "shared",
-    "labels": false,
-    "options": [
-      "*'i*",
-      "*ki*",
-      "*mei*",
-      "*mo*"
-    ]
-  },
   "ch11-ex5": {
     "interaction": "mcq",
     "mode": "shared",
@@ -272,7 +261,6 @@
     "options": [
       "*'ilonga*",
       "*kae kehe*",
-      "*kehe ke*",
       "*faifai*",
       "*kehe*"
     ]
@@ -407,16 +395,5 @@
   "ch52-ex3": {
     "interaction": "mcq",
     "mode": "inline"
-  },
-  "ch52-ex5": {
-    "interaction": "mcq",
-    "mode": "shared",
-    "labels": true,
-    "options": [
-      "Pity",
-      "Affection",
-      "Humility",
-      "Endearment"
-    ]
   }
 }

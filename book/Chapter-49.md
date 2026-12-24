@@ -1,7 +1,7 @@
 # Lesson 49: Prefixes
 *Word Study*
 
-This lesson covers four prefixes that attach to the front of a word. Each one changes the meaning of the verb or noun it modifies in a specific, predictable way.
+This lesson covers four prefixes that attach to the front of a word. Each one changes the meaning of the verb or noun it modifies, often in a way you can predict.
 
 A prefix is a short element added before a word to change its meaning. English does this with *un-* (undo), *re-* (redo), and *co-* (coworker). Tongan prefixes work the same way, and you already know one: *faka-*. The four prefixes here are *fe-*, *ma-* (with its variants *mo-* and *mā-*), *mo'u-*, and *kaungā-*.
 
@@ -15,7 +15,7 @@ A prefix is a short element added before a word to change its meaning. English d
 
 The prefix *fe-* combined with the suffix *-'aki* creates verbs expressing reciprocal action (doing something to each other) or reciprocative movement (going back and forth). These two meanings shade into each other, and context tells you which one applies.
 
-To build a *fe-...-'aki* verb, wrap the base verb: *fe-* goes in front, *-'aki* goes at the end.
+To build a *fe-...-'aki* verb, wrap the base verb: *fe-* goes in front, *-'aki* goes at the end. (*'Ave*, to carry, is different: it gives *fe'āveaki*, with a long *ā* and plain *-aki*.)
 
 | Base verb | *fe-...-'aki* form | Meaning |
 |---|---|---|
@@ -35,14 +35,14 @@ The reciprocative sense (back and forth) appears with movement verbs:
 | *'ave* (carry) | *fe'āveaki* | to carry back and forth |
 | *folau* (voyage) | *fefolau'aki* | to travel back and forth |
 
-Because these verbs describe mutual action, their subjects are always dual or plural. You cannot use *fe'ofa'aki* with a single person.
+The "each other" verbs describe mutual action, so their subjects are normally dual or plural. The back-and-forth verbs can have one person as subject. You cannot use *fe'ofa'aki* with a single person.
 
 ::: {.examples}
 *'Okú na fetokoni'aki.* They two help each other.
 
 *Na'a nau fetalanoa'aki 'i he efiafí.* They talked to one another in the evening.
 
-*'Oku totonu ke ta fe'ofa'aki.* We should love one another.
+*'Oku totonu ke ta fe'ofa'aki.* We (two) should love one another.
 :::
 
 ---
@@ -51,7 +51,7 @@ Because these verbs describe mutual action, their subjects are always dual or pl
 
 The prefix *fe-* also combines with suffixes other than *-'aki*. With suffixes like *-i*, *-fi*, *-hi*, and *-ni*, *fe-* forms communal verbs (doing something together or simultaneously) and reciprocal verbs.
 
-**Communal verbs** describe a group acting at the same time. Their subjects are always dual or plural:
+**Communal verbs** describe a group acting at the same time. The subjects of the verbs below are always dual or plural:
 
 | Base verb | *fe-* form | Meaning |
 |---|---|---|
@@ -64,8 +64,8 @@ The prefix *fe-* also combines with suffixes other than *-'aki*. With suffixes l
 
 | Base | *fe-* form | Meaning |
 |---|---|---|
-| *'ofo'ofa* (friendly) | *fe'ofo'ofani* | to be friendly with one another |
-| *'ite'ita* (ill-will) | *fe'ite'itani* | to harbour mutual ill-will |
+| *'ofo'ofa* (somewhat kind or loving) | *fe'ofo'ofani* | to be friendly with one another |
+| *'ite'ita* (irritable, often angry) | *fe'ite'itani* | to harbour mutual ill-will |
 | *loto* (mind, will) | *felotoi* | to agree with each other |
 
 Some *fe-* verbs have no suffix at all. These are common enough to learn as vocabulary:
@@ -76,10 +76,10 @@ Some *fe-* verbs have no suffix at all. These are common enough to learn as voca
 | *kumi* (seek) | *fekumi* | to search together |
 | *tuku* (put) | *fetuku* | to carry from one place to another |
 
-One *fe-* verb worth special attention is *fetu'utaki*, meaning "to communicate" or "to be in contact." It appears frequently in modern Tongan:
+Another *fe-* verb is *fetu'utaki*, meaning "to communicate" or "to be in contact." It appears frequently in modern Tongan:
 
 ::: {.examples}
-*'Okú na fetu'utaki ma'u pē.* They two communicate constantly.
+*'Okú na fetu'utaki ma'u pē.* They two communicate constantly. (*ma'u pē* = constantly)
 :::
 
 > *Note:* Several *fe-* verbs have meanings that cannot be predicted from the base word alone. *Fetongi* (to replace) is related to *totongi* (to pay), but the connection is not obvious. *Fepaki* (to collide) probably comes from *pā* (to touch). These are best learned as vocabulary items.
@@ -92,15 +92,15 @@ One *fe-* verb worth special attention is *fetu'utaki*, meaning "to communicate"
 *mahiki*. able to lift (from *hiki*, to lift)
 :::
 
-The prefix *ma-* attached to a transitive verb means "to be able to do" what the verb describes. The ability is discovered by trying: you attempt the action, and *ma-* tells the listener whether you succeed or fail. Many transitive verbs can take *ma-* in this sense.
+The prefix *ma-* attached to a verb can mean "to be able to do" what the verb describes. The ability is discovered by trying: you attempt the action and find out whether you can do it. Very many verbs, but not all, can take *ma-* in this sense.
 
 ::: {.examples}
-*Na'á ke mahiki e puha ko iá?* Were you able to lift that box?
+*Na'á ke mahiki 'a e puha ko iá?* Were you able to lift that box?
 
-*'Oku 'ikai ke mafai 'e ia e ngāué.* He cannot manage the work.
+*Té ne mafua 'a e puhá?* Will he be able to carry the box? (*mafua* = be able to carry; *fua* = carry)
 :::
 
-The distinction from *lava* (to be able to), which you learned in Lesson 21: Auxiliary Verbs, is important. *Lava* describes general ability or capacity. *Ma-* describes ability proven in the moment, by actual trial.
+*Lava* is the general word for "can," from the idea of achieving something. *Ma-* describes ability discovered by trial.
 
 ---
 
@@ -128,7 +128,7 @@ Compare this with the active transitive: *Na'e hae 'e ia 'a e kofú.* (He tore t
 | *vete* (take apart) | *movete* | to come to pieces |
 | *vae* (divide) | *māvae* | to be separated, parted |
 
-Some *ma-* forms carry a sense of "slightly" or "a little," suggesting a small or accidental result rather than a complete one:
+Some *ma-* forms carry a sense of "slightly" or "a little," suggesting a small result rather than a complete one. The first two examples below are like this; *movete* and *māvae* are not:
 
 ::: {.examples}
 *mafusi*. to be pulled slightly out of position (from *fusi*, to pull)
@@ -147,12 +147,12 @@ An idiomatic use of *ma-* appears after *ke* in paired expressions emphasizing t
 ::: {.examples}
 *Ako ke maako.* To learn thoroughly. (Lit. "Study so-as-to ma-study")
 
-*Tu'u ke matu'u.* To stand firm.
+*Tu'u ke matu'u.* To stand firm. (*tu'u* = stand)
 
 *Puke ke mapuke.* To hold tightly.
 :::
 
-The pattern is verb + *ke* + *ma-* + verb, and it means carrying the action to its proper result or full extent.
+The pattern is verb + *ke* + *ma-* + verb, and it means carrying the action to its proper result or full extent. In a sentence about the past, *'o* takes the place of *ke*.
 
 ---
 
@@ -162,25 +162,25 @@ The pattern is verb + *ke* + *ma-* + verb, and it means carrying the action to i
 *mo'umohea*. to oversleep (from *mohe*, to sleep)
 :::
 
-The prefix *mo'u-* indicates that an action or state continues for an unusually long time, often longer than intended. It is related to *ma'u* (firm, continuous). The suffix *-a* is added to the end of the verb along with *mo'u-* at the front.
+The prefix *mo'u-* indicates that an action or state continues for an unusually long time, often longer than intended. It is probably related to *ma'u* (firm, continuous). The suffix *-a* is added to the end of the verb along with *mo'u-* at the front.
 
-When building *mo'u-* verbs, the final vowel of the base word changes: a short final *-a* becomes long *-ā* under the suffix. But if the word already ends in long *-ā*, it stays as it is.
+When building *mo'u-* verbs, a final *a* in the base word changes: a short final *-a* becomes long *-ā* under the suffix. But if the word already ends in long *-ā*, that becomes *-aā*: *'ā* gives *mo'u'aā*.
 
 | Base verb | *mo'u-...-a* form | Meaning |
 |---|---|---|
 | *mohe* (sleep) | *mo'umohea* | to oversleep |
-| *tu'u* (stand) | *mo'utu'ua* | to remain standing too long |
-| *'ā* (be awake) | *mo'u'ā* | to stay awake too long |
+| *tu'u* (stand) | *mo'utu'ua* | to remain standing for a long time |
+| *'ā* (be awake) | *mo'u'aā* | to stay awake too long |
 | *nofo* (stay) | *mo'unofoa* | to overstay |
 | *sio* (look, watch) | *mo'usioa* | to stay too long watching |
 | *tali* (wait) | *mo'utalia* | to wait too long |
 
 ::: {.examples}
-*Kātaki'i 'eku tōmui, na'á ku mo'umohea.* Forgive my lateness, I overslept.
+*Kātaki'i 'eku tōmui, na'á ku mo'umohea.* Forgive my lateness, I overslept. (*kātaki'i* = have patience with)
 
-*Kuo mo'unofoa 'a e vaká 'i he motú.* The boat has stayed too long at the island.
+*Kuo mo'unofoa 'a e vaká 'i he motú.* The boat has stayed too long at the island. (*motu* = island, the Lesson 39 sense, not the Lesson 19 verb)
 
-*Kuó ne mo'utu'ua 'i he māketí.* He has been standing too long at the market.
+*Kuó ne mo'utu'ua 'i he māketí.* He has remained standing at the market for a long time.
 :::
 
 ---
@@ -191,7 +191,7 @@ When building *mo'u-* verbs, the final vowel of the base word changes: a short f
 *kaungāngāue*. fellow-worker (from *ngāue*, to work)
 :::
 
-The prefix *kaungā-* adds the meaning "together" or "fellow" to verbs and some nouns. It describes shared experience, joint action, or the relationship of doing something alongside others.
+The prefix *kaungā-* adds the meaning "together" or "fellow" to many verbs and a few nouns. It describes shared experience, joint action, or the relationship of doing something alongside others. You will see it joined to its word or written apart: *kaungāngāue* and *kaungā ngāue* are the same word.
 
 **With verbs:**
 
@@ -218,9 +218,9 @@ The prefix *kaungā-* adds the meaning "together" or "fellow" to verbs and some 
 
 *'Ofa ki ho kaungā 'apí.* Love your neighbour.
 
-*Na'a mau kaungā ako fakataha.* We were fellow students together.
+*Na'a mau kaungā ako fakataha.* We were fellow students together. (*fakataha* = together)
 
-*Mou omi ke tau kaungā ngāue hení.* Come so we can be fellow workers here.
+*Mou omi ke tau kaungā ngāue hení.* Come so we can be fellow workers here. (*omi* = come, the same as *ō mai*)
 :::
 
 > *Note:* Nouns formed with *kaungā-* can take the plural marker *ngaahi*, but they often carry a collective sense without it. *Hoku kaungāngāue* can mean "my fellow-worker" or "my fellow-workers" depending on context.
@@ -229,13 +229,13 @@ The prefix *kaungā-* adds the meaning "together" or "fellow" to verbs and some 
 
 ### *ve'e* as a variant of *va'e*
 
-The word *ve'e* appears before nouns meaning "by the side of" or "the side of." It is likely a variant of *va'e* (foot, leg), which you know from the spatial nouns covered in Lesson 40: Spatial Nouns. You may encounter *ve'e* in phrases like *ve'e hala* (roadside) or *ve'e fale* (the side of the house).
+The word *ve'e* appears before nouns meaning "by the side of" or "the side of." It is likely a variant of *va'e* (foot, leg). You know *ve'e* from Lesson 40: Spatial Nouns, in phrases like *ve'e hala* (roadside) or *ve'e fale* (the side of the house).
 
 ::: {.examples}
 *'Okú ne tu'u he ve'e halá.* He is standing by the roadside.
 :::
 
-This is a lexical variant, not a new grammar pattern.
+This is another form of the same word, not a new grammar pattern.
 
 ---
 
@@ -247,7 +247,7 @@ This is a lexical variant, not a new grammar pattern.
 |--------|----------|---------|
 | *fe-...-'aki* | reciprocal prefix+suffix | each other, one another |
 | *fe-* | prefix (reciprocal) | mutual action |
-| *ma-* | prefix (potential) | able to be (discovered by trial) |
+| *ma-* | prefix (potential) | able to do (discovered by trial) |
 | *ma-/mo-/mā-* | prefix (resultative) | in a state resulting from |
 | *mo'u-* | prefix | continuing or overdoing |
 | *kaungā-* | prefix | fellow, together |
@@ -260,18 +260,18 @@ This is a lexical variant, not a new grammar pattern.
 | *fetokoni'aki* | verb | help one another |
 | *fetalanoa'aki* | verb | converse with one another |
 | *fe'alu'aki* | verb | go back and forth |
-| *fetongi* | verb | exchange, take turns |
+| *fetongi* | verb | replace, take the place of |
 | *fekumi* | verb | search together |
 | *fetu'utaki* | verb | communicate |
 | *mahiki* | verb | be able to lift |
-| *mafai* | verb | be able to be done |
+| *mafua* | verb | be able to carry |
 | *mahae* | adjective | torn |
-| *māvae* | adjective | separated |
-| *movete* | adjective | fallen apart |
+| *māvae* | verb | separated |
+| *movete* | verb | fallen apart |
 | *mo'umohea* | verb | oversleep, sleep too long |
 | *kaungāngāue* | noun | fellow worker |
 | *kaungālotu* | noun | fellow worshipper |
-| *kaungāme'a* | noun | companion, friend |
+| *kaungāme'a* | noun | associate |
 
 ---
 
@@ -310,20 +310,20 @@ Give the *fe-...-'aki* form and its meaning.
 
 For each sentence, state whether *ma-* expresses potential (ability) or resultative (resulting state), then translate.
 
-1. *Na'á ke mahiki e puha ko iá?*
+1. *Na'á ke mahiki 'a e puha ko iá?*
 2. *Na'e mahae 'a e kofú.*
 3. *Na'e movete 'a e katō.*
-4. *'Oku 'ikai ke mafai 'e ia e ngāué.*
+4. *Té ne mafua 'a e puhá?*
 
-#### Exercise 5: Fill in the prefix
+#### Exercise 5: Fill in the whole word, and name the prefix in the brackets
 
-Choose from: *fe-...-'aki*, *ma-*, *mo'u-*, *kaungā-*
+Choose from: *fe-...-'aki*, *fe-*, *ma-*, *mo'u-*, *kaungā-*
 
-1. Na'e ___ 'a e falá. (The mat was torn.) [prefix: ___]
-2. Na'a nau ___'aki 'i he efiafí. (They talked to one another in the evening.) [prefix + suffix: ___]
-3. Kuo ___ 'a Mele. (Mele has overslept.) [prefix: ___]
-4. Ko hoku ___ 'a Sēmisi. (Sēmisi is my fellow-worker.) [prefix: ___]
-5. 'Okú na ___ ma'u pē. (They two communicate constantly.) [verb with prefix: ___]
+1. *Na'e ___ 'a e falá.* (The mat was torn.) [prefix: ___]
+2. *Na'a nau ___ 'i he efiafí.* (They talked to one another in the evening.) [prefix + suffix: ___]
+3. *Kuo ___ 'a Mele.* (Mele has overslept.) [prefix: ___]
+4. *Ko hoku ___ 'a Sēmisi.* (Sēmisi is my fellow-worker.) [prefix: ___]
+5. *'Okú na ___ ma'u pē.* (They two communicate constantly.) [verb with prefix: ___]
 
 ---
 
@@ -349,8 +349,8 @@ Choose from: *fe-...-'aki*, *ma-*, *mo'u-*, *kaungā-*
 
 #### Exercise 3
 
-1. *'Okú na fetalanoa'aki 'i he 'aho kotoa.*
-2. *Na'e mahae 'a e ngaahi valá.*
+1. *'Okú na fetalanoa'aki 'i he 'aho kotoa.* (or *faka'aho* in place of *'i he 'aho kotoa*)
+2. *Na'e mahae 'a e valá.* (or *'a e ngaahi valá*)
 3. *Na'á ne mo'umohea.*
 4. *Na'a mau kaungā ako fakataha.*
 5. *Na'e movete 'a e vaká.*
@@ -361,7 +361,7 @@ Choose from: *fe-...-'aki*, *ma-*, *mo'u-*, *kaungā-*
 1. Potential: Were you able to lift that box?
 2. Resultative: The garment was torn.
 3. Resultative: The basket came to pieces.
-4. Potential: He cannot manage the work.
+4. Potential: Will he be able to carry the box?
 
 #### Exercise 5
 
@@ -369,4 +369,4 @@ Choose from: *fe-...-'aki*, *ma-*, *mo'u-*, *kaungā-*
 2. *fetalanoa'aki*. *fe-...-'aki* (reciprocal)
 3. *mo'umohea*. *mo'u-* (continuation)
 4. *kaungāngāue*. *kaungā-* (fellow)
-5. *fetu'utaki*. *fe-* (communal, no *-'aki* suffix)
+5. *fetu'utaki*. *fe-* (no *-'aki* suffix)

@@ -9,7 +9,7 @@ This lesson introduces ways to report what someone said, thought, or heard: stru
 In English, reported speech often uses "that": "I hear *that* Fiji is beautiful." Tongan does the same thing more simply: it strings two clauses together with no connecting word at all. The first clause states the act of hearing, knowing, or believing. The second clause states the content.
 
 ::: {.examples}
-*'Oku ou fanongo ko e kolō lelei 'a Nuku'alofa.* I hear that Nuku'alofa is a good town. (Lit. "Is I hear is a town good Nuku'alofa")
+*'Oku ou fanongo ko e kolo lelei 'a Nuku'alofa.* I hear that Nuku'alofa is a good town. (Lit. "Is I hear is a town good Nuku'alofa")
 :::
 
 There is no word for "that" between *fanongo* *(to hear, to listen)* and the second clause. The two clauses sit side by side. The verb *fanongo* signals that what follows is something the speaker heard, not something directly witnessed.
@@ -26,7 +26,7 @@ Here *'ilo* *(to know)* introduces the reported content. The future tense marker
 
 The verb *tui* *(to believe)* works the same way. The second clause (*té u fiefia pē*) states what the speaker believes.
 
-This pattern works with any verb of perception or thinking:
+This pattern works with verbs of hearing, knowing, and believing:
 
 | Verb | Meaning | Example |
 |---|---|---|
@@ -52,30 +52,30 @@ The structure is: tense marker + *pehē* + *'e* phrase (naming the speaker) + re
 *'Oku pehē 'e he faiakō té ke nofo heni.* The teacher thinks you will stay here.
 :::
 
-When a common noun is the speaker, *'e he* introduces it, just as in any transitive sentence.
+When the speaker is a definite common noun ("the teacher"), *'e he* introduces it, just as in any transitive sentence.
 
 ::: {.examples}
-*'Okú ke pehē té ke helaʻia 'i Fisi?* Do you think you will be tired in Fiji?
+*'Okú ke pehē té ke hela'ia 'i Fisi* *(Fiji)*? Do you think you will be tired in Fiji?
 :::
 
-When the subject is a pronoun, *pehē* takes the regular pronoun position after the tense marker. The accent on *'okú* appears because *ke* (a one-syllable pronoun) follows the tense marker.
+When the subject is a pronoun, the pronoun takes its regular place right after the tense marker, and *pehē* follows the pronoun. The accent on *'okú* appears because *ke* (a one-syllable pronoun) follows the tense marker.
 
 | Speaker type | Pattern | Example |
 |---|---|---|
 | Pronoun | TM + pronoun + *pehē* + content | *'Oku ou pehē 'e 'alu 'a Sione.*<br><span class="translation">I think Sione will go.</span> |
 | Name | TM + *pehē* + *'e* + name + content | *Na'e pehē 'e Siale 'e ngāue 'a Mele.*<br><span class="translation">Siale said Mele would work.</span> |
-| Common noun | TM + *pehē* + *'e he* + noun + content | *'Oku pehē 'e he faiakō té ke nofo.*<br><span class="translation">The teacher thinks you will stay.</span> |
+| Definite common noun | TM + *pehē* + *'e he* + noun + content | *'Oku pehē 'e he faiakō té ke nofo.*<br><span class="translation">The teacher thinks you will stay.</span> |
 
 ---
 
-### *Pehē* as an adverb: thus, like this, like that
+### *Pehē* as an adjective or adverb: thus, like this, like that
 
-The word *pehē* has a second, distinct use: as an adverb meaning "thus," "like this," or "like that." In this use it describes the manner of an action, not an act of saying or thinking.
+The word *pehē* has a second, distinct use: as an adjective or adverb meaning "thus," "like this," or "like that." In this use it tells what something is like or how something is done, not an act of saying or thinking. As an adjective it can fill the verb slot, "be like that," as in the next three examples.
 
 ::: {.examples}
-*Na'e pehē pē mei he kamata'angá.* It was that way from the beginning.
+*Na'e pehē pē mei he kamata'angá.* It was that way from the beginning. (*kamata'anga* = beginning)
 
-*'Oku pehē pē mo au.* Same here. (Lit. "Is thus only with me")
+*'Oku pehē pē mo au.* Same here. (That goes for me, too.)
 
 *Kapau 'oku pehē, té u 'alu au.* If that is the way it is, I will go.
 :::
@@ -90,14 +90,14 @@ When *pehē* follows a verb, it means "in this way" or "in that way":
 
 ### *Pehe'i*: to do or treat in this way
 
-By adding the transitive suffix *-'i* (from the previous lesson), *pehē* becomes *pehe'i*. This transitive form means "to do in this way" or "to treat in this way." It takes an object.
+By adding the transitive suffix *-'i* (from the previous lesson), *pehē* becomes *pehe'i*. As a verb it means "to do in this way" or "to treat in this way," and it takes an object. After another verb it is an adverb, "in this way," as in *Tohi pehe'i!* "Write it like this."
 
 ::: {.examples}
 *Tohi pehe'i!* Write it like this.
 
 *'Oua té ke pehe'i 'a e fefiné!* Do not treat the woman that way.
 
-*'Oku pehe'i hono fufulu.* The washing is done this way. (Lit. "Is thus-done its washing")
+*'Oku pehe'i hono fufulú.* The washing is done this way. (Lit. "Is thus-done its washing")
 
 *Ko e hā 'okú ke pehe'i ai 'a Lupe?* Why do you treat Lupe that way? (Lit. "Is what you treat-thus for-it Lupe?")
 :::
@@ -114,7 +114,7 @@ By adding the transitive suffix *-'i* (from the previous lesson), *pehē* become
 
 ### *Tokua*: they say, it is said
 
-The word *tokua* signals that the speaker is reporting something without committing to its truth. It is similar to "they say" or "it is said" in English. It usually appears at the beginning of a sentence.
+The word *tokua* signals that the speaker is reporting something without committing to its truth. It is similar to "they say" or "it is said" in English. It can stand at the beginning of the sentence or after the verb.
 
 ::: {.examples}
 *Tokua kuo foki 'a Sione ki Fisi.* It is said that Sione has returned to Fiji.
@@ -122,19 +122,19 @@ The word *tokua* signals that the speaker is reporting something without committ
 *'Oku nofo tokua 'i Ha'apai.* She lives, so they say, in Ha'apai.
 :::
 
-When *tokua* appears at the start, it colours the whole sentence as secondhand information. When it appears after the verb, it colours only that clause. In both positions, *tokua* tells the listener: this is what others report, not what I personally witnessed.
+In either position, *tokua* shows that the speaker is not vouching for whether what is reported is correct.
 
 ::: {.examples}
 *Na'á ne pehē tokua ko hono 'apí pē.* He said that it was just his own home.
 :::
 
-Here *tokua* and *pehē* work together: *pehē* introduces what "he" said, and *tokua* marks the whole report as something the current speaker did not verify.
+Here *tokua* and *pehē* work together: *pehē* introduces what "he" said, and *tokua* shows that the current speaker is not vouching for it.
 
 ---
 
 ### *Ko ia*: That is it / Therefore
 
-The phrase *ko ia* has two uses. As a predicative expression, it means "that is it" or "that is all."
+This lesson covers two uses of the phrase *ko ia*. Standing on its own as a reply or comment, it means "that is it"; with *pē* added (*ko ia pē*), it means "that is all."
 
 ::: {.examples}
 *Kó ia.* That is it.
@@ -142,10 +142,10 @@ The phrase *ko ia* has two uses. As a predicative expression, it means "that is 
 *Ko ia pē.* That is all.
 :::
 
-As an inferential expression at the beginning of a sentence (followed by a pause), *ko ia* means "therefore" or "that being so."
+At the beginning of a sentence (followed by a pause), *ko ia* draws a conclusion: it means "therefore" or "that being so."
 
 ::: {.examples}
-*Ko ia, na'e 'ikai té u 'alu ki he fakatahá.* Therefore, I did not go to the meeting.
+*Ko ia, na'e 'ikai té u 'alu ki he fakatahá.* Therefore, I did not go to the meeting. (*fakataha* = meeting)
 
 *Ko ia, 'oku totonu ke ke nofo 'i 'api.* Therefore, you should stay at home.
 :::
@@ -154,15 +154,17 @@ As an inferential expression at the beginning of a sentence (followed by a pause
 
 ### *Tā*: the interjection of discovery
 
-The interjection *tā* appears at the start of a sentence and signals the discovery of something previously unknown, or the emergence of a new fact. It is similar to "So..." or "I see that..." in English, though often it has no exact English equivalent.
+The interjection *tā* appears at the start of a sentence or clause and signals the discovery of something previously unknown, or the emergence of a new fact. It is similar to "So..." or "I see that..." in English, though sometimes it has no exact English equivalent.
 
 ::: {.examples}
-*Tā né 'ikai té ke 'alu.* So you did not go after all.
+*Tā ne 'ikai té ke 'alu.* So you did not go after all.
 
 *Tā 'oku mo'oni.* So it is true. (I see now that it is true.)
 :::
 
-*Tā* carries a sense of surprise or realization. The speaker has just learned or understood something new.
+Here *ne* is a short past-tense marker (Lesson 51), not the pronoun *ne*.
+
+*Tā* carries a sense of surprise or realization. Something not known before has just come to light.
 
 ---
 
@@ -172,12 +174,12 @@ The interjection *tā* appears at the start of a sentence and signals the discov
 
 | Tongan | Function | English |
 |--------|----------|---------|
-| *pehē* | verb/adverb | say, think; thus |
-| *pehe'i* | transitive form of *pehē* | say to, do thus to |
+| *pehē* | verb/adjective/adverb | say, think; thus |
+| *pehe'i* | transitive form of *pehē* (thus, like this) | do in this way, treat in this way |
 | *tokua* | reportative word | they say, it is said |
-| *ko ia* | inferential phrase | therefore, that is why |
+| *ko ia* | conclusion phrase | therefore, that is why |
 | *tā* | interjection | so! (discovery) (also "hit" (Lesson 33)) |
-| *'oku pehē* | reported speech marker | it is said that, one says |
+| *'oku pehē* | the verb *pehē* with nobody named | it is said that, one says |
 
 **New vocabulary** (memorize these meanings):
 
@@ -185,7 +187,7 @@ The interjection *tā* appears at the start of a sentence and signals the discov
 |--------|------|---------|
 | *mahalo* | verb | think, suppose |
 | *'amanaki* | verb | hope, expect |
-| *fakapapau* | verb | confirm, make certain |
+| *fakapapau* | verb | decide, make up one's mind; swear |
 | *fakahā* | verb | reveal, make known |
 | *talanoa* | verb | chat, converse |
 
@@ -198,10 +200,10 @@ The interjection *tā* appears at the start of a sentence and signals the discov
 1. *'Oku ou fanongo ko e tangata ngāue mālohi 'a Sēmisi.*
 2. *Na'e pehē 'e 'Ana 'e ha'u 'a Mele.*
 3. *Tokua kuo 'alu 'a Siale ki Vava'u.*
-4. *'Oua té ke pehe'i e tamasi'í!*
+4. *'Oua té ke pehe'i 'a e tamasi'í!*
 5. *Tā 'oku fiefia 'a Lupe.*
 6. *Ko ia, na'á ku nofo pē 'i 'api.*
-7. *'Oku pehē 'e he faiakō 'e lele 'a e fānau.*
+7. *'Oku pehē 'e he faiakō 'e lele 'a e fānaú.*
 8. *Na'e pehē pē mei he kamata'angá.*
 
 #### Exercise 2: Translate into Tongan
@@ -211,7 +213,7 @@ The interjection *tā* appears at the start of a sentence and signals the discov
 3. It is said that Lupe has gone to Fiji.
 4. Do not talk like that.
 5. Therefore, you should study.
-6. So he is strong after all.
+6. So he is strong.
 7. Do you think you will be tired?
 8. Write it like this.
 
@@ -219,19 +221,19 @@ The interjection *tā* appears at the start of a sentence and signals the discov
 
 Decide which form fits each blank and write the complete sentence.
 
-1. Na'e ______ 'e Sione 'e ha'u 'a Mele. (Sione thought Mele would come.)
-2. 'Oua té ke ______ e fefiné! (Do not treat the woman that way.)
-3. 'Oku ______ pē mo au. (Same here.)
-4. 'Oku ou ______ 'e 'alu 'a Tēvita. (I think Tēvita will go.)
-5. Fufulu ______! (Wash it like this.)
-6. Kapau 'oku ______, té u foki au. (If that is the way it is, I will return.)
+1. *Na'e* ______ *'e Sione 'e ha'u 'a Mele.* (Sione thought Mele would come.)
+2. *'Oua té ke* ______ *'a e fefiné!* (Do not treat the woman that way.)
+3. *'Oku* ______ *pē mo au.* (Same here.)
+4. *'Oku ou* ______ *'e 'alu 'a Tēvita.* (I think Tēvita will go.)
+5. *Fufulu* ______! (Wash it like this.)
+6. *Kapau 'oku* ______, *té u foki au.* (If that is the way it is, I will return.)
 
 #### Exercise 4: Add *tokua* or *tā* to the beginning of each sentence and translate
 
-1. Kuo 'alu 'a Sēmisi ki Ha'amoa. (reportative)
-2. 'Oku mo'oni. (discovery)
-3. Na'e 'ikai té ke foki. (discovery)
-4. Kuo ngāue 'a Mele 'i he falekoloa. (reportative)
+1. *Kuo 'alu 'a Sēmisi ki Ha'amoa* *(Samoa)*. (reportative)
+2. *'Oku mo'oni.* (discovery)
+3. *Na'e 'ikai té ke foki.* (discovery)
+4. *Kuo ngāue 'a Mele 'i he falekoloá.* (reportative)
 
 ---
 
@@ -243,7 +245,7 @@ Decide which form fits each blank and write the complete sentence.
 2. 'Ana said Mele would come.
 3. It is said that Siale has gone to Vava'u.
 4. Do not treat the boy that way.
-5. So Lupe is happy (after all).
+5. So Lupe is happy.
 6. Therefore, I just stayed at home.
 7. The teacher thinks the children will run.
 8. It was that way from the beginning.
@@ -256,21 +258,21 @@ Decide which form fits each blank and write the complete sentence.
 4. *'Oua té ke lea pehē.*
 5. *Ko ia, 'oku totonu ké ke ako.*
 6. *Tā 'okú ne mālohi.*
-7. *'Okú ke pehē té ke helaʻia?*
+7. *'Okú ke pehē té ke hela'ia?*
 8. *Tohi pehe'i!*
 
 #### Exercise 3
 
-1. Na'e **pehē** 'e Sione 'e ha'u 'a Mele. (say/think: introduces reported speech with *'e* phrase)
-2. 'Oua té ke **pehe'i** e fefiné! (treat in this way: transitive, takes object *e fefiné*)
-3. 'Oku **pehē** pē mo au. (thus: adverbial, means "same here")
-4. 'Oku ou **pehē** 'e 'alu 'a Tēvita. (think: introduces reported speech with pronoun subject)
-5. Fufulu **pehe'i**! (do in this way: transitive command)
-6. Kapau 'oku **pehē**, té u foki au. (thus: adverbial, means "like this/that")
+1. *Na'e **pehē** 'e Sione 'e ha'u 'a Mele.* (say/think: introduces reported speech with *'e* phrase)
+2. *'Oua té ke **pehe'i** 'a e fefiné!* (treat in this way: transitive, takes object *'a e fefiné*)
+3. *'Oku **pehē** pē mo au.* (like that: an adjective in the verb slot)
+4. *'Oku ou **pehē** 'e 'alu 'a Tēvita.* (think: introduces reported speech with pronoun subject)
+5. *Fufulu **pehe'i**!* (or *Fufulu **pehē**!*; after a verb, both mean "in this way")
+6. *Kapau 'oku **pehē**, té u foki au.* (like that: an adjective in the verb slot)
 
 #### Exercise 4
 
 1. *Tokua kuo 'alu 'a Sēmisi ki Ha'amoa.* It is said that Sēmisi has gone to Samoa.
 2. *Tā 'oku mo'oni.* So it is true.
-3. *Tā na'e 'ikai té ke foki.* So you did not return after all.
-4. *Tokua kuo ngāue 'a Mele 'i he falekoloa.* It is said that Mele has been working at the store.
+3. *Tā na'e 'ikai té ke foki.* So you did not return.
+4. *Tokua kuo ngāue 'a Mele 'i he falekoloá.* It is said that Mele has worked at the store.

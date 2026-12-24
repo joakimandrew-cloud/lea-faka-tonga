@@ -42,10 +42,10 @@ export const F29_1 = {
   ],
   scenes: [
     {
-      key: 'tokoni',
+      key: 'taki',
       cases: [
-        verbalCase(0, 'ʻEku', 'tokoni', 'ʻEku tokoni.', 'my helping (I do the helping)'),
-        verbalCase(1, 'Hoku', 'tokoni', 'Hoku tokoni.', 'my being helped (the helping is done to me)'),
+        verbalCase(0, 'ʻEku', 'taki', 'ʻEku taki.', 'my leading (I do the leading)'),
+        verbalCase(1, 'Hoku', 'taki', 'Hoku taki.', 'my being led (the leading is done to me)'),
       ],
     },
     {
@@ -57,8 +57,8 @@ export const F29_1 = {
     },
   ],
   alt: [
-    'ʻE-class (doer): *ʻEku tokoni.* my helping (I do the helping). *ʻEne fili.* his choosing (he does the choosing).',
-    'Ho-class (receiver): *Hoku tokoni.* my being helped (the helping is done to me). *Hono fili.* his being chosen (the choosing is done to him).',
+    'ʻE-class (doer): *ʻEku taki.* my leading (I do the leading). *ʻEne fili.* his choosing (he does the choosing).',
+    'Ho-class (receiver): *Hoku taki.* my being led (the leading is done to me). *Hono fili.* his being chosen (the choosing is done to him).',
   ],
 }
 
@@ -90,7 +90,7 @@ export const F29_2 = {
   after: { section: 'the-principle-with-everyday-nouns', block: b => examplesWith(b, 'vala') },
   scenes: [
     nounScene('vala', 'ʻEku', 'Hoku', 'vala', 'ʻEku vala.', 'the clothes I make (I act upon them)', 'Hoku vala.', 'the clothes I wear (they cover me)'),
-    nounScene('hiva', 'ʻEne', 'Hono', 'hiva', 'ʻEne hiva.', 'the song he sings (he produces it)', 'Hono hiva.', 'the song sung about him (it is about him)'),
+    nounScene('talanoa', 'ʻEne', 'Hono', 'talanoa', 'ʻEne talanoa.', 'the story which he tells (he produces it)', 'Hono talanoa.', 'the story told about him (it is about him)'),
   ],
 }
 
@@ -218,14 +218,14 @@ export const F29_6 = {
   after: { section: 'possessives-after-prepositions', block: b => examplesWith(b, 'tamaí') },
   lanes: [
     { label: 'Ho-class: no *he*', forms: ['hoku', 'homau', 'hono'] },
-    { label: 'ʻE-class: *he*, except *hoʻo*, *hoʻomo*, *hoʻomou*', forms: ['he ʻene', 'heʻeku', 'he ʻenau'] },
+    { label: 'ʻE-class: *he*, except *hoʻo*, *hoʻomo*, *hoʻomou*', forms: ['heʻene', 'heʻeku', 'heʻenau'] },
   ],
   scenes: [
     {
       key: 'ki',
       cases: [
         forkCase(0, 'ki', 'hoku', 'falé', 'ki hoku falé', 'to my house'),
-        forkCase(1, 'ki', 'he ʻene', 'faiakó', 'ki he ʻene faiakó', 'to his teacher'),
+        forkCase(1, 'ki', 'heʻene', 'faiakó', 'ki heʻene faiakó', 'to his teacher'),
       ],
     },
     {
@@ -239,27 +239,27 @@ export const F29_6 = {
       key: 'i-e',
       cases: [
         forkCase(0, 'ʻi', 'hono', 'lokí', 'ʻi hono lokí', 'in his room'),
-        forkCase(1, 'ʻe', 'he ʻenau', 'mātuʻá', 'ʻe he ʻenau mātuʻá', 'by their parents'),
+        forkCase(1, 'ʻe', 'heʻenau', 'mātuʻá', 'ʻe heʻenau mātuʻá', 'by their parents'),
       ],
     },
   ],
   alt: [
     'Ho-class possessives connect directly, with no article *he*: *ki hoku falé* to my house, *mei homau ʻapí* from our home, *ʻi hono lokí* in his room.',
-    'With an ʻe-class possessive, the article *he* appears between the preposition and the possessive: *ki he ʻene faiakó* to his teacher, *mei heʻeku tamaí* from my father, *ʻe he ʻenau mātuʻá* by their parents.',
+    'With an ʻe-class possessive, the article *he* appears between the preposition and the possessive: *ki heʻene faiakó* to his teacher, *mei heʻeku tamaí* from my father, *ʻe heʻenau mātuʻá* by their parents.',
     'The second-person forms *hoʻo*, *hoʻomo* and *hoʻomou* are exceptions: they connect directly, with no *he*.',
   ],
 }
 
 /** The opening row in the hero: the possessive class and the verbal noun. */
 export const OPENING = {
-  row: [face('ʻEku', 'pronoun', E), face('tokoni', 'quiet', 'verbal noun')],
-  say: 'ʻEku tokoni.',
-  en: 'my helping (I do the helping)',
+  row: [face('ʻEku', 'pronoun', E), face('taki', 'quiet', 'verbal noun')],
+  say: 'ʻEku taki.',
+  en: 'my leading (I do the leading)',
 }
 
 /** Recall cards, one per key rule, in order: book sentences only. */
 export const RECALL = [
-  { to: 'Hoku tokoni.', en: 'my being helped (the helping is done to me)' },
+  { to: 'Hoku taki.', en: 'my being led (the leading is done to me)' },
   { to: 'ʻEku vala.', en: 'the clothes I make (I act upon them)' },
   { to: 'ʻOku ʻi ai haʻo kato?', en: 'Do you have a basket?' },
 ]

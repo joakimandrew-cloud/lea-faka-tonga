@@ -2,7 +2,7 @@
  * IntroduceYourselfCore — Ch 14.
  *
  * The two set-phrase exchanges for meeting someone: name and age.
- *   Ko hai ho hingoa?  → Ko [name] au.
+ *   Ko hai ho hingoā?  → Ko [name] au.
  *   Ko ho taʻu fiha eni? → Ko hoku taʻu [number] eni.
  *
  * The drill alternates direction. Most items show the spoken line (a
@@ -19,7 +19,7 @@
 import PickerCore from './PickerCore'
 
 const OPTIONS = [
-  { id: 'q-name',  label: 'Ko hai ho hingoa?',         detail: 'What is your name?' },
+  { id: 'q-name',  label: 'Ko hai ho hingoā?',         detail: 'What is your name?' },
   { id: 'q-age',   label: 'Ko ho taʻu fiha eni?',       detail: 'How old are you?' },
   { id: 'a-sione', label: 'Ko Sione au.',               detail: 'I am Sione.' },
   { id: 'a-mele',  label: 'Ko Mele au.',                detail: 'I am Mele.' },
@@ -31,19 +31,19 @@ const OPTIONS = [
 
 const PROMPTS = [
   {
-    tongan: 'Ko hai ho hingoa?',
+    tongan: 'Ko hai ho hingoā?',
     english: 'Someone asks your name. Your name is Sione.',
     answer: 'a-sione',
-    why: '“Ko hai ho hingoa?” (What is your name?) is answered with the ko + name + au pattern: Ko Sione au = “I am Sione.”',
+    why: '“Ko hai ho hingoā?” (What is your name?) is answered with the ko + name + au pattern: Ko Sione au = “I am Sione.”',
   },
   {
-    tongan: 'Ko hai ho hingoa?',
+    tongan: 'Ko hai ho hingoā?',
     english: 'Someone asks your name. Your name is Mele.',
     answer: 'a-mele',
     why: 'Same ko + name + au reply, with your own name in the slot: Ko Mele au = “I am Mele.”',
   },
   {
-    tongan: 'Ko hai ho hingoa?',
+    tongan: 'Ko hai ho hingoā?',
     english: 'Someone asks your name. Your name is Siale.',
     answer: 'a-siale',
     why: 'Ko Siale au = “I am Siale.” The question stays the same; only the name in the ko … au frame changes.',
@@ -67,7 +67,7 @@ const PROMPTS = [
     tongan: 'Ko Mele au.',
     english: 'Mele just said this. Which question was she answering?',
     answer: 'q-name',
-    why: 'Ko Mele au (“I am Mele”) names a person, so it answers Ko hai ho hingoa? (What is your name?).',
+    why: 'Ko Mele au (“I am Mele”) names a person, so it answers Ko hai ho hingoā? (What is your name?).',
   },
   {
     tongan: 'Ko hoku taʻu uofulu eni.',

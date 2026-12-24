@@ -66,9 +66,9 @@ const PROMPTS = [
     why: 'Even though the object Kōlaiate comes first, ʻe Tēvita still marks the doer and ʻa Kōlaiate the one acted upon. Word order is only emphasis here; the markers fix the roles (Lesson 19: the meaning is the same as "Naʻe tāmateʻi ʻe Tēvita ʻa Kōlaiate").',
   },
   {
-    // Chapter-19.md L83: "Naʻe kai ʻe Sione ʻa e mā. Sione ate the bread."
+    // Chapter-19.md L83: "Naʻe kai ʻe Sione ʻa e maá. Sione ate the bread."
     source: 'Ch 19 L83',
-    tongan: 'Naʻe kai ʻe Sione ʻa e mā.',
+    tongan: 'Naʻe kai ʻe Sione ʻa e maá.',
     english: '',
     options: [
       { id: 'a', label: 'Sione ate the bread.' },
@@ -77,7 +77,7 @@ const PROMPTS = [
       { id: 'd', label: 'Sione will eat the bread.' },
     ],
     answer: 'a',
-    why: 'ʻe Sione = the doer, ʻa e mā = the definite object (the bread). The article e + accented mā makes it "the bread", not just "bread"; the indefinite "ate bread" would be the fused intransitive kai mā with ʻa Sione instead.',
+    why: 'ʻe Sione = the doer, ʻa e maá = the definite object (the bread). The article e + accented maá makes it "the bread", not just "bread"; the indefinite "ate bread" would be the fused intransitive kai mā with ʻa Sione instead.',
   },
   {
     // Chapter-19.md L92: "Naʻá ku lau ʻa e tohí. I read the book."

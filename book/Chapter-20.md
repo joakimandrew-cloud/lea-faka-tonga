@@ -7,7 +7,7 @@ This lesson teaches the Tongan number system: how to count, how to say prices, h
 
 ### Counting from one to ten
 
-Tongan has ten basic cardinal numerals:
+Tongan has ten basic counting numbers:
 
 | Number | Tongan |
 |---|---|
@@ -22,12 +22,12 @@ Tongan has ten basic cardinal numerals:
 | 9 | *hiva* |
 | 10 | *hongofulu* |
 
-Three larger round numbers appear frequently:
+Two larger round numbers appear frequently:
 
 | Number | Tongan |
 |---|---|
 | 100 | *teau* |
-| 1,000 | *afe* |
+| 1,000 | *taha afe* |
 
 > *Note:* The word *hiva* means both "nine" and "sing/song." Context makes the meaning clear. When *hiva* appears after a numeral expression or answers a "how many" question, it means nine.
 
@@ -35,7 +35,7 @@ Three larger round numbers appear frequently:
 
 ### Compound numerals: the connector *mā*
 
-For numbers above ten, Tongan names each part and connects the last part with *mā* (and):
+For numbers above ten, Tongan names each part and, as a rule, connects the last part with *mā* (and):
 
 ::: {.examples}
 *hongofulu mā taha*. eleven (ten and one)
@@ -43,7 +43,7 @@ For numbers above ten, Tongan names each part and connects the last part with *m
 *hongofulu mā fā*. fourteen (ten and four)
 :::
 
-The tens follow a regular pattern, adding *-ngofulu* to the unit:
+From thirty up, the tens follow a regular pattern, adding *-ngofulu* to the unit; twenty, *uofulu*, is irregular, like ten, *hongofulu*:
 
 | Number | Tongan |
 |---|---|
@@ -52,7 +52,7 @@ The tens follow a regular pattern, adding *-ngofulu* to the unit:
 | 40 | *fāngofulu* |
 | 50 | *nimangofulu* |
 
-For compound numbers, *mā* appears before the last part only:
+In compound numbers, *mā* is often left out when the last part is ten or an exact multiple of ten (including hundreds and thousands), as in *teau nimangofulu*, one hundred and fifty. Otherwise *mā* appears, as a rule, before the last part only:
 
 ::: {.examples}
 *tolungofulu mā valu*. thirty-eight
@@ -60,7 +60,7 @@ For compound numbers, *mā* appears before the last part only:
 *teau nimangofulu mā ono*. one hundred and fifty-six
 :::
 
-Larger numbers follow the same logic:
+Larger numbers follow the same logic. The hundreds above *teau* add *-ngeau* to the unit (*uangeau*, 200; *tolungeau*, 300):
 
 ::: {.examples}
 *taha afe*. one thousand
@@ -72,7 +72,7 @@ Larger numbers follow the same logic:
 
 ### Numbers as adjectives: the particle *'e*
 
-When a number describes a noun (answering "how many of this thing?"), the particle *'e* appears before the number:
+When a number follows a noun and counts it (answering "how many of this thing?"), the particle *'e* appears before the number:
 
 ::: {.examples}
 *ha kato 'e ono*. six baskets
@@ -82,9 +82,9 @@ When a number describes a noun (answering "how many of this thing?"), the partic
 *ha tohi 'e tolu*. three books
 :::
 
-The pattern is: noun + *'e* + number. This *'e* is a different word from the agent marker *'e* (which marks the doer in transitive sentences) and the future tense marker *'e* (which appears before noun subjects). It is a particle that attaches a number to a noun.
+The pattern is: noun + *'e* + number. (With words for periods of time, the number is sometimes put first, without *'e*.) This *'e* is a different word from the agent marker *'e* (which marks the doer in transitive sentences) and the future tense marker *'e* (which is used when no pronoun follows it). It is a particle that attaches a number to a noun.
 
-The particle *'e* is the standard form. When the noun has the definite article, the definitive accent falls on the last vowel of the noun as usual:
+This particle is sometimes written simply *e*. When the noun phrase is fully definite, the definitive accent falls on the last vowel of the whole phrase, here the number:
 
 ::: {.examples}
 *'a e kato 'e onó*. the six baskets
@@ -94,10 +94,10 @@ The particle *'e* is the standard form. When the noun has the definite article, 
 
 ### Asking "how many" and "how much": *fiha*
 
-You have already met *fiha* as an interrogative meaning "when" or "at what time" (*Té ke 'osi he fiha?* What time will you finish?). When *fiha* appears directly after a tense marker, it asks "how much" or "what price":
+You have already met *fiha* as a question word meaning "when" or "at what time" (*Te tau kamata ako he fihá?* When shall we start studying?). When *fiha* appears directly after a tense marker, it is the predicate and asks "how many?"; in talk about prices it asks "how much" or "what price":
 
 ::: {.examples}
-*'Oku fiha 'a e sotē?* How much is the shirt?
+*'Oku fiha 'a e sotē?* How much is the shirt? (*sote* = shirt)
 
 *'Oku fiha 'a e iká?* How much is the fish?
 :::
@@ -105,10 +105,10 @@ You have already met *fiha* as an interrogative meaning "when" or "at what time"
 The answer uses the same *'e* + number pattern:
 
 ::: {.examples}
-*'Oku pa'anga 'e taha, seniti 'e ua.* One dollar and two cents.
+*'Oku pa'anga 'e taha, sēniti 'e ua.* One dollar and two cents. (*sēniti* = cent)
 :::
 
-*Fiha* also asks "how many" when combined with a noun:
+*Fiha* can also follow a noun, with *'e*, to ask how many of that thing:
 
 ::: {.examples}
 *ha kato 'e fiha?* how many baskets?
@@ -118,15 +118,15 @@ The answer uses the same *'e* + number pattern:
 
 ### Counting people: *toko*
 
-When a number refers to people or living animals, *toko* precedes the number. The particle *'e* does not appear between *toko* and the number:
+When a number refers to people or living animals, *toko* usually precedes the number. The particle *'e* does not appear between *toko* and the number:
 
 ::: {.examples}
 *'Oku toko hiva pē.* Only nine (people).
 
-*Ko e tamaiki 'e toko tolu.* Three children.
+*Ko e tamaiki 'e toko tolu.* Three children. (*tamaiki* = children, like *fānau*)
 :::
 
-The word *kau* *(group)* before a noun marks a group of people: *kau faiakó* *(teachers)*, *kau akó* *(pupils)*. It appears naturally with *toko* when asking about groups:
+The word *kau* *(group)* before a noun marks a group of people: *kau faiako* *(teachers)*, *kau ako* *(pupils)*. It appears naturally with *toko* when asking about groups:
 
 ::: {.examples}
 *'Oku toko fiha ho'o kau akó?* How many pupils do you have?
@@ -138,8 +138,8 @@ Two related words use the same *toko* base:
 
 | Tongan | Meaning |
 |---|---|
-| *tokolahi* | many (people) |
-| *tokosi'i* | few (people) |
+| *tokolahi* | many (people or living animals) |
+| *tokosi'i* | few (people or living animals) |
 
 ::: {.examples}
 *'Oku nau tokosi'i pē.* There are only a few of them.
@@ -149,15 +149,15 @@ Two related words use the same *toko* base:
 
 ### Telling time
 
-Tongan uses the *ko* pattern for telling time.
+To ask the time and to state the hour, Tongan uses the *ko* pattern. Minutes and "at" a time use other patterns, shown below.
 
 The most common way to ask the time is:
 
 ::: {.examples}
-*Ko e fihá eni?* What time is it?
+*Ko e fihá eni?* What time is it? (*eni* = this, now)
 :::
 
-Two other forms are also used: *Ko e taimi fiha eni?* and *Ko e hā 'a e taimí?*. The first form is the most frequent.
+Two other forms are also used: *Ko e taimi fiha eni?* and *Ko e hā 'a e taimí?* (both: What time is it?; *taimi* = time).
 
 To answer, state the hour with *ko e*:
 
@@ -167,10 +167,10 @@ To answer, state the hour with *ko e*:
 *Ko e valú eni.* It is eight o'clock.
 :::
 
-For "at" a specific time, use *he* (which is *'i he* with *'i* dropped, a pattern you learned with prepositions):
+For "at" a specific time, use *he* (which is *'i he* with *'i* dropped, a pattern from Lesson 8: Articles):
 
 ::: {.examples}
-*Tau kamata he fitū.* We begin at seven.
+*Tau kamata he fitū.* Let's begin at seven.
 
 *He tolú.* At three.
 :::
@@ -178,7 +178,7 @@ For "at" a specific time, use *he* (which is *'i he* with *'i* dropped, a patter
 For minutes before the hour, Tongan uses the word *toe* *(remaining, still to go)* before the time phrase. This word has other uses covered in Lesson 22: Aspect Markers and Frequency, but in time-telling it simply means "remaining":
 
 ::: {.examples}
-*'Oku toe 'a e miniti 'e nima ki he tolú.* Five minutes to three. (Lit. "Five minutes remain to the three.")
+*'Oku toe 'a e miniti 'e nima ki he tolú.* Five minutes to three. (Lit. "Five minutes remain to the three.") (*miniti* = minute)
 :::
 
 For minutes after the hour, Tongan uses *'osi* *(finished, past)* to indicate that the hour has passed. Like *toe*, this word has broader uses covered in Lesson 22: Aspect Markers and Frequency, but in time-telling it signals that the hour is complete:
@@ -187,7 +187,7 @@ For minutes after the hour, Tongan uses *'osi* *(finished, past)* to indicate th
 *Kuo 'osi 'a e valú, miniti 'e hongofulu.* Ten minutes past eight. (Lit. "The eight is finished, ten minutes.")
 :::
 
-A common shortcut in everyday speech is to state each digit:
+A common shortcut in everyday speech is to state each digit, with *noa* *(zero)* for 0:
 
 | Time | Tongan |
 |---|---|
@@ -205,22 +205,22 @@ For times of day, Tongan adds a word after the hour:
 | *po'uli* | nighttime |
 
 ::: {.examples}
-*'I he fitu pongipongi.* At 7 a.m.
+*'I he fitu pongipongí.* At 7 a.m.
 
-*'I he ono efiafi.* At 6 p.m.
+*'I he ono efiafí.* At 6 p.m.
 :::
 
 ---
 
 ### Ordinal numbers
 
-The word for "first" is *'uluaki*. It can appear before or after the noun:
+The word for "first" is *'uluaki*. It usually comes before the noun, though it can also follow it, as in *ko e kalasi 'uluakí* (the first class):
 
 ::: {.examples}
-*ko e 'uluaki ta'ú*. the first year
+*ko e 'uluaki ta'ú*. the first year (*ta'u* = year)
 :::
 
-For "second," "third," and higher, Tongan uses the ho-class possessive *hono* (which you learned with possessives) plus the number with the definitive accent:
+For "the second," "the third" and so on standing alone, Tongan uses the ho-class possessive *hono* (which you learned with possessives) plus the number with the definitive accent:
 
 ::: {.examples}
 *ko hono uá*. the second
@@ -230,7 +230,7 @@ For "second," "third," and higher, Tongan uses the ho-class possessive *hono* (w
 *ko hono nimá*. the fifth
 :::
 
-This is a natural extension of the possessive system: the ordinal literally says "its second," "its third."
+This is a natural extension of the possessive system: the ordinal literally says "its second," "its third." After a noun, the plain number can also serve as an ordinal (Lesson 42).
 
 > *Note:* The word *tu'o* before a number means "times" in a counting sense: *tu'o taha* = once, *tu'o ua* = twice. This is covered in Lesson 22: Aspect Markers and Frequency.
 
@@ -242,10 +242,10 @@ This is a natural extension of the possessive system: the ordinal literally says
 *Ko e fo'i mango. Me'a e fiha?* Mangoes. How many?
 :::
 
-The expression *me'a e fiha* *(how many)* is a conversational way to ask about quantity. It often appears on its own as a follow-up question after someone names what they want.
+*Fo'i* *(single, individual item)* counts single fruits or items; *mango* means mango. The expression *me'a e fiha* *(how many)* is a conversational way to ask about quantity. It often appears on its own as a follow-up question after someone names what they want. Its *e* is the same number particle.
 
 ::: {.examples}
-*Ko e fo'i siaine. Me'a e fiha? Nima pē!* Bananas. How many? Just five.
+*Ko e fo'i siaine. Me'a e fiha? Nima pē!* Bananas. How many? Just five. (*siaine* = banana)
 :::
 
 ---
@@ -258,7 +258,7 @@ The expression *me'a e fiha* *(how many)* is a conversational way to ask about q
 |--------|----------|---------|
 | *'e* | numeric particle | connects a number to a noun (also the future-tense marker, Lesson 9) |
 | *mā* | numeric connector | and (in compound numbers) (also "bread" (Lesson 3)) |
-| *toko* | people counter | precedes number when counting people |
+| *toko* | people counter | usually precedes the number when counting people or living animals |
 | *'uluaki* | ordinal word | first |
 | *kau* | group marker | marks a group of people |
 | *tu'o* | frequency marker (preview) | times (*tu'o taha* = once) |
@@ -278,15 +278,15 @@ The expression *me'a e fiha* *(how many)* is a conversational way to ask about q
 | *tolungofulu* | number | thirty |
 | *fāngofulu* | number | forty |
 | *nimangofulu* | number | fifty |
-| *teau* | number | one hundred |
-| *afe* | number | one thousand |
+| *teau* | number | one hundred (but 2,000 when counting coconuts or pieces of yam) |
+| *afe* | number | thousand (one thousand = *taha afe*) |
 | *noa* | number | zero |
-| *seniti* | noun | cent |
+| *sēniti* | noun | cent |
 | *sote* | noun | shirt |
-| *fo'i* | classifier | piece, individual item |
-| *tokolahi* | adjective | many (people) |
-| *tokosi'i* | adjective | few (people) |
-| *taimi* | noun | time, clock |
+| *fo'i* | classifier | single, individual item |
+| *tokolahi* | adjective | many (people or living animals) |
+| *tokosi'i* | adjective | few (people or living animals) |
+| *taimi* | noun | time |
 | *miniti* | noun | minute |
 | *pongipongi* | time word | morning |
 | *ho'atā* | time word | midday |
@@ -317,7 +317,7 @@ Write the Tongan word for each number.
 2. *pa'anga 'e nima*
 3. *ha tohi 'e ua*
 4. *Ko e tamaiki 'e toko fā.*
-5. *'Oku toko fiha e kau faiakó?*
+5. *'Oku toko fiha 'a e kau faiakó?*
 
 #### Exercise 3: Ask and answer prices
 
@@ -333,7 +333,7 @@ Translate each sentence into Tongan.
 
 1. What time is it?
 2. It is six o'clock.
-3. We begin at eight.
+3. Let's begin at eight.
 4. At 7 a.m.
 5. Ten minutes to five.
 
@@ -349,14 +349,14 @@ Translate into Tongan.
 #### Exercise 6: Mixed translation (English to Tongan)
 
 1. I ate the fish at seven.
-2. Pita built six baskets.
+2. Pita built six houses.
 3. The first book.
-4. What time does the teacher arrive?
+4. What time will the teacher arrive?
 
 #### Exercise 7: Mixed translation (Tongan to English)
 
-1. *Tau kamata he valu pongipongi.*
-2. *'Oku fiha e falá?*
+1. *Tau kamata he valu pongipongí.*
+2. *'Oku fiha 'a e falá?*
 3. *Ko e nimá eni.*
 4. *'Oku toko ono pē.*
 5. *Ko hono uá.*
@@ -386,35 +386,35 @@ Translate into Tongan.
 1. eight mats
 2. five dollars
 3. two books
-4. There are four children.
+4. Four children.
 5. How many teachers are there?
 
 #### Exercise 3
-1. *'Oku fiha e kató?* *Pa'anga 'e ua.*
-2. *'Oku fiha e tohí?* *Pa'anga 'e tolu, seniti 'e nima.*
-3. *'Oku fiha e falá?* *Pa'anga 'e taha.*
+1. *'Oku fiha 'a e kató?* *'Oku pa'anga 'e ua.*
+2. *'Oku fiha 'a e tohí?* *'Oku pa'anga 'e tolu, sēniti 'e nima.*
+3. *'Oku fiha 'a e falá?* *'Oku pa'anga 'e taha.*
 
 #### Exercise 4
 1. *Ko e fihá eni?*
 2. *Ko e onó eni.*
-3. *Tau kamata he valu.*
-4. *'I he fitu pongipongi.*
+3. *Tau kamata he valú.*
+4. *'I he fitu pongipongí.*
 5. *'Oku toe 'a e miniti 'e hongofulu ki he nimá.*
 
 #### Exercise 5
 1. *Ko e tamaiki 'e toko nima.*
-2. *'Oku toko fiha e kau faiakó?*
+2. *'Oku toko fiha 'a e kau faiakó?*
 3. *'Oku toko tolu pē.*
 4. *'Oku nau tokolahi.*
 
 #### Exercise 6
-1. *Na'á ku kai e iká he fitu.*
-2. *Na'e langa 'e Pita ha kato 'e ono.*
+1. *Na'á ku kai 'a e iká he fitū.*
+2. *Na'e langa 'e Pita ha fale 'e ono.*
 3. *Ko e 'uluaki tohí.*
 4. *'E tau mai 'a e faiakó 'i he fihá?*
 
 #### Exercise 7
-1. We begin at eight in the morning.
+1. Let's begin at eight in the morning.
 2. How much is the mat?
 3. It is five o'clock.
 4. There are only six (people).

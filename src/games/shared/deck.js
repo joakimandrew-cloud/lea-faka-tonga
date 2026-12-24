@@ -173,7 +173,7 @@ export function tonganKey(tongan) {
 export function derivedFrom(english) {
   const refs = []
   for (const note of String(english ?? '').matchAll(/\(([^)]*)\)/g)) {
-    const m = note[1].match(/^(?:plural of|form of|derived from|from)\s+([^,;]+)/i)
+    const m = note[1].match(/^(?:(?:dual or )?plural of|form of|derived from|from)\s+([^,;]+)/i)
     if (m) refs.push(tonganKey(m[1]))
   }
   return refs

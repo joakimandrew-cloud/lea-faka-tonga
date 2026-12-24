@@ -4,10 +4,10 @@ This lesson covers practical time expressions: talking about months and expressi
 
 ### Months with *'i*
 
-You already know that with days of the week, the preposition *'i* drops and the article *he* stands alone:
+You already know that before *he* with a day name, the preposition *'i* is often left out; the full form with *'i* is also correct:
 
 ::: {.examples}
-*Té u 'alu he Mōnite kaha'ú.* I will go next Monday.
+*Té u 'alu he Mōnite kaha'ú.* I will go next Monday. (*kaha'u* = next, coming)
 :::
 
 With months, the pattern reverses: the article *he* drops, and *'i* stands alone.
@@ -28,7 +28,7 @@ With months, the pattern reverses: the article *he* drops, and *'i* stands alone
 | *Sune* | June |
 | *Siulai* | July |
 | *'Aokosi* | August |
-| *Sepitema* | September |
+| *Sēpitema* | September |
 | *'Okatopa* | October |
 | *Nōvema* | November |
 | *Tisema* | December |
@@ -46,35 +46,35 @@ All month names are borrowed from English. They follow the same preposition rule
 Nouns of time take the ho-class possessive. This includes *ta'u* (year), *'aho* (day), *māhina* (month), *uike* (week), and *taimi* (time).
 
 ::: {.examples}
-*Hono ta'u nimangofulu eni.* He is fifty years old. (Lit. "His year fifty this")
+*Ko hono ta'u ua eni.* He's two years old.
 
 *Ko e Mōnite 'o e uike kaha'ú.* Monday of next week. (The possessive preposition *'o* marks the ho-class relationship between Monday and the week.)
 :::
 
-Time nouns take ho-class because they characterise a period rather than being something a person acts upon or controls. This follows the same principle as *hoku hingoā* (my name): inherent characteristics take ho-class.
+Time nouns take ho-class because they are things that come to a person, not things the person acts upon or controls. *Hoku hingoā* (my name) is ho-class too, because a name stands for the person.
 
 ### *Talu (mei)*: since, ever since
 
 The word *talu* (or *talu mei*) means "since" or "ever since," referring to a point in time from which something has continued.
 
 ::: {.examples}
-*Talu 'eku ha'ú 'oku te'eki té u ongo'i ta'elata.* Since I came, I have never felt homesick.
+*Talu 'eku ha'ú 'oku te'eki té u ongo'i ta'elata.* Since I came, I have never felt homesick. (*ongo'i* = feel; *ta'elata* = homesick)
 
 *Talu mei he ta'u kuo 'osí 'oku ou kei mo'ui lelei pē.* Since last year I am still quite healthy.
 :::
 
-When a *talu* clause comes first in the sentence, it is often followed by *mo* and a verbal noun. This *mo* does not mean "with" in the usual sense. It links the *talu* clause to its result.
+When a *talu* clause comes first in the sentence, it is often followed by *mo* and a verbal noun. This *mo* does not mean "with" in the usual sense. It shows that the two things go on together in time.
 
 ::: {.examples}
-*Talu ho'o ha'ú mo 'ene momoko.* Ever since you came, it has been cold. (Lit. "Since your coming and its being cold")
+*Talu ho'o ha'ú mo 'ene momokó.* Ever since you came, it has been cold. (Lit. "Since your coming and its being cold")
 
-*Talu 'enau folaú mo 'ene hakō.* Ever since they sailed, it has been windy.
+*Talu 'enau folaú mo 'ene hakó.* Ever since they sailed, it has been windy. (*hako* = windy)
 :::
 
 The phrase *talu mei ai* means "ever since then," where *ai* substitutes for the object of *mei*.
 
 ::: {.examples}
-*Na'e mapuni 'a e māketí he uike kuo 'osí, pea talu mei ai 'oku tokolahi 'a e kakaí 'oku si'isi'i 'enau me'akaí.* The market was closed last week, and ever since then many people have had little food.
+*Na'e mapuni 'a e māketí he uike kuo 'osí, pea talu mei ai 'oku tokolahi 'a e kakaí 'oku si'isi'i 'enau me'akaí.* The market was closed last week, and ever since then many people have had little food. (*mapuni* = closed)
 :::
 
 | Pattern | Example |
@@ -84,19 +84,19 @@ The phrase *talu mei ai* means "ever since then," where *ai* substitutes for the
 | *talu* ... *mo* + verbal noun | *Talu ho'o 'alú mo e tangi 'a Seini.*<br><span class="translation">Ever since you went, Seini has cried.</span> |
 | *talu mei ai* | Ever since then |
 
-### *Hilí*: after
+### *Hili*: after
 
-The word *hilí* means "after." It introduces a noun or event that has already happened, and the main clause follows with *pea* (and then).
+The word *hili* means "after." It introduces a noun or event that has already happened. The main clause that follows may open with *pea* (and then) or do without it.
 
 ::: {.examples}
-*Hilí 'a e fakatahá pea mau ō 'o kai.* After the meeting we went and ate.
+*Hili 'a e fakatahá pea mau ō 'o kai.* After the meeting we went and ate.
 
-*Hilí 'eku puké peá u foki 'o ngāue.* After my sickness I returned to work.
+*Hili 'eku puké peá u foki 'o ngāue.* After my sickness I returned to work.
 
-*Hilí ia, na'e toki lea leva 'a e faiakó.* After that, the teacher spoke immediately.
+*Hili ia, na'e toki lea leva 'a e faiakó.* After that, the teacher spoke immediately.
 :::
 
-When *hilí* introduces a definite common noun, the focus marker *'a* appears, following the same rules as after a verb: *hilí 'a e fakatahá* (after the meeting), *hilí 'a e pekia 'a Mosesé* (after the death of Moses). With a pronoun or possessive, no *'a* is needed: *hilí 'eku puké* (after my sickness).
+When *hili* introduces a definite common noun, the focus marker *'a* appears, following the same rules as after a verb: *hili 'a e fakatahá* (after the meeting), *hili 'a e pekia 'a Mosesé* (after the death of Moses). With a pronoun or possessive, no *'a* is needed: *hili 'eku puké* (after my sickness).
 
 ### *Kaha'u* and *kuo hilí*
 
@@ -132,24 +132,24 @@ The preposed words *fuofua* and its shorter form *fua* mean "first" or "initial.
 
 *Ko e fuofua tohi eni na'á ku lau.* This is the first book I read.
 
-*Na'á ku fua talanoa mo Tēvita, peá ma toki alea mo e pulé.* I talked with Tēvita first, and then we discussed with the boss.
+*Na'á ku fua talanoa mo Tēvita, peá ma toki alea mo e pulé.* I talked with Tēvita first, and then we discussed with the boss. (*alea* = discuss)
 :::
 
-*Fuofua* and *fua* differ from *'uluaki* (first) in that they emphasise the initial occurrence of an event, not a position in a sequence. *Ko e fuofua fakataha* means "the first-ever meeting" (emphasising that this is a new event), while *ko e 'uluaki fakataha* means "the first meeting" (in a series, with a second and third to follow).
+*Fuofua*, *fua*, and *'uluaki* can all mean "first." This lesson does not split them into "first ever" and "first in a series."
 
 ### Ordinal numerals
 
-An earlier lesson introduced ordinal numbers: *'uluaki* for "first," and *ko hono* + number (with a definitive accent) for "second" and beyond. This section covers further uses of ordinals.
+An earlier lesson introduced ordinal numbers: *'uluaki* for "first," and *ko hono* + number (with a definitive accent) for "the second" and beyond standing alone.
 
 Ordinal forms function as nouns. To specify what is being counted, add *'o e* + noun:
 
 ::: {.examples}
-*Ko hono tolu 'o e himí.* The third hymn.
+*Ko hono tolu 'o e himí.* The third hymn. (*himi* = hymn)
 
-*Ko e 'aho hongofulu mā taha 'o Sānuali.* The eleventh day of January.
+*Ko e 'aho hongofulu mā taha 'o Sānualí.* The eleventh day of January. (After a noun, the plain number also serves as an ordinal, as in dates.)
 :::
 
-Ordinals also appear as postposed adjectives with names and titles:
+Names and titles take the ordinal after them in the same way:
 
 ::: {.examples}
 *Ko Tupou 'Uluaki.* Tupou the First.
@@ -165,9 +165,9 @@ The interrogative ordinal *fiha* asks "which (in a sequence)":
 
 | Ordinal | Tongan | Example |
 |---|---|---|
-| first | *'uluaki* | *ko e 'uluaki 'aho*<br><span class="translation">the first day</span> |
+| first | *'uluaki* | *ko e 'uluaki 'ahó*<br><span class="translation">the first day</span> |
 | second | *ko hono uá* | *ko hono ua 'o e ta'ú*<br><span class="translation">the second year</span> |
-| third | *ko hono tolú* | *ko hono tolu 'o e tohi*<br><span class="translation">the third book</span> |
+| third | *ko hono tolú* | *ko hono tolu 'o e tohí*<br><span class="translation">the third book</span> |
 | which? | *fiha* | *ko hono fiha?*<br><span class="translation">which one (in order)?</span> |
 
 > *Note:* Tongan also has fraction words based on *vahe* (to divide): *vaheua* means "half" and *vahetolu* means "a third." These are formed by combining *vahe* with the cardinal number. The word *liunga* before a numeral expresses multiplication: *liunga tolu* means "three times as much." You will encounter these in reading, though this lesson does not practise them formally.
@@ -182,10 +182,10 @@ Several expressions built from spatial words extend into the domain of time.
 
 #### *Ki mu'a*: before, ahead, first
 
-The phrase *ki mu'a* means "before" (in time), "ahead," or "first." It appears after the verb or at the end of the clause.
+The phrase *ki mu'a* means "before" (in time), "ahead," or "first." In this lesson it appears after the verb or at the end of the clause.
 
 ::: {.examples}
-*Na'á ku lau 'a e tohí ki mu'a peá u toki foaki ia ma'a Sēmisi.* I read the book first and then gave it to Sēmisi.
+*Na'á ku lau 'a e tohí ki mu'a peá u toki foaki ia ma'a Sēmisi.* I read the book first and then gave it to Sēmisi. (*foaki* = give)
 
 *Na'á ku ha'u au ki mu'a he onó.* I came before six o'clock.
 
@@ -206,7 +206,7 @@ The phrase *ki mu'a* means "before" (in time), "ahead," or "first." It appears a
 
 #### *'Amui*: later on, in the future
 
-*'Amui* means "later on" or "in the future." It sits at the end of the clause.
+*'Amui* means "later on" or "in the future." In these sentences it sits at the end of the clause.
 
 ::: {.examples}
 *'Oku 'i ai ha ngaahi me'a lahi 'e hoko 'amui.* There are many things that will happen in the future.
@@ -216,12 +216,12 @@ The phrase *ki mu'a* means "before" (in time), "ahead," or "first." It appears a
 
 #### *Tōmu'a*: first of all
 
-*Tōmu'a* is a preposed modifier meaning "first of all" or "before anything else." It goes directly before the verb.
+*Tōmu'a* is a preposed modifier meaning "first of all" or "before anything else." In this sense it goes directly before the verb.
 
 ::: {.examples}
 *Té u tōmu'a tala hono koví peá u toki tala hono leleí.* I will first tell its bad side and then tell its good side.
 
-*Tau tōmu'a tokanga'i 'a 'apí.* Before anything else, we should take care of home.
+*Tau tōmu'a tokanga'i 'a 'apí.* Before anything else, let's take care of home. (*tokanga'i* = take care of)
 
 *Te nau tōmu'a ō kinautolu.* They will go first.
 :::
@@ -234,7 +234,7 @@ The phrase *ki mu'a* means "before" (in time), "ahead," or "first." It appears a
 
 | Tongan | Function | English |
 |--------|----------|---------|
-| *talu* | conjunction | since, ever since |
+| *talu* | works like a preposition | since, ever since |
 | *ki mu'a* | time phrase | before, ahead |
 | *ki mui* | time phrase | after, afterward |
 
@@ -250,7 +250,7 @@ The phrase *ki mu'a* means "before" (in time), "ahead," or "first." It appears a
 | *Sune* | month name | June |
 | *Siulai* | month name | July |
 | *'Aokosi* | month name | August |
-| *Sepitema* | month name | September |
+| *Sēpitema* | month name | September |
 | *'Okatopa* | month name | October |
 | *Nōvema* | month name | November |
 | *Tisema* | month name | December |
@@ -267,8 +267,8 @@ The phrase *ki mu'a* means "before" (in time), "ahead," or "first." It appears a
 #### Exercise 1: Translate Tongan to English
 
 1. *Na'á ku ha'u 'i Sānuali.*
-2. *Hilí 'a e lotú pea mau ō ki 'api.*
-3. *Talu 'eku nofo heni 'oku ou fiefia.*
+2. *Hili 'a e lotú pea mau ō ki 'api.*
+3. *Talu 'eku nofo hení 'oku ou fiefia.*
 4. *Ko hono fā 'o e himí.*
 5. *Ko 'emau fuofua fakataha eni.*
 6. *'Oku tau ako mei he kuo hilí.*
@@ -279,17 +279,17 @@ The phrase *ki mu'a* means "before" (in time), "ahead," or "first." It appears a
 2. After the work, we went and ate.
 3. Ever since you came, it has rained.
 4. The first day of March.
-5. We have great hope for the future.
+5. We (including you) have great hope for the future.
 6. What day of the month is this?
 
 #### Exercise 3: Fill in the blank
 
 Choose the correct word or phrase to complete each sentence.
 
-1. *Na'á ku ha'u \_\_\_\_\_ 'Epeleli.* ('i / 'i he)
-2. *\_\_\_\_\_ e ngāué pea nau ō.* (Hilí / Talu)
-3. *Ko e \_\_\_\_\_ tohi eni na'á ku lau.* (fuofua / 'uluaki)
-4. *Talu \_\_\_\_\_ ha'ú mo 'ene momoko.* (ho'o / ho)
+1. *Na'á ku ha'u \_\_\_\_\_ 'Epeleli.* (*'i* / *'i he*)
+2. *\_\_\_\_\_ 'a e ngāué pea nau ō.* (*Hili* / *Talu*)
+3. *Ko e \_\_\_\_\_ tohi eni na'á ku lau.* (*fuofua* / *'amui*)
+4. *Talu \_\_\_\_\_ ha'ú mo 'ene momokó.* (*ho'o* / *ho*)
 
 #### Exercise 4: Match the expression
 
@@ -315,10 +315,10 @@ Match each Tongan expression with its English meaning.
 3. She came before Sione. (use *ki mu'a*)
 4. There are many things that will happen in the future. (use *'amui*)
 5. I read the letter first and then gave it to 'Ana. (use *ki mu'a*)
-6. They will go first. (use *tōmu'a*)
-7. Mele arrived after Sione. (use *ki mui*)
-8. We will find out later on. (use *'amui*)
-9. Get ready ahead of time. (use *ki mu'a*)
+6. They (three or more) will go first. (use *tōmu'a*)
+7. Mele came after Sione. (use *ki mui*)
+8. We (including you) will find out later on. (use *'amui*)
+9. Get ready ahead of time. (to a group; use *ki mu'a*)
 
 ---
 
@@ -328,15 +328,15 @@ Match each Tongan expression with its English meaning.
 
 1. I came in January.
 2. After the prayer service we went home.
-3. Since I have been living here, I am happy.
+3. Since I have been living here, I have been happy.
 4. The fourth hymn.
 5. This is our first meeting.
 6. We learn from the past.
 
 #### Exercise 2
 
-1. *'E foki 'a ia 'i 'Aokosi.*
-2. *Hilí 'a e ngāué pea mau ō 'o kai.*
+1. *'E foki 'a ia 'i 'Aokosi.* (or *Té ne foki 'i 'Aokosi.*)
+2. *Hili 'a e ngāué pea mau ō 'o kai.*
 3. *Talu ho'o ha'ú mo 'ene 'uhá.*
 4. *Ko e 'uluaki 'aho 'o Ma'asi.*
 5. *'Oku tau 'amanaki lelei ki he kaha'ú.*
@@ -345,8 +345,8 @@ Match each Tongan expression with its English meaning.
 #### Exercise 3
 
 1. *'i*. months use *'i* alone, with no article
-2. *Hilí*. "after" an event; *talu* means "since"
-3. *fuofua*. "first" in the sense of "initial," emphasising a first occurrence
+2. *Hili*. "after" an event; *talu* means "since"
+3. *fuofua*. It means “first” before the noun; *'amui* means "later on."
 4. *ho'o*. possessive before the verbal noun *ha'ú* (your coming)
 
 #### Exercise 4
@@ -364,7 +364,7 @@ Match each Tongan expression with its English meaning.
 3. *Na'á ne ha'u ki mu'a 'ia Sione.*
 4. *'Oku 'i ai ha ngaahi me'a lahi 'e hoko 'amui.*
 5. *Na'á ku lau 'a e tohí ki mu'a peá u toki foaki ia ma'a 'Ana.*
-6. *Te nau tōmu'a ō kinautolu.*
-7. *Na'e toki ha'u 'a Mele ki mui 'ia Sione.*
+6. *Te nau tōmu'a ō kinautolu.* (or *Te nau tōmu'a ō.*)
+7. *Na'e toki ha'u 'a Mele ki mui 'ia Sione.* (or *Na'e ha'u 'a Mele ki mui 'ia Sione.*)
 8. *Tau toki 'ilo 'amui.*
 9. *Mou teuteu ki mu'a.*

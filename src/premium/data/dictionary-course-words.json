@@ -517,7 +517,7 @@
       "tongan": "tonu",
       "english": "right, correct, just",
       "part_of_speech": "verb/adjective",
-      "lesson": 29
+      "lesson": 23
     },
     {
       "id": "cw-0075",
@@ -625,18 +625,12 @@
       "lesson": 33
     },
     {
-      "id": "cw-0090",
-      "tongan": "sipinga'aki",
-      "english": "take as a model, use as an example",
-      "part_of_speech": "verb",
-      "lesson": 33
-    },
-    {
       "id": "cw-0091",
       "tongan": "tā'i",
       "english": "hit (something or someone; the -'i form of tā)",
       "part_of_speech": "verb",
-      "lesson": 33
+      "lesson": 33,
+      "found_in": "workbook"
     },
     {
       "id": "cw-0092",
@@ -1329,7 +1323,8 @@
       "tongan": "tefito",
       "english": "main part, root (as in tefito 'o e me'a, principal thing)",
       "part_of_speech": "noun",
-      "lesson": 48
+      "lesson": 48,
+      "found_in": "workbook"
     },
     {
       "id": "cw-0191",
@@ -2299,16 +2294,14 @@
       "tongan": "mākona",
       "english": "full, satisfied (after eating)",
       "part_of_speech": "verb/adjective",
-      "lesson": 24,
-      "found_in": "workbook"
+      "lesson": 50
     },
     {
       "id": "cw-0329",
       "tongan": "fō",
       "english": "wash (clothes)",
       "part_of_speech": "verb",
-      "lesson": 26,
-      "found_in": "workbook"
+      "lesson": 26
     },
     {
       "id": "cw-0331",
@@ -2379,8 +2372,7 @@
       "tongan": "'oange",
       "english": "give or take toward a third person (him, her, them)",
       "part_of_speech": "verb",
-      "lesson": 28,
-      "found_in": "workbook"
+      "lesson": 28
     },
     {
       "id": "cw-0341",
@@ -2403,16 +2395,14 @@
       "tongan": "faka-'Amelika",
       "english": "American; in the American manner",
       "part_of_speech": "adjective/adverb",
-      "lesson": 32,
-      "found_in": "workbook"
+      "lesson": 32
     },
     {
       "id": "cw-0344",
       "tongan": "fakatu'i",
       "english": "kingly, royal; in a kingly manner",
       "part_of_speech": "adjective/adverb",
-      "lesson": 32,
-      "found_in": "workbook"
+      "lesson": 32
     },
     {
       "id": "cw-0345",
@@ -2451,24 +2441,14 @@
       "tongan": "fiemālie",
       "english": "satisfied, content",
       "part_of_speech": "adjective",
-      "lesson": 43,
-      "found_in": "workbook"
+      "lesson": 43
     },
     {
       "id": "cw-0350",
       "tongan": "he'emau",
       "english": "our (exclusive, three or more; 'e-class form after he: in our, by our, from our)",
       "part_of_speech": "possessive pronoun",
-      "lesson": 45,
-      "found_in": "workbook"
-    },
-    {
-      "id": "cw-0351",
-      "tongan": "mafua",
-      "english": "can carry, be capable of carrying",
-      "part_of_speech": "verb",
-      "lesson": 49,
-      "found_in": "workbook"
+      "lesson": 45
     },
     {
       "id": "cw-0352",
@@ -2557,8 +2537,7 @@
       "tongan": "laʻā",
       "english": "sun",
       "part_of_speech": "noun",
-      "lesson": 14,
-      "found_in": "workbook"
+      "lesson": 41
     },
     {
       "id": "cw-0364",

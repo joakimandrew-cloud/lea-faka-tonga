@@ -109,35 +109,40 @@ const REVIEWED_OVERLAPS = [
   {
     owner: 'book-v0296', meaning: 'buy', other: 'add-0026', otherMeaning: 'to sell',
     lesson: 21,
-    lines: { 82: "*'E lava 'e Pita 'o fakatau 'a e me'akái?* Can Pita buy the food?" },
+    lines: { 82: "*'E lava 'e Pita 'o fakatau 'a e me'akaí?* Can Pita buy the food? (*fakatau* = buy)" },
   },
   {
-    owner: 'book-v0662', meaning: 'paper; a sheet of paper', other: 'add-0073', otherMeaning: 'pepper (seasoning)',
+    owner: 'book-v0662', meaning: 'paper', other: 'add-0073', otherMeaning: 'pepper (seasoning)',
     lesson: 46,
     lines: { 121: "*la'i pepa*. a sheet/piece of paper" },
   },
   {
     owner: 'book-v0126', meaning: 'house, building', other: 'cw-0359', otherMeaning: 'restaurant',
     lesson: 6, component: 'fale',
-    lines: { 56: '*fale kai*. cafe, restaurant (lit. "house eat," a building for eating)' },
+    lines: { 53: '*fale kai*. cafe, restaurant (lit. "house eat," a building for eating)' },
   },
   {
     owner: 'book-v0640', meaning: 'collect, gather', other: 'add-0097', otherMeaning: 'to add (numbers)',
     lesson: 26,
-    lines: { 137: "*Na'a nau tānaki 'a e pa'angá ma'a Tēvita.* They collected money for Tēvita." },
+    lines: { 142: "*Na'a nau tānaki 'a e pa'anga ma'a Tēvita.* They collected money for Tēvita." },
   },
   {
     owner: 'book-v0173', meaning: 'read', other: 'add-0102', otherMeaning: 'to count',
     lesson: 10,
     lines: {
-      149: "*Na'á ke lau kau ki he akó?* Did you read about the school?",
-      151: "*Na'á ku lau ha tohi kau ki Tongá.* I read a book about Tonga.",
+      147: "*Na'á ke lau ha tohi kau ki he akó?* Did you read a book about the school?",
+      149: "*Na'á ku lau ha tohi kau ki Tonga.* I read a book about Tonga.",
     },
   },
   {
     owner: 'book-v0175', meaning: 'book; write', other: 'cw-0361', otherMeaning: 'letter (correspondence)',
     lesson: 10,
-    lines: { 151: "*Na'á ku lau ha tohi kau ki Tongá.* I read a book about Tonga." },
+    lines: { 149: "*Na'á ku lau ha tohi kau ki Tonga.* I read a book about Tonga." },
+  },
+  {
+    owner: 'book-v0097', meaning: 'sunny', other: 'cw-0363', otherMeaning: 'sun',
+    lesson: 4,
+    lines: { 104: "*'Oku la'ā he 'ahó ni.* It is sunny today." },
   },
   {
     owner: 'cw-0360', meaning: 'language', other: 'book-v0059', otherMeaning: 'speak',
@@ -147,7 +152,7 @@ const REVIEWED_OVERLAPS = [
   {
     owner: 'book-v0193', meaning: 'month', other: 'cw-0364', otherMeaning: 'moon',
     lesson: 11,
-    lines: { 169: "*'I he māhina feé?* In which month?" },
+    lines: { 175: "*'I he māhina feé?* In which month?" },
   },
   {
     owner: 'book-v0128', meaning: 'town',
@@ -157,18 +162,17 @@ const REVIEWED_OVERLAPS = [
     ],
     lesson: 6,
     lines: {
-      34: "*Na'a mau ngāue 'i kolo.* We worked in town.",
-      86: "*'Oku mau ngāue 'i kolo.* We work in town.",
-      145: "*Na'á ku 'i kolo.* I was in town. (Lit. \"Was-I in town\")",
+      33: "*Na'a mau ngāue 'i kolo.* We worked in town.",
+      83: "*'Oku mau ngāue 'i kolo.* We work in town.",
+      142: "*Na'á ku 'i kolo.* I was in town. (Lit. \"Was-I in town\")",
     },
   },
   {
     owner: 'book-v0141', meaning: 'from', other: 'cw-0367', otherMeaning: 'breadfruit',
     lesson: 7,
     lines: {
-      33: "*Na'á ku ha'u mei Fisi ki Tonga.* I came from Fiji to Tonga.",
       35: "*Na'a mau 'alu mei 'api ki kolo 'aneafi.* We went from home to town yesterday.",
-      211: "*Na'á ke ha'u mei Fisi?* Did you come from Fiji?",
+      213: "*Na'á ke ha'u mei Fisi?* Did you come from Fiji?",
     },
   },
 ]

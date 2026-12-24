@@ -53,14 +53,13 @@ export const F8_1 = {
       key: 'mei-kai',
       cases: [
         theCase(0, [tp('Naʻa mau'), verb('haʻu')], prep('mei'), 'he', 'kolo', 'Naʻa mau haʻu mei he kolo.', 'We came from the town.'),
-        theCase(1, [tp('Naʻá ke')], verb('kai'), 'e', 'mā', 'Naʻá ke kai e mā?', 'Did you eat the bread?'),
       ],
     },
   ],
   alt: [
     'The form depends on which word comes directly before the article.',
     'After *ʻi*, *ki*, *mei*, use *he*: *Té u ʻalu ki he fale.* I will go to the house. *Naʻá ku nofo ʻi he fale kai.* I stayed in the cafeteria. *Naʻa mau haʻu mei he kolo.* We came from the town.',
-    'Elsewhere, except after *ʻe* (Lesson 19), *e* or *ʻa e*: *Naʻá ke kai ʻa e mā?* Did you eat the bread? *ʻOku ou fiemaʻu ʻa e talo.* I want the taro. *Naʻá ke kai e mā?* Did you eat the bread?',
+    'Elsewhere, except after *ʻe* (Lesson 19), *ʻa e*: *Naʻá ke kai ʻa e mā?* Did you eat the bread? *ʻOku ou fiemaʻu ʻa e talo.* I want the taro.',
   ],
 }
 
@@ -70,7 +69,7 @@ export const F8_2 = {
   kind: 'row',
   types: ['add', 'swap'],
   title: 'Three ways to connect a noun to a verb',
-  after: { section: 'the-contrast-ha-vs-e-he', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('talō')) },
+  after: { section: 'the-contrast-ha-vs-e-he', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('talō')) },
   chips: [
     { state: 0, to: 'talo', en: 'Bare noun' },
     { state: 1, to: 'ha talo', en: 'Indefinite article' },

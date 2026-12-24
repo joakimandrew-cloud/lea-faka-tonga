@@ -25,7 +25,7 @@ In some cases the repeated portion shows a vowel change:
 
 | Base word | Reduplicated form | Meaning |
 |---|---|---|
-| *mu'a* (front, n.) | *mu'omu'a* | to go in front |
+| *mu'a* (front, noun) | *mu'omu'a* | to go in front |
 | *mafi* (powerful) | *māfimafi* | almighty |
 
 Fully reduplicated words carry two stresses, one on each half: *kátakáta*, *kéhekéhe*. The main stress falls on the second half, as you would expect from the general rule that the last stress in a word is the principal one.
@@ -43,8 +43,6 @@ The beginning of the word is repeated:
 Notice that *pōpō'uli* shows a vowel change: the repeated *po* becomes *pō*.
 
 #### Partial reduplication: later or middle part repeated
-
-Less common, but worth recognising:
 
 | Base word | Reduplicated form | Meaning |
 |---|---|---|
@@ -81,17 +79,16 @@ Reduplication can strengthen or amplify the meaning:
 |---|---|---|
 | *'uli* (dirty) | *'uli'uli* | black |
 | *kātoa* (all, whole) | *katokatoa* | absolutely all |
-| *fiefia* (to rejoice) | *fiefia* → built from *fia* + *fia* | to rejoice (the word itself is a historical reduplication) |
+| *fia* (the original form of *fie*, want to) | *fiefia* | to rejoice |
 
 ::: {.examples}
-*'Oku 'uli'uli 'a e langi hé.* The sky over there is black.
+*'Oku 'uli'uli 'a e langí.* The sky is black.
 
-*Na'e katokatoa 'a e kau akó.* Absolutely all the students were there.
 :::
 
 #### Moderation
 
-Reduplication can soften or moderate the meaning, expressing "somewhat" or "a little." This is the opposite of intensification, and context or the addition of *pē* (just, only) often signals the moderative sense:
+Reduplication can soften or moderate the meaning, expressing "somewhat" or "a little." This is the opposite of intensification:
 
 | Base word | Reduplicated form | Meaning |
 |---|---|---|
@@ -115,12 +112,12 @@ Some reduplicated forms modify the meaning in ways that go beyond simple intensi
 
 | Base word | Reduplicated form | Meaning |
 |---|---|---|
-| *tapu* (forbidden, sacred) | *toputapu* | sacred (higher register) |
-| *taki* (lead by the hand) | *tataki* | guide |
+| *tapu* (forbidden, sacred) | *toputapu* | sacred |
+| *taki* (lead, especially by the hand) | *tataki* | guide |
 | *moho* (cooked) | *momoho* | ripe |
 | *fili* (choose) | *fifili* | ponder, wonder |
 | *langa* (build) | *lalanga* | weave |
-| *vale* (foolish) | *valevale* | baby (not yet able to think) |
+| *vale* (foolish) | *valevale* | not yet able to think for itself; as a noun, baby |
 | *fanongo* (listen) | *fanongōnongo* | to announce, publish |
 
 These are best learned as vocabulary. The connection between the base word and the reduplicated form is usually visible, but the specific meaning shift is not always predictable.
@@ -143,7 +140,7 @@ Reduplication can turn a word from one part of speech into another. You already 
 ::: {.examples}
 *'Oku luoluo 'a e halá.* The road is full of holes.
 
-*'Oku totototo 'a e langi 'i he efiafí.* The sky is red in the evening.
+*'Oku totototo 'a e langí 'i he efiafí.* The sky is red in the evening.
 :::
 
 **Noun → verb:**
@@ -161,7 +158,7 @@ Reduplication can turn a word from one part of speech into another. You already 
 | *hake* (up) | *hahake* | the east |
 | *hifo* (down) | *hihifo* | the west |
 
-You have seen *hahake* and *hihifo* before as directional terms. They are, in origin, reduplicated forms of the directional particles *hake* and *hifo*.
+*Hahake* and *hihifo* are, in origin, reduplicated forms of the directional particles *hake* and *hifo*.
 
 ---
 
@@ -192,8 +189,6 @@ The effect is often one of moderation or abstraction. *Poto* means "clever" in a
 
 ### Expressive sound devices
 
-Reduplication repeats syllables to modify meaning. Tongan also manipulates vowel length itself as an expressive tool. These devices stretch the sounds of the language to signal intensity, duration, or ceremony.
-
 ---
 
 #### Vowel protraction for superlativeness
@@ -220,7 +215,7 @@ This is different from using *'aupito* (very) or *lahi* (much) as modifiers. Tho
 
 #### Vowel protraction for duration
 
-The same technique expresses extended duration with certain verbs:
+The same technique expresses extended duration with a few words:
 
 ::: {.examples}
 *tu––'u*. to stand for a very long time
@@ -230,21 +225,21 @@ The same technique expresses extended duration with certain verbs:
 
 Here the protracted vowel does not mean "very much standing" but "standing for an extremely long time." The speaker holds the vowel to mirror the length of time being described.
 
-> *Note:* Whether protraction signals superlativeness or duration depends on the word. With adjectives/statives like *lahi* (big) or *si'i* (small), it means extreme degree. With verbs like *nofo* (sit/stay) or *tu'u* (stand), it means prolonged duration.
+> *Note:* Whether protraction signals superlativeness or duration depends on the word. With describing words like *lahi* (big) or *si'i* (small), it means extreme degree. With a few words, such as *nofo* (sit/stay), *tu'u* (stand) and *fuoloa* (long in duration), it means prolonged duration.
 
 ---
 
 #### Ceremonial protraction of the definite article
 
-In formal or respectful speech, the definite article *e* can itself be protracted:
+When thanks are given in a respectful or ceremonial way with *fakafeta'i*, the definite article *e* is often protracted:
 
 ::: {.examples}
 *Fakafeta'i e–– toka kava!* (Ceremonial) Thank you for the kava.
 :::
 
-The word *fakafeta'i* is the respectful form of "thank you," used instead of *mālō* in formal settings. The protracted article *e––* adds weight and ceremony to the expression. The casual equivalent would be *Mālō e ma'u kava!* (Thank you for the kava), with no protraction.
+The word *fakafeta'i* is the respectful form of "thank you," used instead of *mālō* in formal settings. The protracted article *e––* adds weight and ceremony to the expression. The casual equivalent would be *Mālō e ma'u kava!* (Thank you for the kava), with no protraction. *Toka kava* is the respectful word for *ma'u kava*, used in accepting a stick of kava.
 
-This kind of protraction is heard in ceremonial occasions: the arrival of a distinguished visitor, formal gift-giving, or speeches at traditional gatherings. It signals that the speaker is observing protocol, not just making conversation.
+Churchward gives this example for a stick of kava, the customary gift to a visitor on arrival.
 
 ---
 
@@ -270,19 +265,19 @@ These are fixed expressions. They are not built from productive grammar rules. Y
 
 #### Vowel lengthening for emphasis in repeated verbs
 
-A related but distinct device appears when a verb is repeated immediately (with no word between the two occurrences) to express long continuance. The stressed vowel of the verb is lengthened, but not protracted to the extreme degree described above:
+A related but distinct device appears when a verb is repeated immediately (with no word between the two occurrences) to express long continuance. The stressed vowel of the verb is often lengthened, but not protracted to the extreme degree described above:
 
 ::: {.examples}
-*Na'a nau tūli tūli 'o a'u ki he vao.* They chased and chased all the way to the bush.
+*Na'a nau tūli tūli 'o a'u ki he vaó.* They chased and chased all the way to the bush. (*vao* = bush)
 :::
 
-The original verb *tuli* (to chase) has its penultimate vowel *u* lengthened to *ū* when repeated: *tūli tūli*. This lengthening signals that the chasing went on for a long time, not just that it happened twice.
+The original verb *tuli* (to chase) has its second-to-last vowel *u* lengthened to *ū* when repeated: *tūli tūli*. The repetition signals that the chasing went on for a long time, not just that it happened twice; the long vowel adds emphasis.
 
 ::: {.examples}
 *Na'á ne tohi tohi pea 'osi 'a e tohí.* He wrote and wrote until the book was finished.
 :::
 
-Here *tohi* does not show visible lengthening in spelling because its stressed vowel *o* is already short and the lengthening is subtle. The key structural signal is the immediate repetition of the verb.
+Here *tohi* is printed without the lengthening, which is common in a repeated verb but does not always happen. The key structural signal is the immediate repetition of the verb.
 
 The pattern is: repeat the verb with no intervening word, optionally lengthen the stressed vowel, and the meaning shifts from simple repetition to prolonged or exhaustive action.
 
@@ -295,19 +290,19 @@ The pattern is: repeat the verb with no intervening word, optionally lengthen th
 | Tongan | Type | English |
 |--------|------|---------|
 | *katakata* | verb | smile, laugh slightly |
-| *mu'omu'a* | adjective | early, in good time |
-| *mamata* | verb | look at, watch |
+| *mu'omu'a* | verb | be or go in front |
+| *mamata* | verb | look at (with *ki* or *'i*), watch |
 | *pakipaki* | verb | break into many pieces |
-| *vakavakai* | verb | investigate |
+| *vakavakai* | verb | keep on looking |
 | *toputapu* | adjective | sacred, holy |
-| *tataki* | verb | lead, guide |
+| *tataki* | verb | guide |
 | *momoho* | adjective | ripe |
-| *fifili* | verb | hesitate, be uncertain |
+| *fifili* | verb | ponder, wonder (whether) |
 | *fanongōnongo* | verb | announce, publish |
-| *valevale* | adjective | confused, foolish |
-| *fakapotopoto* | verb | be careful, be wise |
-| *fakaalaala* | verb | be alert, be cautious |
-| *fakama'uma'u* | verb | be moderate, be restrained |
+| *valevale* | noun, adjective | baby; not yet able to think for itself |
+| *fakapotopoto* | adjective | sensible, wise |
+| *fakaalaala* | verb | be careful, be cautious |
+| *fakama'uma'u* | verb | restrain oneself |
 | *faka'ai'ai* | verb | encourage |
 | *vao* | noun | bush, outback |
 | *langi* | noun | sky |
@@ -341,7 +336,7 @@ For each reduplicated word, state whether the effect is intensification, moderat
 #### Exercise 3: Translate into English
 
 1. *'Oku māmāfana 'a e tī ko iá.*
-2. *Na'e 'uli'uli 'a e langi 'anepō.*
+2. *Na'e 'uli'uli 'a e langí 'anepō.*
 3. *'Oku fakapotopoto 'a e tangata ko iá.*
 4. *Na'e mokomoko 'a e vaí.*
 5. *'Oku luoluo 'a e hala ki he 'utá.*
@@ -366,7 +361,7 @@ Give the *faka-* + reduplicated form and its meaning.
 4. *hanga* (face) → _____ (meaning: _____)
 5. *ala* (touch) → _____ (meaning: _____)
 
-#### Exercise 6: Complete reduplication or *faka-* + reduplication?
+#### Exercise 6: Which reduplicated form?
 
 Fill in the correct form of the word in brackets.
 
@@ -374,7 +369,7 @@ Fill in the correct form of the word in brackets.
 2. *'Oku \_\_\_\_\_ 'a Sēmisi.* (Sēmisi is wise.) [*poto*]
 3. *Na'e \_\_\_\_\_ 'a e halá.* (The road was full of holes.) [*luo*]
 4. *Na'á ne \_\_\_\_\_ 'a e me'á.* (He estimated the thing.) [*fua*]
-5. *'Oku \_\_\_\_\_ 'a e langi hé.* (The sky over there is black.) [*'uli*]
+5. *'Oku \_\_\_\_\_ 'a e langí.* (The sky is black.) [*'uli*]
 
 #### Exercise 7: Identify the expressive device
 
@@ -382,7 +377,7 @@ For each item, state whether the device is (a) vowel protraction for superlative
 
 1. *la––hi*
 2. *Tue––!*
-3. *Na'á ne tūli tūli 'a e puaká.*
+3. *Na'e kāi kāi pea mākona, pea toe tangi.* (*mākona*: full, satisfied.)
 4. *Fakafeta'i e–– toka kava!*
 5. *no––fo*
 6. *si––'i*
@@ -390,11 +385,11 @@ For each item, state whether the device is (a) vowel protraction for superlative
 
 #### Exercise 8: Transform using vowel protraction or repetition
 
-Rewrite each sentence to express the meaning in parentheses.
+Rewrite each sentence to express the meaning in parentheses. Repeat the verb in item 3; draw out a vowel in the others.
 
 1. *'Oku lahi 'a e falé.* → (The house is absolutely enormous.)
 2. *Na'á ne nofo 'i he kolo ko iá.* → (He stayed in that town for a very long time.)
-3. *Na'a nau kumi 'a e tamasi'í.* → (They searched and searched for the child.)
+3. *Na'a nau kumi 'o 'ilo 'a e tamasi'í.* → (They searched and searched until they found the child.)
 4. *'Oku si'i 'a e me'á.* → (The thing is absolutely tiny.)
 5. *Na'á ne tu'u 'i he hala ko iá.* → (He stood on that road for a very long time.)
 
@@ -427,12 +422,12 @@ Rewrite each sentence to express the meaning in parentheses.
 3. That man is wise.
 4. The water was cool.
 5. The road to the interior is full of holes.
-6. He estimated the time.
+6. He/she estimated the time.
 
 #### Exercise 4
 
 1. *'Oku māmāfana 'a e vaí.*
-2. *'Oku fakapotopoto 'a e fefine ko iá.*
+2. *'Oku fakapotopoto 'a e fefine ko iá.* (or *ko ē*)
 3. *Na'e mokomoko 'a e efiafí.*
 4. *'Oku luoluo 'a e halá.*
 5. *Na'á ne fakafuofua 'a e mamafá.*
@@ -458,7 +453,7 @@ Rewrite each sentence to express the meaning in parentheses.
 
 1. (a) Vowel protraction for superlativeness.
 2. (d) A customary shout (joy/exultation).
-3. (e) Vowel lengthening in a repeated verb (prolonged chasing).
+3. (e) Vowel lengthening in a repeated verb (prolonged eating).
 4. (c) Ceremonial protraction of the definite article.
 5. (b) Vowel protraction for duration (sitting/staying for a very long time).
 6. (a) Vowel protraction for superlativeness (extremely small).
@@ -468,6 +463,6 @@ Rewrite each sentence to express the meaning in parentheses.
 
 1. *'Oku la––hi 'a e falé.*
 2. *Na'á ne no––fo 'i he kolo ko iá.*
-3. *Na'a nau kūmi kūmi 'a e tamasi'í.*
+3. *Na'a nau kūmi kūmi 'o 'ilo 'a e tamasi'í.*
 4. *'Oku si––'i 'a e me'á.*
-5. *Na'á ne tū––'u 'i he hala ko iá.*
+5. *Na'á ne tu––'u 'i he hala ko iá.*

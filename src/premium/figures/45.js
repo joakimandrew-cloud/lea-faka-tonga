@@ -16,25 +16,25 @@ export const F45_1 = {
   kind: 'row',
   types: ['drop', 'add', 'swap'],
   title: 'The pronoun subject becomes a possessive',
-  after: { section: 'pronoun-subjects-become-possessives', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('falé')) },
+  after: { section: 'pronoun-subjects-become-possessives', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('falé')) },
   scenes: [
     {
       key: 'ta',
       tiles: {
         tense: [face('Naʻa', 'tense')],
-        ihe: [face('ʻI he', 'quiet')],
-        pron: [face('mau', 'pronoun', 'pronoun'), face('ʻemau', 'pronoun', 'possessive')],
-        verb: [face('tā', 'verb'), face('tā', 'quiet', 'verbal noun')],
+        ihe: [face('ʻI he', 'quiet'), face('ʻI', 'quiet')],
+        pron: [face('mau', 'pronoun', 'pronoun'), face('heʻemau', 'pronoun', 'possessive')],
+        verb: [face('langa', 'verb'), face('langa', 'quiet', 'verbal noun')],
         obj: [face('ʻa e falé', 'quiet', 'object')],
       },
-      before: { say: 'Naʻa mau tā ʻa e falé.', en: 'We built the house.' },
-      after: { say: 'ʻI he ʻemau tā ʻa e falé', en: 'When we built the house' },
+      before: { say: 'Naʻa mau langa ʻa e falé.', en: 'We built the house.' },
+      after: { say: 'ʻI heʻemau langa ʻa e falé', en: 'When we built the house' },
       states: [
         [['tense', 0], ['pron', 0], ['verb', 0], ['obj', 0]],
         [['GHOST'], ['pron', 0], ['verb', 0], ['obj', 0]],
         [['ihe', 0], ['pron', 0], ['verb', 0], ['obj', 0]],
         [['ihe', 0], ['pron', 0], ['verb', 1], ['obj', 0]],
-        [['ihe', 0], ['pron', 1], ['verb', 1], ['obj', 0]],
+        [['ihe', 1], ['pron', 1], ['verb', 1], ['obj', 0]],
       ],
       beats: [
         { kind: 'drop', tile: 'tense', to: 1 },
@@ -44,15 +44,15 @@ export const F45_1 = {
         { kind: 'en' },
       ],
       alt: [
-        '*Naʻa mau tā ʻa e falé.* We built the house. becomes *ʻI he ʻemau tā ʻa e falé*, when we built the house.',
+        '*Naʻa mau langa ʻa e falé.* We built the house. becomes *ʻI heʻemau langa ʻa e falé*, when we built the house.',
         'When a verb turns into a verbal noun, this kind of pronoun subject moves in front of it as a possessive. The pattern *ʻi he* + possessive + verbal noun creates a clause meaning "when" or "because."',
-        'After *ʻi he*, the possessives *ʻeku* and *ʻene* contract into single forms: *heʻeku*, *heʻene*. The possessives *hoʻo* and *ʻenau* do not contract and remain separate words.',
+        'After *ʻi*, the article *he* and an ʻe-class possessive are written as one word: *heʻeku*, *heʻene*, *heʻenau*, *heʻemau*. There is no *he* before *hoʻo*, which stays a separate word.',
       ],
     },
   ],
 }
 
-function nounScene(key, verb, markText, name, rest, restRole, restLabel, lines) {
+function nounScene(key, verb, markText, name, rest, restRole, restLabel, lines, restAfter = rest) {
   return {
     key,
     tiles: {
@@ -60,14 +60,14 @@ function nounScene(key, verb, markText, name, rest, restRole, restLabel, lines) 
       verb: [face(verb, 'verb'), face(verb, 'quiet', 'verbal noun')],
       mark: [{ text: markText, role: markText === 'ʻa' ? 'focus' : 'quiet', label: '' }],
       name: [face(name, 'noun', 'subject')],
-      rest: [face(rest, restRole, restLabel)],
+      rest: [face(rest, restRole, restLabel), face(restAfter, restRole, restLabel)],
     },
     before: null,
     after: null,
     lines,
     states: [
       [['tense', 0], ['verb', 0], ['mark', 0], ['name', 0], ['rest', 0]],
-      [['tense', 1], ['verb', 1], ['mark', 0], ['name', 0], ['rest', 0]],
+      [['tense', 1], ['verb', 1], ['mark', 0], ['name', 0], ['rest', 1]],
     ],
     beats: [{ kind: 'swap', tile: 'tense', to: 1 }],
     alt: [
@@ -85,14 +85,14 @@ export const F45_2 = {
   title: 'A postposed noun subject passes through unchanged',
   after: { section: 'noun-subjects-stay-the-same', block: b => b.type === 'p' && b.text.startsWith('In both cases') },
   scenes: [
-    nounScene('ana', 'fufulu', 'ʻe', 'ʻAna', 'ʻa e valá', 'quiet', 'object', [
-      { say: 'Naʻe fufulu ʻe ʻAna ʻa e valá.', en: 'ʻAna washed the clothes.' },
-      { say: 'ʻI he fufulu ʻe ʻAna ʻa e valá', en: 'When ʻAna washed the clothes' },
+    nounScene('ana', 'fō', 'ʻe', 'ʻAna', 'ʻa e valá', 'quiet', 'object', [
+      { say: 'Naʻe fō ʻe ʻAna ʻa e valá.', en: 'ʻAna washed the clothes.' },
+      { say: 'ʻI he fō ʻe ʻAna ʻa e valá', en: 'When ʻAna washed the clothes' },
     ]),
     nounScene('semisi', 'ʻalu', 'ʻa', 'Sēmisi', 'ki Fisi', 'place', '', [
       { say: 'Naʻe ʻalu ʻa Sēmisi ki Fisi.', en: 'Sēmisi went to Fiji.' },
-      { say: 'ʻI he ʻalu ʻa Sēmisi ki Fisi', en: 'When Sēmisi went to Fiji' },
-    ]),
+      { say: 'ʻI he ʻalu ʻa Sēmisi ki Fisí', en: 'When Sēmisi went to Fiji' },
+    ], 'ki Fisí'),
   ],
 }
 
@@ -106,7 +106,7 @@ export const F45_3 = {
   lanes: [
     { label: 'Possessive subject in front', forms: ['ʻa e'] },
     { label: 'Postposed or no subject: can switch', forms: ['ʻo e'] },
-    { label: 'Pronoun *au*, postposed or no subject', forms: ['hoku'] },
+    { label: 'Pronoun *au*, no subject named', forms: ['hoku'] },
   ],
   scenes: [
     {
@@ -117,8 +117,8 @@ export const F45_3 = {
           row: [face('ʻi', 'quiet'), face('heʻene', 'pronoun', 'possessive'), face('lau', 'quiet', 'verbal noun'), { slot: true, form: face('ʻa e', 'quiet'), label: 'object' }, face('tohí', 'quiet')],
         },
         {
-          lane: 1, say: 'Té u tokoni ʻi he fufulu ʻo e valá.', en: 'I will help with the washing of the clothes.',
-          row: [face('Té u tokoni ʻi he fufulu', 'quiet'), { slot: true, form: face('ʻo e', 'quiet'), label: 'object' }, face('valá', 'quiet')],
+          lane: 1, say: 'Té u tokoni ʻi he fō ʻo e valá.', en: 'I will help with the washing of the clothes.',
+          row: [face('Té u tokoni ʻi he fō', 'quiet'), { slot: true, form: face('ʻo e', 'quiet'), label: 'object' }, face('valá', 'quiet')],
         },
       ],
     },
@@ -126,16 +126,16 @@ export const F45_3 = {
       key: 'pronoun',
       cases: [
         {
-          lane: 2, say: 'Naʻá ku fiefia ʻi hoku tokoni ʻe Sēmisi.', en: 'I was glad when I was helped by Sēmisi.',
-          row: [face('Naʻá ku fiefia ʻi', 'quiet'), { slot: true, form: face('hoku', 'pronoun'), label: 'object' }, face('tokoni ʻe Sēmisi', 'quiet')],
+          lane: 2, say: 'hoku taki', en: 'my being led (the leading is done to me)',
+          row: [{ slot: true, form: face('hoku', 'pronoun'), label: 'object' }, face('taki', 'quiet', 'verbal noun')],
         },
       ],
     },
   ],
   alt: [
     'With a possessive subject in front: *ʻi heʻene lau ʻa e tohí*, at his reading the book. The object *ʻa e tohi* sits in its original form.',
-    'With a postposed subject or no subject, the object can switch from *ʻa e* to *ʻo e*: *Té u tokoni ʻi he fufulu ʻo e valá.* I will help with the washing of the clothes.',
-    'When the object is a pronoun and the verb has a postposed subject (or no subject), the pronoun changes to a ho-class possessive. The pronoun *au* (me) becomes *hoku*: *Naʻá ku fiefia ʻi hoku tokoni ʻe Sēmisi.* I was glad when I was helped by Sēmisi.',
+    'With a postposed subject or no subject, the object can switch from *ʻa e* to *ʻo e*: *Té u tokoni ʻi he fō ʻo e valá.* I will help with the washing of the clothes.',
+    'When the object is a pronoun and the verb has a postposed subject (or no subject), the pronoun usually changes to a ho-class possessive. The pronoun *au* (me) becomes *hoku*: *hoku taki*, my being led (the leading is done to me).',
   ],
 }
 
@@ -146,7 +146,7 @@ function subjectScene(key, verb, desc, doer, lines) {
       oku: [face('ʻOku', 'tense')],
       verb: [face(verb, 'verb'), face(verb, 'quiet', 'verbal noun')],
       desc: [face(desc, 'particle', 'descriptive word'), face(desc, 'verb', 'adjective')],
-      e: [face('e', 'quiet')],
+      e: [face('ʻa e', 'quiet')],
       doer: [face(doer, 'noun', 'subject'), face(doer, 'quiet', 'doer')],
     },
     before: lines[0],
@@ -184,11 +184,11 @@ export const F45_4 = {
   scenes: [
     subjectScene('seini', 'hiva', 'mālie', 'ʻa Seini', [
       { say: 'ʻOku hiva mālie ʻa Seini.', en: 'Seini sings superbly.' },
-      { say: 'ʻOku mālie e hiva ʻa Seini.', en: "Seini's singing is superb." },
+      { say: 'ʻOku mālie ʻa e hiva ʻa Seini.', en: "Seini's singing is superb." },
     ]),
     subjectScene('tevita', 'ngāue', 'mālohi', 'ʻa Tēvita', [
       { say: 'ʻOku ngāue mālohi ʻa Tēvita.', en: 'Tēvita works hard.' },
-      { say: 'ʻOku mālohi e ngāue ʻa Tēvita.', en: "Tēvita's working is hard." },
+      { say: 'ʻOku mālohi ʻa e ngāue ʻa Tēvita.', en: "Tēvita's working is strong." },
     ]),
   ],
 }
@@ -203,8 +203,8 @@ export const OPENING = {
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
   { to: 'Naʻá ku ofo ʻi heʻene lau ʻa e tohí.', en: 'I was surprised at his reading the book.' },
-  { to: 'ʻI he ʻalu ʻa Sēmisi ki Fisi', en: 'When Sēmisi went to Fiji' },
-  { to: 'Ko e ʻosi pē ʻa e meʻakai, pea nau mālōlō.', en: 'As soon as the food was finished, they rested.' },
+  { to: 'ʻI he ʻalu ʻa Sēmisi ki Fisí', en: 'When Sēmisi went to Fiji' },
+  { to: 'Ko e ʻosi pē ʻa e meʻakaí, pea nau mālōlō.', en: 'As soon as the food was finished, they rested.' },
 ]
 
 export const FIGURES = [F45_1, F45_2, F45_3, F45_4]

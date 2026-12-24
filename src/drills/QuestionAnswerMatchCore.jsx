@@ -3,7 +3,7 @@
  *
  * Question words sit where the answer goes, so a natural answer echoes the
  * slot the question word filled: mei fē? → mei Tonga, 'anefē? → 'aneafi,
- * he fiha? → he fitu, 'i fē? → 'i fale mohe, ki fē? → ki kolo. The drill is
+ * he fihá? → he fitu, 'i fē? → 'i fale mohe, ki fē? → ki kolo. The drill is
  * a click-to-pair matcher: click a question card, then its answer partner.
  * Right pair → both lock green. Wrong pair → quick terracotta flash, both
  * deselect.
@@ -30,15 +30,15 @@ const PAIRS = [
   { q: { id: 'anefe_foki', tongan: 'Naʻá ke foki ʻanefē?' },
     a: { id: 'aneafi_foki', tongan: 'Naʻá ku foki ʻaneafi.' },
     why: 'ʻanefē = "when (past)". It sits after the verb, so a past time word fills the slot: ʻaneafi (yesterday). The verb foki marks this as the partner.' },
-  { q: { id: 'fiha_kamata', tongan: 'Té ke kamata he fiha?' },
+  { q: { id: 'fiha_kamata', tongan: 'Té ke kamata he fihá?' },
     a: { id: 'hefitu', tongan: 'He fitu.' },
-    why: 'he fiha = "at what time". The answer gives a clock number with he: he fitu (at seven).' },
+    why: 'he fihá = "at what time". The answer gives a clock number with he: he fitu (at seven).' },
   { q: { id: 'ife_mohe', tongan: 'Naʻá ke mohe ʻi fē?' },
     a: { id: 'ifalemohe', tongan: 'ʻI fale mohe.' },
     why: 'ʻi fē = "where at". The answer fills the slot with ʻi + a place: ʻi fale mohe (in the dormitory).' },
-  { q: { id: 'fiha_kamata_ako', tongan: 'Te tau kamata ako he fiha?' },
+  { q: { id: 'fiha_kamata_ako', tongan: 'Te tau kamata ako he fihá?' },
     a: { id: 'hevalu', tongan: 'Tau kamata he valu.' },
-    why: 'Another he fiha question. The answer names the clock number: he valu (at eight). It pairs by the kamata ako content, not just the question word.' },
+    why: 'Another he fihá question. The answer names the clock number: he valu (at eight). It pairs by the kamata ako content, not just the question word.' },
   { q: { id: 'anefe_taumai', tongan: 'Naʻá ne tau mai ʻanefē?' },
     a: { id: 'aneafi_taumai', tongan: 'Naʻá ku tau mai ʻaneafi.' },
     why: 'Another ʻanefē question. The verb tau mai (arrive) marks this answer as its partner: ʻaneafi (yesterday).' },

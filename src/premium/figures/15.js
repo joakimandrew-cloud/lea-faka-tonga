@@ -178,10 +178,10 @@ export const F15_4 = {
   kind: 'row',
   types: ['add'],
   title: 'Nothing in the subject slot',
-  after: { section: 'weather-and-impersonal-expressions', block: b => b.type === 'p' && b.text.includes('These are called impersonal verbs') },
+  after: { section: 'weather-and-impersonal-expressions', block: b => b.type === 'p' && b.text.startsWith('There is no person or thing performing') },
   scenes: [
     absentScene('uha', 'Naʻe', 'ʻuha', 'Naʻe ʻuha.', 'It rained.'),
-    absentScene('laa', 'ʻOku', 'lāʻā', 'ʻOku lāʻā.', 'It is sunny.'),
+    absentScene('laa', 'ʻOku', 'laʻā', 'ʻOku laʻā.', 'It is sunny.'),
   ],
 }
 
@@ -207,7 +207,7 @@ export const F15_5 = {
   kind: 'row',
   types: ['move'],
   title: 'The question word slots in',
-  after: { section: 'questions-with-noun-subjects', block: b => b.type === 'p' && b.text.startsWith('In statements, the noun subject follows') },
+  after: { section: 'questions-with-noun-subjects', block: b => b.type === 'p' && b.text.startsWith('In statements, the noun subject usually follows') },
   scenes: [
     questionScene('ana', 'ʻOku', 'nofo', 'ʻa ʻAna', 'ʻi ʻapi', 'ʻi fē', 'ʻOku nofo ʻa ʻAna ʻi ʻapi.', 'ʻAna lives at home.', 'ʻOku nofo ʻi fē ʻa ʻAna?', 'Where does ʻAna live?'),
     questionScene('tevita', 'Naʻe', 'ʻalu', 'ʻa Tēvita', 'ki ʻapi', 'ki fē', 'Naʻe ʻalu ʻa Tēvita ki ʻapi.', 'Tēvita went home.', 'Naʻe ʻalu ki fē ʻa Tēvita?', 'Where did Tēvita go?'),

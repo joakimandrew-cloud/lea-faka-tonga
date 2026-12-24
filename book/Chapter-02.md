@@ -1,12 +1,12 @@
 # Lesson 2: Tense Markers and Pronouns
 
-Building on Lesson 1, this lesson expands the tense marker + pronoun + verb pattern by introducing the remaining three tense markers and the full set of preposed pronoun forms.
+Building on Lesson 1, this lesson expands the tense marker + pronoun + verb pattern by introducing three more tense markers and the main preposed pronoun forms used after a tense marker.
 
 ---
 
 ### Three New Tense Markers
 
-So far, the only tense marker you have seen is *na'a*, which marks the past tense in the pattern: tense marker + pronoun + verb. Tongan has three more tense markers. Each one fills the same opening slot in this pattern. Swap in a different marker and the tense changes; the pronoun and verb stay the same. Later, you will see tense markers appear in other positions within longer sentences, but this core pattern remains the foundation.
+So far, the only tense marker you have used is *na'a*, which marks the past tense in the pattern: tense marker + pronoun + verb. This lesson adds three more. Each one fills the same opening slot in this pattern. Swap in a different marker and the tense changes; the verb stays the same, and so does the pronoun, except "I", which has three forms, depending on the marker (see the three forms for "I" below). Later, you will see tense markers appear in other positions within longer sentences, but this core pattern remains the foundation.
 
 #### Present: *'oku*
 
@@ -21,6 +21,8 @@ So far, the only tense marker you have seen is *na'a*, which marks the past tens
 
 *'Oku ou kai.* I eat. (Something I do regularly, not "I am eating right now.")
 :::
+
+> *Note:* After *'oku*, the word for "I" is *ou*, and after *kuo* or *te* it is *u*; the section on the three forms for "I" below sets out all these forms.
 
 Tongan also has ways to say that an action is happening right now, in progress at this moment ("I am eating" rather than "I eat"), using an extra word before the verb. Those constructions are covered in a later lesson. For now, read *'oku* with an action verb as habitual, and focus on the building blocks of the simple pattern: tense marker + pronoun + verb.
 
@@ -44,7 +46,7 @@ Tongan also has ways to say that an action is happening right now, in progress a
 *Kuó ke kai.* You have eaten.
 :::
 
-*Kuo* marks the perfect tense. Where *na'a* simply places an event in the past, *kuo* tells the listener that a new situation exists. The speaker is drawing attention to the fact that things were not this way before.
+*Kuo* marks the perfect tense. Where *na'a* simply places an event in the past, *kuo* usually tells the listener that a new situation exists. The speaker is drawing attention to the fact that things were not this way before.
 
 Compare:
 
@@ -56,7 +58,7 @@ Compare:
 *Na'á ke mohe.* You slept. (A past event, with no comment on the present.)
 :::
 
-The difference between *kuo* and *na'a* matters. *Na'a* reports that something happened. *Kuo* says that because something happened, the situation is now different. The key question *kuo* answers is: what has changed?
+The difference between *kuo* and *na'a* matters. *Na'a* reports that something happened. *Kuo* usually says that because something happened, the situation is now different. The key question *kuo* answers is: what has changed?
 
 This meaning extends even to ordinary verbs where you might not expect it. Compare these two sentences:
 
@@ -66,6 +68,8 @@ This meaning extends even to ordinary verbs where you might not expect it. Compa
 *Kuo nau mohe.* They have fallen asleep. (They were awake before. Now they are asleep.)
 :::
 
+*Nau* means "they" (three or more); the pronoun section below teaches it.
+
 The *na'a* sentence simply tells you something happened. The *kuo* sentence tells you the situation has changed. The same contrast works with *ha'u* *(come)*:
 
 ::: {.examples}
@@ -74,7 +78,7 @@ The *na'a* sentence simply tells you something happened. The *kuo* sentence tell
 *Kuó u ha'u.* I have arrived. (I was not here before. Now I am here.)
 :::
 
-> *Note:* This contrast extends to descriptive words like *ma'a* *(clean)*. *'Oku ma'a* = it is clean (stating a fact); *Kuo ma'a* = it has become clean, implying it was not clean before. You will work with descriptive words formally in Lesson 3: Descriptive Words, but the principle applies to all uses of *kuo*.
+> *Note:* This contrast extends to descriptive words like *ma'a* *(clean)*. *'Oku ma'a* = it is clean (stating a fact); *Kuo ma'a* = it has become clean, implying it was not clean before. These two sentences have no pronoun: in sentences like these, Tongan often leaves out the pronoun for "he, she, it" when it is clear what is meant (Lesson 15). You will work with descriptive words formally in Lesson 3: Descriptive Words, and there too *kuo* typically adds this changed-state sense.
 
 ---
 
@@ -114,7 +118,7 @@ No other pronoun changes this way. Every other pronoun keeps the same form regar
 
 ### More Pronouns
 
-The previous lesson used two preposed pronouns: *ku*/*ou*/*u* for "I" and *ke* for "you" (one person). Tongan has a full set of preposed pronouns for different persons and numbers.
+The previous lesson used two preposed pronouns: *ku* for "I" and *ke* for "you" (one person). Tongan has a full set of preposed pronouns for different persons and numbers.
 
 #### He, She, It: *ne*
 
@@ -151,12 +155,12 @@ English leaves you to figure out which meaning is intended. Tongan does not. It 
 *Mau* means "we, but not you." This is the **exclusive** form: the speaker and their group are included, but the person or people being addressed are not.
 
 ::: {.examples}
-*Na'a mou kai?* Did you all eat?
+*Na'a mou kai?* Did you eat? (The "you" refers to three or more people.)
 
 *Na'a mau kai.* We ate. (You were not part of it.)
 :::
 
-The question uses *mou* (you all). The answer uses *mau* (we, not including you), because the person asking was not part of the group that ate. This is the student's "we" from the example above.
+The question uses *mou*, referring to a group of three or more that includes the person or people being addressed. The answer uses *mau* (we, not including you), because the person asking was not part of the group that ate. This is the student's "we" from the example above.
 
 *Tau* means "we, and you too." This is the **inclusive** form: the speaker, the person or people being addressed, and anyone else involved are all included.
 
@@ -164,11 +168,11 @@ The question uses *mou* (you all). The answer uses *mau* (we, not including you)
 *'Oku tau hiva.* We sing. (All of us, including you.)
 :::
 
-The choice between *mau* and *tau* always depends on whether the person being addressed is part of the group. A question using *mou* (you all) does not automatically call for *mau* in response. The speaker chooses whichever pronoun fits the situation.
+The choice between *mau* and *tau* always depends on whether the person being addressed is part of the group. A question using *mou* does not automatically call for *mau* in response. The speaker chooses whichever pronoun fits the situation.
 
 #### *Tau* Without a Tense Marker
 
-When *tau* appears with no tense marker before it, it works as an invitation or suggestion.
+When *tau* opens the sentence with no tense marker before it, as in this lesson, it works as an invitation or suggestion.
 
 ::: {.examples}
 *Tau hiva?* Shall we sing?
@@ -184,18 +188,18 @@ This pattern also works with the verb *nofo* *(stay, sit, live)*:
 *Tau ō?* Shall we go?
 :::
 
-> **Note:** The verb *'alu* (go) has a plural form, *ō*, which is used when the subject is more than one person. This book teaches *ō* as the plural form, and Lesson 5: Commands and Emphasis covers it formally alongside *ō mai* (the plural of *ha'u*). In everyday Tongan, however, speakers use *'alu* freely with plural pronouns. *Tau 'alu?* is common and perfectly natural where you would expect *Tau ō?* Churchward treats *ō* as the correct plural form, and you will encounter it in formal speech and writing.
+> **Note:** The verb *'alu* (go) has a plural form, *ō*, which is used when the subject is more than one person. This book teaches *ō* as the plural form, and Lesson 5: Commands and Emphasis covers it formally alongside *ō mai* (the plural of *ha'u*). Churchward lists both *'alu* and *ō* for two or more people and notes that *ō* is usually less abrupt, more polite or friendly, so *Tau 'alu?* is also correct.
 
 #### You (three or more): *mou*
 
 ::: {.examples}
-*Na'a mou kai?* Did you all eat?
+*Na'a mou kai?* Did you eat? (The "you" refers to three or more people.)
 :::
 
-*Mou* means "you" when speaking to three or more people.
+*Mou* is the second-person plural pronoun. It means "you," referring to a contextually understood group of three or more that includes the person or people being addressed. Other members of that group may be elsewhere, and *mou* does not mean everyone present.
 
 ::: {.examples}
-*Te mou hiva.* You all will sing.
+*Te mou hiva.* You will sing. (The "you" refers to three or more people.)
 :::
 
 ---
@@ -207,7 +211,7 @@ Tongan has a separate set of pronouns for exactly two people. English does not m
 | | One | Two | Three or more |
 |---|---|---|---|
 | I / We (exclusive) | *ku, ou, u* | *ma* | *mau* |
-| We (inclusive) | (none) | *ta* | *tau* |
+| We (inclusive) | *te* (see the note after the complete table) | *ta* | *tau* |
 | You | *ke* | *mo* | *mou* |
 | He, she, it / They | *ne* | *na* | *nau* |
 
@@ -223,23 +227,23 @@ The inclusive/exclusive distinction works the same way as the plurals: *ta* incl
 *Té na mohe.* They two will sleep.
 :::
 
-*Ta* without a tense marker works the same way as *tau*:
+*Ta* opening a sentence without a tense marker works the same way as *tau*:
 
 ::: {.examples}
 *Ta hiva?* Shall we (two) sing?
 :::
 
-Inclusive "we" starts at two because it always includes at least the speaker and the listener.
+Inclusive "we" starts at two because it always includes at least the speaker and the listener; the singular slot holds *te*, "one", explained after the complete table.
 
 ---
 
 ### The Complete Pronoun Table
 
-Here is every preposed pronoun in Tongan.
+Here is every preposed pronoun used after a tense marker. (One more form for "I", used as the first word of a sentence, comes in Lesson 51.)
 
 | | Singular | Dual (two) | Plural (three+) |
 |---|---|---|---|
-| I / We (exclusive) | *ku* (past), *ou* (present), *u* (perfect/future) | *ma* | *mau* |
+| I / We (exclusive) | *ku* (after *na'a*), *ou* (after *'oku*), *u* (after *kuo* and *te*) | *ma* | *mau* |
 | We (inclusive) | *te* | *ta* | *tau* |
 | You | *ke* | *mo* | *mou* |
 | He, she, it / They | *ne* | *na* | *nau* |
@@ -254,7 +258,7 @@ Every pronoun fills the same position in this sentence pattern: after the tense 
 
 In the last lesson, you learned that *ke* and *ku* are enclitics, words that lean on the tense marker before them so the two are pronounced as one unit, with stress falling on the second-to-last vowel of the combination. The same applies to every one-syllable pronoun paired with any tense marker.
 
-In Tongan, every vowel is a separate syllable. The pronoun *u* is one syllable. So is *ke*, *ne*, *na*, *ma*, *ta*, and *mo*. But *ou* is two syllables (o-u), because it contains two vowels. Similarly, *mau*, *tau*, *mou*, and *nau* are each two syllables.
+In Tongan, each vowel normally counts as its own syllable. The pronoun *u* is one syllable. So is *ke*, *ne*, *na*, *ma*, *ta*, and *mo*. But *ou* is two syllables (*o-u*), because it contains two vowels. Similarly, *mau*, *tau*, *mou*, and *nau* are each two syllables.
 
 The one-syllable pronouns are all enclitics: they lean on the tense marker and the pair is pronounced as one unit, with the stress landing on the second-to-last vowel of the combination. The two-syllable pronouns stand on their own and do not shift the stress of the tense marker.
 
@@ -288,14 +292,14 @@ As you practice, the stress pattern will become natural. Focus on pronouncing ea
 |--------|----------|---------|
 | *'oku* | present tense marker | marks a present action/state |
 | *te* | future tense marker | marks a future action |
-| *kuo* | perfect tense marker | marks a completed action |
+| *kuo* | perfect tense marker | marks that something has happened, and usually that the situation is now different |
 | *ou* | preposed pronoun: I (after *'oku*) | I |
 | *u* | preposed pronoun: I (after *kuo, te*) | I |
 | *ne* | preposed pronoun: he/she/it | he, she, it |
 | *nau* | preposed pronoun: they (3+) | they |
 | *mau* | preposed pronoun: we exclusive (3+) | we (not you) |
 | *tau* | preposed pronoun: we inclusive (3+) | we (and you) |
-| *mou* | preposed pronoun: you (3+) | you all |
+| *mou* | preposed pronoun: you (3+) | you (three or more) |
 | *ma* | preposed pronoun: we two exclusive | we two (not you) |
 | *ta* | preposed pronoun: we two inclusive | we two (and you) |
 | *mo* | preposed pronoun: you two | you two |
@@ -305,7 +309,7 @@ As you practice, the stress pattern will become natural. Focus on pronouncing ea
 
 | Tongan | Type | English |
 |--------|------|---------|
-| *ō* | verb | go (plural of *'alu*) |
+| *ō* | verb | go (plural of *'alu*, for two or more people) |
 
 ---
 
@@ -331,7 +335,7 @@ As you practice, the stress pattern will become natural. Focus on pronouncing ea
 5. They (three or more) will sing.
 6. I eat.
 7. He has come.
-8. You all (three or more) drank.
+8. You (referring to three or more people) drank.
 
 #### Exercise 3: Fill in the correct form of "I"
 
@@ -353,19 +357,19 @@ Complete each sentence with *ku*, *ou*, or *u*.
 | 3. *tau* | c. they (three+) |
 | 4. *mo* | d. he / she / it |
 | 5. *nau* | e. we (exclusive, three+) |
-| 6. *ta* | f. we two (inclusive) |
-| 7. *na* | g. they two |
-| 8. *ma* | h. we two (exclusive) |
+| 6. *ta* | f. we two (exclusive) |
+| 7. *na* | g. we two (inclusive) |
+| 8. *ma* | h. they two |
 
 #### Exercise 5: Suggestions with *tau* and *ta*
 
 Translate into Tongan.
 
-1. Shall we sing?
-2. Let's eat.
-3. Let's stay.
+1. Shall we sing? (three or more)
+2. Let's eat. (three or more)
+3. Let's stay. (three or more)
 4. Shall we (two) speak?
-5. Shall we go?
+5. Shall we go? (three or more)
 
 #### Exercise 6: Build the sentence
 
@@ -408,12 +412,12 @@ You are given a tense, a pronoun meaning, and a verb. Write the complete Tongan 
 
 #### Exercise 3
 
-1. *ku*
+1. *ku* (*Na'á ku mohe.*)
 2. *ou*
-3. *u*
-4. *u*
+3. *u* (*Té u 'alu.*)
+4. *u* (*Kuó u ha'u.*)
 5. *ou*
-6. *ku*
+6. *ku* (*Na'á ku hiva.*)
 
 #### Exercise 4
 
@@ -422,9 +426,9 @@ You are given a tense, a pronoun meaning, and a verb. Write the complete Tongan 
 3. a
 4. b
 5. c
-6. f
-7. g
-8. h
+6. g
+7. h
+8. f
 
 #### Exercise 5
 
@@ -432,7 +436,7 @@ You are given a tense, a pronoun meaning, and a verb. Write the complete Tongan 
 2. *Tau kai.*
 3. *Tau nofo.*
 4. *Ta lea?*
-5. *Tau 'alu?*
+5. *Tau ō?* (also accepted: *Tau 'alu?*)
 
 #### Exercise 6
 

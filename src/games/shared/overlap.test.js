@@ -31,6 +31,8 @@ describe('key words', () => {
 
   it('reads the source word out of "(plural of x)" and "(from x, ...)"', () => {
     expect(derivedFrom('live together (plural of nofo)')).toEqual(['nofo'])
+    expect(derivedFrom('live together (dual or plural of nofo)')).toEqual(['nofo'])
+    expect(derivedFrom("go (plural of 'alu, for two or more people)")).toEqual(["'alu"])
     expect(derivedFrom("useless (from 'aonga, useful)")).toEqual(["'aonga"])
     expect(derivedFrom('house, building')).toEqual([])
   })
@@ -42,7 +44,7 @@ describe('nofo and the words that overlap its meanings', () => {
 
   it('has the data the report describes', () => {
     expect(nofo.english).toBe('stay, sit, live')
-    expect(others.map(c => c.english)).toEqual(['sit down', 'live, be alive, be well', 'live together (plural of nofo)'])
+    expect(others.map(c => c.english)).toEqual(['sit down', 'live, be alive, be well', 'live together (dual or plural of nofo)'])
   })
 
   it('refuses each of them in both directions', () => {

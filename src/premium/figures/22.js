@@ -40,7 +40,7 @@ export const F22_4 = {
   kind: 'row',
   types: ['add'],
   title: 'Tense marker, pronoun, aspect marker, verb',
-  after: { section: 'all-aspect-markers-together', block: b => b.type === 'table' },
+  after: { section: 'all-the-markers-together', block: b => b.type === 'table' },
   scenes: [
     slotScene('kei', 'ʻOku', 'ou', 'kei', 'feinga', 'pē', 'quiet', 'ʻOku ou kei feinga pē.', 'I am still trying.'),
     slotScene('osi', 'Kuó', 'ne', 'ʻosi', 'ʻalu', null, null, 'Kuó ne ʻosi ʻalu.', 'He has already gone.'),
@@ -55,7 +55,7 @@ export const F22_1 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Which form of *teʻeki*? Look at what comes next',
-  after: { section: 'teeki-ai-not-yet', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('kamata')) },
+  after: { section: 'teeki-ai-not-yet', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('kamata')) },
   lanes: [
     { label: 'Before a pronoun', forms: ['teʻeki te'] },
     { label: 'Before a verb with a noun subject', forms: ['teʻeki'] },
@@ -98,7 +98,7 @@ export const F22_2 = {
   kind: 'fork',
   types: ['fork'],
   title: 'What does *toki* mean here? Look at the time',
-  after: { section: 'toki-just-not-until', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('inu')) },
+  after: { section: 'toki-just-not-until', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('inu')) },
   lanes: [
     { label: 'Recent past: just', forms: ['toki'] },
     { label: 'Delayed future: not until', forms: ['toki'] },
@@ -170,7 +170,7 @@ export const F22_5 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Three times, or the third time? Look for *ko e*',
-  after: { section: 'counting-times-tuo-numeral', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('tolu eni')) },
+  after: { section: 'counting-times-tuo-numeral', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('tolu eni')) },
   lanes: [
     { label: 'No *ko e*: how many times', forms: ['tuʻo tolu'] },
     { label: 'With *ko e*: the Nth time', forms: ['tuʻo tolu'] },
@@ -207,7 +207,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'ʻOkú ne kei fiekaia pē.', en: 'He is still hungry.' },
   { to: 'Kuó ne ʻosi ʻalu.', en: 'He has already gone.' },
-  { to: 'ʻOkú ke fie toe haʻu?', en: 'Do you want to come again?' },
+  { to: 'Naʻá ku toe ʻalu ki kolo.', en: 'I went to town again.' },
 ]
 
 export const FIGURES = [F22_1, F22_2, F22_3, F22_4, F22_5]

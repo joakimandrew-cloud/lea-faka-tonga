@@ -20,10 +20,10 @@ export const F30_1 = {
       tiles: {
         kapau: [face('Kapau', 'quiet', ''), face('ʻo kapau', 'quiet', '')],
         cond: [face('té ke foki,', 'quiet', 'condition'), face('té ke foki.', 'quiet', 'condition')],
-        res: [face('té u kuki.', 'quiet', 'result'), face('Té u kuki', 'quiet', 'result')],
+        res: [face('té u feiʻumu.', 'quiet', 'result'), face('Té u feiʻumu', 'quiet', 'result')],
       },
-      before: { say: 'Kapau té ke foki, té u kuki.', en: "If you return, I'll cook." },
-      after: { say: 'Té u kuki ʻo kapau té ke foki.', en: "I'll cook if you return." },
+      before: { say: 'Kapau té ke foki, té u feiʻumu.', en: "If you return, I'll cook." },
+      after: { say: 'Té u feiʻumu ʻo kapau té ke foki.', en: "I'll cook if you return." },
       states: [
         [['kapau', 0], ['cond', 0], ['res', 0]],
         [['res', 1], ['kapau', 0], ['cond', 1]],
@@ -35,7 +35,7 @@ export const F30_1 = {
         { kind: 'en' },
       ],
       alt: [
-        "*Kapau té ke foki, té u kuki.* If you return, I'll cook. becomes *Té u kuki ʻo kapau té ke foki.* I'll cook if you return.",
+        "*Kapau té ke foki, té u feiʻumu.* If you return, I'll cook. becomes *Té u feiʻumu ʻo kapau té ke foki.* I'll cook if you return.",
         'When the result comes first and the condition follows, *ʻo* is placed before *kapau*.',
       ],
     },
@@ -80,7 +80,7 @@ export const F30_3 = {
   kind: 'fork',
   types: ['fork'],
   title: '*ʻi he* or *ko e ... pē*?',
-  after: { section: 'when-something-happens-i-he-verbal-noun', block: b => b.type === 'p' && b.text.startsWith('Both patterns use') },
+  after: { section: 'when-something-happens-i-he-verbal-noun', block: b => b.type === 'p' && b.text.startsWith('Both patterns often use') },
   lanes: [
     { label: 'Emphasizes a moment in time', forms: ['ʻi he'] },
     { label: 'Emphasizes immediacy', forms: ['ko e ... pē'] },
@@ -94,15 +94,15 @@ export const F30_3 = {
           row: [{ slot: true, form: face('ʻI he', 'quiet') }, face('ʻosi ʻenau hivá,', 'quiet'), face('pea nau mohe.', 'quiet')],
         },
         {
-          lane: 1, say: 'Ko e haʻu pē ʻe Mele, peá u ʻave leva ʻene kato.', en: 'As soon as Mele came, I carried her basket right away.',
-          row: [{ slot: true, form: face('Ko e', 'quiet') }, face('haʻu', 'quiet'), { ...face('pē', 'quiet'), ring: true }, face('ʻe Mele,', 'quiet'), face('peá u ʻave leva ʻene kato.', 'quiet')],
+          lane: 1, say: 'Ko e haʻu pē ʻa Mele, peá u ʻave leva ʻene kato.', en: 'As soon as Mele came, I carried her basket right away.',
+          row: [{ slot: true, form: face('Ko e', 'quiet') }, face('haʻu', 'quiet'), { ...face('pē', 'quiet'), ring: true }, face('ʻa Mele,', 'quiet'), face('peá u ʻave leva ʻene kato.', 'quiet')],
         },
       ],
     },
   ],
   alt: [
     'The *ʻi he* pattern emphasizes a moment in time. *ʻI he ʻosi ʻenau hivá, pea nau mohe.* When they finished singing, they slept.',
-    'The *ko e ... pē* pattern emphasizes immediacy. *Ko e haʻu pē ʻe Mele, peá u ʻave leva ʻene kato.* As soon as Mele came, I carried her basket right away.',
+    'The *ko e ... pē* pattern emphasizes immediacy. *Ko e haʻu pē ʻa Mele, peá u ʻave leva ʻene kato.* As soon as Mele came, I carried her basket right away.',
   ],
 }
 
@@ -140,14 +140,14 @@ export const F30_4 = {
 
 /** The opening row in the hero: a still, with labels. */
 export const OPENING = {
-  row: [face('Kapau', 'quiet', ''), face('té ke foki,', 'quiet', 'condition'), face('té u kuki.', 'quiet', 'result')],
-  say: 'Kapau té ke foki, té u kuki.',
+  row: [face('Kapau', 'quiet', ''), face('té ke foki,', 'quiet', 'condition'), face('té u feiʻumu.', 'quiet', 'result')],
+  say: 'Kapau té ke foki, té u feiʻumu.',
   en: "If you return, I'll cook.",
 }
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
-  { to: 'Té u kuki ʻo kapau té ke foki.', en: "I'll cook if you return." },
+  { to: 'Té u feiʻumu ʻo kapau té ke foki.', en: "I'll cook if you return." },
   { to: 'ʻOkú ne hiva lolotonga ʻoku ou ngāue.', en: 'She sings while I work.' },
   { to: 'Té u ngāue heni kaeʻoua ke nau foki mai.', en: 'I will work here until they come back.' },
 ]

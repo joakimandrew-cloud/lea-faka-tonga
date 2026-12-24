@@ -80,7 +80,7 @@ export const F25_2 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Choosing the right plural marker',
-  after: { section: 'choosing-the-right-plural-marker', block: b => b.type === 'p' && b.text.startsWith('When in doubt') },
+  after: { section: 'choosing-the-right-plural-marker', block: b => b.type === 'p' && b.text.startsWith('Choose by the noun') },
   lanes: [
     { label: 'Anything (the default)', forms: ['ngaahi'] },
     { label: 'People', forms: ['kau'] },
@@ -144,12 +144,12 @@ export const F25_3 = {
           ],
         },
         {
-          lane: 1, say: 'Naʻe ō ʻa e kau tamaikí ki kolo.', en: 'The children went to town.',
+          lane: 1, say: 'Naʻe ō ʻa e fanga tamaikí ki kolo.', en: 'The children went to town.',
           row: [
             face('Naʻe', 'tense'),
             { slot: true, form: face('ō', 'verb'), label: 'verb' },
             face('ʻa', 'focus'),
-            { ...face('e kau tamaikí', 'noun', 'subject'), ring: true },
+            { ...face('e fanga tamaikí', 'noun', 'subject'), ring: true },
             face('ki kolo', 'place'),
           ],
         },
@@ -158,7 +158,7 @@ export const F25_3 = {
   ],
   alt: [
     'Singular, *ʻalu*: *Naʻe ʻalu ʻa Sione ki kolo.* Sione went to town.',
-    'Plural or dual, *ō*: *Naʻe ō ʻa e kau tamaikí ki kolo.* The children went to town.',
+    'Plural or dual, *ō*: *Naʻe ō ʻa e fanga tamaikí ki kolo.* The children went to town.',
   ],
 }
 
@@ -211,7 +211,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'ʻeku ngaahi kató', en: 'my baskets' },
   { to: 'e kau faiakó', en: 'the teachers' },
-  { to: 'Naʻe ō ʻa e kau tamaikí ki kolo.', en: 'The children went to town.' },
+  { to: 'Naʻe ō ʻa e fanga tamaikí ki kolo.', en: 'The children went to town.' },
 ]
 
 export const FIGURES = [F25_1, F25_2, F25_3, F25_4]

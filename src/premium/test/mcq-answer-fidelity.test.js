@@ -73,8 +73,8 @@ test('the actual solved MCQ presentation retains every end-exercise answer', asy
       if (distinct) annotated += 1
     }
 
-    assert.equal(items.length, 293, 'all current end-exercise MCQ item records are exercised')
-    assert.equal(new Set(items.map(item => plainInline(item.correct))).size, 152, 'all 152 distinct established correct-option texts are covered')
+    assert.equal(items.length, 280, 'all current end-exercise MCQ item records are exercised')
+    assert.equal(new Set(items.map(item => plainInline(item.correct))).size, 146, 'all 146 distinct established correct-option texts are covered')
     assert.ok(annotated >= 29, `${annotated} annotated answers retain teaching text beyond the option`)
   })
 })
@@ -84,7 +84,15 @@ test('Quick Practice MCQ answers stay visible without a duplicate answer line', 
     const items = mcqItems(quickPractice)
 
     for (const [index, item] of items.entries()) {
-      assert.equal(plainInline(item.answer), plainInline(item.correct), `${item.id} answer still matches its source option`)
+      // An item with two right options names both in its answer, with a reason (alsoCorrect, 2026-12-24).
+      const twoRight = Boolean(item.alsoCorrect?.length)
+      if (twoRight) {
+        for (const right of [item.correct, ...item.alsoCorrect]) {
+          assert.ok(item.options.includes(right) && item.answer.includes(right), `${item.id} answer names each right option`)
+        }
+      } else {
+        assert.equal(plainInline(item.answer), plainInline(item.correct), `${item.id} answer still matches its source option`)
+      }
       const html = renderToStaticMarkup(React.createElement(McqPresentation, {
         item,
         n: index + 1,
@@ -92,7 +100,7 @@ test('Quick Practice MCQ answers stay visible without a duplicate answer line', 
       }))
       const answer = compact(renderToStaticMarkup(React.createElement(Md, { text: item.answer })))
       assert.ok(compact(html).includes(answer), `${item.id} solved state retains its answer`)
-      assert.doesNotMatch(html, /data-mcq-answer=/, `${item.id} does not duplicate the same answer in a note`)
+      assert.equal(/data-mcq-answer=/.test(html), twoRight, `${item.id} adds an answer line only when it says more than the option`)
     }
 
     assert.equal(items.length, 20, 'all current Quick Practice MCQ items are exercised')

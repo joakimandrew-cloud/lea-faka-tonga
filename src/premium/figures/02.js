@@ -175,7 +175,7 @@ export const F2_4 = {
     { tense: 'You', cells: [
       cell('ke', [L], 'Té ke kai.', 'You will eat.'),
       cell('mo', [L, L], 'ʻOkú mo lea.', 'You two speak.'),
-      cell('mou', [L, L, L], 'Te mou hiva.', 'You all will sing.'),
+      cell('mou', [L, L, L], 'Te mou hiva.', 'You will sing.'),
     ] },
     { tense: 'He, she, it / They', cells: [
       cell('ne', [T], 'Naʻá ne kai.', 'He ate. / She ate.'),

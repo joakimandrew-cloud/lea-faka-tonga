@@ -1,6 +1,6 @@
 # Lesson 15: Noun Subjects
 
-So far, pronouns have filled the subject slot between the tense marker and the verb. This lesson introduces noun subjects (names), which shift to after the verb, require the focus marker *'a*, and bring the tense marker forms *na'e* and *'e* into use.
+So far, pronouns have filled the subject slot between the tense marker and the verb. This lesson introduces noun subjects (names), which shift to after the verb and take the focus marker *'a* when the verb has no object, and explains when to use the tense marker forms *na'e* and *'e*, which you met in Lesson 9: The Negative.
 
 ---
 
@@ -12,19 +12,19 @@ When the subject is a pronoun, it goes between the tense marker and the verb:
 *Na'á ne hiva.* He sang. (Lit. "Past he sing")
 :::
 
-When the subject is a noun (a person's name, for example), it goes after the verb, introduced by the marker *'a*:
+When the subject is a person's name and the verb has no object, it goes after the verb, introduced by the marker *'a*:
 
 ::: {.examples}
 *Na'e hiva 'a Sione.* Sione sang. (Lit. "Past sing focus Sione")
 :::
 
-Three things change when the subject is a noun:
+Three things change when the subject is a person's name:
 
 1. The noun moves after the verb.
 2. The marker *'a* appears before the noun.
-3. The tense marker changes from *na'a* to *na'e*.
+3. In the past and future, the tense marker changes (*na'a* to *na'e*, *te* to *'e*); *'oku* and *kuo* stay the same.
 
-These three changes always happen together. The word order for noun subjects is:
+In the sentences of this lesson, these changes go together. The word order for noun subjects is:
 
 **Tense Marker + Verb + *'a* + Noun Subject**
 
@@ -56,7 +56,7 @@ The word *kolo* means "town." The word *'api* means "home." Both appear frequent
 
 ### Why the tense marker changes: *na'e* and *'e* with noun subjects
 
-You have seen both *na'a* and *na'e* since the first lesson of this book. The rule governing which form to use is now fully clear.
+You have used *na'a* since Lesson 1, and you met *na'e* in Lesson 9: The Negative (Lesson 1 mentioned it in a note). The rule governing which form to use is now fully clear.
 
 Use *na'a* and *te* immediately before a pronoun:
 
@@ -74,7 +74,7 @@ Use *na'e* and *'e* everywhere else, including before a verb followed by a noun 
 *'E lea 'a Mele.* Mele will speak.
 :::
 
-The rule is: *na'a* is used immediately before a pronominal subject, *na'e* in all other cases; and similarly *te* before pronouns, *'e* before nouns.
+The rule is: *na'a* is used immediately before a pronominal subject, *na'e* in all other cases; and similarly *te* immediately before a pronoun, *'e* in all other cases.
 
 The present tense marker *'oku* and the perfect tense marker *kuo* have only one form each. They do not change:
 
@@ -90,13 +90,15 @@ The present tense marker *'oku* and the perfect tense marker *kuo* have only one
 
 When a noun subject is present, the third-person singular pronoun *ne* disappears. You do not say *'okú ne 'alu 'a Sione* with both the pronoun and the noun. The noun subject replaces the pronoun entirely.
 
+*Ne* is also often left out when the verb has no object and it is already clear from the conversation who or what is meant, as in the answer *'Oku 'i kolo.* "He is in town." below (Churchward Ch. 7, §1, Note 1).
+
 | With pronoun | With noun subject |
 |---|---|
 | *'Okú ne 'alu.*<br><span class="translation">He is going.</span> | *'Oku 'alu 'a Sione.*<br><span class="translation">Sione is going.</span> |
 | *Na'á ne mohe.*<br><span class="translation">He slept.</span> | *Na'e mohe 'a Pita.*<br><span class="translation">Pita slept.</span> |
 | *Kuó ne hiva.*<br><span class="translation">He has sung.</span> | *Kuo hiva 'a Tēvita.*<br><span class="translation">Tēvita has sung.</span> |
 
-> *Note:* This pattern applies only to the third person. To say "I went," you always use *na'á ku 'alu*. You cannot replace first-person or second-person pronouns with a noun-subject construction.
+> *Note:* This pattern applies only to the third person. The ordinary way to say "I went" is *na'á ku 'alu*. You cannot replace first-person or second-person pronouns with a noun-subject construction.
 
 ---
 
@@ -123,17 +125,17 @@ The word *puke* means "sick," *fiefia* means "happy," *hela'ia* means "tired," a
 
 ### Weather and impersonal expressions
 
-Some sentences have no subject at all. Weather expressions are the most common type:
+Some sentences have no subject at all. Weather expressions like these are one type:
 
 ::: {.examples}
 *Na'e 'uha.* It rained.
 
-*'Oku lā'ā.* It is sunny.
+*'Oku la'ā.* It is sunny.
 :::
 
-There is no person or thing performing the action. Tongan uses the tense marker plus the verb and nothing else. English requires the word "it" in *it rained* or *it is sunny*, but Tongan has no such requirement. These are called impersonal verbs: verbs without any subject.
+There is no person or thing performing the action. Tongan uses the tense marker plus the verb and nothing else. English requires the word "it" in *it rained* or *it is sunny*, but Tongan has no such requirement. Used this way, they are called impersonal verbs: verbs without any subject.
 
-The word *'uha* is primarily a noun meaning "rain." When used with a tense marker, it functions as a verb: *na'e 'uha* means "it rained" (literally, "rained"). Similarly, *lā'ā* means "sun" as a noun but functions as "it is sunny" with a tense marker. This pattern applies generally to Tongan nouns that refer to weather.
+The word *'uha* is primarily a noun meaning "rain." When used with a tense marker, it functions as a verb: *na'e 'uha* means "it rained" (literally, "rained"). Similarly, *la'ā* means "sun" as a noun but functions as "it is sunny" with a tense marker. Some weather nouns, such as these two, work this way, but it is not a rule for every weather word.
 
 More weather expressions:
 
@@ -147,7 +149,7 @@ The word *vela* means "hot" and *'afua* means "fine, clear" (of weather).
 
 #### Two kinds of verbs
 
-This lesson uses only verbs that take no object (intransitive verbs): *'alu* (go), *mohe* (sleep), *lea* (speak), and descriptive words like *puke* (sick). There is a second kind, the transitive verb, which takes an object: *kai* (eat something), *inu* (drink something). Churchward classifies verbs along two axes (Lesson 11, §1–4):
+This lesson uses only verbs that take no object (intransitive verbs): *'alu* (go), *mohe* (sleep), *lea* (speak), and descriptive words like *puke* (sick). There is a second kind, the transitive verb, which takes an object: *kai* (eat something), *inu* (drink something). These two are also used without an object. Churchward classifies verbs along two axes (Churchward Ch. 11, §1–4):
 
 | | Has a subject | No subject |
 |---|---|---|
@@ -160,7 +162,7 @@ The transitive pattern with noun subjects uses a different marker (*'e* instead 
 
 ### Questions with noun subjects
 
-When you ask a question about a noun subject, the interrogative word goes between the verb and the noun subject:
+When you ask a *fē* question (*'i fē*, *ki fē*) about a noun subject, the question word usually goes between the verb and the noun subject:
 
 ::: {.examples}
 *'Oku lele ki fē 'a Mele?* Where is Mele running to?
@@ -168,14 +170,14 @@ When you ask a question about a noun subject, the interrogative word goes betwee
 *Na'e mohe 'i fē 'a Pita?* Where did Pita sleep?
 :::
 
-In statements, the noun subject follows the verb directly, and other phrases come after the subject. In questions, the question word slots in between the verb and the noun subject, pushing the subject to the end:
+In statements, the noun subject usually follows the verb directly, and other phrases come after the subject. In these *fē* questions, the question word usually slots in between the verb and the noun subject, pushing the subject to the end. (*'Afē* and *'anefē* may also come after the subject.)
 
 | Statement | Question |
 |---|---|
 | *'Oku nofo 'a 'Ana 'i 'api.*<br><span class="translation">'Ana lives at home.</span> | *'Oku nofo 'i fē 'a 'Ana?*<br><span class="translation">Where does 'Ana live?</span> |
 | *Na'e 'alu 'a Tēvita ki 'api.*<br><span class="translation">Tēvita went home.</span> | *Na'e 'alu ki fē 'a Tēvita?*<br><span class="translation">Where did Tēvita go?</span> |
 
-This same principle applies to the predicate locational pattern you already know. With a pronoun, you say *'okú ne 'i fē?* (where is he?). With a noun subject:
+This same principle applies to the pattern you already know for saying where someone is. With a pronoun, you say *'okú ne 'i fē?* (where is he?). With a noun subject:
 
 ::: {.examples}
 *'Oku 'i fē 'a Sione?* Where is Sione?
@@ -207,7 +209,7 @@ With pronoun subjects, negation uses *'ikai te* before the pronoun:
 *Na'e 'ikai té u 'alu.* I did not go.
 :::
 
-With noun subjects, negation uses *'ikai ke* instead:
+With noun subjects, negation generally uses *'ikai ke* instead:
 
 ::: {.examples}
 *Na'e 'ikai ke 'alu 'a Sione.* Sione did not go.
@@ -215,7 +217,7 @@ With noun subjects, negation uses *'ikai ke* instead:
 *'Oku 'ikai ke puke 'a Pita.* Pita is not sick.
 :::
 
-The key distinction: noun subjects require *'ikai ke*, not *'ikai te*. The contrast:
+The key distinction: noun subjects generally take *'ikai ke*, never *'ikai te*. The contrast:
 
 | | Pronoun subject | Noun subject |
 |---|---|---|
@@ -227,7 +229,7 @@ The key distinction: noun subjects require *'ikai ke*, not *'ikai te*. The contr
 
 ### The full pattern
 
-Here is the complete set of forms for a single verb (*'alu*, go) comparing pronoun and noun subjects across all four tenses:
+Here are the forms you have met so far for a single verb (*'alu*, go) comparing pronoun and noun subjects across all four tenses:
 
 | Tense | Pronoun subject (3sg) | Noun subject |
 |---|---|---|
@@ -244,7 +246,7 @@ Here is the complete set of forms for a single verb (*'alu*, go) comparing prono
 
 | Tongan | Function | English |
 |--------|----------|---------|
-| *'a* | focus marker (formalized) | marks noun closest to the verb |
+| *'a* | focus marker (formalized) | marks the noun closest in thought to the verb's action |
 
 ---
 
@@ -258,7 +260,7 @@ Here is the complete set of forms for a single verb (*'alu*, go) comparing prono
 4. *Kuo ha'u 'a Tēvita.*
 5. *Na'e lele 'a Kepu.*
 6. *Na'e 'uha 'anepō.*
-7. *'Oku lā'ā he 'aho ni.*
+7. *'Oku la'ā he 'ahó ni.*
 
 #### Exercise 2: Rewrite each sentence using the noun subject given in parentheses. Remove the pronoun and change the tense marker if needed
 
@@ -274,9 +276,8 @@ Here is the complete set of forms for a single verb (*'alu*, go) comparing prono
 1. Mele is singing.
 2. Pita went to town.
 3. Tēvita has arrived.
-4. It rained yesterday.
-5. It is sunny today.
-6. Kepu slept at home.
+4. It is sunny today.
+5. Kepu slept at home.
 
 #### Exercise 4: Translate the questions and answers into English
 
@@ -330,9 +331,8 @@ Here is the complete set of forms for a single verb (*'alu*, go) comparing prono
 1. *'Oku hiva 'a Mele.*
 2. *Na'e 'alu 'a Pita ki kolo.*
 3. *Kuo ha'u 'a Tēvita.*
-4. *Na'e 'uha 'aneafi.*
-5. *'Oku lā'ā he 'aho ni.*
-6. *Na'e mohe 'a Kepu 'i 'api.*
+4. *'Oku la'ā he 'ahó ni.*
+5. *Na'e mohe 'a Kepu 'i 'api.*
 
 #### Exercise 4
 
@@ -353,7 +353,7 @@ Here is the complete set of forms for a single verb (*'alu*, go) comparing prono
 #### Exercise 6
 
 1. *Na'e 'uha 'anepō.*
-2. *'Oku lā'ā he 'aho ni.*
+2. *'Oku la'ā he 'ahó ni.*
 3. *'E vela 'aupito 'apongipongi.*
 4. *'Oku hela'ia 'a Siale.*
 5. *Na'e 'ita 'a Seini.*

@@ -14,16 +14,9 @@ import {
   writeExerciseSnapshot,
 } from '../../lib/exercise-progress.js'
 import { activeSourceFeedbackFor, genericMcqHint } from '../../lib/exercise-feedback.js'
+import { isRightOption, rightPick } from '../../../lib/exercise-marking.js'
+import { MatchingItems } from './MatchingItems.jsx'
 import '../../styles/exercise-feedback.css'
-
-function shuffle(items) {
-  const next = [...items]
-  for (let index = next.length - 1; index > 0; index -= 1) {
-    const other = Math.floor(Math.random() * (index + 1))
-    ;[next[index], next[other]] = [next[other], next[index]]
-  }
-  return next
-}
 
 function BlankSlot({ fill }) {
   return (
@@ -73,8 +66,9 @@ export function SourceFeedback({ feedback }) {
 }
 
 export function McqPresentation({ item, n, tries = [], onPick = () => {}, feedback = null, announce = false }) {
-  const solved = tries.includes(item.correct)
-  const showAnswer = solved && item.answer && plainInline(item.answer) !== plainInline(item.correct)
+  const picked = rightPick(item, tries)
+  const solved = picked !== null
+  const showAnswer = solved && item.answer && plainInline(item.answer) !== plainInline(picked)
   const wrongDetail = feedback?.message || genericMcqHint(item)
   const verdictAnnouncement = solved
     ? (feedback?.correct ? `Correct: ${plainInline(feedback.correct)}.` : 'Correct.')
@@ -86,11 +80,11 @@ export function McqPresentation({ item, n, tries = [], onPick = () => {}, feedba
     <li className={`xi ${solved ? (tries.length === 1 ? 'is-right' : 'is-late') : ''}`}>
       <span className="xi-n">{n}</span>
       <div className="xi-main">
-        <p className="xi-prompt"><Prompt text={item.prompt} fill={solved ? item.correct : null} /></p>
+        <p className="xi-prompt"><Prompt text={item.prompt} fill={picked} /></p>
         <div className="xi-opts">
           {item.options.map(o => {
-            const wrong = tries.includes(o) && o !== item.correct
-            const right = solved && o === item.correct
+            const wrong = tries.includes(o) && !isRightOption(item, o)
+            const right = o === picked
             return (
               <button key={o} className={`opt ${wrong ? 'is-wrong' : ''} ${right ? 'is-right' : ''}`} onClick={() => onPick(o)} disabled={solved && !right} aria-pressed={right || wrong}>
                 <Md text={o} />
@@ -122,7 +116,7 @@ export function McqPresentation({ item, n, tries = [], onPick = () => {}, feedba
 }
 
 function McqItem({ ex, item, n, tries, activeItemId, onInteract, onTriesChange }) {
-  const solved = tries.includes(item.correct)
+  const solved = rightPick(item, tries) !== null
   const pick = (o) => {
     if (solved || tries.includes(o)) return
     const next = [...tries, o]
@@ -164,77 +158,6 @@ function RevealItem({ item, n, record, onChange }) {
       </div>
       <span className="xi-mark" aria-hidden="true">{self === true ? '✓' : ''}</span>
     </li>
-  )
-}
-
-function MatchingItems({ items, matchedIds, onChange }) {
-  const [rights, setRights] = useState(() => shuffle(items.map(item => ({ id: item.id, answer: item.answer }))))
-  const [selected, setSelected] = useState(null)
-  const [wrong, setWrong] = useState(null)
-  const matched = useMemo(() => new Set(matchedIds), [matchedIds])
-
-  const chooseLeft = (id) => {
-    if (matched.has(id)) return
-    setWrong(null)
-    setSelected(value => value === id ? null : id)
-  }
-  const chooseRight = (id) => {
-    if (!selected || matched.has(id)) return
-    if (selected === id) {
-      const next = new Set(matched).add(id)
-      setSelected(null)
-      setWrong(null)
-      onChange([...next])
-    } else {
-      setWrong(id)
-      setSelected(null)
-    }
-  }
-  const reset = () => {
-    setSelected(null)
-    setWrong(null)
-    setRights(shuffle(items.map(item => ({ id: item.id, answer: item.answer }))))
-    onChange([])
-  }
-
-  return (
-    <div className="match">
-      <div className="match-head">
-        <span role="status">{matched.size} of {items.length} matched</span>
-        <button type="button" onClick={reset}>Reset</button>
-      </div>
-      <div className="match-grid">
-        <div>
-          {items.map(item => (
-            <button
-              type="button"
-              key={item.id}
-              disabled={matched.has(item.id)}
-              aria-pressed={selected === item.id}
-              className={`match-cell ${selected === item.id ? 'is-selected' : ''} ${matched.has(item.id) ? 'is-matched' : ''}`}
-              onClick={() => chooseLeft(item.id)}
-            >
-              <Md text={item.prompt} />
-            </button>
-          ))}
-        </div>
-        <div>
-          {rights.map(item => (
-            <button
-              type="button"
-              key={item.id}
-              disabled={matched.has(item.id)}
-              className={`match-cell ${matched.has(item.id) ? 'is-matched' : ''} ${wrong === item.id ? 'is-wrong' : ''}`}
-              onClick={() => chooseRight(item.id)}
-              onAnimationEnd={() => { if (wrong === item.id) setWrong(null) }}
-            >
-              <Md text={item.answer} />
-            </button>
-          ))}
-        </div>
-      </div>
-      {matched.size === items.length && <p className="match-done">All matched.</p>}
-    </div>
   )
 }
 

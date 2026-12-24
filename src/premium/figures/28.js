@@ -18,9 +18,9 @@ export const F28_1 = {
     {
       key: 'book',
       cases: [
-        { particle: 'mai', dirText: 'toward me', from: 'listener', to: 'speaker', say: 'ʻOmi mai e tohí.', en: 'Bring me the book.' },
-        { particle: 'atu', dirText: 'toward you', from: 'speaker', to: 'listener', say: 'Té u ʻoatu e tohí.', en: 'I will give you the book.' },
-        { particle: 'ange', dirText: 'toward him/her/them', from: 'listener', to: 'third', say: 'Tuku ange e tohí.', en: 'Leave the book for him/her.' },
+        { particle: 'mai', dirText: 'toward me', from: 'listener', to: 'speaker', say: 'ʻOmai ʻa e tohí.', en: 'Bring me the book.' },
+        { particle: 'atu', dirText: 'toward you', from: 'speaker', to: 'listener', say: 'Té u ʻoatu ʻa e tohí.', en: 'I will give you the book.' },
+        { particle: 'ange', dirText: 'toward him/her/them', from: 'listener', to: 'third', say: 'ʻOange ʻa e tohí.', en: 'Give him/her the book.' },
       ],
     },
     {
@@ -33,9 +33,9 @@ export const F28_1 = {
     },
   ],
   alt: [
-    '*mai*, toward me: *ʻOmi mai e tohí.* Bring me the book. *Foki mai!* Come back! (toward me)',
-    '*atu*, away from the speaker, often toward the person being addressed: *Té u ʻoatu e tohí.* I will give you the book. *ʻAlu atu!* Go away! (away from me)',
-    '*ange*, toward someone who is neither the speaker nor the listener: *Tuku ange e tohí.* Leave the book for him/her. *Tala ange ke haʻu!* Tell him/her to come!',
+    '*mai*, toward me: *ʻOmai ʻa e tohí.* Bring me the book. *Foki mai!* Come back! (toward me)',
+    '*atu*, away from the speaker, often toward the person being addressed: *Té u ʻoatu ʻa e tohí.* I will give you the book. *ʻAlu atu!* Go away! (away from me)',
+    '*ange*, toward someone who is neither the speaker nor the listener: *ʻOange ʻa e tohí.* Give him/her the book. *Tala ange ke haʻu!* Tell him/her to come!',
   ],
 }
 
@@ -99,8 +99,8 @@ export const F28_3 = {
   title: 'Where the particle sits',
   after: { section: 'combining-directional-particles-with-other-grammar', block: b => b.type === 'p' && b.text.startsWith('Pattern:') },
   scenes: [
-    placeScene('hifo', 'Naʻa', 'mau', 'lele', 'hifo', 'ki tahí', 'Naʻa mau lele hifo ki tahí.', 'We ran down to the sea.'),
-    placeScene('holo', 'ʻOkú', 'na', 'ʻalu', 'holo', 'ʻi he koló', 'ʻOkú na ʻalu holo ʻi he koló.', 'They (two) are going around in the village.'),
+    placeScene('hifo', 'Naʻa', 'mau', 'lele', 'hifo', 'ki tahi', 'Naʻa mau lele hifo ki tahi.', 'We ran down to the sea.'),
+    placeScene('holo', 'ʻOkú', 'na', 'ō', 'holo', 'ʻi he koló', 'ʻOkú na ō holo ʻi he koló.', 'They (two) are going around in the village.'),
   ],
 }
 

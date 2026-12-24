@@ -13,7 +13,7 @@ export const F16_1 = {
   types: ['swap'],
   title: 'In both, *ʻa* marks the subject',
   after: { section: 'noun-subjects-in-equational-sentences-the-focus-marker-a', block: b => b.type === 'p' && b.text.includes('In both cases') },
-  // Two scenes: the book's two rows, with Lātū and with ʻOfa.
+  // Two scenes: the book's two rows, with Lātu and with ʻOfa.
   scenes: [
     {
       key: 'latu',
@@ -21,13 +21,13 @@ export const F16_1 = {
         front: [face('ʻOku', 'tense'), face('Ko e', 'quiet')],
         pred: [face('fiefia', 'verb', 'adjective'), face('tamasiʻi fiefia', 'quiet', 'noun phrase')],
         focus: [face('ʻa', 'focus')],
-        noun: [face('Lātū', 'noun')],
+        noun: [face('Lātu', 'noun')],
       },
       before: null,
       after: null,
       lines: [
-        { say: 'ʻOku fiefia ʻa Lātū.', en: 'Lātū is happy.' },
-        { say: 'Ko e tamasiʻi fiefia ʻa Lātū.', en: 'Lātū is a happy boy.' },
+        { say: 'ʻOku fiefia ʻa Lātu.', en: 'Lātu is happy.' },
+        { say: 'Ko e tamasiʻi fiefia ʻa Lātu.', en: 'Lātu is a happy boy.' },
       ],
       states: [
         [['front', 0], ['pred', 0], ['focus', 0], ['noun', 0]],
@@ -35,8 +35,8 @@ export const F16_1 = {
       ],
       beats: [{ kind: 'swap', tile: ['front', 'pred'], to: 1 }],
       alt: [
-        '*ʻOku fiefia ʻa Lātū.* Lātū is happy.',
-        '*Ko e tamasiʻi fiefia ʻa Lātū.* Lātū is a happy boy.',
+        '*ʻOku fiefia ʻa Lātu.* Lātu is happy.',
+        '*Ko e tamasiʻi fiefia ʻa Lātu.* Lātu is a happy boy.',
         'In both cases, *ʻa* marks the subject. The difference is the sentence type: one is verbal (using a tense marker), the other is equational (using *ko*).',
       ],
     },
@@ -145,9 +145,9 @@ export const F16_3 = {
   kind: 'row',
   types: ['move', 'add'],
   title: 'Placing the subject first',
-  after: { section: 'subject-first-word-order-for-emphasis', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('Lisiate ko e faiako')) },
+  after: { section: 'subject-first-word-order-for-emphasis', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Lisiate ko e faiako')) },
   scenes: [
-    subjectFirstScene('lisiate', 'faiako', 'Lisiate', 'Ko e faiako ʻa Lisiate.', 'Lisiate is the teacher.', 'Ko Lisiate ko e faiako.', 'Lisiate is the teacher. (emphasis: Lisiate, and no one else)'),
+    subjectFirstScene('lisiate', 'faiako', 'Lisiate', 'Ko e faiako ʻa Lisiate.', 'Lisiate is a teacher.', 'Ko Lisiate ko e faiako.', 'Lisiate is a teacher. (emphasis: Lisiate, and no one else)'),
     subjectFirstScene('peau', 'tangata mālohi', 'Peau', 'Ko e tangata mālohi ʻa Peau.', 'Peau is a strong man.', 'Ko Peau ko e tangata mālohi.', 'Peau is a strong man.'),
   ],
 }
@@ -202,14 +202,14 @@ export const F16_4 = {
 export const OPENING = {
   row: [face('Ko e', 'quiet'), face('faiako', 'quiet', 'predicate'), face('ʻa', 'focus'), face('Lisiate', 'noun')],
   say: 'Ko e faiako ʻa Lisiate.',
-  en: 'Lisiate is the teacher.',
+  en: 'Lisiate is a teacher.',
 }
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
   { to: 'Ko e tangata ngāue ʻa Mafi.', en: 'Mafi is a worker.' },
   { to: 'Ko e tangata ngāue au.', en: 'I am a worker.' },
-  { to: 'Ko Lisiate ko e faiako.', en: 'Lisiate is the teacher. (emphasis: Lisiate, and no one else)' },
+  { to: 'Ko Lisiate ko e faiako.', en: 'Lisiate is a teacher. (emphasis: Lisiate, and no one else)' },
 ]
 
 export const FIGURES = [F16_1, F16_2, F16_3, F16_4]

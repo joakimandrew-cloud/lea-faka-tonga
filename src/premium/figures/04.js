@@ -181,13 +181,13 @@ export const F4_5 = {
       key: 'tonight',
       cases: [
         tonightCase(0, 'ʻapō', 'time word', 'Té ta ʻalu ʻapō.', 'We will go tonight.'),
-        tonightCase(1, 'he poó ni', 'time expression', 'Té ta ʻalu he poó ni.', 'We are going tonight.'),
+        tonightCase(1, 'he poó ni', 'time expression', 'Té ta ʻalu he poó ni.', 'We will go tonight.'),
       ],
     },
   ],
   alt: [
     'While the sun is still up: *Té ta ʻalu ʻapō.* We will go tonight.',
-    'After dark: *Té ta ʻalu he poó ni.* We are going tonight.',
+    'After dark: *Té ta ʻalu he poó ni.* We will go tonight.',
   ],
 }
 
@@ -197,32 +197,29 @@ export const F4_6 = {
   kind: 'row',
   types: ['add'],
   title: 'Each element keeps its own position',
-  after: { section: 'where-time-words-go', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('inu vai lahi')) },
+  after: { section: 'where-time-words-go', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('kai mā lahi')) },
   scenes: [
     {
       key: 'stack',
       tiles: {
-        start: [face('Naʻa mau', 'tense', 'tense + pronoun')],
-        faa: [face('faʻa', 'particle', 'modifier')],
-        verb: [face('inu vai', 'verb', 'compound')],
+        start: [face('Naʻá ku', 'tense', 'tense + pronoun')],
+        verb: [face('kai mā', 'verb', 'compound')],
         mod: [face('lahi ʻaupito', 'particle', 'modifier, intensifier')],
-        time: [face('ʻanepō', 'quiet', 'time word')],
+        time: [face('ʻaneafi', 'quiet', 'time word')],
       },
       before: null,
-      after: { say: 'Naʻa mau faʻa inu vai lahi ʻaupito ʻanepō.', en: 'We often drank a great deal of water last night.' },
+      after: { say: 'Naʻá ku kai mā lahi ʻaupito ʻaneafi.', en: 'I ate a great deal of bread yesterday.' },
       states: [
         [['start', 0], ['verb', 0]],
-        [['start', 0], ['faa', 0], ['verb', 0]],
-        [['start', 0], ['faa', 0], ['verb', 0], ['mod', 0]],
-        [['start', 0], ['faa', 0], ['verb', 0], ['mod', 0], ['time', 0]],
+        [['start', 0], ['verb', 0], ['mod', 0]],
+        [['start', 0], ['verb', 0], ['mod', 0], ['time', 0]],
       ],
       beats: [
-        { kind: 'add', tile: 'faa', to: 1 },
-        { kind: 'add', tile: 'mod', to: 2 },
-        { kind: 'add', tile: 'time', to: 3 },
+        { kind: 'add', tile: 'mod', to: 1 },
+        { kind: 'add', tile: 'time', to: 2 },
         { kind: 'en' },
       ],
-      alt: ['*Naʻa mau faʻa inu vai lahi ʻaupito ʻanepō.* We often drank a great deal of water last night. Each element keeps its own position. The time word goes last.'],
+      alt: ['*Naʻá ku kai mā lahi ʻaupito ʻaneafi.* I ate a great deal of bread yesterday. Each element keeps its own position. The time word goes last.'],
     },
   ],
 }

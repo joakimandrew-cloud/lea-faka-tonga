@@ -62,7 +62,6 @@ test('household lookups reach the same meaning from English, marked Tongan and e
   }
   assert.equal(search('garbage').matches[0].id, 'add-0095')
   assert.equal(index.englishBySlug.get('garbage').entries[0].id, 'add-0095')
-  assert.ok(ids(search('soft').partial).includes('book-v0212'))
 })
 
 test('one English towel page links to both independently supported spellings', () => {
@@ -89,7 +88,7 @@ test('koa and kī share addresses with lesson words while keeping pronunciation 
   }
   for (const [slug, lessonId, form, lesson, lines, addition] of [
     ['koa', 'book-v0475', 'koā', 38, [197], 'add-0076'],
-    ['ki', 'book-v0138', 'ki', 7, [33, 35, 167], 'add-0087'],
+    ['ki', 'book-v0138', 'ki', 7, [35, 169, 187], 'add-0087'],
   ]) {
     const rows = index.pageBySlug.get(slug).entries
     assert.deepEqual(ids(rows), [lessonId, addition])

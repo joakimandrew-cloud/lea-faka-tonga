@@ -11,22 +11,22 @@ You have already seen how a prefix changes a word's meaning, as with *faka-*. Th
 When *ta'e-* appears before a noun, it means "without" that thing.
 
 ::: {.examples}
-*Na'e 'alu ta'e su 'a Maikolo.* Maikolo went without shoes.
+*Na'e 'alu ta'e sū 'a Maikolo.* Maikolo went without shoes.
 
 *'Oku ngāue ta'e totongi 'a Sēmisi.* Sēmisi is working without pay.
 :::
 
-Here *su* *(shoes)* and *totongi* *(pay)* are the nouns being negated. The phrase *ta'e su* means "without shoes" and *ta'e totongi* means "without pay." The rest of the sentence keeps its normal word order.
+Here *sū* *(shoes)* and *totongi* *(pay)* are the nouns being negated. The phrase *ta'e sū* means "without shoes" and *ta'e totongi* means "without pay." The rest of the sentence keeps its normal word order.
 
 #### Before verbs and adjectives: "un-," "not"
 
-When *ta'e-* appears before a verb or adjective, it creates the opposite meaning, like English "un-" or "in-."
+When *ta'e-* appears before a verb or adjective, it makes the word negative, like English "un-," "in-," or "not."
 
 | Base word | With *ta'e-* |
 |---|---|
 | *fe'unga* *(suitable)* | *ta'e fe'unga* *(unsuitable)* |
 | *mahino* *(clear)* | *ta'e mahino* *(unclear, unintelligible)* |
-| *totonu* *(correct)* | *ta'e totonu* *(incorrect)* |
+| *totonu* *(right, proper)* | *ta'e totonu* *(wrong, improper)* |
 | *'ofa* *(loving, kind)* | *ta'e 'ofa* *(unkind)* |
 | *tokanga* *(attentive)* | *ta'e tokanga* *(careless, inattentive)* |
 
@@ -42,12 +42,12 @@ When *ta'e-* + adjective follows a noun, it works as a postposed modifier:
 *Ko e tangata ta'e 'ofa mo'oni 'a Tēvita.* Tēvita is a truly unkind man.
 :::
 
-Here *mo'oni* *(truly)* intensifies *ta'e 'ofa*. The whole phrase *tangata ta'e 'ofa mo'oni* modifies the subject.
+Here *mo'oni* *(truly)* intensifies *ta'e 'ofa*. Together, *ta'e 'ofa mo'oni* modifies *tangata* *(man)*.
 
 When *ta'e-* + word appears with a possessive pronoun, it can function as a noun meaning "the not-doing-of" or "the lack of":
 
 ::: {.examples}
-*Ko e lahí 'ene ta'etokanga.* His carelessness is great. (Lit. "The greatness of his not-paying-attention")
+*'Oku lahi 'ene ta'etokanga.* His carelessness is great.
 :::
 
 #### Before a phrase: "without doing"
@@ -57,12 +57,12 @@ When *ta'e-* introduces a phrase with *te* + pronoun + verb, it means "without s
 ::: {.examples}
 *Na'e 'alu 'a Tēvita ta'e té ne tala mai.* Tēvita went without telling me.
 
-*Na'á ku ngāue kia Sēmisi ta'e té u ma'u ha me'a.* I worked for Sēmisi without receiving anything.
+*Na'á ku ngāue kia Sēmisi ta'e té u ma'u ha me'a.* I worked for Sēmisi without receiving anything. (*ma'u* = get, receive)
 :::
 
 #### *Ta'e-* compared with *'ikai*
 
-Both *ta'e-* and *'ikai* express negation, but they work differently. *'Ikai* is a separate word that fits between the tense marker and the verb, using *ke* or *te* as a link. *Ta'e-* attaches directly to the word it negates. The *ta'e-* form often carries a slightly stronger or more definitive negative tone.
+Both *ta'e-* and *'ikai* express negation, but they work differently. *'Ikai* is a separate word that fits between the tense marker and the verb, usually with *ke* or *te* as a link. *Ta'e-* goes straight before the word it negates, with no *ke*; before a pronoun it takes *te*, as *'ikai* does. The *ta'e-* form usually carries a stronger negative tone.
 
 | *'Ikai* construction | *ta'e-* construction | Meaning |
 |---|---|---|
@@ -72,26 +72,26 @@ Both *ta'e-* and *'ikai* express negation, but they work differently. *'Ikai* is
 
 ### Double negative for emphasis
 
-When *'ikai* and *ta'e-* appear together in the same sentence, the two negatives cancel out, producing an emphatic positive. The logic: "it will not fail to happen" means "it will definitely happen."
+When *'ikai* denies a word that already has *ta'e-*, the two negatives cancel out, producing an emphatic positive. The logic: "it will not fail to happen" means "it will definitely happen."
 
 ::: {.examples}
 *'E 'ikai pē ke ta'e 'osi 'a e ngāue ko iá.* That work will certainly be completed. (Lit. "Will not just not-finish the work")
 
-*'E 'ikai té u ta'e fai e ngāué ni.* I will certainly do this work. (Lit. "Will not I not-do this work")
+*'E 'ikai té u ta'e fai 'a e ngāué ni.* I will certainly do this work. (Lit. "Will not I not-do this work")
 :::
 
 The particle *pē* (just) in the first sentence reinforces the certainty. The speaker is saying that the negative outcome is itself impossible.
 
 ### *Tala'ehai*: let no one suppose
 
-The word *tala'ehai* *(let no one say)* is an idiom meaning "let no one suppose" or "don't believe for a moment that." It originates from *'e tala 'e hai* (who shall say?). In use, it functions as a strong form of "not," coloured by the sense of "whatever anyone might think."
+The word *tala'ehai* *(let no one say)* is an idiom meaning "let no one suppose" or "don't believe for a moment that." It is apparently a contraction of *'e tala 'e hai* (who shall say?). In use, it works almost like a simple "not," coloured by the sense of "whatever anyone might think."
 
 ::: {.examples}
-*Tala'ehai kuó ne ngalo'i kitautolu.* Let no one suppose he has forgotten us.
+*Tala'ehai kuó ne li'aki kitautolu.* Let no one suppose he has forsaken us. (*li'aki* = forsake)
 
-*Na'á ku foki, he tala'ehai 'oku ou puke.* I returned, not because I am sick. (Lit. "I returned, for let-no-one-suppose I am sick")
+*Na'á ku foki, he tala'ehai 'oku ou puke.* I returned, for I am not sick, whatever anyone thinks. (Lit. "I returned, for let-no-one-suppose I am sick")
 
-*Tala'ehai ko Sēmisi na'á ne kaiha'a 'a e pa'angá.* Let no one suppose Sēmisi stole the money.
+*Tala'ehai ko Sēmisi na'á ne kaiha'asi 'a e pa'angá.* Let no one suppose Sēmisi stole the money. (*kaiha'asi* = steal)
 :::
 
 The conjunction *he* (because, for) often introduces a *tala'ehai* clause, as in the second example. Despite being nearly equivalent to *'ikai*, *tala'ehai* always carries its original nuance of challenging what others might assume.
@@ -101,7 +101,7 @@ The conjunction *he* (because, for) often introduces a *tala'ehai* clause, as in
 The word *koloto* means "not at all," but it carries more than simple negation. It implies surprise or disappointment that something expected did not happen, or that something which ought to exist is missing.
 
 ::: {.examples}
-*'Oku ou toutou tohi kiate ia, ka koloto ha'ane talí.* I keep writing to him, but he never answers at all.
+*'Oku ou toutou tohi kiate ia, ka koloto ha'ane tali.* I keep writing to him, but he never answers at all. (*tali* = answer)
 
 *Koloto ke ne tokoni'i hono fāmilí.* He did not help his family at all.
 
@@ -119,19 +119,19 @@ The word *ne'ine'i* means "no wonder" or "it is not surprising that." It replace
 
 *Ne'ine'i hola 'a Mele ia.* No wonder Mele ran away.
 
-*Ne'ine'i mole hono tohí ko e lahí 'ene ta'etokanga.* No wonder he lost his book, he was very careless. (Lit. "No wonder lost his book, the greatness of his carelessness")
+*Ne'ine'i mole 'ene tohí ko e lahi 'ene ta'etokanga.* No wonder he lost his book, he was very careless. (Lit. "No wonder was-lost his book, the greatness of his carelessness")
 :::
 
-Here *hola* *(run away)* and *mole* *(lose, be lost)* are verbs that follow *ne'ine'i* directly. Because *ne'ine'i* takes the place of the tense marker, no *'oku*, *na'e*, or other marker appears before the verb.
+Here *hola* *(run away)* and *mole* *(be lost)* are verbs that follow *ne'ine'i* directly. Because *ne'ine'i* takes the place of the tense marker, no *'oku*, *na'e*, or other marker appears before the verb.
 
-> *Note:* The expression *mole ke mama'o* means "far from it" or "not at all." It is used as a standalone emphatic denial: *Mole ke mama'o.* (Far from it.) With a possessive pronoun, it expresses distance from an action: *Mole ke mama'o ha'aku fai pehē.* (Far be it from me to do such a thing.) This expression appears in reading but is not practised formally in this lesson.
+> *Note:* The expression *mole ke mama'o* means "far from it" or "not at all." It is used as a standalone emphatic denial: *Mole ke mama'o.* (Far from it.) With an indefinite possessive pronoun, it expresses distance from an action: *Mole ke mama'o ha'aku fai pehē.* (Far be it from me to do such a thing.)
 
 ---
 
 | Expression | Meaning | Nuance |
 |---|---|---|
-| *ta'e-* + word | un-, not, without | Creates opposite of the following word |
-| *'ikai* + *ta'e-* | emphatic positive (double negative) | "It will certainly..." |
+| *ta'e-* + word | un-, not, without | Makes the following word negative |
+| *'ikai* denying a *ta'e-* word | emphatic positive (double negative) | "It will certainly..." |
 | *tala'ehai* | let no one suppose | "Whatever anyone might think, it is not..." |
 | *koloto* | not at all | Surprised or disappointed that something expected is absent |
 | *ne'ine'i* | no wonder | "It is not surprising that..." |
@@ -146,7 +146,7 @@ Here *hola* *(run away)* and *mole* *(lose, be lost)* are verbs that follow *ne'
 |--------|----------|---------|
 | *ta'e-* | negation prefix | un-, not, without |
 | *tala'ehai* | particle | let no one suppose, whatever anyone might think |
-| *koloto* | adverb | not at all (surprise/disappointment) |
+| *koloto* | negative expression | not at all (surprise/disappointment) |
 | *ne'ine'i* | particle | no wonder (replaces tense marker) |
 | *mole ke mama'o* | idiom | far from it, not at all |
 
@@ -156,9 +156,9 @@ Here *hola* *(run away)* and *mole* *(lose, be lost)* are verbs that follow *ne'
 |--------|------|---------|
 | *ta'e'aonga* | adjective | useless (from *'aonga*, useful) |
 | *ta'efakalao* | adjective | illegal (from *fakalao*, legal) |
-| *ta'efiemālie* | adjective | uncomfortable, dissatisfied |
-| *ta'etotonu* | adjective | unjust, incorrect |
-| *kaiha'a* | verb | steal |
+| *ta'e fiemālie* | adjective | uncomfortable, dissatisfied |
+| *ta'etotonu* | adjective | unjust, wrong |
+| *kaiha'asi* | verb | steal (as in "steal the money"); compare *kaiha'a*, to steal |
 
 ---
 
@@ -167,22 +167,22 @@ Here *hola* *(run away)* and *mole* *(lose, be lost)* are verbs that follow *ne'
 #### Exercise 1: Translate Tongan to English
 
 1. *'Oku ta'e mahino 'ene leá.*
-2. *Na'e 'alu ta'e su 'a Lupe.*
+2. *Na'e 'alu ta'e sū 'a Lupe.*
 3. *'E 'ikai pē ke ta'e 'osi 'a e ngāue ko iá.*
 4. *Koloto ke ne tokoni'i hono fāmilí.*
 5. *Ne'ine'i hola 'a Mele ia.*
-6. *Tala'ehai ko au na'á ku kaiha'a 'a e pa'angá.*
+6. *Tala'ehai ko au na'á ku kaiha'asi 'a e pa'angá.*
 7. *'Oku ta'e fe'unga 'ene ngāué.*
 8. *Na'á ku ngāue kia Sēmisi ta'e té u ma'u ha me'a.*
 
 #### Exercise 2: Translate English to Tongan
 
 1. Sione is working without pay.
-2. His speech was unintelligible.
-3. I will certainly do this work.
+2. His speech was unintelligible. (Use *ta'e*.)
+3. I will certainly do this work. (Use the double negative.)
 4. No wonder Tēvita ran away.
-5. He did not help his family at all.
-6. I returned, not because I am sick.
+5. He did not help his family at all. (Use *koloto*.)
+6. I returned, for I am not sick, whatever anyone thinks.
 
 #### Exercise 3: Transform with *ta'e-*
 
@@ -204,7 +204,7 @@ Match each Tongan expression with its English meaning.
 | 2 | *ne'ine'i* | b. let no one suppose |
 | 3 | *koloto* | c. no wonder |
 | 4 | *tala'ehai* | d. far from it |
-| 5 | *mole ke mama'o* | e. incorrect |
+| 5 | *mole ke mama'o* | e. wrong |
 | 6 | *ta'e totongi* | f. without pay |
 
 ---
@@ -226,8 +226,8 @@ Match each Tongan expression with its English meaning.
 
 1. *'Oku ngāue ta'e totongi 'a Sione.*
 2. *Na'e ta'e mahino 'ene leá.*
-3. *'E 'ikai té u ta'e fai e ngāué ni.*
-4. *Ne'ine'i hola 'a Tēvita ia.*
+3. *'E 'ikai té u ta'e fai 'a e ngāué ni.*
+4. *Ne'ine'i hola 'a Tēvita ia.* (or *Ne'ine'i hola 'a Tēvita.*)
 5. *Koloto ke ne tokoni'i hono fāmilí.*
 6. *Na'á ku foki, he tala'ehai 'oku ou puke.*
 
@@ -241,7 +241,7 @@ Match each Tongan expression with its English meaning.
 
 #### Exercise 4
 
-1: e (*ta'e totonu* = incorrect)
+1: e (*ta'e totonu* = wrong)
 2: c (*ne'ine'i* = no wonder)
 3: a (*koloto* = not at all)
 4: b (*tala'ehai* = let no one suppose)

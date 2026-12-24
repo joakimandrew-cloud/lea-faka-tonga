@@ -250,7 +250,7 @@ export default {
     {
       k: 'ex',
       items: [
-        { ton: '\'Oku \'ikai ke loko lelei \'a e ika.', en: 'The fish is not too good.' },
+        { ton: '\'Oku \'ikai ke loko lelei \'a e iká.', en: 'The fish is not too good.' },
         { ton: '\'Oku \'ikai ke loko momoko.', en: 'It is not too cold.' },
         { ton: '\'E \'ikai té u teitei \'alu.', en: 'I am certainly not going.' },
         { ton: 'Na\'e \'ikai té u teitei kai.', en: 'I absolutely did not eat.' },
@@ -286,7 +286,7 @@ export default {
       text:
         'The *ta\'e-* form often carries a slightly stronger or more definite negative tone. ' +
         'Put the two negatives in one sentence and they cancel, giving an emphatic positive: ' +
-        '*\'E \'ikai té u ta\'e fai e ngāué ni* is "I will certainly do this work", built out of ' +
+        '*\'E \'ikai té u ta\'e fai \'a e ngāué ni* is "I will certainly do this work", built out of ' +
         '"I will not not-do this work".',
     },
 

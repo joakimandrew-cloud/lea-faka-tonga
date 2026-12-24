@@ -29,7 +29,11 @@ test('practice includes only misses, keeps the full quiz intact and reletters th
 })
 
 test('an explanation referring to another option follows its new letter', () => {
-  const q = quizzes[39].questions[9]
+  // No quiz explanation names another option by letter since 2026-12-24, so this one is made up.
+  const q = {
+    ...quizzes[39].questions[9],
+    options: quizzes[39].questions[9].options.map((o, at) => ({ ...o, correct: at === 1, explanation: at === 0 ? 'Not this one: option B is right.' : o.explanation })),
+  }
   const { options } = shuffleOptions(q, () => 0)
   const answer = options.find(o => o.correct)
   assert.notEqual(answer.label, 'B')

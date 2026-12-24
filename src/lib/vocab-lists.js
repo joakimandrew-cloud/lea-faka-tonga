@@ -23,6 +23,7 @@ const NUMBER_VALUES = {
   fifty: 50,
   'one hundred': 100,
   'one thousand': 1000,
+  'thousand (one thousand = taha afe)': 1000,
 }
 
 const DAY_ORDER = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']

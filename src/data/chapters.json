@@ -17,10 +17,10 @@
       "statement"
     ],
     "teaching": {
-      "summary": "Every Tongan sentence follows a fixed order: tense marker + pronoun + verb. The verb never changes form: the tense marker does all the work.",
+      "summary": "Tongan sentences in this lesson follow a fixed order: tense marker + pronoun + verb. The verb never changes form to show tense: the tense marker does all the work.",
       "key_rules": [
         {
-          "rule": "Sentences always start with a tense marker",
+          "rule": "Sentences in this pattern always start with a tense marker",
           "example_tongan": "Naʻá ku kai.",
           "example_english": "I ate."
         },
@@ -30,7 +30,7 @@
           "example_english": "Did you drink?"
         },
         {
-          "rule": "Questions use the same word order: just change your intonation",
+          "rule": "Yes/no questions use the same word order: just change your intonation",
           "example_tongan": "Naʻá ke mohe?",
           "example_english": "Did you sleep?"
         }
@@ -68,11 +68,11 @@
     "title": "Tense Markers and Pronouns",
     "topics": [
       "Present 'oku, perfect kuo, future te",
-      "All 13 pronouns",
+      "All 14 pronoun forms used after a tense marker",
       "Dual and plural forms",
       "Suggestions with tau/ta"
     ],
-    "preview": "Four tense markers, full pronoun paradigm",
+    "preview": "Four tense markers, the pronouns used after them",
     "group": "foundations",
     "unlocks_sections": [
       "s01"
@@ -81,27 +81,27 @@
       "suggestion"
     ],
     "teaching": {
-      "summary": "Tongan has four tense markers that fill the same position. The pronoun for \"I\" changes depending on which tense marker you use. Tongan also distinguishes dual (two people) from plural (three or more) and inclusive \"we\" (you too) from exclusive \"we\" (not you).",
+      "summary": "This lesson teaches four tense markers that fill the same position. The pronoun for \"I\" changes depending on which tense marker you use. Tongan also distinguishes dual (two people) from plural (three or more) and inclusive \"we\" (you too) from exclusive \"we\" (not you).",
       "key_rules": [
         {
           "rule": "Four tense markers: naʻa (past), ʻoku (present), kuo (perfect), te (future)",
-          "example_tongan": "ʻOku ke kai.",
+          "example_tongan": "ʻOkú ke kai.",
           "example_english": "You eat."
         },
         {
           "rule": "The \"I\" pronoun changes with the tense marker: ku (naʻa), ou (ʻoku), u (kuo/te)",
-          "example_tongan": "Kuo u kai.",
+          "example_tongan": "Kuó u kai.",
           "example_english": "I have eaten."
         },
         {
           "rule": "Tau (inclusive) means \"we\" including the listener; mau (exclusive) means \"we\" without the listener",
-          "example_tongan": "Tau hiva.",
-          "example_english": "Let’s sing."
+          "example_tongan": "Tau kai.",
+          "example_english": "Let’s eat."
         },
         {
           "rule": "Tau or ta without a tense marker makes a suggestion",
-          "example_tongan": "Ta kai.",
-          "example_english": "Let’s eat (us two)."
+          "example_tongan": "Ta hiva?",
+          "example_english": "Shall we (two) sing?"
         }
       ],
       "paradigm": {
@@ -178,19 +178,19 @@
           "example_english": "I am happy."
         },
         {
-          "rule": "Modifiers go after the verb or adjective",
+          "rule": "Most modifiers go after the verb or adjective",
           "example_tongan": "ʻOku ou hiva lelei.",
           "example_english": "I sing well."
         },
         {
-          "rule": "ʻAupito (very) always comes last",
-          "example_tongan": "ʻOku ou helaʻia lahi ʻaupito.",
-          "example_english": "I am extremely tired."
+          "rule": "ʻAupito (very) comes after the other modifiers",
+          "example_tongan": "ʻOku ou fiefia lahi ʻaupito.",
+          "example_english": "I am extremely happy."
         },
         {
           "rule": "Bare-noun objects attach directly to the verb",
-          "example_tongan": "Naʻá ku kai mā.",
-          "example_english": "I ate bread."
+          "example_tongan": "Naʻa nau kai ika lahi.",
+          "example_english": "They ate a lot of fish."
         }
       ],
       "focus_entry_points": [
@@ -220,22 +220,22 @@
     ],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Time words go at the very end of the sentence. Past time words start with ʻane- and future time words start with ʻa-.",
+      "summary": "In this lesson's sentences, time words go at the very end. The past time words here start with ʻane- and the future time words here start with ʻa-.",
       "key_rules": [
         {
-          "rule": "Time words always go at the end of the sentence",
+          "rule": "In this lesson's sentences, time words go at the end of the sentence",
           "example_tongan": "Naʻá ku mohe ʻaneafi.",
           "example_english": "I slept yesterday."
         },
         {
           "rule": "Past: ʻaneafi (yesterday), ʻanepō (last night), ʻanenai (a short time ago)",
-          "example_tongan": "Naʻa mau kai talo ʻanenai.",
-          "example_english": "We ate taro a short time ago."
+          "example_tongan": "Naʻa mau ako lea ʻanenai.",
+          "example_english": "We studied language a little while ago."
         },
         {
           "rule": "Future: ʻapongipongi (tomorrow), ʻapō (tonight), ʻanai (in a while)",
-          "example_tongan": "Tē ke ʻalu ʻapongipongi?",
-          "example_english": "Will you go tomorrow?"
+          "example_tongan": "Té ke ʻalu ʻapongipongi.",
+          "example_english": "You will go tomorrow."
         }
       ],
       "paradigm": {
@@ -309,7 +309,7 @@
         {
           "rule": "Commands to a group: mou + verb",
           "example_tongan": "Mou hiva!",
-          "example_english": "Sing! (all of you)"
+          "example_english": "Sing! (three or more people)"
         },
         {
           "rule": "Prohibitions: ʻoua te + pronoun + verb",
@@ -370,7 +370,7 @@
     "title": "Location",
     "topics": [
       "Being somewhere ('i + place)",
-      "Location questions ('i fe)",
+      "Location questions (ʻi fē)",
       "Demonstrative places (heni, hena, he)",
       "Place vocabulary"
     ],
@@ -469,15 +469,15 @@
       "experiencer"
     ],
     "teaching": {
-      "summary": "Ki means \"to\" (destination) and mei means \"from\" (origin). Before a person’s name, prepositions add -a (kia, meia). Before pronouns, they add -ate (kiate, meiate). The verbs mahino (understand) and ngalo (forget) use these prepositional pronouns.",
+      "summary": "Ki means \"to\" (destination) and mei means \"from\" (origin). Before a person’s name, prepositions add -a (kia, meia). Before pronouns, they add -ate (kiate, ʻiate, meiate). The verbs mahino (understand) and ngalo (forget) use these forms: mahino takes kiate, ngalo takes ʻiate.",
       "key_rules": [
         {
           "rule": "Ki marks where you’re going; mei marks where you came from",
-          "example_tongan": "Tē u ʻalu ki Vavaʻu.",
-          "example_english": "I will go to Vavaʻu."
+          "example_tongan": "Té u ʻalu ki Tonga.",
+          "example_english": "I will go to Tonga."
         },
         {
-          "rule": "Before a person: ki → kia, mei → meia, ʻi → ʻia",
+          "rule": "Before a person's name: ki → kia, mei → meia, ʻi → ʻia",
           "example_tongan": "Naʻá ku lea kia Tēvita.",
           "example_english": "I spoke to Tēvita."
         },
@@ -546,7 +546,7 @@
     ],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Tongan has two articles: ha (a, some) for indefinite nouns and e (the) for definite nouns. After the prepositions ʻi, ki, and mei, the definite article changes to he.",
+      "summary": "Tongan has two ordinary articles: ha (a, some) for indefinite nouns and e (the) for definite nouns. After the prepositions ʻi, ki, and mei, the definite article changes to he.",
       "key_rules": [
         {
           "rule": "Ha means \"a\" or \"some\" (indefinite, non-specific)",
@@ -555,12 +555,12 @@
         },
         {
           "rule": "E means \"the\" (definite); he after prepositions ʻi, ki, mei",
-          "example_tongan": "Naʻá ke kai e mā?",
+          "example_tongan": "Naʻá ke kai ʻa e mā?",
           "example_english": "Did you eat the bread?"
         },
         {
-          "rule": "Three ways to use nouns: bare (kai mā), indefinite (kai ha mā), definite (kai e mā)",
-          "example_tongan": "Tē u ʻalu ki he fale.",
+          "rule": "Three ways to use nouns: bare (kai mā), indefinite (kai ha mā), definite (kai ʻa e mā)",
+          "example_tongan": "Té u ʻalu ki he fale.",
           "example_english": "I will go to the house."
         }
       ],
@@ -584,8 +584,8 @@
           ],
           [
             "Definite",
-            "verb + e + noun",
-            "kai e mā: eat the bread"
+            "verb + ʻa e + noun",
+            "kai ʻa e mā: eat the bread"
           ]
         ]
       },
@@ -624,8 +624,8 @@
         },
         {
           "rule": "Tense markers change: naʻe (not naʻa) for past, ʻe (not te) for future",
-          "example_tongan": "Naʻe ʻikai té u kai.",
-          "example_english": "I did not eat."
+          "example_tongan": "Naʻe ʻikai té u fiefia.",
+          "example_english": "I was not happy."
         },
         {
           "rule": "Impersonal negation (no pronoun): TM + ʻikai ke + verb",
@@ -704,8 +704,8 @@
         },
         {
           "rule": "Mo + verb makes a command to exactly two people",
-          "example_tongan": "Mo kai!",
-          "example_english": "Eat! (you two)"
+          "example_tongan": "Mo ō!",
+          "example_english": "Go! (you two)"
         }
       ],
       "paradigm": {
@@ -747,16 +747,16 @@
     "chapter": 11,
     "title": "Question Words",
     "topics": [
-      "When (past): 'anefe",
-      "When (future): 'afe",
+      "When (past): ʻanefē",
+      "When (future): ʻafē",
       "How: fefe"
     ],
-    "preview": "ʻi fē · fīha · fēfē · hā: sits where the answer goes",
+    "preview": "ʻi fē · fiha · fēfē · hā: with a pronoun, sits where the answer goes",
     "group": "core-grammar",
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Question words sit where the answer would go in the sentence. Use ʻanefē to ask \"when\" about the past, ʻafē for the future, and fēfē for \"how.\"",
+      "summary": "In sentences with a pronoun, question words sit where the answer would go. Use ʻanefē to ask \"when\" about the past, ʻafē for the future, and fēfē for \"how.\"",
       "key_rules": [
         {
           "rule": "Past \"when\": ʻanefē (goes where the time word answer would be)",
@@ -765,12 +765,12 @@
         },
         {
           "rule": "Future \"when\": ʻafē",
-          "example_tongan": "Te mau haʻu ʻafē?",
+          "example_tongan": "Te mau ō mai ʻafē?",
           "example_english": "When will we come?"
         },
         {
           "rule": "\"How\": fēfē asks about condition or manner",
-          "example_tongan": "ʻOku ke fēfē?",
+          "example_tongan": "ʻOkú ke fēfē?",
           "example_english": "How are you?"
         }
       ],
@@ -821,7 +821,7 @@
     "title": "The Ko Pattern",
     "topics": [
       "Identifying things (ko e + noun)",
-      "Demonstratives ('eni, 'ena, e)",
+      "Demonstratives (ʻeni, ʻena, ē)",
       "Ko negation ('oku 'ikai ko e)",
       "What is that? (ko e ha)"
     ],
@@ -899,7 +899,7 @@
     "title": "Ko Questions",
     "topics": [
       "Who? (ko hai)",
-      "Where is? (ko fe)",
+      "Where is? (ko fē)",
       "Question-answer patterns"
     ],
     "preview": "ko hai · ko e hā · ko fē · ko e hā…ai",
@@ -910,7 +910,7 @@
       "ko_question_where"
     ],
     "teaching": {
-      "summary": "Ko hai asks \"who?\" and ko fē asks \"where?\" Both use the ko pattern. Answers use ko + noun.",
+      "summary": "Ko hai asks \"who?\" and ko fē asks \"where?\" Both use the ko pattern. Answers use ko + noun or koʻeni (here it is).",
       "key_rules": [
         {
           "rule": "\"Who?\": ko hai + tense marker + verb",
@@ -919,13 +919,13 @@
         },
         {
           "rule": "\"Where?\": ko fē + noun",
-          "example_tongan": "Ko fē e kato?",
+          "example_tongan": "Ko fē ʻa e kato?",
           "example_english": "Where is the basket?"
         },
         {
           "rule": "Answers use ko + name or koʻeni (here it is)",
           "example_tongan": "Ko Sione.",
-          "example_english": "It’s Sione."
+          "example_english": "Sione."
         }
       ],
       "paradigm": {
@@ -942,7 +942,7 @@
             "Ko Sione."
           ],
           [
-            "Ko fē e kato?",
+            "Ko fē ʻa e kato?",
             "Where is the basket?",
             "Koʻeni."
           ],
@@ -995,11 +995,11 @@
         {
           "rule": "Farewells: ʻalu ā (to someone leaving), nofo ā (to someone staying)",
           "example_tongan": "ʻAlu ā!",
-          "example_english": "Goodbye! (to someone leaving)"
+          "example_english": "Goodbye. (Said to the person who is leaving.)"
         },
         {
-          "rule": "Ask someone’s name: Ko hai ho hingoa?",
-          "example_tongan": "Ko hai ho hingoa?",
+          "rule": "Ask someone’s name: Ko hai ho hingoā?",
+          "example_tongan": "Ko hai ho hingoā?",
           "example_english": "What is your name?"
         }
       ],
@@ -1024,7 +1024,7 @@
       "noun_subject"
     ],
     "teaching": {
-      "summary": "When the subject is a name (not a pronoun), it moves after the verb and is marked with ʻa. The tense marker also changes: naʻa becomes naʻe, and te becomes ʻe. Weather expressions like ʻuha (rain) have no subject at all.",
+      "summary": "When the subject is a name (not a pronoun) and the verb has no object, it moves after the verb and is marked with ʻa. The tense marker also changes: naʻa becomes naʻe, and te becomes ʻe. Weather expressions like Naʻe ʻuha (It rained) have no subject at all.",
       "key_rules": [
         {
           "rule": "Noun subject word order: TM + verb + ʻa + name",
@@ -1037,7 +1037,7 @@
           "example_english": "Tēvita will sing."
         },
         {
-          "rule": "Weather verbs have no subject: just TM + verb",
+          "rule": "Weather verbs can stand with no subject: just TM + verb",
           "example_tongan": "Naʻe ʻuha.",
           "example_english": "It rained."
         }
@@ -1050,7 +1050,7 @@
         ],
         "rows": [
           [
-            "ʻOku ne ʻalu. (He is going.)",
+            "ʻOkú ne ʻalu. (He is going.)",
             "ʻOku ʻalu ʻa Sione. (Sione is going.)"
           ],
           [
@@ -1058,7 +1058,7 @@
             "Naʻe kai ʻa Sione. (Sione ate.)"
           ],
           [
-            "Tē ne hiva. (He will sing.)",
+            "Té ne hiva. (He will sing.)",
             "ʻE hiva ʻa Sione. (Sione will sing.)"
           ]
         ]
@@ -1088,7 +1088,7 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Equational sentences use ko e to identify what someone or something is, without a tense marker or verb. The subject appears at the end, marked by ʻa for proper nouns or as a bare pronoun.",
+      "summary": "Equational sentences use ko e to identify what someone or something is, without a tense marker or verb. The subject normally appears at the end, marked by ʻa for proper nouns or as a bare pronoun.",
       "key_rules": [
         {
           "rule": "With a noun subject, use ʻa before the name: ko e + noun + ʻa + name",
@@ -1103,7 +1103,7 @@
         {
           "rule": "Subject-first order emphasizes who: ko + subject + ko e + predicate",
           "example_tongan": "Ko Lisiate ko e faiako.",
-          "example_english": "Lisiate is the teacher. (emphasis on Lisiate)"
+          "example_english": "Lisiate is a teacher. (emphasis: Lisiate, and no one else)"
         }
       ],
       "paradigm": {
@@ -1236,18 +1236,18 @@
       "key_rules": [
         {
           "rule": "Ha marks an indefinite noun; e marks a specific one; e + final stress marks the one both speaker and listener know",
-          "example_tongan": "Haʻu mo e katō.",
-          "example_english": "Bring the basket. (the one you know about)"
+          "example_tongan": "Haʻu mo e kató.",
+          "example_english": "Bring the basket. (The one you know about.)"
         },
         {
-          "rule": "The definitive accent always falls on the last vowel of the entire noun phrase",
-          "example_tongan": "ʻi he fale akō",
-          "example_english": "in the school"
+          "rule": "The definitive accent usually falls on the last vowel of the entire noun phrase",
+          "example_tongan": "ʻi he fale akó",
+          "example_english": "in the school building"
         },
         {
           "rule": "Tongan uses the definite article for general categories, unlike English",
-          "example_tongan": "ʻOku lelei e ikā.",
-          "example_english": "Fish is good. (fish in general)"
+          "example_tongan": "ʻOku lelei ʻa e iká.",
+          "example_english": "Fish is good."
         }
       ],
       "paradigm": {
@@ -1274,7 +1274,7 @@
           [
             "Definite",
             "e + accent",
-            "e ikā",
+            "e iká",
             "the fish"
           ]
         ]
@@ -1290,7 +1290,7 @@
       "Intransitive vs. transitive contrast",
       "Passive equivalent"
     ],
-    "preview": "TM + V + ʻa (object) + ʻe (agent)",
+    "preview": "TM + V + ʻe (agent) + ʻa (object)",
     "group": "structure-possession",
     "unlocks_sections": [],
     "unlocks_entry_points": [],
@@ -1299,17 +1299,17 @@
       "key_rules": [
         {
           "rule": "Intransitive subjects take ʻa; transitive subjects take ʻe",
-          "example_tongan": "Naʻe lau ʻe Sione e tohī.",
+          "example_tongan": "Naʻe lau ʻe Sione ʻa e tohí.",
           "example_english": "Sione read the book."
         },
         {
-          "rule": "Indefinite objects fuse with the verb and the whole phrase is intransitive",
+          "rule": "Objects with no article fuse with the verb and the whole phrase is intransitive",
           "example_tongan": "Naʻe kai mā ʻa Sione.",
           "example_english": "Sione ate bread."
         },
         {
           "rule": "Drop the ʻe phrase to form a passive: the verb stays the same",
-          "example_tongan": "Naʻe langa e falē.",
+          "example_tongan": "Naʻe langa ʻa e falé.",
           "example_english": "The house was built."
         }
       ],
@@ -1329,12 +1329,12 @@
           [
             "Transitive",
             "ʻe",
-            "Naʻe lau ʻe Mele e tohī. (Mele read the book.)"
+            "Naʻe lau ʻe Mele ʻa e tohí. (Mele read the book.)"
           ],
           [
             "Passive",
             "(none)",
-            "Naʻe lau e tohī. (The book was read.)"
+            "Naʻe lau ʻa e tohí. (The book was read.)"
           ]
         ]
       }
@@ -1368,8 +1368,8 @@
           "example_english": "Four children."
         },
         {
-          "rule": "Ask the time with ko e fihā eni; answer with ko e + number + eni",
-          "example_tongan": "Ko e valū eni.",
+          "rule": "Ask the time with ko e fihá eni; answer with ko e + number + eni",
+          "example_tongan": "Ko e valú eni.",
           "example_english": "It is eight o’clock."
         }
       ],
@@ -1436,7 +1436,7 @@
         },
         {
           "rule": "Saiʻia he + definite noun means to like something",
-          "example_tongan": "ʻOku ou saiʻia lahi he lea faka-Tongā.",
+          "example_tongan": "ʻOku ou saiʻia lahi he lea faka-Tongá.",
           "example_english": "I like the Tongan language a lot."
         }
       ],
@@ -1451,17 +1451,17 @@
           [
             "fie",
             "TM + pronoun + fie + verb",
-            "ʻOkū ke fie hiva? (Do you want to sing?)"
+            "ʻOkú ke fie hiva? (Do you want to sing?)"
           ],
           [
             "lava ʻo",
             "TM + pronoun + lava ʻo + verb",
-            "Tē ke lava ʻo haʻu? (Can you come?)"
+            "Té ke lava ʻo haʻu? (Can you come?)"
           ],
           [
             "saiʻia",
             "TM + pronoun + saiʻia he + noun",
-            "ʻOkū ke saiʻia he hivā? (Do you like the song?)"
+            "ʻOkú ke saiʻia he hivá? (Do you like the song?)"
           ]
         ]
       }
@@ -1485,22 +1485,22 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Aspect markers go before the verb (except leva, which goes after) to show what stage an action is at: still happening, already done, not yet started, in progress, repeated, or immediate.",
+      "summary": "Most aspect markers go before the verb (a few, like leva, go after) to show what stage an action is at: still happening, already done, not yet started, in progress, repeated, or immediate.",
       "key_rules": [
         {
           "rule": "Kei before the verb means still; often paired with pē",
-          "example_tongan": "ʻOkū ne kei mohe pē.",
+          "example_tongan": "ʻOkú ne kei mohe pē.",
           "example_english": "He is still sleeping."
         },
         {
           "rule": "ʻOsi before the verb means already finished; teʻeki ai is the opposite (not yet)",
-          "example_tongan": "Kuō ne ʻosi ʻalu.",
+          "example_tongan": "Kuó ne ʻosi ʻalu.",
           "example_english": "He has already gone."
         },
         {
           "rule": "Toe before the verb means again or more",
-          "example_tongan": "ʻOkū ke fie toe haʻu?",
-          "example_english": "Do you want to come again?"
+          "example_tongan": "Naʻá ku toe ʻalu ki kolo.",
+          "example_english": "I went to town again."
         }
       ],
       "paradigm": {
@@ -1564,7 +1564,7 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "ʻOku totonu ke expresses what is right or proper (should). Kuo pau ke expresses what is necessary or certain (must). Both are followed by ke and then the pronoun and verb.",
+      "summary": "ʻOku totonu ke expresses what is right or proper (should). Kuo pau ke expresses what is necessary or certain (must). Both are followed by the pronoun and verb, or by the verb and then a noun subject.",
       "key_rules": [
         {
           "rule": "ʻOku totonu ke + pronoun + verb means should or ought to",
@@ -1573,8 +1573,8 @@
         },
         {
           "rule": "Kuo pau ke + pronoun + verb means must or it is certain that",
-          "example_tongan": "Kuo pau ke u foki ki fale.",
-          "example_english": "I must go home."
+          "example_tongan": "Kuo pau ke ke ngāue.",
+          "example_english": "You must work."
         },
         {
           "rule": "Negate with ʻoku ʻikai totonu ke for plain should not",
@@ -1627,9 +1627,9 @@
       "summary": "Pea joins sequential actions (and then), ʻo joins actions treated as one event, ka and kae both mean but (ka before tense markers, kae before verbs), and pe means or.",
       "key_rules": [
         {
-          "rule": "Pea links two actions in sequence; the second tense marker is usually dropped",
-          "example_tongan": "Naʻā ku lotu peā u mohe.",
-          "example_english": "I prayed and then slept."
+          "rule": "Pea links two actions in sequence; the second tense marker is often dropped",
+          "example_tongan": "Naʻá ku lotu peá u mohe.",
+          "example_english": "I prayed and then I slept."
         },
         {
           "rule": "ʻO links actions treated as a single combined event",
@@ -1694,21 +1694,21 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Tongan nouns do not change form for plural. Instead, a plural marker goes before the noun: ngaahi for general use, kau for people, fanga for animals, and ʻū for small groups of things.",
+      "summary": "Most Tongan nouns do not change form for plural. Instead, a plural marker goes before the noun: ngaahi for general use, kau for people, fanga for animals, and ʻū for small groups of things.",
       "key_rules": [
         {
-          "rule": "Ngaahi is the default plural marker and works with any noun",
-          "example_tongan": "ʻeku ngaahi katō",
+          "rule": "Ngaahi is the general plural marker and is used mostly with things",
+          "example_tongan": "ʻeku ngaahi kató",
           "example_english": "my baskets"
         },
         {
           "rule": "Kau is for people; fanga is for animals",
-          "example_tongan": "e kau faiakō",
+          "example_tongan": "ʻa e kau faiakó",
           "example_english": "the teachers"
         },
         {
           "rule": "Some verbs have special plural forms: ʻalu becomes ō, haʻu becomes ō mai",
-          "example_tongan": "Naʻe ō ʻa e kau tamaikī ki kolo.",
+          "example_tongan": "Naʻe ō ʻa e fanga tamaikí ki kolo.",
           "example_english": "The children went to town."
         }
       ],
@@ -1732,7 +1732,7 @@
           ],
           [
             "fanga",
-            "animals",
+            "animals and children",
             "fanga puaka (pigs)"
           ],
           [
@@ -1766,8 +1766,8 @@
       "summary": "Tongan uses ke to introduce purpose clauses (\"in order to\"), he to give reasons (\"because\"), and maʻa or moʻo to say who benefits from an action.",
       "key_rules": [
         {
-          "rule": "Use ke to express purpose; pronouns after ke take the same forms as after tense markers",
-          "example_tongan": "Kuo nau ō mai ke lau ʻa e tohī.",
+          "rule": "Use ke to express purpose; pronouns after ke take the same forms as after kuo and te",
+          "example_tongan": "Kuo nau ō mai ke lau ʻa e tohí.",
           "example_english": "They have come to read the book."
         },
         {
@@ -1777,7 +1777,7 @@
         },
         {
           "rule": "Use maʻa for ʻe-class benefits (food, money) and moʻo for ho-class benefits (house, land)",
-          "example_tongan": "Naʻa nau tānaki ʻa e paʻangā maʻa Tēvita.",
+          "example_tongan": "Naʻa nau tānaki ʻa e paʻanga maʻa Tēvita.",
           "example_english": "They collected money for Tēvita."
         }
       ],
@@ -1832,7 +1832,7 @@
       "key_rules": [
         {
           "rule": "Comparative: adjective + ange + ʻa + first thing + ʻi + second thing",
-          "example_tongan": "ʻOku mālohi ange ʻa Tēvita ʻi Sēmisi.",
+          "example_tongan": "ʻOku mālohi ange ʻa Tēvita ʻia Sēmisi.",
           "example_english": "Tēvita is stronger than Sēmisi."
         },
         {
@@ -1842,8 +1842,8 @@
         },
         {
           "rule": "Use tatau + mo for \"the same as\" and hangē for \"like\"",
-          "example_tongan": "ʻOku tatau ʻa Mele mo Seini.",
-          "example_english": "Mele and Seini are the same."
+          "example_tongan": "ʻOku tatau eni mo ē.",
+          "example_english": "This is the same as that."
         }
       ],
       "paradigm": {
@@ -1900,16 +1900,16 @@
         {
           "rule": "Mai marks movement toward the speaker; atu marks movement away",
           "example_tongan": "ʻOkú ne ʻomai ʻa e tohí.",
-          "example_english": "He is bringing the book (toward me)."
+          "example_english": "He is bringing the book (to me/us)."
         },
         {
           "rule": "Ange marks movement toward a third person",
-          "example_tongan": "ʻOkū ne ʻave ange e katō ki he faiakō.",
+          "example_tongan": "ʻOkú ne ʻave ange ʻa e kató ki he faiakó.",
           "example_english": "She is taking the basket to the teacher."
         },
         {
-          "rule": "Directional particles go right after the verb, before objects or prepositional phrases",
-          "example_tongan": "Naʻā ku ʻomai e valá mei he falē.",
+          "rule": "Directional particles usually go right after the verb, before objects or prepositional phrases",
+          "example_tongan": "Naʻá ku ʻomai ʻa e valá mei he falé.",
           "example_english": "I brought the clothes from the house."
         }
       ],
@@ -1964,7 +1964,7 @@
       "Indefinite possessives",
       "All possessive forms"
     ],
-    "preview": "Preposed, postposed, and prepositional possessives unified",
+    "preview": "Definite and indefinite possessives, and possessives after prepositions",
     "group": "expanding-sentences",
     "unlocks_sections": [],
     "unlocks_entry_points": [],
@@ -1973,8 +1973,8 @@
       "key_rules": [
         {
           "rule": "With verbal nouns, ʻe-class means the possessor does the action; ho-class means the action is done to them",
-          "example_tongan": "ʻEku tokoni = my helping; hoku tokoni = my being helped",
-          "example_english": "I do the helping vs. the helping is done to me"
+          "example_tongan": "ʻeku taki = my leading; hoku taki = my being led",
+          "example_english": "I do the leading vs. the leading is done to me"
         },
         {
           "rule": "ʻE-class for things you act on (food, tools); ho-class for things that define you (house, body)",
@@ -2029,7 +2029,7 @@
       "Until (kaeʻoua ke)",
       "Although (neongo)"
     ],
-    "preview": "kapau · lolotonga · neongo · ka ne",
+    "preview": "kapau · lolotonga · neongo · kaeʻoua ke",
     "group": "expanding-sentences",
     "unlocks_sections": [],
     "unlocks_entry_points": [],
@@ -2037,18 +2037,18 @@
       "summary": "This lesson introduces conjunctions for conditions and timing: kapau (if), lolotonga (while), kaeʻoua ke (until), and neongo (although).",
       "key_rules": [
         {
-          "rule": "Kapau introduces a condition; use ʻo kapau when the condition comes after the result",
-          "example_tongan": "Kapau tē ke foki, tē u kuki.",
-          "example_english": "If you return, I will cook."
+          "rule": "Kapau introduces a condition; ʻo kapau is usual when the condition comes after the result",
+          "example_tongan": "Kapau té ke foki, té u feiʻumu.",
+          "example_english": "If you return, I’ll cook."
         },
         {
           "rule": "Lolotonga links two simultaneous events (\"while\")",
-          "example_tongan": "ʻOkū ne hiva lolotonga ʻoku ou ngāue.",
+          "example_tongan": "ʻOkú ne hiva lolotonga ʻoku ou ngāue.",
           "example_english": "She sings while I work."
         },
         {
           "rule": "Kaeʻoua ke means \"until\"",
-          "example_tongan": "Tē u ngāue heni kaeʻoua ke nau foki mai.",
+          "example_tongan": "Té u ngāue heni kaeʻoua ke nau foki mai.",
           "example_english": "I will work here until they come back."
         }
       ],
@@ -2108,7 +2108,7 @@
         },
         {
           "rule": "The classifier foʻi before a noun singles out one individual item",
-          "example_tongan": "ʻOku ʻi ai ha foʻi siaine ʻi he kato?",
+          "example_tongan": "ʻOku ʻi ai ha foʻi siaine ʻi he kató?",
           "example_english": "Is there a banana in the basket?"
         }
       ]
@@ -2128,20 +2128,20 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "The prefix faka- is one of Tongan’s most productive word-building tools. Attached to nouns it means \"in the manner of\"; attached to adjectives or verbs it creates causatives; attached to time nouns it means \"every.\"",
+      "summary": "The prefix faka- is one of Tongan’s most productive word-building tools. Attached to nouns it means \"in the manner of\"; attached to adjectives or verbs it creates causatives; attached to the words for day, week, month and year it means \"every.\"",
       "key_rules": [
         {
           "rule": "Faka- + noun creates \"in the manner of\" or \"pertaining to\" that noun",
-          "example_tongan": "ʻOkū ke poto he hiva faka-Tonga?",
+          "example_tongan": "ʻOkú ke poto he hiva faka-Tongá?",
           "example_english": "Are you good at Tongan singing?"
         },
         {
           "rule": "Faka- + adjective or verb creates a causative: \"to make [adjective]\"",
-          "example_tongan": "Naʻā ne fakamohe ʻene tamasiʻi.",
+          "example_tongan": "Naʻá ne fakamohe ʻene tamasiʻí.",
           "example_english": "She put her child to sleep."
         },
         {
-          "rule": "Faka- + time noun creates a temporal adverb meaning \"every [time period]\"",
+          "rule": "Faka- + the word for day, week, month or year creates a temporal adverb meaning \"every [time period]\"",
           "example_tongan": "ʻOku ou lotu fakaʻaho.",
           "example_english": "I pray daily."
         }
@@ -2193,21 +2193,21 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "The word ʻaki expresses the instrument used for an action. The suffix -ʻi turns intransitive verbs into transitive ones that take direct objects, and on already-transitive verbs it emphasizes completion.",
+      "summary": "The word ʻaki expresses the instrument used for an action. The suffix -ʻi turns many intransitive verbs into transitive ones that take direct objects, and on already-transitive verbs it generally emphasizes completion.",
       "key_rules": [
         {
           "rule": "ʻAki after a verb introduces the instrument",
-          "example_tongan": "Fufulu ʻaki ho falā e vai māfanā.",
+          "example_tongan": "Fufulu ʻaki ho falá e vai māfaná.",
           "example_english": "Wash your mat with warm water."
         },
         {
-          "rule": "The suffix -ʻi makes an intransitive verb transitive, replacing ki with a direct object",
-          "example_tongan": "Naʻā ku tokoniʻi ʻa Seini.",
+          "rule": "The suffix -ʻi makes many intransitive verbs transitive, and can replace ki with a direct object",
+          "example_tongan": "Naʻá ku tokoniʻi ʻa Seini.",
           "example_english": "I helped Seini."
         },
         {
-          "rule": "The suffix -ʻaki creates verbs meaning \"to use as\"",
-          "example_tongan": "ʻOku mau ngāueʻaki ʻene ʻū falā.",
+          "rule": "Added to a noun, the suffix -ʻaki often creates a verb meaning \"to use as\"",
+          "example_tongan": "ʻOku mau ngāueʻaki ʻene ʻū falá.",
           "example_english": "We are using his mats."
         }
       ],
@@ -2257,20 +2257,20 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Tongan reports speech by stringing two clauses together with no connecting word. The verb pehē is the most common introducer. The reportative tokua marks information as secondhand.",
+      "summary": "Tongan reports speech by stringing two clauses together with no connecting word. The verb pehē introduces what someone says or thinks. The reportative tokua marks information as secondhand.",
       "key_rules": [
         {
           "rule": "Verbs of perception introduce reported content by placing two clauses side by side",
-          "example_tongan": "ʻOku ou fanongo ko e kolō lelei ʻa Nukuʻalofa.",
+          "example_tongan": "ʻOku ou fanongo ko e kolo lelei ʻa Nukuʻalofa.",
           "example_english": "I hear that Nukuʻalofa is a good town."
         },
         {
-          "rule": "Pehē introduces what someone said; the speaker is marked with ʻe",
+          "rule": "Pehē introduces what someone said; a speaker given as a name or noun is marked with ʻe",
           "example_tongan": "Naʻe pehē ʻe Tēvita ʻe foki ʻa Mele.",
           "example_english": "Tēvita thought Mele would return."
         },
         {
-          "rule": "Tokua at the start signals the information is reported, not personally witnessed",
+          "rule": "Tokua at the start signals the information is reported, without vouching that it is true",
           "example_tongan": "Tokua kuo foki ʻa Sione ki Fisi.",
           "example_english": "It is said that Sione has returned to Fiji."
         }
@@ -2295,7 +2295,7 @@
       "key_rules": [
         {
           "rule": "Standard adjectives go after the noun: article + noun + adjective",
-          "example_tongan": "Naʻā ku fakatau mai ha vaka foʻou.",
+          "example_tongan": "Naʻá ku fakatau mai ha vaka foʻou.",
           "example_english": "I bought a new boat."
         },
         {
@@ -2305,7 +2305,7 @@
         },
         {
           "rule": "Color words are postposed adjectives",
-          "example_tongan": "Naʻā ku fakatau mai ha sote kulokula.",
+          "example_tongan": "Naʻá ku fakatau mai ha sote kulokula.",
           "example_english": "I bought a red shirt."
         }
       ],
@@ -2359,17 +2359,17 @@
       "key_rules": [
         {
           "rule": "Cleft with transitive verb: ko + subject + TM + pronoun + verb + object",
-          "example_tongan": "Ko Sēmisi naʻā ne kai e mā.",
+          "example_tongan": "Ko Sēmisi naʻá ne kai ʻa e maá.",
           "example_english": "It was Sēmisi who ate the bread."
         },
         {
-          "rule": "Cleft with intransitive verb: ko + subject + TM + verb (no pronoun needed)",
-          "example_tongan": "Ko e fānau naʻe hiva.",
+          "rule": "Cleft with intransitive verb and a third-person subject: ko + subject + TM + verb (usually no pronoun needed)",
+          "example_tongan": "Ko e fānaú naʻe hiva.",
           "example_english": "It was the children who sang."
         },
         {
           "rule": "Ko e meʻa ia ... ai expresses \"that’s why\" or \"that’s the reason\"",
-          "example_tongan": "Ko e meʻa ia naʻā ku haʻu ai.",
+          "example_tongan": "Ko e meʻa ia naʻá ku haʻu ai.",
           "example_english": "That’s the reason I came."
         }
       ],
@@ -2381,8 +2381,8 @@
         ],
         "rows": [
           [
-            "Naʻe kai ʻe Ana e falā.",
-            "Ko Ana naʻā ne kai e falā."
+            "Naʻe kai ʻe Ana ʻa e falá.",
+            "Ko Ana naʻá ne kai ʻa e falá."
           ],
           [
             "ʻOku ngāue ʻa Pita heni.",
@@ -2406,7 +2406,7 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Possessive pronouns can follow the noun instead of preceding it, adding emphasis to ownership: \"That basket is MINE.\" The ʻe-class uses ʻaʻa- forms and the ho-class uses ʻoʻo- forms.",
+      "summary": "Possessive pronouns can follow the noun instead of preceding it, in general to emphasize ownership: \"That basket is MINE.\" In the singular, the ʻe-class uses ʻaʻa- forms and the ho-class uses ʻoʻo- forms.",
       "key_rules": [
         {
           "rule": "Postposed ʻe-class: ʻaʻaku (mine), ʻaʻau (yours), ʻaʻana (his/hers) follow the noun",
@@ -2420,7 +2420,7 @@
         },
         {
           "rule": "Ask \"whose?\" with ʻa hai (ʻe-class) or ʻo hai (ho-class)",
-          "example_tongan": "Ko e vaka eni ʻa hai?",
+          "example_tongan": "Ko e vaka eni ʻo hai?",
           "example_english": "Whose boat is this?"
         }
       ],
@@ -2471,17 +2471,17 @@
       "key_rules": [
         {
           "rule": "Tuku ke + verb means \"let\" in the sense of allowing or permitting",
-          "example_tongan": "Tuku kē ke nofo heni.",
-          "example_english": "Let yourself stay here."
+          "example_tongan": "Tuku ké u nofo heni.",
+          "example_english": "Let me stay here."
         },
         {
           "rule": "ʻOfa pē ke expresses a hope or wish (\"may\" or \"I hope that\")",
-          "example_tongan": "ʻOfa pē ke mou fiefia ʻi homau kiʻi motū.",
+          "example_tongan": "ʻOfa pē ke mou fiefia ʻi homau kiʻi motú.",
           "example_english": "May you all be happy on our little island."
         },
         {
           "rule": "Naʻa after a command warns of a bad outcome (\"lest\")",
-          "example_tongan": "Hola naʻā ke lavea.",
+          "example_tongan": "Hola naʻá ke lavea.",
           "example_english": "Run away lest you get hurt."
         }
       ],
@@ -2520,27 +2520,27 @@
       "Ai in relative clauses",
       "Full demonstrative system",
       "Naʻa mo (even)",
-      "Kaeʻumaʻa (and also)"
+      "Kae ʻumaʻā (and also)"
     ],
     "preview": "ai in relatives · full 4×4 demonstrative system",
     "group": "shaping-meaning",
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "The word ai links a descriptive clause back to a noun, functioning like English \"where\" or \"in which.\" Tongan also has a full demonstrative system organised by proximity.",
+      "summary": "The word ai links a descriptive clause back to a noun, functioning like English \"where\" or \"in which.\" Tongan also has a full demonstrative system organised by what is near the speaker, near the listener, pointed at, or already mentioned.",
       "key_rules": [
         {
           "rule": "Ai in a relative clause refers back to a noun; ki ai and mei ai keep the preposition visible",
-          "example_tongan": "Ko e kolō ia naʻā ku nofo ai.",
+          "example_tongan": "Ko e kolo ia naʻá ku nofo aí.",
           "example_english": "That is the village I lived in."
         },
         {
           "rule": "Ni/eni = near speaker, na/ena = near listener, ē = pointed at, ia = already mentioned",
-          "example_tongan": "ʻI he falē ni ʻoku mau lotu ai.",
+          "example_tongan": "ʻI he falé ni ʻoku mau lotu ai.",
           "example_english": "In this house we pray."
         },
         {
-          "rule": "Naʻa mo means \"even\"; kaeʻumaʻa means \"and also\"",
+          "rule": "Naʻa mo means \"even\"; kae ʻumaʻā means \"and also\"",
           "example_tongan": "Naʻa mo Mele, naʻe ʻikai fie haʻu.",
           "example_english": "Even Mele did not want to come."
         }
@@ -2597,20 +2597,20 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Where English uses prepositions like \"inside\" or \"under,\" Tongan places spatial nouns directly before the thing being located. The pattern is ʻi he + spatial noun + noun.",
+      "summary": "Where English uses prepositions like \"inside\" or \"under,\" Tongan places spatial nouns directly before another noun. The pattern is ʻi he + spatial noun + noun.",
       "key_rules": [
         {
           "rule": "Spatial noun + noun forms a compound: loto fale (inside the house), lalo tēpile (under the table)",
-          "example_tongan": "Naʻe tuku e helē ʻi loto falē.",
+          "example_tongan": "Naʻe tuku ʻa e helé ʻi loto falé.",
           "example_english": "The knife was put inside the house."
         },
         {
           "rule": "Funga means \"on top of\" and veʻe means \"right beside\"",
-          "example_tongan": "ʻOku hilī e tohī he funga tēpilē.",
-          "example_english": "The book is on top of the table."
+          "example_tongan": "ʻOku tuku ʻa e tohí he funga tēpilé.",
+          "example_english": "The book is placed on top of the table."
         },
         {
-          "rule": "With people, insert ʻo before a common noun or ʻia before a proper name",
+          "rule": "With people, insert a preposition between the two, such as ʻo or ʻia",
           "example_tongan": "Nofo hifo he tafaʻaki ʻo Tēvita!",
           "example_english": "Sit down by the side of Tēvita!"
         }
@@ -2626,32 +2626,32 @@
           [
             "loto",
             "inside",
-            "ʻi loto falē"
+            "ʻi loto falé"
           ],
           [
             "lalo",
             "under",
-            "he lalo tēpilē"
+            "he lalo tēpilé"
           ],
           [
             "tuʻa",
             "outside, behind",
-            "he tuʻa falē"
+            "he tuʻa falé"
           ],
           [
             "funga",
             "top, surface",
-            "he funga tēpilē"
+            "he funga tēpilé"
           ],
           [
             "veʻe",
             "beside",
-            "he veʻe halā"
+            "he veʻe halá"
           ],
           [
             "tafaʻaki",
             "side",
-            "he tafaʻaki falē"
+            "he tafaʻaki falé"
           ]
         ]
       }
@@ -2678,18 +2678,18 @@
       "summary": "The same Tongan word can serve as a noun, verb, adjective, or adverb depending on its position in the sentence. No suffixes or conjugation are needed: sentence structure alone determines the role.",
       "key_rules": [
         {
-          "rule": "A noun becomes a verb when placed after a tense marker",
+          "rule": "Some nouns become verbs when placed after a tense marker",
           "example_tongan": "Naʻe ʻuha ʻanepō.",
           "example_english": "It rained last night."
         },
         {
-          "rule": "A verb placed after a noun acts as an adjective describing that noun",
+          "rule": "Most verbs can be placed after a noun to act as an adjective describing that noun",
           "example_tongan": "Ha loki mohe.",
           "example_english": "A bedroom (a room for sleeping)."
         },
         {
           "rule": "Fai + verbal noun means \"to carry out\" or \"to perform\" the action",
-          "example_tongan": "Naʻa mau fai lotu.",
+          "example_tongan": "Naʻa mau fai ʻemau lotú.",
           "example_english": "We prayed."
         },
         {
@@ -2746,39 +2746,39 @@
     "chapter": 42,
     "title": "Time Expressions",
     "topics": [
-      "Asking name (ko hai ho hingoā)",
-      "Asking age (ko ho taʻu fiha)",
+      "Months with ʻi (ʻi Sānuali, in January)",
+      "Since and after (talu, hili)",
       "Months with ʻi",
       "Talu (since)",
-      "Hilī (after)",
+      "Hili (after)",
       "Ordinal numerals"
     ],
-    "preview": "talu mei (since) · hilí (after) · kahaʻu (future)",
+    "preview": "talu mei (since) · hili (after) · kahaʻu (future)",
     "group": "advanced-patterns",
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "This lesson covers practical conversational patterns: asking names and ages, talking about months, expressing \"since\" with talu and \"after\" with hilī, and forming ordinal numbers.",
+      "summary": "This lesson covers practical time expressions: talking about months, expressing \"since\" with talu and \"after\" with hili, and forming ordinal numbers.",
       "key_rules": [
         {
-          "rule": "Ask someone’s name: Ko hai ho hingoā? Answer: Ko [name] hoku hingoā.",
-          "example_tongan": "Ko Sēmisi hoku hingoā.",
-          "example_english": "My name is Sēmisi."
+          "rule": "Ask the date: Ko e ʻaho fiha eni ʻo e māhiná?",
+          "example_tongan": "Ko e ʻaho fiha eni ʻo e māhiná?",
+          "example_english": "What day of the month is this?"
         },
         {
           "rule": "Months use ʻi alone with no article: ʻi Sānuali, ʻi Tisema",
-          "example_tongan": "Naʻā ku haʻu ʻi Maʻasi.",
+          "example_tongan": "Naʻá ku haʻu ʻi Maʻasi.",
           "example_english": "I came in March."
         },
         {
           "rule": "Talu (mei) means \"since\" or \"ever since\"",
-          "example_tongan": "Talu hoʻo haʻū mo ʻene momoko.",
+          "example_tongan": "Talu hoʻo haʻú mo ʻene momokó.",
           "example_english": "Ever since you came, it has been cold."
         },
         {
           "rule": "Ordinals use ʻuluaki (first) and ko hono + number (second, third...)",
-          "example_tongan": "Ko hono tolū.",
-          "example_english": "The third."
+          "example_tongan": "Ko hono tolu ʻo e himí.",
+          "example_english": "The third hymn."
         }
       ],
       "paradigm": {
@@ -2836,24 +2836,24 @@
       "summary": "The prefix taʻe- attaches directly to a word to create its negative, like English \"un-\" or \"without.\" Several idiomatic expressions (talaʻehai, koloto, neʻineʻi) add nuance beyond simple ʻikai.",
       "key_rules": [
         {
-          "rule": "Taʻe- before a noun means \"without\": taʻe su (without shoes), taʻe totongi (without pay)",
+          "rule": "Taʻe- before a noun means \"without\": taʻe sū (without shoes), taʻe totongi (without pay)",
           "example_tongan": "ʻOku ngāue taʻe totongi ʻa Sione.",
           "example_english": "Sione is working without pay."
         },
         {
-          "rule": "Taʻe- before a verb or adjective creates the opposite meaning",
-          "example_tongan": "ʻOku taʻe mahino ʻenau leā.",
+          "rule": "Taʻe- before a verb or adjective makes it negative",
+          "example_tongan": "ʻOku taʻe mahino ʻenau leá.",
           "example_english": "Their speech is unintelligible."
         },
         {
-          "rule": "ʻIkai + taʻe- together form an emphatic double negative meaning \"certainly will\"",
-          "example_tongan": "ʻE ʻikai tē u taʻe fai e ngāuē ni.",
+          "rule": "ʻIkai denying a taʻe- word forms an emphatic double negative meaning \"certainly will\"",
+          "example_tongan": "ʻE ʻikai té u taʻe fai ʻa e ngāué ni.",
           "example_english": "I will certainly do this work."
         },
         {
           "rule": "Neʻineʻi replaces the tense marker and means \"no wonder\"",
-          "example_tongan": "Neʻineʻi tangi ʻa Seini he naʻe pukē.",
-          "example_english": "No wonder Seini cried: she was sick."
+          "example_tongan": "Neʻineʻi tangi ʻa Seini he naʻe puké.",
+          "example_english": "No wonder Seini cried, she was sick."
         }
       ],
       "paradigm": {
@@ -2911,18 +2911,18 @@
       "summary": "The definitive accent system marks definiteness by shifting stress to the last vowel of a noun group. As qualifiers and relative clauses extend the group, the accent travels with them.",
       "key_rules": [
         {
-          "rule": "The accent always falls on the very last vowel of the entire noun group",
+          "rule": "The accent usually falls on the very last vowel of the entire noun group",
           "example_tongan": "ʻi he fale ako foʻoú",
           "example_english": "in the new school building"
         },
         {
-          "rule": "Adverbs modify the verb, not the noun: so the accent does not move onto them",
-          "example_tongan": "Naʻā ke ʻalu ki he fakatahā ʻaneafi?",
+          "rule": "An adverb that modifies the verb, not the noun, stands outside the group: so the accent does not move onto it",
+          "example_tongan": "Naʻá ke ʻalu ki he fakatahá ʻaneafi?",
           "example_english": "Did you go to the meeting yesterday?"
         },
         {
-          "rule": "A noun group inside another group gets its own accent at its own end",
-          "example_tongan": "Ko e hā e ʻuhinga naʻe ʻita ai ʻa e faiakō kiate aú?",
+          "rule": "A definite noun group inside another group gets its own accent at its own end",
+          "example_tongan": "Ko e hā ʻa e ʻuhinga naʻe ʻita ai ʻa e faiakó kiate aú?",
           "example_english": "Why was the teacher angry with me?"
         }
       ],
@@ -2951,7 +2951,7 @@
             "Definite",
             "e/he",
             "Yes",
-            "he puhā (the box)"
+            "he puhá (the box)"
           ]
         ]
       }
@@ -2976,12 +2976,12 @@
       "key_rules": [
         {
           "rule": "Preposed pronoun becomes ʻe-class possessive: ne → ʻene, ku → ʻeku",
-          "example_tongan": "Naʻā ku ofo ʻi heʻene lau ʻa e tohī.",
+          "example_tongan": "Naʻá ku ofo ʻi heʻene lau ʻa e tohí.",
           "example_english": "I was surprised when he read the book."
         },
         {
           "rule": "Postposed noun subjects stay unchanged in verbal noun constructions",
-          "example_tongan": "ʻI he ʻalu ʻa Sēmisi ki Fisi",
+          "example_tongan": "ʻI he ʻalu ʻa Sēmisi ki Fisí",
           "example_english": "When Sēmisi went to Fiji"
         },
         {
@@ -3006,7 +3006,7 @@
           [
             "ke (you)",
             "hoʻo",
-            "ʻi he hoʻo ngāue (when you worked)"
+            "ʻi hoʻo ngāue (when you worked)"
           ],
           [
             "ne (he/she)",
@@ -3016,7 +3016,7 @@
           [
             "nau (they)",
             "ʻenau",
-            "ʻi he ʻenau kai (when they ate)"
+            "ʻi heʻenau kai (when they ate)"
           ]
         ]
       }
@@ -3042,18 +3042,18 @@
       "key_rules": [
         {
           "rule": "Before personal nouns: ʻi → ʻia, ki → kia, mei → meia",
-          "example_tongan": "Naʻā ku lea kia Lupe.",
+          "example_tongan": "Naʻá ku lea kia Lupe.",
           "example_english": "I spoke to Lupe."
         },
         {
           "rule": "Before local nouns (places): standard forms ʻi, ki, mei",
-          "example_tongan": "Naʻā ku ʻalu ki Nukuʻalofa.",
-          "example_english": "I went to Nukuʻalofa."
+          "example_tongan": "Naʻá ku ʻalu ki Fisi.",
+          "example_english": "I went to Fiji."
         },
         {
           "rule": "Some common words act as local nouns when they refer to familiar places",
-          "example_tongan": "ʻi fale = at the house; ʻi he falē = in the (specific) house",
-          "example_english": "General vs. specific location"
+          "example_tongan": "ki tahi; ki he tahí",
+          "example_english": "to (the) sea; to the sea"
         }
       ],
       "paradigm": {
@@ -3080,8 +3080,8 @@
           [
             "Common (fale)",
             "Yes",
-            "ʻi he falē",
-            "ki he falē"
+            "ʻi he falé",
+            "ki he falé"
           ]
         ]
       }
@@ -3103,21 +3103,21 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "Ka marks a condition the speaker expects to happen (\"when/whenever\"). Ka ne marks counterfactual situations (\"had you done this\"). Kapau leaves the outcome open (\"if\").",
+      "summary": "Ka marks a condition that leans toward happening (\"if/when/whenever\"). Ka ne marks counterfactual situations (\"had you done this\"). Kapau leaves the outcome open (\"if\").",
       "key_rules": [
         {
-          "rule": "Ka + verb expects the condition to happen; translates as \"when\" or \"whenever\"",
+          "rule": "Ka + verb leans toward the condition happening; translates as \"if,\" \"when\" or \"whenever\"",
           "example_tongan": "Ka haʻu ʻa Siale, peá ke tala ki ai.",
           "example_english": "When Siale comes, tell him."
         },
         {
           "rule": "Ka ne marks counterfactual past: something that did not happen",
-          "example_tongan": "Ka ne u feinga, naʻā ku lava.",
+          "example_tongan": "Ka ne u feinga, naʻá ku lava.",
           "example_english": "Had I tried, I would have succeeded."
         },
         {
           "rule": "Ka ne ʻikai means \"if it were not for\"",
-          "example_tongan": "Ka ne ʻikai ʻa Mele, ʻoku ʻikai lava e ngāuē.",
+          "example_tongan": "Ka ne ʻikai ʻa Mele, ʻoku ʻikai lava ʻa e ngāué.",
           "example_english": "If it were not for Mele, the work could not be done."
         }
       ],
@@ -3182,8 +3182,8 @@
         },
         {
           "rule": "-ʻia attached to a noun means possessing or abounding in",
-          "example_tongan": "ʻOku koloaʻia ʻa Sēmisi.",
-          "example_english": "Sēmisi is wealthy."
+          "example_tongan": "ʻOku kumāʻia ʻa e ngouē.",
+          "example_english": "The garden is infested with rats."
         }
       ],
       "paradigm": {
@@ -3248,13 +3248,13 @@
           "example_english": "They love one another."
         },
         {
-          "rule": "Ma- + verb describes the result of an action, often accidental or unknown agent",
-          "example_tongan": "Naʻe mahae ʻa e kofu ʻo Sialē.",
+          "rule": "Ma- + verb can describe the result of an action, sometimes accidental or by an unknown agent",
+          "example_tongan": "Naʻe mahae ʻa e kofu ʻo Sialé.",
           "example_english": "Siale’s garment was torn."
         },
         {
-          "rule": "Moʻu- + verb + -a means the action continued too long",
-          "example_tongan": "Naʻā ku moʻumohea.",
+          "rule": "Moʻu- + verb + -a means the action continued for a long time, often too long",
+          "example_tongan": "Naʻá ku moʻumohea.",
           "example_english": "I overslept."
         }
       ],
@@ -3315,19 +3315,19 @@
       "summary": "Repeating part or all of a word creates new meanings: softened intensity (katakata = smile, from kata = laugh), plurality (kehekehe = various), or intensification (ʻuliʻuli = black, from ʻuli = dirty).",
       "key_rules": [
         {
-          "rule": "Complete reduplication often softens or moderates: katakata (smile) from kata (laugh)",
+          "rule": "Complete reduplication can soften or moderate: katakata (smile) from kata (laugh)",
           "example_tongan": "ʻOku māmāfana ʻa e vaí.",
-          "example_english": "The water is lukewarm. (from māfana = warm)"
+          "example_english": "The water is lukewarm."
         },
         {
           "rule": "Reduplication can intensify: ʻuliʻuli (black) from ʻuli (dirty)",
-          "example_tongan": "ʻOku ʻuliʻuli ʻa e langi hē.",
-          "example_english": "The sky over there is black."
+          "example_tongan": "ʻOku ʻuliʻuli ʻa e langí.",
+          "example_english": "The sky is black."
         },
         {
-          "rule": "Faka- + reduplication creates moderated or abstract meanings",
-          "example_tongan": "ʻOku fakapotopoto ʻa e faiakō.",
-          "example_english": "The teacher is wise. (from poto = clever)"
+          "rule": "Faka- + reduplication can moderate or otherwise modify a word's meaning",
+          "example_tongan": "ʻOku fakapotopoto ʻa e faiakó.",
+          "example_english": "The teacher is wise."
         }
       ],
       "paradigm": {
@@ -3383,7 +3383,7 @@
     "unlocks_sections": [],
     "unlocks_entry_points": [],
     "teaching": {
-      "summary": "The pronoun te/kita serves as an impersonal \"one\" (anyone in general). Tongan speakers also use dual pronouns for plural audiences to create intimacy, and count everyone in a situation when choosing pronoun number.",
+      "summary": "The pronoun te/kita serves as an impersonal \"one\" (anyone in general). Tongan speakers also use the dual \"you and I\" for a whole group to make an appeal personal, and often count everyone in a situation when choosing pronoun number.",
       "key_rules": [
         {
           "rule": "Te (preposed) and kita (postposed) mean \"one\" or \"oneself\" in general statements",
@@ -3396,9 +3396,9 @@
           "example_english": "May I go, please?"
         },
         {
-          "rule": "Dual pronouns used with plural groups create a personal, intimate tone",
-          "example_tongan": "Ke ta feinga ke fai ʻa e ngāuē.",
-          "example_english": "That we strive to do the work. (said to a group, using dual)"
+          "rule": "The dual pronoun ta (\"you and I\") used with a whole group creates a personal tone",
+          "example_tongan": "Ke ta feinga ke fai ʻa e ngāué.",
+          "example_english": "That we strive to do the work."
         }
       ],
       "paradigm": {
@@ -3447,11 +3447,11 @@
         },
         {
           "rule": "Siʻa replaces ha for an indefinite noun with the same emotional weight",
-          "example_tongan": "Kuō ne lavea siʻa tamasiʻī?",
+          "example_tongan": "Kuo lavea siʻa tamasiʻi?",
           "example_english": "Has a child been hurt? (poor thing)"
         },
         {
-          "rule": "Emotional possessives prefix siʻ- to regular forms: siʻeku (my, emotional)",
+          "rule": "Emotional possessives start with siʻ-: siʻeku (my, emotional)",
           "example_tongan": "ʻOku tangi siʻeku kiʻi pēpē.",
           "example_english": "My poor little baby is crying."
         }

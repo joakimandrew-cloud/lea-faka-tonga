@@ -32,7 +32,7 @@ export const F18_1 = {
       after: null,
       lines: [
         { say: 'Haʻu mo ha kato.', en: 'Bring a basket. (Any basket.)' },
-        { say: 'Haʻu mo e kato.', en: 'Bring a basket. (I have a particular one in mind, but you may not know which.)' },
+        { say: 'Haʻu mo e kato.', en: 'Bring a basket. (A basket, as opposed to some other kind of thing.)' },
         { say: 'Haʻu mo e kató.', en: 'Bring the basket. (The one you know about.)' },
       ],
       states: [
@@ -46,7 +46,7 @@ export const F18_1 = {
       ],
       alt: [
         '*Haʻu mo ha kato.* Bring a basket. (Any basket.) Indefinite.',
-        '*Haʻu mo e kato.* Bring a basket. (I have a particular one in mind, but you may not know which.) Semi-definite.',
+        '*Haʻu mo e kato.* Bring a basket. (A basket, as opposed to some other kind of thing.) Semi-definite.',
         '*Haʻu mo e kató.* Bring the basket. (The one you know about.) Definite.',
       ],
     },
@@ -59,7 +59,7 @@ export const F18_2 = {
   kind: 'row',
   types: ['add', 'swap'],
   title: 'In a definite noun group, the stress lands on the last vowel',
-  after: { section: 'how-the-definitive-accent-works', block: b => b.type === 'p' && b.text.includes('No matter how many') },
+  after: { section: 'how-the-definitive-accent-works', block: b => b.type === 'p' && b.text.startsWith('The word *akó*') },
   scenes: [
     {
       key: 'fale',
@@ -132,7 +132,7 @@ export const F18_3 = {
   kind: 'fork',
   types: ['fork'],
   title: '*he* or *e*? Look at the word before it',
-  after: { section: 'definite-common-noun-subjects-with-e', block: b => b.type === 'p' && b.text.startsWith('In each sentence') },
+  after: { section: 'definite-common-noun-subjects-with-e', block: b => b.type === 'p' && b.text.startsWith('You met the noun') },
   lanes: [
     { label: 'Right after *ʻi*, *ki*, *mei* or *ʻe*', forms: ['he'] },
     { label: 'Everywhere else', forms: ['e'] },

@@ -159,8 +159,8 @@ test('lesson 15: rule links resolve to sections 01, 01, 06 and the figure follow
   const row = lesson.figure.rows[1]
   assert.deepEqual(row.cells[0].to.split(' ').filter((_, i) => row.marks[0][i]).length, 2)
   assert.deepEqual(row.cells[1].to.split(' ').filter((_, i) => row.marks[1][i]).length, 3)
-  const missing = [[2, 3], [40, 0], [40, 1]]
-  for (const [n, i] of missing) assert.equal(lessons.find(item => item.n === n).learn.items[i].section, undefined, `lesson ${n} rule ${i + 1} has no guessed link`)
+  // Lesson 40's rules reach their own sections since its headings were corrected (2026-12-24).
+  assert.deepEqual(lessons.find(item => item.n === 40).learn.items.slice(0, 2).map(item => item.section?.sectionId), ['loto-inside-interior', 'funga-top-surface'])
 })
 
 test('station states read from storage fixtures: empty, partial and all done', () => {
@@ -171,7 +171,7 @@ test('station states read from storage fixtures: empty, partial and all done', (
   assert.equal(empty.steps.filter(step => step.next).length, 1)
   assert.equal(empty.steps.find(step => step.next).key, 'learn')
   assert.equal(empty.steps[0].detail, '9 sections to read')
-  assert.equal(empty.steps.find(step => step.key === 'exercises').detail, '6 sets \u00b7 34 items')
+  assert.equal(empty.steps.find(step => step.key === 'exercises').detail, '6 sets \u00b7 33 items')
   assert.equal(empty.steps.find(step => step.key === 'words').detail, '1 word to keep')
 
   const store = new Map()

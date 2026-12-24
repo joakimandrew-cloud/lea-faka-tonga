@@ -1,5 +1,5 @@
-/** Tap-to-match, as Exercises.jsx has it (that copy is private to its file). */
-import { useMemo, useState } from 'react'
+/** Tap-to-match. An item's `alsoAnswers` are pairs its key allows as well. */
+import { useState } from 'react'
 import { Md } from './Blocks.jsx'
 
 function shuffle(items) {
@@ -15,18 +15,23 @@ export function MatchingItems({ items, matchedIds, onChange }) {
   const [rights, setRights] = useState(() => shuffle(items.map(item => ({ id: item.id, answer: item.answer }))))
   const [selected, setSelected] = useState(null)
   const [wrong, setWrong] = useState(null)
-  const matched = useMemo(() => new Set(matchedIds), [matchedIds])
+  // Which right-hand line each matched line took. A pair restored from saved work took its own.
+  const [taken, setTaken] = useState(() => Object.fromEntries(matchedIds.map(id => [id, id])))
+  const matched = new Set(matchedIds)
+  const used = new Set(matchedIds.map(id => taken[id] ?? id))
+  const fits = (left, right) => left === right || (items.find(item => item.id === left)?.alsoAnswers ?? []).includes(items.find(item => item.id === right)?.answer)
   const chooseLeft = id => {
     if (matched.has(id)) return
     setWrong(null)
     setSelected(value => (value === id ? null : id))
   }
   const chooseRight = id => {
-    if (!selected || matched.has(id)) return
-    if (selected === id) {
+    if (!selected || used.has(id)) return
+    if (fits(selected, id)) {
       setSelected(null)
       setWrong(null)
-      onChange([...new Set(matched).add(id)])
+      setTaken(current => ({ ...current, [selected]: id }))
+      onChange([...new Set(matched).add(selected)])
     } else {
       setWrong(id)
       setSelected(null)
@@ -35,6 +40,7 @@ export function MatchingItems({ items, matchedIds, onChange }) {
   const reset = () => {
     setSelected(null)
     setWrong(null)
+    setTaken({})
     setRights(shuffle(items.map(item => ({ id: item.id, answer: item.answer }))))
     onChange([])
   }
@@ -54,7 +60,7 @@ export function MatchingItems({ items, matchedIds, onChange }) {
         </div>
         <div>
           {rights.map(item => (
-            <button type="button" key={item.id} disabled={matched.has(item.id)} className={`match-cell ${matched.has(item.id) ? 'is-matched' : ''} ${wrong === item.id ? 'is-wrong' : ''}`} onClick={() => chooseRight(item.id)} onAnimationEnd={() => { if (wrong === item.id) setWrong(null) }}>
+            <button type="button" key={item.id} disabled={used.has(item.id)} className={`match-cell ${used.has(item.id) ? 'is-matched' : ''} ${wrong === item.id ? 'is-wrong' : ''}`} onClick={() => chooseRight(item.id)} onAnimationEnd={() => { if (wrong === item.id) setWrong(null) }}>
               <Md text={item.answer} />
             </button>
           ))}

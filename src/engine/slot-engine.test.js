@@ -1998,9 +1998,9 @@ describe('Ch 36: s39 Cleft Sentences', () => {
     expect(r.tongan).toBe('Ko Pita ʻoku ngāue heni')
   })
 
-  it('s39 verb options include fufulu at Ch 36 (via verbs_transitive_full)', () => {
+  it('s39 verb options include fō at Ch 36 (via verbs_transitive_full)', () => {
     const opts = getOptionsForSlot('s39', 'verb', {}, 36)
-    expect(opts.some(o => o.tongan === 'fufulu')).toBe(true)
+    expect(opts.some(o => o.tongan === 'fō')).toBe(true)
   })
 
   it('s39 object options include e foʻi niú at Ch 36', () => {
@@ -2067,9 +2067,9 @@ describe('Ch 39: demonstratives, days of week, emphasis expressions', () => {
     expect(vocab.manner_demonstratives.some(d => d.tongan === 'peh\u0113')).toBe(true)
   })
 
-  it('emphasis_expressions includes naʻá mo and kaeʻumaʻa', () => {
+  it('emphasis_expressions includes naʻá mo and kae ʻumaʻā', () => {
     expect(vocab.emphasis_expressions.some(e => e.tongan === 'naʻa mo')).toBe(true)
-    expect(vocab.emphasis_expressions.some(e => e.tongan === 'kaeʻumaʻa')).toBe(true)
+    expect(vocab.emphasis_expressions.some(e => e.tongan === 'kae ʻumaʻā')).toBe(true)
   })
 })
 
@@ -2141,7 +2141,7 @@ describe('Ch 41: word class compounds and appearance verbs', () => {
 
   it('word_class_compounds includes noun-as-adjective compounds', () => {
     expect(vocab.word_class_compounds.some(c => c.tongan === 'ʻā maka')).toBe(true)
-    expect(vocab.word_class_compounds.some(c => c.tongan === 'ʻaho lāʻā')).toBe(true)
+    expect(vocab.word_class_compounds.some(c => c.tongan === 'ʻaho laʻā')).toBe(true)
     expect(vocab.word_class_compounds.some(c => c.tongan === 'pō māhina')).toBe(true)
   })
 

@@ -2,8 +2,8 @@
  * CleftBuilderCore — Ch 36.
  *
  * Cleft sentences move the subject to the front and require a resumptive
- * pronoun in the relative clause: standard "Naʻe kai ʻe Sione ʻa e mā"
- * becomes cleft "Ko Sione naʻá ne kai ʻa e mā". The drill makes the student
+ * pronoun in the relative clause: standard "Naʻe kai ʻe Sione ʻa e maá"
+ * becomes cleft "Ko Sione naʻá ne kai ʻa e maá". The drill makes the student
  * build the cleft tile-by-tile.
  *
  * Same click-to-order mechanic as ModifierOrderCore, but the pool now
@@ -37,9 +37,9 @@ const PHRASES = [
   // ── Names: 3sg resumptive ne, accented naʻá; naʻe decoy mirrors the standard form ──
   {
     id: 'sione-bread',
-    standard: 'Naʻe kai ʻe Sione ʻa e mā.',
+    standard: 'Naʻe kai ʻe Sione ʻa e maá.',
     english: 'It was Sione who ate the bread.',
-    fixed_suffix: 'kai ʻa e mā',
+    fixed_suffix: 'kai ʻa e maá',
     tiles: [
       KO,
       { id: 'subj', tongan: 'Sione', gloss: 'the doer', role: 'subject' },
@@ -53,9 +53,9 @@ const PHRASES = [
   },
   {
     id: 'mele-clothes',
-    standard: 'Naʻe fufulu ʻe Mele ʻa e valá.',
+    standard: 'Naʻe fō ʻe Mele ʻa e valá.',
     english: 'It was Mele who washed the clothes.',
-    fixed_suffix: 'fufulu ʻa e valá',
+    fixed_suffix: 'fō ʻa e valá',
     tiles: [
       KO,
       { id: 'subj', tongan: 'Mele', gloss: 'the doer', role: 'subject' },
@@ -136,7 +136,7 @@ const PHRASES = [
   {
     id: 'you-bread',
     english: 'It was you who ate the bread.',
-    fixed_suffix: 'kai ʻa e mā',
+    fixed_suffix: 'kai ʻa e maá',
     tiles: [
       KO,
       { id: 'subj', tongan: 'koe',  gloss: 'you',        role: 'subject' },
@@ -152,7 +152,7 @@ const PHRASES = [
   {
     id: 'we-excl-clothes',
     english: 'It was we (not you) who washed the clothes.',
-    fixed_suffix: 'fufulu ʻa e valá',
+    fixed_suffix: 'fō ʻa e valá',
     tiles: [
       KO,
       { id: 'subj', tongan: 'kimautolu', gloss: 'we (not you)', role: 'subject' },
@@ -200,9 +200,9 @@ const PHRASES = [
   // ── Two more names for object variety ──
   {
     id: 'pita-bread',
-    standard: 'Naʻe kai ʻe Pita ʻa e mā.',
+    standard: 'Naʻe kai ʻe Pita ʻa e maá.',
     english: 'It was Pita who ate the bread.',
-    fixed_suffix: 'kai ʻa e mā',
+    fixed_suffix: 'kai ʻa e maá',
     tiles: [
       KO,
       { id: 'subj', tongan: 'Pita', gloss: 'the doer', role: 'subject' },

@@ -20,7 +20,7 @@
         },
         {
           "id": "ch5-qp-quick-practice-a-commands-group-commands-prohibitions-and-mua-3",
-          "prompt": "Please speak!",
+          "prompt": "Please speak! (to one person)",
           "answer": "*Lea mu'a!*"
         },
         {
@@ -55,8 +55,8 @@
         },
         {
           "id": "ch5-qp-quick-practice-b-postposed-pronouns-and-emphatic-statements-3",
-          "prompt": "*'Okú ne hiva ___.* He is singing (himself).",
-          "answer": "*ia*"
+          "prompt": "*Te mou mohe ___.* You (all) will sleep (yourselves).",
+          "answer": "*kimoutolu*"
         },
         {
           "id": "ch5-qp-quick-practice-b-postposed-pronouns-and-emphatic-statements-4",
@@ -90,7 +90,7 @@
         },
         {
           "id": "ch5-qp-quick-practice-c-emphasis-in-commands-3",
-          "prompt": "*Mou inu ___!* Drink! (all of you, I mean it!)",
+          "prompt": "*Mou inu ___!* Drink! (emphasis on a group of three or more)",
           "answer": "*kimoutolu*"
         },
         {
@@ -100,7 +100,7 @@
         },
         {
           "id": "ch5-qp-quick-practice-c-emphasis-in-commands-5",
-          "prompt": "*Mou hiva ___!* Sing! (all of you!)",
+          "prompt": "*Mou hiva ___!* Sing! (emphasis on a group of three or more)",
           "answer": "*kimoutolu*"
         }
       ]
@@ -132,7 +132,7 @@
         },
         {
           "id": "ch14-qp-quick-practice-a-greetings-and-thanks-formulas-4",
-          "prompt": "*Mālō 'etau lava ki he pongipongi ni.*",
+          "prompt": "*Mālō 'etau lava ki he pongipongí ni.*",
           "answer": "Saying \"Good morning\" formally."
         },
         {
@@ -167,8 +167,8 @@
         },
         {
           "id": "ch14-qp-quick-practice-b-farewells-polite-words-and-the-vocative-e-3",
-          "prompt": "You want to politely ask Sēmisi to come here.",
-          "answer": "*'E Sēmisi, fakamolemole ha'u ki heni.*"
+          "prompt": "Call Sēmisi by name and tell him to come here.",
+          "answer": "*'E Sēmisi, ha'u ki heni!* (*'E* may be left out)"
         },
         {
           "id": "ch14-qp-quick-practice-b-farewells-polite-words-and-the-vocative-e-4",
@@ -177,8 +177,8 @@
         },
         {
           "id": "ch14-qp-quick-practice-b-farewells-polite-words-and-the-vocative-e-5",
-          "prompt": "Tell Lupe (use her name) to please sit here.",
-          "answer": "*'E Lupe, kātaki nofo heni.*"
+          "prompt": "Politely ask somebody to sit here.",
+          "answer": "*Kātaki 'o nofo heni.* (or *fakamolemole* in place of *kātaki*, *tangutu* in place of *nofo*)"
         }
       ]
     }
@@ -222,36 +222,36 @@
   ],
   "19": [
     {
-      "slug": "quick-practice-passives-the-required-ne-and-postposed-pronoun-objects",
+      "slug": "quick-practice-passives-the-required-pronoun-and-postposed-pronoun-objects",
       "letter": null,
-      "title": "Quick Practice: Passives, the required *ne*, and postposed pronoun objects",
-      "topic": "Passives, the required *ne*, and postposed pronoun objects",
+      "title": "Quick Practice: Passives, the required pronoun, and postposed pronoun objects",
+      "topic": "Passives, the required pronoun, and postposed pronoun objects",
       "instructions": "Rewrite each sentence as instructed.",
       "type": "reveal",
       "items": [
         {
-          "id": "ch19-qp-quick-practice-passives-the-required-ne-and-postposed-pronoun-objects-1",
-          "prompt": "Make passive (drop the *'e* phrase): *Na'e kuki 'e Tēvita 'a e mā.* → ___",
-          "answer": "*Na'e kuki 'a e mā.*"
+          "id": "ch19-qp-quick-practice-passives-the-required-pronoun-and-postposed-pronoun-objects-1",
+          "prompt": "Make passive: *Na'e ta'o 'e Tēvita 'a e maá.* → ___ (*ta'o* = bake)",
+          "answer": "*Na'e ta'o 'a e maá.*"
         },
         {
-          "id": "ch19-qp-quick-practice-passives-the-required-ne-and-postposed-pronoun-objects-2",
-          "prompt": "Make passive: *Kuo faka'osi 'e Sēmisi 'a e lesoní.* → ___",
+          "id": "ch19-qp-quick-practice-passives-the-required-pronoun-and-postposed-pronoun-objects-2",
+          "prompt": "Make passive: *Kuo faka'osi 'e Sēmisi 'a e lesoní.* → ___ (*faka'osi* = finish)",
           "answer": "*Kuo faka'osi 'a e lesoní.*"
         },
         {
-          "id": "ch19-qp-quick-practice-passives-the-required-ne-and-postposed-pronoun-objects-3",
+          "id": "ch19-qp-quick-practice-passives-the-required-pronoun-and-postposed-pronoun-objects-3",
           "prompt": "Fill in the required pronoun: *Kuo lau 'e Lupe 'a e tohí? 'Io, kuó ___ lau 'a e tohí.*",
           "answer": "*ne*"
         },
         {
-          "id": "ch19-qp-quick-practice-passives-the-required-ne-and-postposed-pronoun-objects-4",
-          "prompt": "Replace the noun object with the postposed pronoun *ia* (drop *'a*): *Té u kumi 'a Sione.* → ___",
+          "id": "ch19-qp-quick-practice-passives-the-required-pronoun-and-postposed-pronoun-objects-4",
+          "prompt": "Replace the noun object with the postposed pronoun *ia*: *Té u kumi 'a Sione.* → ___",
           "answer": "*Té u kumi ia.*"
         },
         {
-          "id": "ch19-qp-quick-practice-passives-the-required-ne-and-postposed-pronoun-objects-5",
-          "prompt": "Replace the noun object with the postposed pronoun *kinautolu*: *Kuo ui 'e Mele 'a e fānau.* → ___",
+          "id": "ch19-qp-quick-practice-passives-the-required-pronoun-and-postposed-pronoun-objects-5",
+          "prompt": "Replace the noun object with the postposed pronoun *kinautolu*: *Kuo ui 'e Mele 'a e fānaú.* → ___",
           "answer": "*Kuo ui kinautolu 'e Mele.*"
         }
       ]
@@ -288,7 +288,7 @@
         },
         {
           "id": "ch22-qp-quick-practice-toutou-and-ai-pe-3",
-          "prompt": "*'Oku kei lotu ___ 'a e fāmilí.* The family still prays as usual.",
+          "prompt": "*'Oku kei lotu ___ 'a e fāmilí.* The family still prays as usual. (*fāmili* = family)",
           "answer": "*ai pē*",
           "options": [
             "*toutou*",
@@ -335,7 +335,7 @@
         },
         {
           "id": "ch27-qp-quick-practice-a-ange-taha-modifiers-and-tatau-2",
-          "prompt": "*'Oku vave ___ 'a e hoosi 'a Sione.* Sione's horse is the fastest.",
+          "prompt": "*'Oku vave ___ 'a e hoosi 'a Sione.* Sione's horse is the fastest. (*hoosi* = horse)",
           "answer": "*taha*"
         },
         {
@@ -358,8 +358,8 @@
     {
       "slug": "quick-practice-b-fai-kehekehe-meimei-mei-matuaki",
       "letter": "B",
-      "title": "Quick Practice B: *fai kehekehe*, *meimei*/*mei*, *matu'aki*",
-      "topic": "*fai kehekehe*, *meimei*/*mei*, *matu'aki*",
+      "title": "Quick Practice B: *fai kehekehe*, *meimei*/*mei*, *mātu'aki*",
+      "topic": "*fai kehekehe*, *meimei*/*mei*, *mātu'aki*",
       "instructions": "Fill in the blank with the correct word.",
       "type": "mcq",
       "items": [
@@ -371,45 +371,45 @@
             "*fai kehekehe*",
             "*meimei*",
             "*mei*",
-            "*matu'aki*"
+            "*mātu'aki*"
           ],
           "correct": "*fai kehekehe*"
         },
         {
           "id": "ch27-qp-quick-practice-b-fai-kehekehe-meimei-mei-matuaki-2",
-          "prompt": "*Na'á ku ___ tō 'i he ngoué.* I almost fell in the garden.",
+          "prompt": "*Na'á ku ___ tō 'i he ngoué.* I almost fell in the garden. (the stronger form)",
           "answer": "*meimei*",
           "options": [
             "*fai kehekehe*",
             "*meimei*",
             "*mei*",
-            "*matu'aki*"
+            "*mātu'aki*"
           ],
           "correct": "*meimei*"
         },
         {
           "id": "ch27-qp-quick-practice-b-fai-kehekehe-meimei-mei-matuaki-3",
-          "prompt": "*Kuo ___ 'osi 'a e me'akaí.* The food is nearly finished.",
+          "prompt": "*Kuo ___ 'osi 'a e me'akaí.* The food is nearly finished. (the lighter form)",
           "answer": "*mei*",
           "options": [
             "*fai kehekehe*",
             "*meimei*",
             "*mei*",
-            "*matu'aki*"
+            "*mātu'aki*"
           ],
           "correct": "*mei*"
         },
         {
           "id": "ch27-qp-quick-practice-b-fai-kehekehe-meimei-mei-matuaki-4",
           "prompt": "*'Oku ___ vela 'a e 'ahó.* The day is extremely hot.",
-          "answer": "*matu'aki*",
+          "answer": "*mātu'aki*",
           "options": [
             "*fai kehekehe*",
             "*meimei*",
             "*mei*",
-            "*matu'aki*"
+            "*mātu'aki*"
           ],
-          "correct": "*matu'aki*"
+          "correct": "*mātu'aki*"
         },
         {
           "id": "ch27-qp-quick-practice-b-fai-kehekehe-meimei-mei-matuaki-5",
@@ -419,7 +419,7 @@
             "*fai kehekehe*",
             "*meimei*",
             "*mei*",
-            "*matu'aki*"
+            "*mātu'aki*"
           ],
           "correct": "*fai kehekehe*"
         }
@@ -435,12 +435,12 @@
       "items": [
         {
           "id": "ch27-qp-quick-practice-c-hange-like-as-if-1",
-          "prompt": "*Na'e lele 'a e kulī 'o hangē ha hoosi.* ___",
+          "prompt": "*Na'e lele 'a e kulií 'o hangē ha hoosi.* ___",
           "answer": "The dog ran like a horse."
         },
         {
           "id": "ch27-qp-quick-practice-c-hange-like-as-if-2",
-          "prompt": "*'Okú ne lea 'o hangē kuo helaʻia.* ___",
+          "prompt": "*'Okú ne lea 'o hangē kuo hela'ia.* ___",
           "answer": "He speaks as though tired."
         },
         {
@@ -550,14 +550,17 @@
         {
           "id": "ch40-qp-quick-practice-b-mata-funga-tafaaki-and-vee-2",
           "prompt": "*'Oku nofo 'a Mele he ___ falé.* Mele is sitting beside the house.",
-          "answer": "*tafa'aki*",
+          "answer": "*tafa'aki* or *ve'e*. Both fit beside or by the side of a house here.",
           "options": [
             "*mata*",
             "*funga*",
             "*tafa'aki*",
             "*ve'e*"
           ],
-          "correct": "*tafa'aki*"
+          "correct": "*tafa'aki*",
+          "alsoCorrect": [
+            "*ve'e*"
+          ]
         },
         {
           "id": "ch40-qp-quick-practice-b-mata-funga-tafaaki-and-vee-3",
@@ -573,7 +576,7 @@
         },
         {
           "id": "ch40-qp-quick-practice-b-mata-funga-tafaaki-and-vee-4",
-          "prompt": "*Na'á ku tu'u he ___ matatahí.* I stood right by the beach.",
+          "prompt": "*Na'á ku tu'u he ___ matātahí.* I stood right by the beach.",
           "answer": "*ve'e*",
           "options": [
             "*mata*",
@@ -632,7 +635,7 @@
         },
         {
           "id": "ch40-qp-quick-practice-c-translate-the-spatial-expressions-6",
-          "prompt": "*he ve'e matatahí*. ___",
+          "prompt": "*he ve'e matātahí*. ___",
           "answer": "right by the beach"
         }
       ]
@@ -649,27 +652,27 @@
       "items": [
         {
           "id": "ch41-qp-quick-practice-fai-verbal-noun-1",
-          "prompt": "*Na'á ku fai ngāue 'aneafi.*",
-          "answer": "I worked yesterday."
+          "prompt": "*Na'á ku fai 'eku ngāué 'aneafi.*",
+          "answer": "I worked yesterday; also accept “I did my work yesterday”."
         },
         {
           "id": "ch41-qp-quick-practice-fai-verbal-noun-2",
-          "prompt": "*'Okú ne fai lotu pē.*",
-          "answer": "She is just praying."
+          "prompt": "*'Okú ne fai 'ene lotú.*",
+          "answer": "She is praying."
         },
         {
           "id": "ch41-qp-quick-practice-fai-verbal-noun-3",
-          "prompt": "*Te tau fai hiva.*",
-          "answer": "We will sing."
+          "prompt": "*Te tau fai 'etau hivá.*",
+          "answer": "We will sing; also accept “We will sing our song”."
         },
         {
           "id": "ch41-qp-quick-practice-fai-verbal-noun-4",
-          "prompt": "*Kuo 'osi fai ako 'a Tēvita.*",
-          "answer": "Tēvita has already studied."
+          "prompt": "*Kuo 'osi fai 'e Tēvita 'a 'ene akó.*",
+          "answer": "Tēvita has already studied. Literal: Tēvita has already done his studying."
         },
         {
           "id": "ch41-qp-quick-practice-fai-verbal-noun-5",
-          "prompt": "*Na'a nau fai malanga 'i he Sāpaté.*",
+          "prompt": "*Na'a nau fai ha malanga 'i he Sāpaté.*",
           "answer": "They preached on Sunday."
         }
       ]

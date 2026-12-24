@@ -16,7 +16,7 @@ export const F12_1 = {
   kind: 'row',
   types: ['swap'],
   title: 'Change the noun, then the demonstrative',
-  after: { section: 'what-ko-does', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('Ko e fala')) },
+  after: { section: 'what-ko-does', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Ko e fala')) },
   scenes: [
     {
       key: 'fala-hele',
@@ -128,7 +128,7 @@ export const F12_3 = {
   kind: 'row',
   types: ['swap'],
   title: 'The answer uses the same *ko* pattern',
-  after: { section: 'asking-what-is-that-ko-e-ha-e', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('Ko e vaka')) },
+  after: { section: 'asking-what-is-that-ko-e-ha-e', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Ko e vaka')) },
   scenes: [
     answerScene('kato', 'kato', 'ʻeni', 'Ko e hā ʻeni?', 'What is this?', 'Ko e kato.', "It's a basket."),
     answerScene('vaka', 'vaka', 'ē', 'Ko e hā ē?', 'What is that?', 'Ko e vaka.', "It's a boat."),
@@ -166,7 +166,7 @@ export const F12_4 = {
   kind: 'row',
   types: ['add'],
   title: '*ʻOku ʻikai* goes immediately before *ko*',
-  after: { section: 'negating-ko-sentences-oku-ikai-ko-e', block: b => b.type === 'p' && b.text.startsWith('The negation pattern is') },
+  after: { section: 'negating-ko-sentences-oku-ikai-ko-e', block: b => b.type === 'p' && b.text.startsWith('The negation pattern for the present is') },
   scenes: [
     negativeScene('hele', 'hele', demonstrative('ʻeni'), 'Ko e hele ʻeni.', 'This is a knife.', 'ʻOku ʻikai ko e hele ʻeni.', 'This is not a knife.'),
     negativeScene('faiako', 'faiako', face('ia', 'pronoun'), 'Ko e faiako ia.', 'He/she is a teacher', 'ʻOku ʻikai ko e faiako ia.', 'He/she is not a teacher.'),

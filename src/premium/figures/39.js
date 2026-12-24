@@ -1,7 +1,7 @@
 // Lesson 39's figures, as data. Every Tongan and English string is copied from
 // book/Chapter-39.md at origin/main, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. Note koló and falé, ʻoku nau but ʻokú ne.
-// No figure for koʻeni and the days, eni as "now", pehē, kaeʻumaʻa, Words to Learn or
+// No figure for koʻeni and the days, eni as "now", pehē, kae ʻumaʻā, Words to Learn or
 // Exercises: their tables and neighbouring lines already show the point. The mei ai sentence
 // has no starting sentence in the book, so 39.1 shows ai and ki ai only.
 
@@ -11,12 +11,12 @@ const BACK = 'refers back'
 // R1: the noun after Ko e is the predicate, not the subject, so it is quiet, labelled "noun".
 // R6: ai is its own particle tile in every scene. For lea ki ai the group is split: ki joins the
 // clause tile and he turns over to ai, which shows ki staying while ai stands in for the noun.
-function aiScene(key, noun, dem, clauseA, clauseB, phraseA, phraseB, sayA, enA, sayB, enB, backWord = phraseB) {
+function aiScene(key, noun, plain, dem, clauseA, clauseB, phraseA, phraseB, sayA, enA, sayB, enB, backWord = phraseB) {
   return {
     key,
     tiles: {
       ko: [face('Ko e', 'quiet')],
-      noun: [face(noun, 'quiet', 'noun')],
+      noun: [face(noun, 'quiet', 'noun'), face(plain, 'quiet', 'noun')],
       // Item D (Step 11): ia meaning "that" is a pronoun, as in 39.2 (Ch 39 lines 48 and 84).
       dem: [face(dem, dem === 'ia' ? 'pronoun' : 'quiet')],
       clause: [face(clauseA, 'quiet'), face(clauseB, 'quiet')],
@@ -27,8 +27,8 @@ function aiScene(key, noun, dem, clauseA, clauseB, phraseA, phraseB, sayA, enA, 
     states: [
       [['clause', 0], ['phrase', 0], ['noun', 0]],
       [['noun', 0], ['clause', 0], ['phrase', 0]],
-      [['ko', 0], ['noun', 0], ['dem', 0], ['clause', 1], ['phrase', 0]],
-      [['ko', 0], ['noun', 0], ['dem', 0], ['clause', 1], ['phrase', 1]],
+      [['ko', 0], ['noun', 1], ['dem', 0], ['clause', 1], ['phrase', 0]],
+      [['ko', 0], ['noun', 1], ['dem', 0], ['clause', 1], ['phrase', 1]],
     ],
     beats: [
       { kind: 'move', tile: 'noun', to: 1 },
@@ -38,7 +38,7 @@ function aiScene(key, noun, dem, clauseA, clauseB, phraseA, phraseB, sayA, enA, 
     ],
     alt: [
       `*${sayA}* ${enA} becomes *${sayB}* ${enB}`,
-      `A *ko* clause introduces the noun, *${noun}*, and the descriptive clause that follows uses *${backWord}* to refer back to it.`,
+      `A *ko* clause introduces the noun, *${plain}*, and the descriptive clause that follows uses *${backWord}* to refer back to it.`,
     ],
   }
 }
@@ -52,12 +52,12 @@ export const F39_1 = {
   // After the table, before the Note on bare ai, ki ai and mei ai.
   after: { section: 'ai-in-relative-clauses', block: b => b.type === 'table' },
   scenes: [
-    aiScene('kolo', 'koló', 'eni', 'ʻOku nau nofo', 'ʻoku nau nofo', 'ʻi he', 'ai',
-      'ʻOku nau nofo ʻi he koló.', 'They live in the village.', 'Ko e koló eni ʻoku nau nofo ai.', 'This is the village they live in.'),
-    aiScene('fale', 'falé', 'eni', 'ʻOkú ne ngāue', 'ʻokú ne ngāue', 'ʻi he', 'ai',
-      'ʻOkú ne ngāue ʻi he falé.', 'He works in the house.', 'Ko e falé eni ʻokú ne ngāue ai.', 'This is the house he works in.'),
-    aiScene('tamasii', 'tamasiʻí', 'ia', 'Naʻá ku lea ki', 'naʻá ku lea ki', 'he', 'ai',
-      'Naʻá ku lea ki he tamasiʻí.', 'I spoke to the boy.', 'Ko e tamasiʻí ia naʻá ku lea ki ai.', 'That is the boy I spoke to.', 'ki ai'),
+    aiScene('kolo', 'koló', 'kolo', 'eni', 'ʻOku nau nofo', 'ʻoku nau nofo', 'ʻi he', 'aí',
+      'ʻOku nau nofo ʻi he koló.', 'They live in the village.', 'Ko e kolo eni ʻoku nau nofo aí.', 'This is the village they live in.'),
+    aiScene('fale', 'falé', 'fale', 'eni', 'ʻOkú ne ngāue', 'ʻokú ne ngāue', 'ʻi he', 'aí',
+      'ʻOkú ne ngāue ʻi he falé.', 'He works in the house.', 'Ko e fale eni ʻokú ne ngāue aí.', 'This is the house he works in.'),
+    aiScene('tamasii', 'tamasiʻí', 'tamasiʻi', 'ia', 'Naʻá ku lea ki', 'naʻá ku lea ki', 'he', 'aí',
+      'Naʻá ku lea ki he tamasiʻí.', 'I spoke to the boy.', 'Ko e tamasiʻi ia naʻá ku lea ki aí.', 'That is the boy I spoke to.', 'ki aí'),
   ],
 }
 
@@ -95,7 +95,7 @@ export const F39_2 = {
       key: 'near',
       cases: [
         pointCase(0, 'ʻI he falé', 'ni', 'quiet', 'enclitic', 'ʻoku mau lotu ai', 'ʻI he falé ni ʻoku mau lotu ai.', 'In this house we pray.', 0),
-        pointCase(1, 'Ho valá', 'na', 'quiet', 'enclitic', 'ʻoku lelei ʻaupito', 'Ho valá na ʻoku lelei ʻaupito.', 'Those clothes of yours are very nice.', 1),
+        pointCase(1, 'Ko ho valá', 'na', 'quiet', 'enclitic', 'ʻoku lelei ʻaupito', 'Ko ho valá na ʻoku lelei ʻaupito.', 'Those clothes of yours are very nice.', 1),
       ],
     },
     {
@@ -108,7 +108,7 @@ export const F39_2 = {
   ],
   alt: [
     'Near me: *ni*, *eni*. *ʻI he falé ni ʻoku mau lotu ai.* In this house we pray.',
-    'Near you: *na*, *ena*. *Ho valá na ʻoku lelei ʻaupito.* Those clothes of yours are very nice.',
+    'Near you: *na*, *ena*. *Ko ho valá na ʻoku lelei ʻaupito.* Those clothes of yours are very nice.',
     'Pointing: *ē*, not tied to a particular person. *Ko e hā ē?* What is that? (pointing)',
     'Mentioned: *ia*, detached from both speaker and listener. *Ko ia pē.* That is all.',
   ],
@@ -142,7 +142,7 @@ export const F39_3 = {
       key: 'ia',
       cases: [
         evenCase(0, 'Naʻa mo', 'ia,', 'pronoun', 'he ʻikai té ne lava', 'Naʻa mo ia, he ʻikai té ne lava.', 'Even he cannot.'),
-        evenCase(1, 'Naʻa mo e', 'ʻahó ni', 'quiet', 'ʻoku kei puke pē ʻa Tēvitá', 'Naʻa mo e ʻahó ni ʻoku kei puke pē ʻa Tēvitá.', 'Even today Tēvita is still just sick.'),
+        evenCase(1, 'Naʻa mo e', 'ʻahó ni', 'quiet', 'ʻoku kei puke pē ʻa Tēvitá', 'Naʻa mo e ʻahó ni ʻoku kei puke pē ʻa Tēvitá.', 'Even today Tēvita is still sick.'),
       ],
     },
     {
@@ -154,7 +154,7 @@ export const F39_3 = {
   ],
   alt: [
     'Before a pronoun or name: *naʻa mo*. *Naʻa mo ia, he ʻikai té ne lava.* Even he cannot. *Naʻa mo Mele, naʻe ʻikai fie haʻu.* Even Mele did not want to come.',
-    'Before a common noun with an article: *naʻa mo e*. *Naʻa mo e ʻahó ni ʻoku kei puke pē ʻa Tēvitá.* Even today Tēvita is still just sick.',
+    'Before a common noun with an article: *naʻa mo e*. *Naʻa mo e ʻahó ni ʻoku kei puke pē ʻa Tēvitá.* Even today Tēvita is still sick.',
   ],
 }
 
@@ -162,14 +162,14 @@ export const F39_3 = {
 export const OPENING = {
   // Three tiles: the hero's still row does not wrap, and five ran off a phone. The blank label
   // keeps the particle's default ("direction") off ai; "back-reference" is wider than its tile.
-  row: [face('Ko e koló ia', 'quiet'), face('naʻá ku nofo', 'quiet'), face('ai', 'particle', ' ')],
-  say: 'Ko e koló ia naʻá ku nofo ai.',
+  row: [face('Ko e kolo ia', 'quiet'), face('naʻá ku nofo', 'quiet'), face('aí', 'particle', ' ')],
+  say: 'Ko e kolo ia naʻá ku nofo aí.',
   en: 'That is the village I lived in.',
 }
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
-  { to: 'Ko e tamasiʻí ia naʻá ku lea ki ai.', en: 'That is the boy I spoke to.' },
+  { to: 'Ko e tamasiʻi ia naʻá ku lea ki aí.', en: 'That is the boy I spoke to.' },
   { to: 'ʻI he falé ni ʻoku mau lotu ai.', en: 'In this house we pray.' },
   { to: 'Naʻa mo Mele, naʻe ʻikai fie haʻu.', en: 'Even Mele did not want to come.' },
 ]

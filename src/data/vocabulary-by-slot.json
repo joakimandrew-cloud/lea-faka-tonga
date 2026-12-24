@@ -23,8 +23,7 @@
       "fai": ["work"],
       "ʻave": ["bread", "water", "chicken", "fish", "taro", "book", "clothes", "coconut", "kava", "tea", "cow", "mele", "seini", "kepu", "siale"],
       "kumi": ["book", "fish", "chicken", "cow", "water", "taro", "mele", "seini", "kepu", "siale"],
-      "fufulu": ["clothes", "fish", "chicken"],
-      "kuki": ["fish", "chicken", "taro", "bread", "cow", "coconut"],
+      "fō": ["clothes"],
       "tokoni": ["mele", "seini", "kepu", "siale"],
       "ui": ["mele", "seini", "kepu", "siale"],
       "manatuʻi": ["mele", "seini", "kepu", "siale", "book"]
@@ -1252,7 +1251,7 @@
       "min_chapter": 9
     },
     {
-      "tongan": "lāʻā",
+      "tongan": "laʻā",
       "english": "be sunny",
       "min_chapter": 15
     },
@@ -2217,18 +2216,9 @@
       ]
     },
     {
-      "tongan": "fufulu",
+      "tongan": "fō",
       "english": "wash",
-      "min_chapter": 19,
-      "tags": [
-        "action",
-        "transitive"
-      ]
-    },
-    {
-      "tongan": "kuki",
-      "english": "cook",
-      "min_chapter": 19,
+      "min_chapter": 26,
       "tags": [
         "action",
         "transitive"
@@ -4696,7 +4686,7 @@
       ]
     },
     {
-      "tongan": "kaeʻumaʻa",
+      "tongan": "kae ʻumaʻā",
       "english": "and also / not to mention",
       "min_chapter": 39,
       "tags": [
@@ -5038,7 +5028,7 @@
       ]
     },
     {
-      "tongan": "ʻaho lāʻā",
+      "tongan": "ʻaho laʻā",
       "english": "sunny day",
       "min_chapter": 41,
       "tags": [

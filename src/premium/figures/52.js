@@ -61,7 +61,7 @@ export const F52_2 = {
           row: [face('Naʻe', 'tense'), face('ʻikai', 'quiet', 'negation'), { slot: true, form: face('siʻano', 'pronoun', 'ho-class'), label: 'ho-class' }, face('faingamālie', 'quiet', 'opportunity')],
         },
         {
-          lane: 1, say: 'Naʻe ʻikai siʻane ʻamanaki.', en: 'He had no idea. (poor him)',
+          lane: 1, say: 'Naʻe ʻikai siʻane ʻamanaki.', en: 'He had no expectation. (poor him)',
           row: [face('Naʻe', 'tense'), face('ʻikai', 'quiet', 'negation'), { slot: true, form: face('siʻane', 'pronoun', 'ʻe-class'), label: 'ʻe-class' }, face('ʻamanaki', 'quiet', 'expectation')],
         },
       ],
@@ -69,7 +69,7 @@ export const F52_2 = {
   ],
   alt: [
     '*siʻano* (ho-class) pairs with *faingamālie* (opportunity, something that comes to you): *Naʻe ʻikai siʻano faingamālie.* He never had a chance. (poor him)',
-    '*siʻane* (ʻe-class) pairs with *ʻamanaki* (expectation, something you hold): *Naʻe ʻikai siʻane ʻamanaki.* He had no idea. (poor him)',
+    '*siʻane* (ʻe-class) pairs with *ʻamanaki* (expectation, something you hold): *Naʻe ʻikai siʻane ʻamanaki.* He had no expectation. (poor him)',
   ],
 }
 
@@ -132,7 +132,7 @@ export const OPENING = {
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
   { to: 'ʻOku hela ʻa siʻi hoosí.', en: 'The poor horse is tired.' },
-  { to: 'Kuó ne lavea siʻa tamasiʻí?', en: 'Has a child been hurt? (poor thing)' },
+  { to: 'Kuo lavea siʻa tamasiʻi?', en: 'Has a child been hurt? (poor thing)' },
   { to: 'ʻOku tangi siʻeku kiʻi pēpē.', en: 'My poor little baby is crying.' },
 ]
 

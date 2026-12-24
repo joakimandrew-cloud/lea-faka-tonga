@@ -151,7 +151,7 @@ export const F37_4 = {
   types: ['fork'],
   title: 'With a tense marker, the possessive acts as the verb',
   // After the kató and falé pair, the sentences its second scene shows.
-  after: { section: 'standing-in-as-the-verb-this-is-his', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('kató')) },
+  after: { section: 'standing-in-as-the-verb-this-is-his', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('kató')) },
   lanes: [
     { label: 'Something the person controls', forms: ['ʻaʻana', 'ʻaʻaku'] },
     { label: 'Something that characterizes them', forms: ['ʻoʻona', 'ʻoʻoku'] },

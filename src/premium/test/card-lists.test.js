@@ -11,8 +11,8 @@ const root = cwd()
 const vocabulary = JSON.parse(fs.readFileSync(path.join(root, 'src/data/book-vocabulary.json'), 'utf8'))
 const { meaningGroups, otherMeanings, deckForLists, menu } = buildVocabLists(vocabulary, okinafy)
 
-test('exactly four meaning groups: hiva, nima, taha, lava', () => {
-  assert.deepEqual([...meaningGroups.keys()].sort(), ['hiva', 'lava', 'nima', 'taha'])
+test('exactly five meaning groups: ange, hiva, nima, taha, lava', () => {
+  assert.deepEqual([...meaningGroups.keys()].sort(), ['ange', 'hiva', 'lava', 'nima', 'taha'])
   const glosses = key => meaningGroups.get(key).map(row => row.english).sort()
   assert.deepEqual(glosses('hiva'), ['nine', 'sing'])
   assert.deepEqual(glosses('nima'), ['five', 'hand'])

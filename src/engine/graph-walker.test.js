@@ -4704,7 +4704,7 @@ describe('2C.4d — §34 permission tuku ke + optative ʻofa ke', () => {
 // Spec §35 has three distinct constructions: (1) the full 4×4 demonstrative
 // grid (enclitic, pronoun, prep_object, manner × 1st_near_me, 2nd_near_you,
 // pointing, 3rd_mentioned — 12 populated cells, 4 structurally empty), (2) two
-// emphatic discourse expressions: naʻa mo (even) and kaeʻumaʻa (and also),
+// emphatic discourse expressions: naʻa mo (even) and kae ʻumaʻā (and also),
 // (3) ai as a relative-clause connector with ki ai / mei ai back-reference
 // form-selection. This slice ships pieces 1 and 2 only; piece 3 is deferred
 // to 2C.4e-2.
@@ -4715,7 +4715,7 @@ describe('2C.4d — §34 permission tuku ke + optative ʻofa ke', () => {
 //     (1st_near_me/2nd_near_you/pointing/3rd_mentioned). Reference data only,
 //     not wired as an extension. Follows the 2C.3d plural_marker precedent.
 //   - emphatic_discourse reference node: naʻa mo (bare, before personal nouns
-//     / pronouns), naʻa mo e (with article, before common nouns), kaeʻumaʻa
+//     / pronouns), naʻa mo e (with article, before common nouns), kae ʻumaʻā
 //     (and also / not to mention). Reference data only, not wired.
 //   - ia added to existing demonstrative node (min_chapter 39) — completes
 //     the pronoun row of the 4×4 grid. Earlier chapters only had ʻeni/ʻena/ē;
@@ -4733,7 +4733,7 @@ describe('2C.4d — §34 permission tuku ke + optative ʻofa ke', () => {
 //     different POS — needs §39 verb pehē to land first)
 //   - wiring demonstrative_grid as extension edges on noun-bearing nodes
 //     (same article/noun split refactor that plural_marker wiring needs)
-//   - wiring naʻa mo / kaeʻumaʻa as clause-initial/coordinator extensions
+//   - wiring naʻa mo / kae ʻumaʻā as clause-initial/coordinator extensions
 describe('2C.4e — §35 full demonstrative grid + emphatic discourse', () => {
 
   it('demonstrative_grid node exists with 12 words and next = []', () => {
@@ -4790,13 +4790,13 @@ describe('2C.4e — §35 full demonstrative grid + emphatic discourse', () => {
     expect(ia.english).toBe('that (mentioned)')
   })
 
-  it('emphatic_discourse node exists with 3 words (naʻa mo, naʻa mo e, kaeʻumaʻa) and next = []', () => {
+  it('emphatic_discourse node exists with 3 words (naʻa mo, naʻa mo e, kae ʻumaʻā) and next = []', () => {
     const node = grammarGraph.nodes.emphatic_discourse
-    expect(node, 'emphatic_discourse must exist per spec §35 naʻa mo + kaeʻumaʻa').toBeDefined()
+    expect(node, 'emphatic_discourse must exist per spec §35 naʻa mo + kae ʻumaʻā').toBeDefined()
     expect(node.words).toHaveLength(3)
     expect(node.next).toEqual([])
     const tongans = node.words.map(w => w.tongan).sort()
-    expect(tongans).toEqual(['kaeʻumaʻa', 'naʻa mo', 'naʻa mo e'])
+    expect(tongans).toEqual(['kae ʻumaʻā', 'naʻa mo', 'naʻa mo e'])
   })
 
   it('emphatic_discourse words are all min_chapter 39', () => {

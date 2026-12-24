@@ -150,7 +150,9 @@ export function loadDeck(deckKey, cards, storage = browserStorage()) {
     const carried = carryDeck(decks[RETIRED_DECKS[deckKey]], cards)
     if (carried) return carried
   }
-  return validStoredDeck(own, cards) || freshDeck(cards)
+  // A deck whose words have been corrected since keeps its two piles for every card that
+  // is still the same card; only the corrected cards come round as new.
+  return validStoredDeck(own, cards) || carryDeck(own, cards) || freshDeck(cards)
 }
 
 export function saveDeck(deckKey, state, storage = browserStorage()) {

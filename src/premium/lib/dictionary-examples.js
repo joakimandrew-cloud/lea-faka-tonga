@@ -12,6 +12,8 @@
 // The rule throughout is that no sentence beats a wrong one:
 //   - only lines inside an examples block of the lesson body are read, and only
 //     the two printed shapes whose pairing is certain;
+//   - a closing note on the lesson's own new words, "(*fakatau* = buy)", is set
+//     aside: it explains a word and is no part of the sentence's meaning;
 //   - a row gets a sentence only from the lesson that teaches it, and only when
 //     its Tongan stands in the sentence as whole words in exactly the printed
 //     spelling (a sentence-opening capital aside);
@@ -40,6 +42,9 @@ const END_OF_BODY = /^###\s+(?:Words to Learn|Exercises|Answers)\s*$/
 const SENTENCE_LINE = /^\*([^*]+[.?!])\*\s+(\S[^*]*)$/
 // *phrase*. English      A phrase with its meaning, as the lessons print it.
 const PHRASE_LINE = /^\*([^*]+[^*.?!\s])\*\.\s+(\S[^*]*)$/
+// The note a lesson adds at the end of a line for words it has not taught yet:
+// (*tō* = plant; *mānioke* = cassava). Any other closing note keeps the line out.
+const WORD_NOTE = /\s+\(\*[^*()]+\* = [^*()]+(?:; \*[^*()]+\* = [^*()]+)*\)$/
 // English that is a label, a tone mark or a formula, not a translation.
 const NOT_A_TRANSLATION = /[↗↘→=+|\\_]|^\(/
 const TONGAN_ONLY = /^[\p{L}\p{M}'‘’ʼ`ʻ ,.?!;:"“”-]+$/u
@@ -51,14 +56,15 @@ export function lessonExampleLines(markdown) {
   const lines = String(markdown || '').split('\n')
   for (let index = 0; index < lines.length; index += 1) {
     const raw = lines[index].trim()
+    const pairText = raw.replace(WORD_NOTE, '')
     if (END_OF_BODY.test(raw)) break
     if (!inFence) {
       if (FENCE_OPEN.test(raw)) inFence = true
       continue
     }
     if (FENCE_CLOSE.test(raw)) { inFence = false; continue }
-    const sentence = SENTENCE_LINE.exec(raw)
-    const phrase = sentence ? null : PHRASE_LINE.exec(raw)
+    const sentence = SENTENCE_LINE.exec(pairText)
+    const phrase = sentence ? null : PHRASE_LINE.exec(pairText)
     const found = sentence || phrase
     if (!found) continue
     const tongan = found[1].trim()

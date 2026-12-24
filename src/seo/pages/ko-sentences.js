@@ -133,14 +133,14 @@ export default {
     {
       k: 'p',
       text:
-        '*Ko e faiako \'a Lisiate* is "Lisiate is the teacher". The name goes at the end with ' +
+        '*Ko e faiako \'a Lisiate* is "Lisiate is a teacher". The name goes at the end with ' +
         '*\'a* in front of it, the same focus marker that introduces a noun subject in an ' +
         'ordinary verb sentence.',
     },
     {
       k: 'ex',
       items: [
-        { ton: 'Ko e faiako \'a Lisiate.', en: 'Lisiate is the teacher.' },
+        { ton: 'Ko e faiako \'a Lisiate.', en: 'Lisiate is a teacher.' },
         { ton: 'Ko e ta\'ahine mālohi \'a Seini.', en: 'Seini is a strong girl.' },
         { ton: 'Ko e tangata ngāue \'a Mafi?', en: 'Is Mafi a worker?' },
       ],
@@ -194,7 +194,7 @@ export default {
     {
       k: 'p',
       text:
-        'Both English translations read "Lisiate is the teacher" and "Peau is a strong man", so ' +
+        'Both English translations read "Lisiate is a teacher" and "Peau is a strong man", so ' +
         'the difference lives in the Tongan rather than in the translation. In speech it is ' +
         'carried by context and stress.',
     },
@@ -250,17 +250,17 @@ export default {
     {
       k: 'p',
       text:
-        '*Ko Tēvita na\'á ne kai e fo\'i niú* means "it was Tēvita who ate the coconut". The ' +
-        'plain version, *Na\'e kai \'e Tēvita e fo\'i niú*, puts the weight on the eating. ' +
+        '*Ko Tēvita na\'á ne kai \'a e fo\'i niú* means "it was Tēvita who ate the coconut". The ' +
+        'plain version, *Na\'e kai \'e Tēvita \'a e fo\'i niú*, puts the weight on the eating. ' +
         'Moving the subject to the front with *ko* puts it on the person, and a pronoun stays ' +
         'behind after the tense marker to hold his place.',
     },
     {
       k: 'ex',
       items: [
-        { ton: 'Na\'e kai \'e Tēvita e fo\'i niú.', en: 'Tēvita ate the coconut.' },
-        { ton: 'Ko Tēvita na\'á ne kai e fo\'i niú.', en: 'It was Tēvita who ate the coconut.' },
-        { ton: 'Ko Mele na\'á ne fufulu \'a e valá.', en: 'It was Mele who washed the clothes.' },
+        { ton: 'Na\'e kai \'e Tēvita \'a e fo\'i niú.', en: 'Tēvita ate the coconut.' },
+        { ton: 'Ko Tēvita na\'á ne kai \'a e fo\'i niú.', en: 'It was Tēvita who ate the coconut.' },
+        { ton: 'Ko Mele na\'á ne fō \'a e valá.', en: 'It was Mele who washed the clothes.' },
       ],
     },
     {
@@ -273,7 +273,7 @@ export default {
       k: 'ex',
       items: [
         { ton: 'Ko Pita \'oku ngāue heni.', en: 'It is Pita who works here.' },
-        { ton: 'Ko e fānau na\'e hiva.', en: 'It was the children who sang.' },
+        { ton: 'Ko e fānaú na\'e hiva.', en: 'It was the children who sang.' },
       ],
     },
 

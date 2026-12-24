@@ -1,7 +1,7 @@
 # Lesson 14: Greetings and Social Formulas
 *Word Study*
 
-Unlike the productive patterns built so far, Tongan greetings and farewells are fixed formulas. This lesson teaches the most important ones, explains the grammar inside them so they are not opaque, and introduces a few new elements: the vocative particle *'e* for addressing someone by name, the tonal adverb *ā* used in farewells, and polite request words.
+Unlike the productive patterns built so far, Tongan greetings and farewells are set patterns with only a few open slots, such as the word after *Mālō e*, the time phrase, and the number of people addressed. This lesson teaches the most important ones, explains the grammar inside them so they are not opaque, and introduces a few new elements: the vocative particle *'e* for addressing someone by name, the tonal adverb *ā* used in farewells, and polite request words.
 
 ---
 
@@ -33,7 +33,7 @@ After the initial greeting, the follow-up is:
 *Fēfē hake?* How are you?
 :::
 
-You already know *fēfē* (how) from the verbal interrogatives in Lesson 11: Question Words. The word *hake* means "up" or "upward" and gives the question a sense of "How are you getting along?" This form is used especially when asking after someone who has been unwell.
+You already know *fēfē* (how) from Lesson 11: Question Words. The word *hake* means "up" or "upward" and gives the question a sense of "How are you getting along?" This form is used especially when asking someone who has been unwell.
 
 The standard answer:
 
@@ -47,7 +47,7 @@ The word *sai* means "good, well, fine." Combined with *pē* (just, only), it me
 
 ### *Mālō e 'ofa*: Thank You
 
-To express thanks, Tongan uses *mālō* with *'ofa* (love, kindness):
+*Mālō!* by itself means "Thank you!" To thank someone for a kindness, Tongan uses *mālō* with *'ofa* (love, kindness):
 
 ::: {.examples}
 *Mālō e 'ofa!* Thank you for your kindness.
@@ -55,7 +55,7 @@ To express thanks, Tongan uses *mālō* with *'ofa* (love, kindness):
 
 The literal meaning is "The kindness is worthy of praise." The word *'ofa* means "love" or "kindness."
 
-Several variations use the same *mālō e* pattern. The word *lava* means "to arrive" or "to manage." For example, *Mālō e tokoni mai!* means "Thanks for your help," and *Mālō e lava mai!* is the usual greeting to a visitor on arrival, meaning "Thanks for coming."
+Several variations use the same *mālō e* pattern. The word *lava* means to arrive at a desired goal, and so to succeed or manage. For example, *Mālō e tokoni mai!* means "Thanks for your help," and *Mālō e lava mai!* is the usual greeting to a visitor on arrival, meaning "Thanks for coming."
 
 ---
 
@@ -64,10 +64,10 @@ Several variations use the same *mālō e* pattern. The word *lava* means "to ar
 In more formal settings, Tongan uses a longer greeting:
 
 ::: {.examples}
-*Mālō 'etau lava ki he pongipongi ni.* Good morning. (Lit. "Congratulations on our surviving to this morning.")
+*Mālō 'etau lava ki he pongipongí ni.* Good morning. (Lit. "Congratulations on our surviving to this morning.")
 :::
 
-The word *'etau* is a possessive pronoun meaning "our" (inclusive). It is formally taught in Lesson 17: Possessives. Treat this greeting as a formula to be memorized whole. The pattern works the same way for other times of day: substitute *efiafí ni* (this afternoon) or *poó ni* (this night) for *pongipongi ni* (this morning; *pongipongi* = morning).
+The word *'etau* is a possessive pronoun meaning "our" (inclusive). It is formally taught in Lesson 17: Possessives. Treat this greeting as a formula to be memorized whole. The pattern works the same way for other times of day: substitute *efiafí ni* (this afternoon) or *poó ni* (this night) for *pongipongí ni* (this morning; *pongipongi* = morning).
 
 ---
 
@@ -78,7 +78,7 @@ Match each Tongan formula (a–f) to its English context (1–6).
 a. *Mālō e 'ofa!*
 b. *Fēfē hake?*
 c. *Mālō e lelei!*
-d. *Mālō 'etau lava ki he pongipongi ni.*
+d. *Mālō 'etau lava ki he pongipongí ni.*
 e. *'Io, mālō e lelei!*
 f. *Mālō e lava mai!*
 
@@ -109,9 +109,9 @@ You already know the verbs *'alu* (go), *nofo* (stay), and *mohe* (sleep) as imp
 
 #### The tonal adverb *ā*
 
-The word *ā* is a tonal adverb. It does not translate directly into English. In farewells, it softens the command and adds warmth. Without *ā*, the verb would be a bare imperative: *'Alu!* (Go.). With *ā*, it becomes a polite farewell: *'Alu ā!* (Go well, goodbye.) Depending on tone of voice, *ā* can make words less abrupt and more polite, or less casual and more emphatic.
+The word *ā* is a tonal adverb. It does not translate directly into English. In farewells, it makes the command less abrupt and more polite or, in another tone of voice, more emphatic. Without *ā*, the verb would be a bare imperative: *'Alu!* (Go.). With *ā*, it becomes a polite farewell: *'Alu ā!* (Go well, goodbye.) Depending on tone of voice, *ā* can make words less abrupt and more polite, or less casual and more emphatic.
 
-In speech, a vocative *ē* often appears at the end of farewells:
+In speech, a friendly *ē* often appears at the end of farewells:
 
 ::: {.examples}
 *'Alu ā ē!* Goodbye.
@@ -128,7 +128,7 @@ For two or more people, the plural and dual imperative forms apply:
 | To those leaving | *'Alu ā!* | *Mo ō ā!* | *Mou ō ā!* |
 | To those staying | *Nofo ā!* | *Mo nofo ā!* | *Mou nofo ā!* |
 
-These follow the imperative patterns from earlier lessons: singular uses the bare verb, dual uses *mo* + verb, and plural uses *mou* + verb. The plural form of "go" is *ō*, not *'alu*.
+These follow the imperative patterns from earlier lessons: singular uses the bare verb, dual uses *mo* + verb, and plural uses *mou* + verb. In these farewells, the usual dual and plural form of "go" is *ō*, the more polite choice.
 
 ---
 
@@ -148,15 +148,15 @@ Two words soften requests and make them polite:
 
 *Kātaki* means "please" (literally "endure"). It can also serve as an apology: *Kātaki!* (Sorry.).
 
-Both words appear at the beginning of the request:
+Both words appear at the beginning of the request, and *'o* joins them to it:
 
 ::: {.examples}
-*Fakamolemole, ha'u ki heni.* Excuse me, come here.
+*Fakamolemole 'o ha'u ki heni.* Excuse me, come here.
 
-*Kātaki, nofo hē.* Please, sit over there.
+*Kātaki 'o nofo hē.* Please, sit over there.
 :::
 
-You may also hear both words together in more formal requests. The polite request word *mu'a* that you learned with imperatives is less formal than either of these.
+You may also hear both words together in one request. Like the *mu'a* you learned with imperatives, both soften a request; *fakamolemole* and *kātaki* come at its start.
 
 ---
 
@@ -170,9 +170,9 @@ When you address someone by name, Tongan uses the particle *'e* before the name.
 *'E Mele, nofo ā!* Mele, goodbye.
 :::
 
-This *'e* marks the vocative: it signals direct address. It is sometimes dropped in casual speech, but it is always correct to include it.
+This *'e* marks the vocative: it signals direct address. It is often left out, but this book keeps it in the examples.
 
-> *Note:* This vocative *'e* is a completely different word from the future tense marker *'e* and the definite article *e*. They look the same in writing but serve different purposes in different positions.
+> *Note:* This vocative *'e* is a completely different word from the future tense marker *'e* and the definite article *e*. The vocative and the future marker are spelled alike; the article is spelled *e*, without the glottal stop. All three serve different purposes in different positions.
 
 ---
 
@@ -182,11 +182,11 @@ Write the appropriate Tongan response or formula for each situation.
 
 1. You are leaving the room. Say goodbye to someone who is staying.
 2. Two friends are walking out the door together. Say goodbye to them both.
-3. You want to politely ask Sēmisi to come here.
+3. Call Sēmisi by name and tell him to come here.
 4. You accidentally step on someone's foot. What single word do you say?
-5. Tell Lupe (use her name) to please sit here.
+5. Politely ask somebody to sit here.
 
-**Answers:** 1. *Nofo ā!* 2. *Mo ō ā!* 3. *'E Sēmisi, fakamolemole ha'u ki heni.* 4. *Kātaki!* 5. *'E Lupe, kātaki nofo heni.*
+**Answers:** 1. *Nofo ā!* 2. *Mo ō ā!* 3. *'E Sēmisi, ha'u ki heni!* (*'E* may be left out) 4. *Kātaki!* 5. *Kātaki 'o nofo heni.* (or *fakamolemole* in place of *kātaki*, *tangutu* in place of *nofo*)
 
 ---
 
@@ -195,12 +195,12 @@ Write the appropriate Tongan response or formula for each situation.
 To ask someone's name:
 
 ::: {.examples}
-*Ko hai ho hingoa?* What is your name? (Lit. "Who is your name?")
+*Ko hai ho hingoā?* What is your name? (Lit. "Who is your name?")
 :::
 
 You already know *ko hai* (who) from the previous lesson. The word *hingoa* means "name."
 
-> **Preview:** The word *ho* before *hingoa* is a possessive pronoun meaning "your." Possessive pronouns are formally taught in Lesson 17: Possessives. Treat *Ko hai ho hingoa?* as a set phrase.
+> **Preview:** The word *ho* before *hingoa* is a possessive pronoun meaning "your." Possessive pronouns are formally taught in Lesson 17: Possessives. Treat *Ko hai ho hingoā?* as a set phrase.
 
 The answer uses the *ko* identification pattern:
 
@@ -220,7 +220,7 @@ Another common question when meeting someone:
 *Ko ho ta'u fiha eni?* How old are you? (Lit. "Is your year how-many this?")
 :::
 
-The word *ta'u* means "year" or "age." The word *fiha* means "how many." Combined with the *ko* identification pattern and the possessive *ho* (your), this asks "What is your year-count?"
+The word *ta'u* means "year" or "age." The word *fiha* means "how many," and *eni* here means "this." Combined with the *ko* identification pattern and the possessive *ho* (your), this asks "What is your year-count?"
 
 The answer follows the same pattern:
 
@@ -232,7 +232,7 @@ The answer follows the same pattern:
 
 | Question | Answer |
 |---|---|
-| *Ko hai ho hingoa?*<br><span class="translation">What is your name?</span> | *Ko Sione au.*<br><span class="translation">I am Sione.</span> |
+| *Ko hai ho hingoā?*<br><span class="translation">What is your name?</span> | *Ko Sione au.*<br><span class="translation">I am Sione.</span> |
 | *Ko ho ta'u fiha eni?*<br><span class="translation">How old are you?</span> | *Ko hoku ta'u uofulu eni.*<br><span class="translation">I am twenty.</span> |
 
 ---
@@ -250,7 +250,7 @@ A typical greeting exchange combines several formulas:
 
 *Sai pē!* Just fine.
 
-*Ko hai ho hingoa?* What is your name?
+*Ko hai ho hingoā?* What is your name?
 
 *Ko Mele au.* I am Mele.
 
@@ -273,7 +273,7 @@ Each line in this exchange uses grammar you can now identify: *ko* identificatio
 
 | Tongan | Function | English |
 |--------|----------|---------|
-| *ā* | tonal adverb | softens commands, adds warmth |
+| *ā* | tonal adverb | makes a command more polite or more emphatic, by tone |
 | *'e* | vocative particle | marks direct address before names (also the future-tense marker, Lesson 9) |
 | *'etau* | possessive pronoun (preview) | our (inclusive) |
 | *ho* | possessive pronoun (preview) | your |
@@ -282,9 +282,9 @@ Each line in this exchange uses grammar you can now identify: *ko* identificatio
 
 | Tongan | Type | English |
 |--------|------|---------|
-| *mālō* | greeting word | congratulations, worthy of praise |
+| *mālō* | greeting word | congratulations, worthy of praise; thank you |
 | *sai* | adjective | good, well, fine |
-| *lava* | verb | arrive, manage |
+| *lava* | verb | arrive (at a goal), succeed, manage |
 | *fakamolemole* | polite word | pardon, excuse me |
 | *kātaki* | polite word | please; sorry |
 | *hingoa* | noun | name |
@@ -296,15 +296,10 @@ Each line in this exchange uses grammar you can now identify: *ko* identificatio
 
 #### Exercise 1: Translate into English
 
-1. *Mālō e lelei!*
-2. *Fēfē hake?*
-3. *Sai pē!*
-4. *'Alu ā!*
-5. *Nofo ā!*
-6. *Mohe ā!*
-7. *Mālō e 'ofa!*
-8. *Kātaki!*
-9. *Ko ho ta'u fiha eni?*
+1. *Sai pē!*
+2. *'Alu ā!*
+3. *Mohe ā!*
+4. *Ko ho ta'u fiha eni?*
 
 #### Exercise 2: Translate into Tongan
 
@@ -334,23 +329,17 @@ Each line in this exchange uses grammar you can now identify: *ko* identificatio
 4. Two friends are leaving. You say: _______ (goodbye to two people going)
 5. You are saying goodbye to several people who are staying. You say: _______ (goodbye to three or more staying)
 
-#### Exercise 5: Match each Tongan expression (a--g) to its English meaning (1--7)
+#### Exercise 5: Match each Tongan expression (a--d) to its English meaning (1--4)
 
-a. *Mālō e 'ofa!*
-b. *'Io, mālō e lelei!*
-c. *Fakamolemole, ha'u ki heni.*
-d. *Ko Siale au.*
-e. *Kātaki!*
-f. *'E Tēvita, nofo ā!*
-g. *Ko hoku ta'u uofulu eni.*
+a. *Fakamolemole 'o ha'u ki heni.*
+b. *Ko Siale au.*
+c. *'E Tēvita, nofo ā!*
+d. *Ko hoku ta'u uofulu eni.*
 
-1. Sorry.
-2. Tēvita, goodbye.
-3. Thank you for your kindness.
-4. I am Siale.
-5. Hello. (response)
-6. Excuse me, come here.
-7. I am twenty years old.
+1. Goodbye, said by name to someone who is staying.
+2. Telling someone your name.
+3. Excuse me, come here.
+4. I am twenty years old.
 
 ---
 
@@ -358,15 +347,10 @@ g. *Ko hoku ta'u uofulu eni.*
 
 #### Exercise 1
 
-1. Hello.
-2. How are you?
-3. Just fine.
-4. Goodbye. (to the person leaving)
-5. Goodbye. (to the person staying)
-6. Goodnight.
-7. Thank you for your kindness.
-8. Sorry. / Please.
-9. How old are you?
+1. Just fine.
+2. Goodbye. (to the person leaving)
+3. Goodnight.
+4. How old are you?
 
 #### Exercise 2
 
@@ -377,16 +361,16 @@ g. *Ko hoku ta'u uofulu eni.*
 5. *Nofo ā!*
 6. *Mohe ā!*
 7. *Mālō e 'ofa!*
-8. *Fakamolemole, ha'u ki heni.* (or *Kātaki, ha'u ki heni.*)
+8. *Fakamolemole 'o ha'u ki heni.* (or *Kātaki 'o ha'u ki heni.*)
 9. *Ko ho ta'u fiha eni?*
 
 #### Exercise 3
 
-1. *Ko hai ho hingoa?*
+1. *Ko hai ho hingoā?*
 2. *Ko Tēvita au.*
-3. *'E Sione, ha'u!* (or *'E Sione, ha'u ki heni!*)
+3. *'E Sione, ha'u ki heni!* (or *'E Sione, ha'u!*)
 4. *'E Mele, 'alu ā!*
-5. *Kātaki, nofo heni.* (or *Fakamolemole, nofo heni.*)
+5. *Kātaki 'o nofo heni.* (or *Fakamolemole 'o nofo heni.* You can also use *tangutu* in place of *nofo*.)
 
 #### Exercise 4
 
@@ -399,10 +383,7 @@ g. *Ko hoku ta'u uofulu eni.*
 #### Exercise 5
 
 a. 3
-b. 5
-c. 6
+b. 2
+c. 1
 d. 4
-e. 1
-f. 2
-g. 7
 

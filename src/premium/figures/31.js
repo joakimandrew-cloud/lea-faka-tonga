@@ -14,7 +14,7 @@ export const F31_1 = {
   kind: 'row',
   types: ['add'],
   title: 'The pattern: *ʻoku* + *ʻi ai* + *ha* + noun (+ location)',
-  after: { section: 'there-is-there-are-oku-i-ai', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('tangata')) },
+  after: { section: 'there-is-there-are-oku-i-ai', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('tangata')) },
   scenes: [
     {
       key: 'tangata',
@@ -65,9 +65,9 @@ export const F31_2 = {
   kind: 'row',
   types: ['add'],
   title: 'Other tense markers, the same construction',
-  after: { section: 'there-is-there-are-oku-i-ai', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('kātoanga')) },
+  after: { section: 'there-is-there-are-oku-i-ai', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('kātoanga')) },
   scenes: [
-    tenseScene('nae', 'Naʻe', 'ha vaka', where('ʻi tahi'), 'Naʻe ʻi ai ha vaka ʻi tahi.', 'There was a boat at sea.'),
+    tenseScene('nae', 'Naʻe', 'ha vaka', where('ʻi tahi'), 'Naʻe ʻi ai ha vaka ʻi tahi.', 'There was a boat on the sea.'),
     tenseScene('e', 'ʻE', 'ha kātoanga', face('ʻapongipongi', 'quiet'), 'ʻE ʻi ai ha kātoanga ʻapongipongi.', 'There will be a celebration tomorrow.'),
   ],
 }
@@ -93,7 +93,7 @@ export const F31_3 = {
   kind: 'row',
   types: ['add'],
   title: 'Place *ʻikai ke* before *ʻi ai*',
-  after: { section: 'there-is-not-oku-ikai-ke-i-ai', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('ha taha')) },
+  after: { section: 'there-is-not-oku-ikai-ke-i-ai', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('ha taha')) },
   scenes: [
     negScene('taha', 'ʻOku', 'ha taha', 'ʻOku ʻikai ke ʻi ai ha taha.', 'There is no one.'),
     negScene('vaka', 'Naʻe', 'ha vaka', 'Naʻe ʻikai ke ʻi ai ha vaka.', 'There was no boat.'),
@@ -185,7 +185,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'ʻOku ʻi ai ha tangata ʻi heni?', en: 'Is there a man here?' },
   { to: 'ʻOku ʻikai ke ʻi ai ha meʻakai ʻi fale.', en: 'There is no food in the house.' },
-  { to: 'ʻOku ʻi ai ha foʻi siaine ʻi he kato?', en: 'Is there a banana in the basket?' },
+  { to: 'ʻOku ʻi ai ha foʻi siaine ʻi he kató?', en: 'Is there a banana in the basket?' },
 ]
 
 export const FIGURES = [F31_1, F31_2, F31_3, F31_4, F31_5]

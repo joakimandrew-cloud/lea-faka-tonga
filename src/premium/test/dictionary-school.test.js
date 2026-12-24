@@ -100,7 +100,7 @@ test('the first lesson for each sense and the workbook-only message stay distinc
   assert.equal(pair.line, 26)
   assert.equal('*' + pair.tongan + '* ' + pair.english, lessons[4].split('\n')[25])
   assert.equal(pair.tongan.slice(...pair.at), 'lea')
-  assert.equal(lessons[12].split('\n')[134], '| *tohi* | book, letter |')
+  assert.equal(lessons[12].split('\n')[136], '| *tohi* | book, letter |')
   assert.deepEqual([letter.lesson.number, letter.foundIn, letter.examples], [12, null, []])
   assert.deepEqual([message.foundIn, message.lesson.href, message.examples], ['workbook', '/lessons/49', []])
   assert.equal(search('message').matches[0].foundIn, 'workbook')
@@ -110,7 +110,7 @@ test('the first lesson for each sense and the workbook-only message stay distinc
 
 test('old examples still belong to their original senses and are never copied to the new ones', () => {
   const pairs = drawExamples()
-  for (const [id, lines] of [['book-v0640', [137]], ['book-v0173', [149, 151]], ['book-v0175', [151]], ['cw-0360', [26]]]) {
+  for (const [id, lines] of [['book-v0640', [142]], ['book-v0173', [147, 149]], ['book-v0175', [149]], ['cw-0360', [26]]]) {
     assert.deepEqual(pairs[id].map(pair => pair.line), lines, id)
     for (const pair of pairs[id]) assert.equal('*' + pair.tongan + '* ' + pair.english, lessons[word(id).lesson.number].split('\n')[pair.line - 1])
   }
@@ -119,8 +119,8 @@ test('old examples still belong to their original senses and are never copied to
 
 test('each overlap needs its exact approved line, both meanings, and only one competing entry', () => {
   for (const [id, peer, n] of [
-    ['book-v0640', 'add-0097', 137], ['book-v0173', 'add-0102', 149], ['book-v0173', 'add-0102', 151],
-    ['book-v0175', 'cw-0361', 151], ['cw-0360', 'book-v0059', 26],
+    ['book-v0640', 'add-0097', 142], ['book-v0173', 'add-0102', 147], ['book-v0173', 'add-0102', 149],
+    ['book-v0175', 'cw-0361', 149], ['cw-0360', 'book-v0059', 26],
   ]) {
     const owner = { ...word(id), lesson: word(id).lesson.number }
     const other = { ...word(peer), lesson: word(peer).lesson?.number ?? null }

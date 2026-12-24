@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { okinafy, looksTongan } from '../lib/okinafy'
+import { isRightOption } from '../lib/exercise-marking'
 
 // ---------------------------------------------------------------------------
 // Shared exercise widgets — the tap-only rendering primitives (owner ruling
@@ -83,7 +84,7 @@ export function shuffle(arr) {
 export function McqItem({ item, index }) {
   const [selected, setSelected] = useState(null)
   const submitted = selected !== null
-  const pickedCorrect = submitted && selected === item.correct
+  const pickedCorrect = submitted && isRightOption(item, selected)
   // Short Tongan banks (ki / kia / kiate) read better as a wrapped pill row;
   // long options (full sentences, classification labels) keep the stacked list.
   const compact = item.options.every((o) => o.replace(/\*/g, '').length <= 14)
@@ -104,7 +105,7 @@ export function McqItem({ item, index }) {
       <div className={`${compact ? 'x-bank' : 'x-opt-list'} ml-8 mt-2`}>
         {item.options.map((opt, i) => {
           const picked = selected === opt
-          const isOptCorrect = opt === item.correct
+          const isOptCorrect = isRightOption(item, opt)
           const showCorrect = submitted && isOptCorrect
           const showWrong = submitted && picked && !isOptCorrect
           const dim = submitted && !showCorrect && !picked
@@ -181,6 +182,10 @@ export function MatchingExercise({ exercise }) {
   const [selectedLeft, setSelectedLeft] = useState(null)
   const [matched, setMatched] = useState(() => new Set())
   const [wrongRight, setWrongRight] = useState(null)
+  // Which right-hand line each matched line took: a key can allow two pairs to change places.
+  const [taken, setTaken] = useState({})
+  const used = new Set(Object.values(taken))
+  const fits = (left, right) => left === right || (items[left].alsoAnswers ?? []).includes(items[right].answer)
 
   const done = matched.size === items.length
 
@@ -190,9 +195,10 @@ export function MatchingExercise({ exercise }) {
     setSelectedLeft(i === selectedLeft ? null : i)
   }
   const tapRight = (i) => {
-    if (matched.has(i) || selectedLeft === null) return
-    if (i === selectedLeft) {
-      setMatched((m) => new Set(m).add(i))
+    if (used.has(i) || selectedLeft === null) return
+    if (fits(selectedLeft, i)) {
+      setMatched((m) => new Set(m).add(selectedLeft))
+      setTaken((t) => ({ ...t, [selectedLeft]: i }))
       setSelectedLeft(null)
       setWrongRight(null)
     } else {
@@ -200,7 +206,7 @@ export function MatchingExercise({ exercise }) {
       setSelectedLeft(null)
     }
   }
-  const reset = () => { setSelectedLeft(null); setMatched(new Set()); setWrongRight(null) }
+  const reset = () => { setSelectedLeft(null); setMatched(new Set()); setTaken({}); setWrongRight(null) }
 
   return (
     <div className="x-match pt-3">
@@ -227,10 +233,10 @@ export function MatchingExercise({ exercise }) {
             <button
               key={r.i}
               type="button"
-              disabled={matched.has(r.i)}
+              disabled={used.has(r.i)}
               onClick={() => tapRight(r.i)}
               onAnimationEnd={() => { if (wrongRight === r.i) setWrongRight(null) }}
-              className={`x-match-cell ${matched.has(r.i) ? 'is-matched' : ''} ${wrongRight === r.i ? 'is-wrong' : ''}`}
+              className={`x-match-cell ${used.has(r.i) ? 'is-matched' : ''} ${wrongRight === r.i ? 'is-wrong' : ''}`}
             >
               {renderPromptText(r.text)}
             </button>

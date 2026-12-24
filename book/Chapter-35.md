@@ -39,7 +39,7 @@ More examples of postposed adjectives:
 
 ### Adjectives before the noun
 
-A few adjectives go before the noun instead of after it. These words take the preposed position (for *'uluaki* this is the usual construction, though it can also follow the noun, as in *ko e kalasi 'uluaki* = the first class):
+A few adjectives go before the noun instead of after it. These words take the preposed position (for *'uluaki* this is the usual construction, though it can also follow the noun, as in *ko e kalasi 'uluakí* = the first class):
 
 *fu'u* (big, large)
 *ki'i* (small, little)
@@ -52,14 +52,14 @@ A few adjectives go before the noun instead of after it. These words take the pr
 
 *ha ki'i tamasi'i*. a small boy
 
-*ha 'uluaki me'a*. the first thing
+*ha 'uluaki me'a*. a first thing
 
 *ha mu'aki tu'i*. a former king
 
 *ha toe me'a*. another thing (an additional thing)
 :::
 
-> *Note:* The word *toe* means "additional" or "more of the same kind." The word *kehe* (different) is postposed: *ha me'a kehe* = a different thing. To say "another thing of a different kind," combine them: *ha toe me'a kehe*.
+> *Note:* The word *toe* means "other, additional." The word *kehe* (different) is postposed: *ha me'a kehe* = a different thing. To say "another thing of a different kind," combine them: *ha toe me'a kehe*.
 
 ---
 
@@ -77,7 +77,7 @@ When you want extra emphasis on size, you can use a preposed adjective and a pos
 *Na'á ku sio ki ha fu'u vaka lahi.* I saw a very big boat.
 :::
 
-The pattern is: article + preposed adjective + noun + postposed adjective. This combination intensifies the description beyond what either adjective alone would convey.
+The pattern is: article + preposed adjective + noun + postposed adjective. When the two adjectives mean much the same, this combination intensifies the description beyond what either adjective alone would convey.
 
 ---
 
@@ -85,7 +85,7 @@ The pattern is: article + preposed adjective + noun + postposed adjective. This 
 
 The word *fu'u* has two uses beyond its role as a preposed adjective meaning "big."
 
-**Size intensifier:** Before an adjective or adverb, *fu'u* intensifies the meaning, similar to "really" or "very much."
+**Size intensifier:** Before an adjective, adverb, or verb, *fu'u* intensifies the meaning, similar to "really," "very much," or "too."
 
 ::: {.examples}
 *fu'u lahi*. really big, very much
@@ -94,10 +94,10 @@ The word *fu'u* has two uses beyond its role as a preposed adjective meaning "bi
 
 *Na'e fu'u lele lahi 'a e tangata mālohí.* The strong man really ran too fast.
 
-*'Oku fu'u helaʻia 'a Mele.* Mele is really tired.
+*'Oku fu'u hela'ia 'a Mele.* Mele is really tired.
 :::
 
-**Tree classifier:** Before a plant name, *fu'u* means "the whole tree or plant" (as opposed to a single fruit). Compare this with *fo'i*, which you learned as a classifier for single round objects.
+**Tree classifier:** Before a plant name, *fu'u* means "the whole tree or plant" (as opposed to a single fruit). Compare this with *fo'i*, which you learned as a classifier for single items, especially round ones.
 
 | *fu'u* (tree/plant) | *fo'i* (single fruit) |
 |---|---|
@@ -106,7 +106,7 @@ The word *fu'u* has two uses beyond its role as a preposed adjective meaning "bi
 | *fu'u mei*<br><span class="translation">a breadfruit tree</span> | *fo'i mei*<br><span class="translation">a breadfruit</span> |
 
 ::: {.examples}
-*Na'e tō 'a e fu'u niu he matangí.* The coconut palm fell in the wind.
+*Na'e hinga 'a e fu'u niú he matangí.* The coconut palm fell in the wind. (*hinga* = fall over, said of a tree or a post)
 
 *'Oku ou fiema'u ha fo'i mango, kae 'ikai ko e fu'u mango.* I want a mango (fruit), not a mango tree.
 :::
@@ -128,14 +128,14 @@ Common colors:
 | *engeenga* | yellow |
 
 ::: {.examples}
-*'Oku ou fiema'u e vala hinehiná.* I want the white clothing.
+*'Oku ou fiema'u 'a e vala hinehiná.* I want the white clothing.
 
-*Ko fē e kato 'uli'ulí?* Where is the black basket?
+*Ko fē 'a e kato 'uli'ulí?* Where is the black basket?
 
 *Na'á ku fakatau mai ha sote kulokula.* I bought a red shirt.
 :::
 
-When a color adjective is the last word in a definite noun phrase, the definitive accent falls on its final vowel, just as with any other postposed adjective:
+When a color adjective is the last word in a definite noun phrase, the definitive accent falls on its final vowel:
 
 ::: {.examples}
 *e sote hinehiná*. the white shirt
@@ -145,13 +145,8 @@ When a color adjective is the last word in a definite noun phrase, the definitiv
 *e kato kulokulá*. the red basket
 :::
 
-> *Note:* Color words can also stand alone as nouns. *Ko e hinehina* = It is white (referring to the color itself). *'Oku ou sai'ia 'i he kulokulá* = I like the red (color).
-
 ---
 
-The adjective patterns above all involve single words placed before or after the noun. Tongan also builds compound adjectives by joining two words into a single describing expression.
-
----
 
 ### Compound adjectives
 
@@ -169,18 +164,18 @@ Tongan builds compound adjectives by joining two words. Three patterns are commo
 ::: {.examples}
 *Ko e tangata sino-mālohi 'a Tēvita.* Tēvita is a strong-bodied man.
 
-*'Oku anga-lelei 'a e fānau.* The children are well-behaved.
+*'Oku anga-lelei 'a e fānaú.* The children are well-behaved.
 :::
 
-**Verb + noun:** The first word is a verb, the second is its object noun. Together they describe someone by what they habitually do.
-
-> **Preview:** Verbs used as adjectives appear here as part of compound adjectives. This pattern is covered formally in Lesson 41: Word Class Flexibility. Observe how a verb and its object combine into a single describing word: *ha tangata tau* = a fighting man (a soldier), where *tau* (to fight) acts as an adjective after the noun.
+**Verb + noun:** The first word is a verb, the second is its object noun. Together they can describe someone by what they habitually do.
 
 ::: {.examples}
-*ha tangata ngāue*. a working man
+*tangata fahi-manu*. butcher (lit. animal-splitting man)
 :::
 
-**Verb + adverb:** The first word is a verb, the second is an adverb or adverbial element. These are written as one word.
+> **Preview:** Some verbs are also used as adjectives after a noun. This is a different pattern from the verb + noun compound: in *ha tangata tau* = a fighting man (a soldier), *tau* (to fight) describes *tangata*; it is not its object. This pattern is covered formally in Lesson 41: Word Class Flexibility.
+
+**Verb + adverb:** The first word is a verb, the second is an adverb or adverbial element. As a general rule, these are written as one word.
 
 | Compound | Literal meaning | English |
 |---|---|---|
@@ -201,7 +196,7 @@ Tongan builds compound adjectives by joining two words. Three patterns are commo
 
 ### *Loto* compounds: emotional states
 
-The noun *loto* (mind, heart, spirit) combines with adjectives to form compound words describing emotional or character states. These compounds function as adjectives (and, like all Tongan adjectives, can appear in the verb slot with a tense marker).
+The noun *loto* (mind, heart, spirit) combines with adjectives to form compound words describing emotional or character states. These compounds usually function as adjectives (and, like most Tongan adjectives, can appear in the verb slot with a tense marker). This book writes them as two words, as Shumway does. Churchward writes them with a hyphen (*loto-lahi*).
 
 | Compound | Literal meaning | English |
 |---|---|---|
@@ -225,6 +220,8 @@ The noun *loto* (mind, heart, spirit) combines with adjectives to form compound 
 *'Oku loto lahi 'a Mele ké ne 'alu.* Mele is eager to go.
 :::
 
+*Ko iá* after a noun means "that" (the thing just mentioned); Lesson 39 covers it.
+
 These compounds follow all the standard patterns: they can appear after a noun (*ha tangata loto lahi* = a brave man), in the verb slot (*'oku ou loto mamahi* = I am upset), and with the full range of tense markers.
 
 ---
@@ -235,10 +232,8 @@ These compounds follow all the standard patterns: they can appear after a noun (
 
 | Tongan | Function | English |
 |--------|----------|---------|
-| *fu'u* | preposed intensifier / tree classifier | very big; a ... tree |
-| *mu'aki* | preposed adjective | first, former, early |
-| *angé* | postposed comparative | more (comparative) |
-| *tahá* | postposed superlative | most (superlative) |
+| *fu'u* | preposed intensifier / tree classifier | big (before a noun); very, too (before an adjective); a ... tree (before a plant name) |
+| *mu'aki* | preposed adjective | first (in time), former, early |
 
 **New vocabulary** (memorize these meanings):
 
@@ -258,13 +253,13 @@ These compounds follow all the standard patterns: they can appear after a noun (
 | *faingata'a* | compound adjective | difficult |
 | *tu'umālie* | compound adjective | prosperous |
 | *tu'utāmaki* | compound adjective | unfortunate |
-| *loto mamahi* | compound (loto) | sad, upset |
-| *loto to'a* | compound (loto) | courageous |
-| *loto lahi* | compound (loto) | brave, eager |
-| *loto 'ofa* | compound (loto) | affectionate, kind |
-| *loto kovi* | compound (loto) | malicious |
-| *loto fo'i* | compound (loto) | cowardly |
-| *tupenu* | noun | waist-cloth, lava-lava |
+| *loto mamahi* | compound (*loto*) | sad, upset |
+| *loto to'a* | compound (*loto*) | courageous |
+| *loto lahi* | compound (*loto*) | brave, eager |
+| *loto 'ofa* | compound (*loto*) | affectionate, kind |
+| *loto kovi* | compound (*loto*) | malicious |
+| *loto fo'i* | compound (*loto*) | cowardly |
+| *tupenu* | noun | cloth; waist-cloth, lava-lava |
 | *'akau* | noun | tree, plant |
 | *mei* | noun | breadfruit (also "from" (Lesson 7)) |
 | *maka* | noun | stone, rock |
@@ -276,28 +271,28 @@ These compounds follow all the standard patterns: they can appear after a noun (
 #### Exercise 1: Translate into English
 
 1. *'Oku ou fiema'u ha fale fo'ou.*
-2. *Ko fē e tohi 'uli'ulí?*
-3. *Na'e fu'u lahi 'a e fu'u niu.*
+2. *Ko fē 'a e tohi 'uli'ulí?*
+3. *Na'e fu'u lahi 'a e fu'u niú.*
 4. *Ha ki'i me'a si'i pē.*
 5. *Na'á ku fakatau mai ha sote hinehina.*
 
 #### Exercise 2: Translate into Tongan
 
 1. I want the red basket.
-2. Where is the black book?
+2. Where is the black lava-lava?
 3. Mele is really tired.
 4. A great big boat.
 
 #### Exercise 3: Choose the correct adjective position
 
-Place the adjective in the correct position (before or after the noun) and write the complete phrase.
+Place the adjective in the correct position (before or after the noun) and write the complete phrase, beginning with *ha*.
 
-1. ______ me'a ______ (lahi: big)
-2. ______ fale ______ (fu'u: big)
-3. ______ tamasi'i ______ (ki'i: small)
-4. ______ me'a ______ (kehe: different)
-5. ______ tohi ______ ('uluaki: first)
-6. ______ me'a ______ (toe: additional)
+1. ______ *me'a* ______ (*lahi*: big)
+2. ______ *fale* ______ (*fu'u*: big)
+3. ______ *tamasi'i* ______ (*ki'i*: small)
+4. ______ *me'a* ______ (*kehe*: different)
+5. ______ *tohi* ______ (*'uluaki*: first)
+6. ______ *me'a* ______ (*toe*: additional)
 
 #### Exercise 4: *Fu'u*: intensifier or tree?
 
@@ -308,7 +303,7 @@ Translate each phrase and state whether *fu'u* is used as a size intensifier or 
 3. *fu'u niu*
 4. *fu'u lelei*
 5. *fu'u mei*
-6. *fu'u helaʻia*
+6. *fu'u hela'ia*
 
 #### Exercise 5: Translate into English
 
@@ -327,11 +322,11 @@ Translate each phrase and state whether *fu'u* is used as a size intensifier or 
 
 Complete each sentence with the correct *loto* compound and translate.
 
-1. *'Oku ou \_\_\_\_\_\_ 'i he me'a na'e hoko.* (sad/upset about what happened)
-2. *Ko e tangata \_\_\_\_\_\_ 'a Sione.* (courageous man)
-3. *'Ai ké ke \_\_\_\_\_\_!* (be agreeable)
-4. *'Oua té ke \_\_\_\_\_\_!* (do not be cowardly)
-5. *'Oku \_\_\_\_\_\_ 'a Lupe ké ne ako.* (eager to study)
+1. *'Oku ou \_\_\_\_\_\_ 'i he me'a ko iá.* (upset)
+2. *Ko e tangata \_\_\_\_\_\_ 'a Sione.* (courageous)
+3. *'Ai ké ke \_\_\_\_\_\_!* (agreeable)
+4. *'Oua té ke \_\_\_\_\_\_!* (cowardly)
+5. *'Oku \_\_\_\_\_\_ 'a Lupe ké ne ako.* (eager)
 
 ---
 
@@ -347,9 +342,9 @@ Complete each sentence with the correct *loto* compound and translate.
 
 #### Exercise 2
 
-1. *'Oku ou fiema'u e kato kulokulá.*
-2. *Ko fē e tohi 'uli'ulí?*
-3. *'Oku fu'u helaʻia 'a Mele.*
+1. *'Oku ou fiema'u 'a e kato kulokulá.*
+2. *Ko fē 'a e tupenu 'uli'ulí?*
+3. *'Oku fu'u hela'ia 'a Mele.*
 4. *Ha fu'u vaka lahi.*
 
 #### Exercise 3
@@ -358,7 +353,7 @@ Complete each sentence with the correct *loto* compound and translate.
 2. *ha fu'u fale* (preposed: *fu'u* always goes before the noun)
 3. *ha ki'i tamasi'i* (preposed: *ki'i* always goes before the noun)
 4. *ha me'a kehe* (postposed: *kehe* is a standard adjective)
-5. *ha 'uluaki tohi* (preposed: the usual construction for *'uluaki*, though it can also follow the noun, as in *ko e kalasi 'uluaki*)
+5. *ha 'uluaki tohi* (preposed: the usual construction for *'uluaki*, though it can also follow the noun, as in *ko e kalasi 'uluakí*)
 6. *ha toe me'a* (preposed: *toe* always goes before the noun)
 
 #### Exercise 4
@@ -368,7 +363,7 @@ Complete each sentence with the correct *loto* compound and translate.
 3. *fu'u niu*. a coconut palm (tree classifier)
 4. *fu'u lelei*. really good (size intensifier)
 5. *fu'u mei*. a breadfruit tree (tree classifier)
-6. *fu'u helaʻia*. really tired (size intensifier)
+6. *fu'u hela'ia*. really tired (size intensifier)
 
 #### Exercise 5
 
@@ -385,7 +380,7 @@ Complete each sentence with the correct *loto* compound and translate.
 
 #### Exercise 7
 
-1. *'Oku ou loto mamahi 'i he me'a na'e hoko.* I am upset about what happened.
+1. *'Oku ou loto mamahi 'i he me'a ko iá.* I am upset about that.
 2. *Ko e tangata loto to'a 'a Sione.* Sione is a courageous man.
 3. *'Ai ké ke loto lelei!* Work on being agreeable.
 4. *'Oua té ke loto fo'i!* Do not be a coward.

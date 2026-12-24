@@ -61,16 +61,15 @@ test('English matches whole words before look-alikes, and ignores a leading "to"
   // book-v0058 kai "eat": "to eat" and "eat" are the same search.
   assert.equal(first('to eat').id, 'book-v0058')
   assert.deepEqual(ids(searchDictionary(entries, 'to eat')), ids(searchDictionary(entries, 'eat')))
-  // book-v0407 fakamamafa "to make heavy, to emphasize": the "to" of the meaning is ignored too.
-  assert.equal(first('make heavy').id, 'book-v0407')
+  // book-v0407 fakamamafa "to emphasize": the "to" of the meaning is ignored too.
   assert.equal(first('emphasize').id, 'book-v0407')
   // A sense that is the whole query comes before a meaning that only has the word in it:
   // book-v0126 fale "house, building" before book-v0145 fale mohe "dormitory" is not at issue,
   // but book-v0061 mohe "sleep" comes before book-v0602 moʻumohea "oversleep, sleep too long".
   const sleep = ids(searchDictionary(entries, 'sleep'))
   assert.ok(sleep.indexOf('book-v0061') >= 0 && sleep.indexOf('book-v0061') < sleep.indexOf('book-v0602'))
-  // A bracketed note is not the meaning: "plural" finds nothing by way of "(plural of ʻalu)".
-  assert.equal(searchDictionaryDetailed(entries, 'plural').matches.length, 0)
+  // A bracketed note is not the meaning: "plural" finds the plural markers, and nothing by way of "(plural of ʻalu)".
+  assert.ok(searchDictionaryDetailed(entries, 'plural').matches.every(entry => entry.english.startsWith('marks plural')))
   // One word, another ending: book-v0126 fale "house, building" for "houses".
   assert.equal(first('houses').id, 'book-v0126')
 })
@@ -238,14 +237,13 @@ test('an English search word finds its row as a whole-word match, and the row sh
   const tiedRow = entries.find(entry => entry.id === 'book-v0025')
   assert.deepEqual(tiedRow.searchWords, ['hi', 'greeting'])
   assert.deepEqual({ ...tiedRow, searchWords: undefined }, { ...untouched, searchWords: undefined })
-  // "thank you" for book-v0217 mālō "congratulations, worthy of praise" (2026-12-12, plans/2026-12-12-english-answer-pages.md):
-  // the row keeps its own meaning, and the search page points on to the thank-you answer page.
+  // "thank you" for book-v0217 mālō: since 2026-12-24 Lesson 14 gives it as one of the word's own meanings.
   for (const typed of ['thank you', 'Thank you']) {
     const found = searchDictionaryDetailed(entries, typed)
-    assert.deepEqual(ids(found.matches), ['book-v0217'], typed)
-    assert.equal(found.matches[0].english, 'congratulations, worthy of praise')
+    assert.ok(ids(found.matches).includes('book-v0217'), typed)
+    assert.equal(found.matches.find(entry => entry.id === 'book-v0217').english, 'congratulations, worthy of praise; thank you')
   }
-  assert.deepEqual(ids(searchDictionaryDetailed(plainEntries, 'thank you').matches), ['book-v0006'], 'without the tie, fakamālō answers')
+  assert.ok(ids(searchDictionaryDetailed(plainEntries, 'thank you').matches).includes('book-v0217'), 'no tie is needed')
   const rugby = searchDictionaryDetailed(entries, 'rugby')
   assert.deepEqual(ids(rugby.matches), ['add-0016'])
   assert.equal(rugby.matches[0].english, 'football')
@@ -282,5 +280,5 @@ test('an English search word finds its row as a whole-word match, and the row sh
   assert.deepEqual(ids(searchDictionaryDetailed(plainEntries, 'pawpaw').matches), [])
   assert.deepEqual(ids(searchDictionaryDetailed(entries, 'pawpaw').matches), ['add-0172'])
   assert.deepEqual(ids(searchDictionaryDetailed(entries, 'papaya').matches), ['add-0172'])
-  assert.equal(entries.filter(entry => entry.searchWords).length, 17)
+  assert.equal(entries.filter(entry => entry.searchWords).length, 16)
 })

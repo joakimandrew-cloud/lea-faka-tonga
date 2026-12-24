@@ -13,7 +13,7 @@ export const F32_1 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Hyphen or one word?',
-  after: { section: 'manner-and-likeness', block: b => b.type === 'p' && b.text.startsWith('When') && b.text.includes('proper place name') },
+  after: { section: 'manner-and-likeness', block: b => b.type === 'p' && b.text.startsWith('When') && b.text.includes('attached to a place name') },
   lanes: [
     { label: 'A proper place name', forms: ['faka-Tonga'] },
     { label: 'A common noun', forms: ['fakatangata'] },
@@ -71,7 +71,7 @@ export const F32_2 = {
   kind: 'row',
   types: ['swap', 'add'],
   title: 'From doing it to making it happen',
-  after: { section: 'causative-verbs', block: b => b.type === 'p' && b.text.startsWith('The pattern is consistent') },
+  after: { section: 'causative-verbs', block: b => b.type === 'p' && b.text.startsWith('The most common pattern') },
   scenes: [
     causeScene('verb', face('mohe', 'verb', 'intransitive verb'), 'to sleep', 'fakamohe', 'to put to sleep', 'Naʻá', 'ne', 'ʻene tamasiʻí', 'Naʻá ne fakamohe ʻene tamasiʻí.', 'She put her child to sleep.'),
     causeScene('adjective', face('lelei', 'quiet', 'adjective'), 'good', 'fakalelei', 'to mend, to make good', 'Kuó', 'ne', 'ʻa e vaká', 'Kuó ne fakalelei ʻa e vaká.', 'He has mended the boat.'),
@@ -84,7 +84,7 @@ export const F32_3 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Who the action lands on, word by word',
-  after: { section: 'reflexive-causatives', block: b => b.type === 'p' && b.text.startsWith('Whether a') },
+  after: { section: 'reflexive-causatives', block: b => b.type === 'p' && b.text.startsWith('Among the verbs') },
   lanes: [
     { label: 'Someone or something else', forms: ['fakalelei'] },
     { label: 'Themselves', forms: ['fakamamaʻo'] },
@@ -173,12 +173,12 @@ export const F32_5 = {
 export const OPENING = {
   row: [face('ʻOkú ne haka', 'quiet'), face('fakatangata', 'particle', 'manner')],
   say: 'ʻOkú ne haka fakatangata.',
-  en: 'He dances in a human (not stylized) manner.',
+  en: 'He dances in a human manner.',
 }
 
 /** Recall cards, by key rule, in order: book sentences only. */
 export const RECALL = [
-  { to: 'ʻOkú ne haka fakatangata.', en: 'He dances in a human (not stylized) manner.' },
+  { to: 'ʻOkú ne haka fakatangata.', en: 'He dances in a human manner.' },
   { to: 'Kuó ne fakalelei ʻa e vaká.', en: 'He has mended the boat.' },
   { to: 'ʻOku ou lotu fakaʻaho.', en: 'I pray daily.' },
 ]

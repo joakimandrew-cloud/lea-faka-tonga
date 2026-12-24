@@ -17,10 +17,10 @@ tense marker + pronoun + *fie* + verb
 
 *'Oku ou fie 'alu lahi 'aupito ki ai.* I want very much to go there.
 
-*'Oku ou fie haʻu lahi 'aupito ki ai.* I want very much to come there.
+*'Oku ou fie 'alu lahi 'aupito ki ai.* I want very much to go there.
 :::
 
-The word order around *fie* follows the same rules you already know. Modifiers like *lahi* and *'aupito* come after the verb, in that order. Prepositional phrases like *ki ai* come at the end.
+The word order around *fie* follows the same rules you already know. Modifiers like *lahi* and *'aupito* come after the verb, in that order. In these sentences, a prepositional phrase like *ki ai* comes after those modifiers; a time word such as *'apongipongi* can still follow it (Exercise 2, item 5).
 
 Here are more examples with different pronouns and tenses:
 
@@ -32,7 +32,7 @@ Here are more examples with different pronouns and tenses:
 | *Té ke fie kai ika?* | Would you like to eat fish? |
 | *'Oku mau fie 'alu ki kolo.* | We want to go to town. |
 
-*fie* works with any verb you have learned. The auxiliary takes the position right before the main verb, and the rest of the sentence builds outward in the usual way.
+*fie* goes with the verbs you have learned. When a verb that usually takes an object has none after it, though, *fie* can also mean wanting it done to you, and the context decides which. The auxiliary takes the position right before the main verb, and the rest of the sentence builds outward in the usual way.
 
 #### *fie* + adjective: an uncomplimentary meaning
 
@@ -41,7 +41,7 @@ When *fie* combines with certain adjectives instead of a verb, the meaning shift
 | Tongan | Literal meaning | Actual meaning |
 |---|---|---|
 | *fie poto* | want to be clever | conceited, presumptuous |
-| *fie lahi* | want to be big | bullish, showing off |
+| *fie lahi* | want to be big | proud, haughty, showing off |
 | *fie lelei* | want to be good | goody-goody |
 
 ::: {.examples}
@@ -52,7 +52,7 @@ When *fie* combines with certain adjectives instead of a verb, the meaning shift
 
 These combinations are always uncomplimentary. Telling someone *'Okú ke fie lahi* is not a neutral observation. It is a pointed remark.
 
-> *Note:* Words like *fiekaia* (hungry), *fieinua* (thirsty), and *fiemohea* (sleepy), which you have seen in earlier lessons, look similar but are single compound words with their own meanings. They are not *fie* + adjective in this uncomplimentary sense. In these words, the *-a* suffix belongs to the compound as a whole, not to the base verb.
+> *Note:* Words like *fiekaia* (hungry) and *fieinua* (thirsty), which you met in Lesson 3, and *fiemohea* (sleepy), new in this lesson, look similar but are single compound words with their own meanings. They are not *fie* + adjective in this uncomplimentary sense. In these words, the *-a* suffix belongs to the compound as a whole, not to the base verb.
 
 ---
 
@@ -71,15 +71,15 @@ tense marker + pronoun + *lava* + *'o* + verb
 The word *lava* literally means to arrive or achieve. The meaning progresses naturally: to arrive at a goal, to succeed in doing something, and from there, to be able. The conjunction *'o* links *lava* to the action that follows.
 
 ::: {.examples}
-*'Oku ou lava 'o kakau.* I can swim.
+*'Oku ou lava 'o kakau.* I can swim. (*kakau* = swim)
 
 *Na'e lava 'a Siale 'o hiva lelei.* Siale was able to sing well.
 :::
 
-When a noun (rather than a pronoun) is the subject, it follows *lava* with the focus marker *'a*, and *'o* still introduces the second verb:
+When a noun (rather than a pronoun) is the subject, it follows *lava*, and *'o* still introduces the second verb. The noun takes the focus marker *'a*, as *Siale* does above, when the second verb has no object. Here the second verb has one, and the noun takes *'e*:
 
 ::: {.examples}
-*'E lava 'e Pita 'o fakatau 'a e me'akái?* Can Pita buy the food?
+*'E lava 'e Pita 'o fakatau 'a e me'akaí?* Can Pita buy the food? (*fakatau* = buy)
 
 *'E lava 'e Sione 'o lau 'a e tohí?* Can Sione read the book?
 :::
@@ -100,26 +100,26 @@ In the negative, *lava* uses the same negative patterns you already know. With p
 | *Na'e 'ikai té ke lava 'o ha'u?* | Were you not able to come? |
 | *'Oku 'ikai ke lava 'a Tēvita 'o tohi.* | Tēvita cannot write. |
 
-> *Note:* Tongan has several other ways to express ability: *ala* (it is practicable), *fa'a* (one has the physical capacity), the *ma-* prefix (able as discovered by trial), and *poto 'i* (skilled at). These appear in later lessons, including Lesson 49: Prefixes. *Lava* is the general-purpose word for "can" or "be able to."
+> *Note:* Tongan has several other ways to express ability: *ala* (it is practicable), *fa'a* (one has the physical capacity), the *ma-* prefix (able as discovered by trial), and *poto 'i* (skilled at). The *ma-* prefix is taught in Lesson 49: Prefixes. *Lava* is the general-purpose word for "can" or "be able to."
 
 ---
 
 ### *sai'ia*: to like
 
-The verb *sai'ia* (to like, to be pleased with) takes an *'i* phrase to indicate what is liked. Because *'i* before the definite article *he* drops, you will usually see *sai'ia he* rather than *sai'ia 'i he*:
+The verb *sai'ia* (to like) takes an *'i* phrase to indicate what is liked. Because *'i* often drops before the definite article *he*, you will usually see *sai'ia he* rather than *sai'ia 'i he*:
 
 ::: {.examples}
-*'Okú ke sai'ia he me'akai?* Do you like the food?
+*'Okú ke sai'ia he me'akaí?* Do you like the food?
 
 *'Okú ke sai'ia he hivá?* Do you like the song?
 
-*Sai'ia pē.* Just a little.
+*Si'isi'i pē.* Just a little.
 
 
-*'Oku ou sai'ia lahi he lea faka-Tongá.* I like the Tongan language a lot.
+*'Oku ou sai'ia lahi he lea faka-Tongá.* I like the Tongan language a lot. (*lea faka-Tonga* = the Tongan language)
 :::
 
-With proper names, use *'ia* (the personal form of *'i*):
+With people's names, use *'ia* (the personal form of *'i*). Place names keep plain *'i*, as in Lesson 7: *sai'ia 'i Tonga*.
 
 ::: {.examples}
 *'Okú ke sai'ia 'ia Seini?* Do you like Seini?
@@ -128,16 +128,16 @@ With proper names, use *'ia* (the personal form of *'i*):
 
 *'Io, 'oku ou sai'ia lahi ai.* Yes, I like her a lot.
 
-*'Io, 'oku ou sai'ia lahi 'aupito ai.* Yes, I like her very much.
+*'Io, 'oku ou sai'ia lahi 'aupito ai.* Yes, I like him very much.
 :::
 
-The substitute *ai* works here the same way you learned with *ki* phrases: it replaces the full *'i*/*'ia* phrase when the object has already been mentioned.
+In Lesson 7 the preposition stayed in front of *ai* (*ki ai*, *'i ai*). Here *ai* stands alone: it replaces the full *'i*/*'ia* phrase when the object has already been mentioned.
 
 | Tongan | English |
 |---|---|
 | *'Oku ou sai'ia he hivá.* | I like the song. |
 | *'Oku 'ikai té u sai'ia he kavá.* | I do not like kava. |
-| *Na'á ke sai'ia 'ia Lātū?* | Did you like Lātū? |
+| *Na'á ke sai'ia 'ia Lātu?* | Did you like Lātu? |
 | *'Io, na'á ku sai'ia lahi ai.* | Yes, I liked him a lot. |
 
 ---
@@ -154,9 +154,9 @@ The substitute *ai* works here the same way you learned with *ki* phrases: it re
 
 | Tongan | Type | English |
 |--------|------|---------|
-| *sai'ia* | verb | like, be pleased with |
-| *kakau* | verb | swim |
-| *fakatau* | verb | buy |
+| *sai'ia* | verb | like |
+| *kakau* | verb | swim (of people, ducks and the like; of fish, *lele*) |
+| *fakatau* | verb | buy (also: sell) |
 | *fakapikopiko* | adjective | lazy |
 | *fiemohea* | adjective | sleepy |
 
@@ -170,10 +170,10 @@ The substitute *ai* works here the same way you learned with *ki* phrases: it re
 2. *Té ke lava 'o ha'u 'apongipongi?*
 3. *Na'á ku fie 'alu ki Ha'apai.*
 4. *'Oku 'ikai té u lava 'o hiva.*
-5. *'Okú ke sai'ia he ika?*
+5. *'Okú ke sai'ia he iká?*
 6. *'Oua té ke fie lahi.*
 7. *'E lava 'a Mele 'o 'alu?*
-8. *'Oku mau fie ako lea faka-Tongá.*
+8. *'Oku mau fie ako 'a e lea faka-Tongá.*
 
 #### Exercise 2: Translate English to Tongan
 
@@ -181,7 +181,7 @@ The substitute *ai* works here the same way you learned with *ki* phrases: it re
 2. I cannot swim.
 3. Sione was able to come yesterday.
 4. Do you like the house?
-5. We want to go to the sea tomorrow.
+5. We (not including you) want to go to the sea tomorrow.
 6. Do not be conceited.
 7. Can Tēvita read the book?
 8. I like Tonga very much.
@@ -190,11 +190,11 @@ The substitute *ai* works here the same way you learned with *ki* phrases: it re
 
 1. *'Oku ou fie 'alu.*
 2. *Té ke lava 'o ha'u?*
-3. *Na'á ku sai'ia he me'akai.*
+3. *Na'á ku sai'ia he me'akaí.*
 4. *'Oku lava 'a Sione 'o ngāue.*
 5. *'Oku ou fie nofo 'i kolo.*
 
-#### Exercise 4: Fill in the blank with *fie*, *lava 'o*, or *sai'ia*
+#### Exercise 4: Fill in the blank with *fie*, *lava*, *lava 'o*, or *sai'ia*
 
 1. *'Okú ke \_\_\_ he lea faka-Tongá?* (Do you like the Tongan language?)
 2. *'Oku ou \_\_\_ 'alu ki tahi.* (I want to go to the ocean.)
@@ -213,7 +213,7 @@ The substitute *ai* works here the same way you learned with *ki* phrases: it re
 2. Will you be able to come tomorrow?
 3. I wanted to go to Ha'apai.
 4. I cannot sing.
-5. Do you like fish?
+5. Do you like fish? (or: Do you like the fish?)
 6. Do not be a show-off.
 7. Will Mele be able to go?
 8. We want to study the Tongan language.
@@ -224,16 +224,16 @@ The substitute *ai* works here the same way you learned with *ki* phrases: it re
 2. *'Oku 'ikai té u lava 'o kakau.*
 3. *Na'e lava 'a Sione 'o ha'u 'aneafi.*
 4. *'Okú ke sai'ia he falé?*
-5. *'Oku mau fie 'alu ki tahi 'apongipongi.*
+5. *'Oku mau fie 'alu ki tahi 'apongipongi.* (*ō* in place of *'alu* is also right.)
 6. *'Oua té ke fie poto.*
-7. *'E lava 'e Tēvita 'o lau 'a e tohí?*
+7. *'E lava 'e Tēvita 'o lau 'a e tohí?* (or *'Oku lava 'e Tēvita 'o lau 'a e tohí?*)
 8. *'Oku ou sai'ia lahi 'aupito 'i Tonga.*
 
 #### Exercise 3
 
 1. *'Oku 'ikai té u fie 'alu.*
-2. *'E 'ikai té ke lava 'o ha'u.*  (or: *'Oku 'ikai té ke lava 'o ha'u?*)
-3. *Na'e 'ikai té u sai'ia he me'akai.*
+2. *'E 'ikai té ke lava 'o ha'u?*
+3. *Na'e 'ikai té u sai'ia he me'akaí.*
 4. *'Oku 'ikai ke lava 'a Sione 'o ngāue.*
 5. *'Oku 'ikai té u fie nofo 'i kolo.*
 
@@ -241,7 +241,7 @@ The substitute *ai* works here the same way you learned with *ki* phrases: it re
 
 1. *sai'ia*
 2. *fie*
-3. *lava 'o*
+3. *lava 'o* (*lava* alone is also right)
 4. *fie*
 5. *sai'ia*
 6. *lava*

@@ -109,7 +109,7 @@ const ALL_EXERCISES = [
   {
     minChapter: 2,
     pattern: 'Future Statement',
-    english: 'You all will sing.',
+    english: 'You (three or more) will sing.',
     parts: [
       { type: 'slot', role: 'TENSE',   answer: 'Te',   hint: 'future' },
       { type: 'slot', role: 'PRONOUN', answer: 'mou',  hint: 'you all (plural)' },

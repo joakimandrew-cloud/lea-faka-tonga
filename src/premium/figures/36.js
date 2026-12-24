@@ -47,8 +47,8 @@ export const F36_1 = {
   // After "Both sentences describe the same event", which is the point of the pair.
   after: { section: 'moving-the-subject-to-the-front-transitive-verbs', block: b => b.type === 'p' && b.text.startsWith('Both sentences') },
   scenes: [
-    transitiveScene('tevita', 'Naʻe', 'kai', 'ʻe Tēvita', 'Ko Tēvita', 'e foʻi niú',
-      'Naʻe kai ʻe Tēvita e foʻi niú.', 'Tēvita ate the coconut.', 'Ko Tēvita naʻá ne kai e foʻi niú.', 'It was Tēvita who ate the coconut.'),
+    transitiveScene('tevita', 'Naʻe', 'kai', 'ʻe Tēvita', 'Ko Tēvita', 'ʻa e foʻi niú',
+      'Naʻe kai ʻe Tēvita ʻa e foʻi niú.', 'Tēvita ate the coconut.', 'Ko Tēvita naʻá ne kai ʻa e foʻi niú.', 'It was Tēvita who ate the coconut.'),
     transitiveScene('ana', 'Naʻe', 'ʻave', 'ʻe ʻAna', 'Ko ʻAna', 'ʻa e falá',
       'Naʻe ʻave ʻe ʻAna ʻa e falá.', 'ʻAna carried the mat.', 'Ko ʻAna naʻá ne ʻave ʻa e falá.', 'It was ʻAna who carried the mat.'),
   ],
@@ -73,7 +73,7 @@ export const F36_2 = {
   kind: 'fork',
   types: ['fork'],
   title: 'The pronoun must match the subject',
-  after: { section: 'moving-the-subject-to-the-front-transitive-verbs', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('Ko kinautolu')) },
+  after: { section: 'moving-the-subject-to-the-front-transitive-verbs', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Ko kinautolu')) },
   lanes: [
     { label: 'Subject *Mele*', forms: ['ne'] },
     { label: 'Subject *au*', forms: ['ku'] },
@@ -83,7 +83,7 @@ export const F36_2 = {
     {
       key: 'ne-ku',
       cases: [
-        matchCase(0, face('Ko Mele', 'noun', 'subject'), 'naʻá', 'ne', 'fufulu', 'ʻa e valá', 'Ko Mele naʻá ne fufulu ʻa e valá.', 'It was Mele who washed the clothes.'),
+        matchCase(0, face('Ko Mele', 'noun', 'subject'), 'naʻá', 'ne', 'fō', 'ʻa e valá', 'Ko Mele naʻá ne fō ʻa e valá.', 'It was Mele who washed the clothes.'),
         matchCase(1, face('Ko au', 'pronoun', 'subject'), 'naʻá', 'ku', 'ʻave', 'ʻa e kató', 'Ko au naʻá ku ʻave ʻa e kató.', 'It was I who carried the basket.'),
       ],
     },
@@ -96,7 +96,7 @@ export const F36_2 = {
   ],
   alt: [
     'The pronoun must match the subject.',
-    '*Ko Mele naʻá ne fufulu ʻa e valá.* It was Mele who washed the clothes.',
+    '*Ko Mele naʻá ne fō ʻa e valá.* It was Mele who washed the clothes.',
     '*Ko au naʻá ku ʻave ʻa e kató.* It was I who carried the basket.',
     '*Ko kinautolu naʻa nau tohi ʻa e tohí.* It was they who wrote the letter.',
   ],
@@ -138,8 +138,8 @@ export const F36_3 = {
   title: 'Intransitive verb: no pronoun needed',
   after: { section: 'moving-the-subject-to-the-front-intransitive-verbs', block: b => b.type === 'table' },
   scenes: [
-    intransitiveScene('tamasii', 'Naʻe', 'naʻe', 'tangi', 'ʻa e kiʻi tamasiʻi', 'Ko e kiʻi tamasiʻi', null,
-      'Naʻe tangi ʻa e kiʻi tamasiʻi.', 'The little boy cried.', 'Ko e kiʻi tamasiʻi naʻe tangi.', 'It was the little boy who cried.'),
+    intransitiveScene('tamasii', 'Naʻe', 'naʻe', 'tangi', 'ʻa e kiʻi tamasiʻí', 'Ko e kiʻi tamasiʻí', null,
+      'Naʻe tangi ʻa e kiʻi tamasiʻí.', 'The little boy cried.', 'Ko e kiʻi tamasiʻí naʻe tangi.', 'It was the little boy who cried.'),
     intransitiveScene('pita', 'ʻOku', 'ʻoku', 'ngāue', 'ʻa Pita', 'Ko Pita', 'heni',
       'ʻOku ngāue ʻa Pita heni.', 'Pita works here.', 'Ko Pita ʻoku ngāue heni.', 'It is Pita who works here.'),
   ],
@@ -151,45 +151,46 @@ export const F36_4 = {
   kind: 'row',
   types: ['add'],
   title: '*ia* and *foki* come after the subject',
-  after: { section: 'adding-emphasis-with-ia-and-foki', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('foki')) },
+  after: { section: 'adding-emphasis-with-ia-and-foki', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('foki')) },
   scenes: [
     {
       key: 'ia',
       tiles: {
-        subj: [face('Ko e kiʻi tamasiʻi', 'noun')],
+        subj: [face('Ko e kiʻi tamasiʻí', 'noun'), face('Ko e kiʻi tamasiʻi', 'noun')],
         ia: [face('ia', 'pronoun')],
         tense: [face('naʻe', 'tense')],
-        verb: [face('tangi', 'verb')],
+        verb: [face('tangi', 'verb'), face('tangí', 'verb')],
       },
-      before: { say: 'Ko e kiʻi tamasiʻi naʻe tangi.', en: 'It was the little boy who cried.' },
-      after: { say: 'Ko e kiʻi tamasiʻi ia naʻe tangi.', en: 'He was the little boy who cried.' },
+      before: { say: 'Ko e kiʻi tamasiʻí naʻe tangi.', en: 'It was the little boy who cried.' },
+      after: { say: 'Ko e kiʻi tamasiʻi ia naʻe tangí.', en: 'He was the little boy who cried.' },
       states: [
         [['subj', 0], ['tense', 0], ['verb', 0]],
-        [['subj', 0], ['ia', 0], ['tense', 0], ['verb', 0]],
+        [['subj', 1], ['ia', 0], ['tense', 0], ['verb', 0]],
+        [['subj', 1], ['ia', 0], ['tense', 0], ['verb', 1]],
       ],
-      beats: [{ kind: 'add', tile: 'ia', to: 1 }, { kind: 'en' }],
+      beats: [{ kind: 'add', tile: 'ia', to: 1, roll: 'subj' }, { kind: 'swap', tile: 'verb', to: 2 }, { kind: 'en' }],
       alt: [
-        '*Ko e kiʻi tamasiʻi naʻe tangi.* It was the little boy who cried. becomes *Ko e kiʻi tamasiʻi ia naʻe tangi.* He was the little boy who cried.',
+        '*Ko e kiʻi tamasiʻí naʻe tangi.* It was the little boy who cried. becomes *Ko e kiʻi tamasiʻi ia naʻe tangí.* He was the little boy who cried.',
         'The pronoun *ia* placed after the subject reinforces the identity of the person being highlighted.',
       ],
     },
     {
       key: 'foki',
       tiles: {
-        subj: [face('Ko e tangata', 'noun')],
+        subj: [face('Ko e tangatá', 'noun')],
         foki: [face('foki', 'quiet', 'also')],
         tense: [face('naʻe', 'tense')],
         verb: [face('lea', 'verb')],
       },
       before: null,
-      after: { say: 'Ko e tangata foki naʻe lea.', en: 'He was also the man who spoke.' },
+      after: { say: 'Ko e tangatá foki naʻe lea.', en: 'It was the man, too, who spoke.' },
       states: [
         [['subj', 0], ['tense', 0], ['verb', 0]],
         [['subj', 0], ['foki', 0], ['tense', 0], ['verb', 0]],
       ],
       beats: [{ kind: 'add', tile: 'foki', to: 1 }, { kind: 'en' }],
       alt: [
-        '*Ko e tangata foki naʻe lea.* He was also the man who spoke.',
+        '*Ko e tangatá foki naʻe lea.* It was the man, too, who spoke.',
         'The word *foki* (also) placed after the subject contributes a similar emphatic effect.',
       ],
     },
@@ -317,15 +318,15 @@ export const F36_7 = {
 
 /** The opening row in the hero: a still, with labels. */
 export const OPENING = {
-  row: [face('Ko Tēvita', 'noun'), face('naʻá', 'tense'), face('ne', 'pronoun'), face('kai', 'verb'), face('e foʻi niú', 'quiet')],
-  say: 'Ko Tēvita naʻá ne kai e foʻi niú.',
+  row: [face('Ko Tēvita', 'noun'), face('naʻá', 'tense'), face('ne', 'pronoun'), face('kai', 'verb'), face('ʻa e foʻi niú', 'quiet')],
+  say: 'Ko Tēvita naʻá ne kai ʻa e foʻi niú.',
   en: 'It was Tēvita who ate the coconut.',
 }
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
-  { to: 'Ko Sēmisi naʻá ne kai ʻa e mā.', en: 'It was Sēmisi who ate the bread.' },
-  { to: 'Ko e fānau naʻe hiva.', en: 'It was the children who sang.' },
+  { to: 'Ko Sēmisi naʻá ne kai ʻa e maá.', en: 'It was Sēmisi who ate the bread.' },
+  { to: 'Ko e fānaú naʻe hiva.', en: 'It was the children who sang.' },
   { to: 'Ko e meʻa ia naʻá ku haʻu ai.', en: "That's the reason I came." },
 ]
 

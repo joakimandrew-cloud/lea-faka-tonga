@@ -92,10 +92,10 @@ export const F21_3 = {
       key: 'pita-siale',
       cases: [
         {
-          lane: 0, say: 'ʻE lava ʻe Pita ʻo fakatau ʻa e meʻakái?', en: 'Can Pita buy the food?',
+          lane: 0, say: 'ʻE lava ʻe Pita ʻo fakatau ʻa e meʻakaí?', en: 'Can Pita buy the food?',
           row: [
             face('ʻE lava', 'quiet'), { slot: true, form: face('ʻe', 'quiet'), label: 'agent marker' }, face('Pita', 'noun'),
-            { ...face('ʻo fakatau', 'verb'), ring: true, label: 'second verb' }, face('ʻa e meʻakái', 'quiet'),
+            { ...face('ʻo fakatau', 'verb'), ring: true, label: 'second verb' }, face('ʻa e meʻakaí', 'quiet'),
           ],
         },
         {
@@ -109,7 +109,7 @@ export const F21_3 = {
     },
   ],
   alt: [
-    'When the second verb is transitive, the agent marker *ʻe* replaces the focus marker *ʻa* before the noun subject. *ʻE lava ʻe Pita ʻo fakatau ʻa e meʻakái?* Can Pita buy the food?',
+    'When the second verb is transitive, the agent marker *ʻe* replaces the focus marker *ʻa* before the noun subject. *ʻE lava ʻe Pita ʻo fakatau ʻa e meʻakaí?* Can Pita buy the food?',
     'The focus marker *ʻa*: *Naʻe lava ʻa Siale ʻo hiva lelei.* Siale was able to sing well.',
   ],
 }
@@ -169,7 +169,7 @@ export const F21_5 = {
   kind: 'fork',
   types: ['fork'],
   title: '*he* or *ʻia*? Look at what is liked',
-  after: { section: 'saiia-to-like', block: b => b.type === 'p' && b.text.startsWith('With proper names') },
+  after: { section: 'saiia-to-like', block: b => b.type === 'p' && b.text.startsWith('With people\'s names') },
   lanes: [
     { label: 'A definite noun', forms: ['he'] },
     { label: 'A person’s name', forms: ['ʻia'] },
@@ -178,7 +178,7 @@ export const F21_5 = {
     {
       key: 'food-seini',
       cases: [
-        likeCase(0, 'ʻOkú ke saiʻia he meʻakai?', 'Do you like the food?', 'ʻOkú', 'ke', 'he', 'meʻakai', 'noun'),
+        likeCase(0, 'ʻOkú ke saiʻia he meʻakaí?', 'Do you like the food?', 'ʻOkú', 'ke', 'he', 'meʻakaí', 'noun'),
         likeCase(1, 'ʻOkú ke saiʻia ʻia Seini?', 'Do you like Seini?', 'ʻOkú', 'ke', 'ʻia', 'Seini', 'name'),
       ],
     },
@@ -186,13 +186,13 @@ export const F21_5 = {
       key: 'song-latu',
       cases: [
         likeCase(0, 'ʻOku ou saiʻia he hivá.', 'I like the song.', 'ʻOku', 'ou', 'he', 'hivá', 'noun'),
-        likeCase(1, 'Naʻá ke saiʻia ʻia Lātū?', 'Did you like Lātū?', 'Naʻá', 'ke', 'ʻia', 'Lātū', 'name'),
+        likeCase(1, 'Naʻá ke saiʻia ʻia Lātu?', 'Did you like Lātu?', 'Naʻá', 'ke', 'ʻia', 'Lātu', 'name'),
       ],
     },
   ],
   alt: [
-    'Because *ʻi* before the definite article *he* drops, you will usually see *saiʻia he*. *ʻOkú ke saiʻia he meʻakai?* Do you like the food? *ʻOku ou saiʻia he hivá.* I like the song.',
-    'With proper names, use *ʻia*, the personal form of *ʻi*. *ʻOkú ke saiʻia ʻia Seini?* Do you like Seini? *Naʻá ke saiʻia ʻia Lātū?* Did you like Lātū?',
+    'Because *ʻi* before the definite article *he* drops, you will usually see *saiʻia he*. *ʻOkú ke saiʻia he meʻakaí?* Do you like the food? *ʻOku ou saiʻia he hivá.* I like the song.',
+    'With proper names, use *ʻia*, the personal form of *ʻi*. *ʻOkú ke saiʻia ʻia Seini?* Do you like Seini? *Naʻá ke saiʻia ʻia Lātu?* Did you like Lātu?',
   ],
 }
 
@@ -230,13 +230,13 @@ export const F21_6 = {
   kind: 'row',
   types: ['swap', 'add'],
   title: '*ai* replaces the full *ʻi* or *ʻia* phrase',
-  after: { section: 'saiia-to-like', block: b => b.type === 'p' && b.text.startsWith('The substitute') },
+  after: { section: 'saiia-to-like', block: b => b.type === 'p' && b.text.startsWith('In Lesson 7 the preposition') },
   scenes: [
     aiScene('seini', 'ʻOkú ke', 'ʻoku ou', 'ʻia Seini',
       { say: 'ʻOkú ke saiʻia ʻia Seini?', en: 'Do you like Seini?' },
       { say: 'ʻIo, ʻoku ou saiʻia lahi ai.', en: 'Yes, I like her a lot.' }),
-    aiScene('latu', 'Naʻá ke', 'naʻá ku', 'ʻia Lātū',
-      { say: 'Naʻá ke saiʻia ʻia Lātū?', en: 'Did you like Lātū?' },
+    aiScene('latu', 'Naʻá ke', 'naʻá ku', 'ʻia Lātu',
+      { say: 'Naʻá ke saiʻia ʻia Lātu?', en: 'Did you like Lātu?' },
       { say: 'ʻIo, naʻá ku saiʻia lahi ai.', en: 'Yes, I liked him a lot.' }),
   ],
 }

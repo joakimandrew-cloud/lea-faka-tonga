@@ -9,7 +9,7 @@ import {
 
 const EXACT_SOURCE = [
   [59, 'Nofo heni.', 'Stay here.', 'speaker'],
-  [69, "Ko ho'o kató ena 'i he loki.", 'There (near you) is your basket in the room.', 'listener'],
+  [69, "Ko ho'o kató ena 'i he lokí.", 'There (near you) is your basket in the room.', 'listener'],
   [77, 'Ko e hā ē?', 'What is that? (pointing)', 'pointing'],
   [79, 'Tuku hē.', 'Put it there. (where I am pointing)', 'pointing'],
   [87, 'Ko ia pē.', 'That is all.', 'mentioned'],

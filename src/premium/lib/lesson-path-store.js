@@ -7,6 +7,8 @@
 //
 // { version: 1, lessons: { "15": { read: 3, at: "<section id>", pattern: true,
 //   tried: ["drill:<id>", "qp:0"], known: [0, 2] } } }
+import { currentSection } from './renamed-sections.js'
+
 export const LESSON_PATH_KEY = 'lft-premium-lesson-path-v1'
 export const LESSON_PATH_EVENT = 'lft-lesson-path'
 const VERSION = 1
@@ -42,7 +44,8 @@ const validLesson = n => Number.isInteger(n) && n >= 1 && n <= 52
 /** The saved path of lesson n, cleaned; {} when nothing is saved. */
 export function readPath(n, storage = browserStorage()) {
   if (!validLesson(n)) return {}
-  return clean(readRoot(storage).lessons[String(n)])
+  const entry = clean(readRoot(storage).lessons[String(n)])
+  return entry.at ? { ...entry, at: currentSection(n, entry.at) } : entry
 }
 
 function update(n, change, storage = browserStorage()) {

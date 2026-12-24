@@ -149,7 +149,7 @@ export const F17_4 = {
     ] },
     { tense: 'their (two)', cells: [
       dual('ʻena', [T, T], 'ʻena', 'their (two)'),
-      dual('hona', [T, T], 'Ko fē hona kote?', 'Where are their coats (the two of them)?'),
+      dual('hona', [T, T], 'Ko fē hona koté?', 'Where are their coats (the two of them)?'),
     ] },
   ],
   rest: { row: 1, col: 1 },
@@ -181,16 +181,16 @@ export const F17_5 = {
       ],
     },
     {
-      key: 'tokoni',
+      key: 'taki',
       cases: [
-        ofCase(0, 'ʻa', 'ko e tokoni', 'e faiako', 'ko e tokoni ʻa e faiako', 'the help given by the teacher'),
-        ofCase(1, 'ʻo', 'ko e tokoni', 'e fonua', 'ko e tokoni ʻo e fonua', 'the help given to the country'),
+        ofCase(0, 'ʻa', 'ko e taki', 'e faiakó', 'ko e taki ʻa e faiakó', 'the guidance given by the teacher'),
+        ofCase(1, 'ʻo', 'ko e taki', 'e fonuá', 'ko e taki ʻo e fonuá', 'the guidance given to the country'),
       ],
     },
   ],
   alt: [
-    "ʻE-class, *ʻa*: *Ko e paʻanga ʻa Sione.* Sione's money. *ko e tokoni ʻa e faiako* the help given by the teacher.",
-    "Ho-class, *ʻo*: *Ko e fale ʻo Sione.* Sione's house. *ko e tokoni ʻo e fonua* the help given to the country.",
+    "ʻE-class, *ʻa*: *Ko e paʻanga ʻa Sione.* Sione's money. *ko e taki ʻa e faiakó* the guidance given by the teacher.",
+    "Ho-class, *ʻo*: *Ko e fale ʻo Sione.* Sione's house. *ko e taki ʻo e fonuá* the guidance given to the country.",
   ],
 }
 

@@ -16,14 +16,14 @@ const OPTIONS = [
 ]
 
 const PROMPTS = [
-  { tongan: 'ʻeku tokoni',   english: 'my ___ (help)',     answer: 'eclass',  why: 'ʻeku is ʻe-class → I am the doer. The helping done BY me.' },
-  { tongan: 'hoku tokoni',   english: 'my ___ (help)',     answer: 'hoclass', why: 'hoku is ho-class → I am the receiver. The helping done TO me.' },
+  { tongan: 'ʻeku taki',     english: 'my ___ (lead)',     answer: 'eclass',  why: 'ʻeku is ʻe-class → I am the doer. The leading done BY me.' },
+  { tongan: 'hoku taki',     english: 'my ___ (lead)',     answer: 'hoclass', why: 'hoku is ho-class → I am the receiver. The leading done TO me.' },
   { tongan: 'ʻene fili',     english: 'his ___ (choose)',  answer: 'eclass',  why: 'ʻene is ʻe-class → he is the doer.' },
   { tongan: 'hono fili',     english: 'his ___ (choose)',  answer: 'hoclass', why: 'hono is ho-class → he is the receiver of the action.' },
-  { tongan: 'ʻene tohi',     english: 'his ___ (write)',   answer: 'eclass',  why: 'ʻene → he does the writing. (hono tohi would mean "his being written about".)' },
-  { tongan: 'hono tohi',     english: 'his ___ (write)',   answer: 'hoclass', why: 'hono → the writing is ABOUT him; he is its subject, not its author.' },
+  { tongan: 'ʻene talanoa',  english: 'his ___ (story)',   answer: 'eclass',  why: 'ʻene → the story which he tells: he produces it.' },
+  { tongan: 'hono talanoa',  english: 'his ___ (story)',   answer: 'hoclass', why: 'hono → the story told ABOUT him; he is its subject, not its teller.' },
   { tongan: 'ʻenau ngāue',   english: 'their ___ (work)',  answer: 'eclass',  why: 'Intransitive verb (ngāue): only the doer reading is possible. ʻenau = they-as-doers.' },
-  { tongan: 'ʻene hiva',     english: 'his ___ (sing)',    answer: 'eclass',  why: 'ʻene → he sings the song. (hono hiva would mean "the song sung about him".)' },
+  { tongan: 'ʻene hiva',     english: 'his ___ (sing)',    answer: 'eclass',  why: 'ʻene → his singing: he does the singing.' },
 ]
 
 export default function DoerReceiverPickerCore() {

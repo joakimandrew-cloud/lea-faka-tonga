@@ -341,8 +341,8 @@ const sameKey = (a, b) => foldKey(a) === foldKey(b)
 const equivalentPair = (a, b) => equivalentsFile.sameMeaning.some(p => (sameKey(p.a.word, a) && sameKey(p.b.word, b)) || (sameKey(p.a.word, b) && sameKey(p.b.word, a)))
 
 describe('finding 1: the accent on the word to its left does not give the pronoun away', () => {
-  const rows = ['ch2-ex2-6', 'ch3-ex2-7', 'ch4-ex2-6', 'ch18-ex4-1', 'ch21-ex2-4', 'ch29-ex5-5', 'ch32-ex3-2', 'ch48-ex3-3']
-  it('offers only pronouns with the right word\'s number of vowels on the eight rows the judge named', () => {
+  const rows = ['ch2-ex2-6', 'ch3-ex2-7', 'ch4-ex2-6', 'ch18-ex4-1', 'ch21-ex2-4', 'ch29-ex5-5', 'ch32-ex3-2']
+  it('offers only pronouns with the right word\'s number of vowels on the seven rows the judge named that are still in the game', () => {
     for (const id of rows) {
       const d = dialAt(id, 1)
       expect(d.role, id).toBe('pronoun')
@@ -370,15 +370,8 @@ describe('finding 1: the accent on the word to its left does not give the pronou
 })
 
 describe('finding 2: is/are/am with a state counts present and perfect as one tense', () => {
-  it('ch38-ex2-4: with the right marker perfect, no present marker is offered (and the other way round)', () => {
-    const d = dialAt('ch38-ex2-4', 1)
-    expect(d.role).toBe('tense marker')
-    expect(wrongOf(d).map(tenseOf)).not.toContain('present')
-    expect(wrongOf(d).map(tenseOf)).not.toContain('perfect')
-  })
-
-  it('ch15-ex6-4, ch35-ex2-3, ch52-ex2-4: no perfect marker beside the right present one', () => {
-    for (const id of ['ch15-ex6-4', 'ch35-ex2-3', 'ch52-ex2-4']) {
+  it('ch15-ex6-4, ch35-ex2-3: no perfect marker beside the right present one', () => {
+    for (const id of ['ch15-ex6-4', 'ch35-ex2-3']) {
       const d = sentenceOf(id).dials.find(x => x.role === 'tense marker')
       expect(stateEnglish(sentenceOf(id).english), id).toBe(true)
       expect(wrongOf(d).map(tenseOf), id).not.toContain('perfect')
@@ -412,6 +405,14 @@ describe('finding 3: is/are/am + -ing with no future cue keeps the future marker
       expect(wrongOf(d).map(tenseOf), `${s.id} #${d.index}`).not.toContain('future')
     }
     expect(n).toBeGreaterThan(5)
+  })
+
+  it('"Are you going to town?": beside a right future marker, no present marker is offered', () => {
+    const d = sentenceOf('ch10-ex2-2').dials.find(x => x.role === 'tense marker')
+    expect(tenseOf(d.right)).toBe('future')
+    expect(progressiveEnglish(sentenceOf('ch10-ex2-2').english)).toBe(true)
+    expect(wrongOf(d).map(tenseOf)).not.toContain('present')
+    for (const { s, d: x } of liveDials.filter(y => y.d.role === 'tense marker' && progressiveEnglish(y.s.english) && tenseOf(y.d.right) === 'future')) expect(wrongOf(x).map(tenseOf), s.id).not.toContain('present')
   })
 
   it('the cue test: a future cue switches the rule off', () => {
@@ -471,8 +472,8 @@ describe('finding 5: words the book uses for the same English meaning are not wr
 
 describe('finding 6: "a" and "some" take either article when the noun carries no accent', () => {
   const pair = (a, b) => sameKey(equivalentsFile.aSome.a.word, a) && sameKey(equivalentsFile.aSome.b.word, b) || sameKey(equivalentsFile.aSome.a.word, b) && sameKey(equivalentsFile.aSome.b.word, a)
-  it('ch41-ex3-6 and ch25-ex5-8: the other article of the pair is not offered', () => {
-    for (const id of ['ch41-ex3-6', 'ch25-ex5-8']) {
+  it('ch41-ex3-6: the other article of the pair is not offered', () => {
+    for (const id of ['ch41-ex3-6']) {
       const d = dialAt(id, 0)
       expect(d.role, id).toBe('article')
       for (const o of wrongOf(d)) expect(pair(d.right, o), `${id} option ${o}`).toBe(false)
@@ -492,12 +493,6 @@ describe('finding 6: "a" and "some" take either article when the noun carries no
 })
 
 describe('finding 7: a direction word is a dial only where the English marks the direction', () => {
-  it('ch11-ex2-4 ("When will they return?") fixes its direction word', () => {
-    const d = sentenceOf('ch11-ex2-4').dials.find(x => x.role === 'directional particle')
-    expect(d.fixed).toBe(true)
-    expect(d.options).toEqual([d.right])
-  })
-
   it('every live direction dial has a direction cue in its English, and the cue test reads the cues', () => {
     let n = 0
     for (const { s, d } of liveDials.filter(x => x.d.role === 'directional particle')) { n++; expect(directionCue(s.english), s.id).toBe(true) }
@@ -517,8 +512,8 @@ describe('finding 8: more words get dials', () => {
     }
   })
 
-  it('keeps the five dials only an invented accented form could fill fixed', () => {
-    for (const [id, index] of [['ch24-ex2-3', 3], ['ch24-ex2-7', 3], ['ch30-ex2-4', 5], ['ch36-ex3-3', 6], ['ch20-ex4-2', 2]]) expect(dialAt(id, index).fixed, `${id} #${index}`).toBe(true)
+  it('keeps the three dials only an invented accented form could fill fixed', () => {
+    for (const [id, index] of [['ch24-ex2-3', 3], ['ch30-ex2-4', 5], ['ch36-ex3-3', 6]]) expect(dialAt(id, index).fixed, `${id} #${index}`).toBe(true)
   })
 
   it('reads the possessive tables of Lesson 17 from the book', () => {
@@ -648,8 +643,8 @@ describe('item 1: ē is never a wrong option where the right word is ʻeni or ʻ
     expect(vocabulary.find(v => v.id === equivalentsFile.oneWay.never.source).part_of_speech).toBe('demonstrative')
     for (const x of equivalentsFile.oneWay.whenRightIs) expect(vocabulary.find(v => v.id === x.source).part_of_speech).toBe('demonstrative')
   })
-  it('ch12-ex2-1, ch12-ex2-4 and ch16-ex2-7 no longer offer it, and keep a fair wrong option', () => {
-    for (const [id, index] of [['ch12-ex2-1', 3], ['ch12-ex2-4', 5], ['ch16-ex2-7', 4]]) {
+  it('ch12-ex2-1 and ch12-ex2-4 no longer offer it, and keep a fair wrong option', () => {
+    for (const [id, index] of [['ch12-ex2-1', 3], ['ch12-ex2-4', 5]]) {
       const d = dialAt(id, index)
       expect(d.role, id).toBe('demonstrative')
       expect(rights.has(foldKey(d.right)), id).toBe(true)
@@ -664,7 +659,7 @@ describe('item 1: ē is never a wrong option where the right word is ʻeni or ʻ
       if (rights.has(foldKey(d.right))) { n++; expect(wrongOf(d).some(o => foldKey(o) === never), `${s.id} #${d.index}`).toBe(false) }
       if (foldKey(d.right) === never && wrongOf(d).some(o => rights.has(foldKey(o)))) reverse++
     }
-    expect(n).toBeGreaterThanOrEqual(3)
+    expect(n).toBeGreaterThanOrEqual(2)
     expect(reverse).toBeGreaterThan(0)
   })
 })
@@ -709,7 +704,7 @@ describe('item 2: a tense marker option takes the form the book prints in that s
 
 describe('item 3: R2a reads the Tongan side of a state', () => {
   const rows = [['ch7-ex5-5', 0], ['ch29-ex3-2', 0], ['ch29-ex3-3', 0], ['ch29-ex3-5', 0], ['ch29-ex5-4', 0], ['ch34-ex2-5', 2], ['ch23-ex2-2', 0], ['ch23-ex2-6', 0],
-    ['ch23-ex2-1', 0], ['ch23-ex2-3', 0], ['ch23-ex2-4', 0], ['ch23-ex2-5', 0], ['ch26-ex4-5', 0]]
+    ['ch23-ex2-1', 0], ['ch23-ex2-4', 0], ['ch23-ex2-5', 0], ['ch26-ex4-5', 0]]
   const meaningsOf = w => cardsOf(w).map(c => c.english)
   const state = id => {
     const b = bankOf(id)
@@ -837,8 +832,8 @@ describe('item 7: placed words that can become fair dials', () => {
     expect(kindRows('emotional').some(r => r.source.endsWith('line 181') || r.source.endsWith('line 188'))).toBe(false)
   })
 
-  it('ch52-ex2-4 #3 and ch52-ex2-5 #3 are live, with options of their own kind, class and another person; the one not in the table stays fixed', () => {
-    for (const [id, index] of [['ch52-ex2-4', 2], ['ch52-ex2-5', 2]]) {
+  it('ch52-ex2-5 #3 is live, with options of its own kind, class and another person', () => {
+    for (const [id, index] of [['ch52-ex2-5', 2]]) {
       const d = dialAt(id, index)
       expect(d.role, id).toBe('possessive')
       expect(d.fixed, id).toBe(false)
@@ -846,11 +841,10 @@ describe('item 7: placed words that can become fair dials', () => {
       expect(right.kind, id).toBe('emotional')
       for (const o of wrongOf(d)) { const r = rowOf(o); expect([r.kind, r.class], o).toEqual([right.kind, right.class]); expect(r.person, o).not.toBe(right.person) }
     }
-    expect(dialAt('ch52-ex2-3', 2).fixed).toBe(true)
   })
 
   it('the nine indefinite and postposed possessives named by the judge are live', () => {
-    for (const [id, index] of [['ch29-ex3-2', 5], ['ch29-ex3-3', 3], ['ch29-ex3-5', 5], ['ch29-ex5-4', 5], ['ch39-ex5-4', 1], ['ch37-ex2-3', 1], ['ch37-ex2-4', 2], ['ch37-ex2-6', 4], ['ch37-ex2-8', 4]]) {
+    for (const [id, index] of [['ch29-ex3-2', 5], ['ch29-ex3-3', 3], ['ch29-ex3-5', 5], ['ch29-ex5-4', 5], ['ch39-ex5-4', 2], ['ch37-ex2-3', 1], ['ch37-ex2-4', 2], ['ch37-ex2-6', 4], ['ch37-ex2-8', 4]]) {
       const d = dialAt(id, index)
       expect(d.role, id).toBe('possessive')
       expect(d.fixed, `${id} #${index}`).toBe(false)

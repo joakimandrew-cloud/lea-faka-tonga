@@ -113,7 +113,7 @@
       },
       "assembly_rules": {
         "sentence_type": "statement",
-        "notes": "Short pronoun follows tense marker directly. Questions formed by rising intonation with 2nd-person pronouns."
+        "notes": "Short pronoun follows tense marker directly. Questions formed by question intonation with 2nd-person pronouns."
       },
       "examples": [
         {
@@ -1778,7 +1778,7 @@
       "pronoun_dependencies": null,
       "assembly_rules": {
         "sentence_type": "ko_identification",
-        "notes": "Ko equational with pronoun subject: no ʻa before postposed pronouns. Postposed pronouns: au (I), koe (you), ia (he/she). Questions by rising intonation only."
+        "notes": "Ko equational with pronoun subject: no ʻa before postposed pronouns. Postposed pronouns: au (I), koe (you), ia (he/she). Questions by question intonation only."
       },
       "examples": [
         {
@@ -3485,11 +3485,11 @@
       },
       "examples": [
         {
-          "tongan": "Ko Tēvita naʻá ne kai e foʻi niú.",
+          "tongan": "Ko Tēvita naʻá ne kai ʻa e foʻi niú.",
           "english": "It was Tēvita who ate the coconut."
         },
         {
-          "tongan": "Ko Mele naʻá ne fufulu ʻa e valá.",
+          "tongan": "Ko Mele naʻá ne fō ʻa e valá.",
           "english": "It was Mele who washed the clothes."
         },
         {
@@ -3497,7 +3497,7 @@
           "english": "It is Pita who works here."
         },
         {
-          "tongan": "Ko e fānau naʻe hiva.",
+          "tongan": "Ko e fānaú naʻe hiva.",
           "english": "It was the children who sang."
         }
       ]

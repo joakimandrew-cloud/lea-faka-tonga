@@ -2,7 +2,7 @@ export default [
   {
     id: 'preposed',
     title: 'Preposed Pronouns',
-    description: 'Subject markers that follow tense particles (na\u02BBa, \u02BBoku, kuo, te).',
+    description: 'Preposed pronouns, which follow the tense markers (na\u02BBa, \u02BBoku, kuo, te).',
     tables: [
       {
         headers: ['', 'Singular', 'Dual', 'Plural'],
@@ -17,13 +17,13 @@ export default [
     notes: [
       'ku: after na\u02BBa (past)',
       'ou: after \u02BBoku (present)',
-      'u: after kuo (perfect), te (future)',
+      'u: after kuo (perfect), te (future), and words such as ke, pea and ka ne',
     ],
   },
   {
     id: 'postposed',
     title: 'Postposed Pronouns',
-    description: 'Emphatic and object forms. Used for emphasis or after prepositions.',
+    description: 'Emphatic and object forms. Used for emphasis, after prepositions, and as the subject after a Ko e phrase.',
     tables: [
       {
         headers: ['', 'Singular', 'Dual', 'Plural'],
@@ -40,7 +40,7 @@ export default [
   {
     id: 'definite',
     title: 'Definite Possessives',
-    description: 'Used before nouns to show possession. \u02BBe-class is for things you control or produce; ho-class is for inherent or permanent things.',
+    description: 'Used before nouns to show possession. \u02BBe-class is often for things you control or produce, and ho-class for things that act upon you, shelter you, or define you.',
     tables: [
       {
         label: '\u02BBe-class',
@@ -94,17 +94,18 @@ export default [
       },
     ],
     notes: [
-      '\u02BBa hai? whose? (\u02BBe-class)',
-      '\u02BBo hai? whose? (ho-class)',
+      '\u02BBa hai? whose? (\u02BBe-class, after the noun)',
+      '\u02BBo hai? whose? (ho-class, after the noun)',
     ],
   },
   {
     id: 'postposed-poss',
     title: 'Postposed Possessives',
-    description: 'Used after the noun: "the book is mine" rather than "my book"',
+    description: 'Used after the noun to stress the owner ("that book is MINE"), or after a tense marker ("the book is mine")',
     tables: [
       {
         label: '\u02BBe-class',
+        sublabel: 'dual: \u02BBataua 1st incl., \u02BBamaua 1st excl., \u02BBamoua 2nd, \u02BBanaua 3rd',
         headers: ['', 'Singular', 'Plural'],
         rows: [
           ['1st excl.', '\u02BBa\u02BBaku', '\u02BBamautolu'],
@@ -115,6 +116,7 @@ export default [
       },
       {
         label: 'ho-class',
+        sublabel: 'dual: \u02BBotaua 1st incl., \u02BBomaua 1st excl., \u02BBomoua 2nd, \u02BBonaua 3rd',
         headers: ['', 'Singular', 'Plural'],
         rows: [
           ['1st excl.', '\u02BBo\u02BBoku', '\u02BBomautolu'],
@@ -157,7 +159,7 @@ export default [
   {
     id: 'emotional',
     title: 'Emotional Possessives',
-    description: 'Express pity or affection: "my poor ..." or "my dear ..."',
+    description: 'Express pity, affection, or humility: "my poor ..." or "my dear ...". These are the definite forms, singular and plural; Lesson 52 has the dual and the indefinite forms.',
     tables: [
       {
         headers: ['Person', '\u02BBe-class', 'ho-class'],
@@ -174,17 +176,18 @@ export default [
     ],
     notes: [
       'si\u02BBa: emotional indefinite article ("a poor/dear ...")',
+      'si\u02BBi: emotional definite article ("the poor/dear ...")',
     ],
   },
   {
     id: 'impersonal',
     title: 'Impersonal Forms',
-    description: 'Generic "one" / "oneself" forms used for general statements.',
+    description: 'Generic "one" / "oneself" forms used for general statements, or for a humble "I" or "my".',
     tables: [
       {
         headers: ['Type', '\u02BBe-class', 'ho-class'],
         rows: [
-          ['Pronoun', 'kita', 'kita'],
+          ['Pronoun (preposed / postposed)', 'te / kita', 'te / kita'],
           ['Definite possessive', '\u02BBete', 'hoto'],
           ['Indefinite possessive', 'ha\u02BBate', 'hato'],
           ['Postposed possessive', '\u02BBa\u02BBata', '\u02BBo\u02BBota'],

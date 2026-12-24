@@ -58,7 +58,7 @@ export const F27_2 = {
   after: { section: 'the-than-phrase-with-i', block: b => b.type === 'p' && b.text.startsWith('The') },
   lanes: [
     { label: 'Before a person’s name', forms: ['ʻia'] },
-    { label: 'Before a common noun with an article', forms: ['ʻi he', 'ʻi e'] },
+    { label: 'Before a common noun with an article', forms: ['ʻi he'] },
   ],
   scenes: [
     {
@@ -77,7 +77,7 @@ export const F27_2 = {
   ],
   alt: [
     'Before a person’s name: *ʻia*. *ʻOku talavou ange ʻa Peni ʻia Tēvita.* Peni is better-looking than Tēvita.',
-    'Before a common noun with an article: *ʻi he* (or *ʻi e*). *ʻOku vave ange ʻa e lolí ʻi he pasikalá.* The truck is faster than the bicycle.',
+    'Before a common noun with an article: *ʻi he*. *ʻOku vave ange ʻa e lolí ʻi he pasikalá.* The truck is faster than the bicycle.',
   ],
 }
 
@@ -192,9 +192,9 @@ export const F27_5 = {
   title: 'The thing named first is the one being surpassed',
   after: { section: 'angeange-to-be-surpassed-by', block: b => b.type === 'p' && b.text.startsWith('The word order') },
   scenes: [
-    surpassScene('momoko', 'ʻa e momoko ʻi heni', 'he momoko ʻi Haʻamoá', 'ʻOku ʻangeʻange ʻa e momoko ʻi heni he momoko ʻi Haʻamoá.', 'The cold here is surpassed by the cold in Samoa. (Samoa is colder.)'),
+    surpassScene('momoko', 'ʻa e momoko ʻi hení', 'he momoko ʻi Haʻamoá', 'ʻOku ʻangeʻange ʻa e momoko ʻi hení he momoko ʻi Haʻamoá.', 'The cold here is surpassed by the cold in Samoa. (Samoa is colder.)'),
     surpassScene('poto', 'hoʻo potó', 'heʻeku potó', 'ʻOku ʻangeʻange hoʻo potó heʻeku potó.', 'My skill surpasses yours. (Lit. Your skill is surpassed by my skill.)'),
-    surpassScene('vela', 'ʻa e vela ʻi heni', 'he vela ʻi ʻAmeliká', 'ʻOku ʻangeʻange ʻa e vela ʻi heni he vela ʻi ʻAmeliká.', 'The heat here is surpassed by the heat in America. (America is hotter.)'),
+    surpassScene('vela', 'ʻa e vela ʻi hení', 'he vela ʻi ʻAmeliká', 'ʻOku ʻangeʻange ʻa e vela ʻi hení he vela ʻi ʻAmeliká.', 'The heat here is surpassed by the heat in America. (America is hotter.)'),
   ],
 }
 

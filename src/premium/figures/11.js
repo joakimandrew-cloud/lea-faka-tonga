@@ -65,7 +65,7 @@ export const F11_2 = {
       key: 'arrive-come',
       cases: [
         whenCase(0, 'Naʻá', 'ne', 'tau mai', 'ʻanefē', 'Naʻá ne tau mai ʻanefē?', 'When did he/she arrive?'),
-        whenCase(1, 'Te', 'mau', 'haʻu', 'ʻafē', 'Te mau haʻu ʻafē?', 'When will we come?'),
+        whenCase(1, 'Te', 'mau', 'ō mai', 'ʻafē', 'Te mau ō mai ʻafē?', 'When will we come?'),
       ],
     },
     {
@@ -78,7 +78,7 @@ export const F11_2 = {
   ],
   alt: [
     '*ʻanefē* asks "when" about something that already happened. *Naʻá ne tau mai ʻanefē?* When did he/she arrive? *Naʻa nau ako ʻanefē?* When did they study?',
-    '*ʻafē* asks "when" about something that has not happened yet. *Te mau haʻu ʻafē?* When will we come? *Te nau foki mai ʻafē?* When will they return?',
+    '*ʻafē* asks "when" about something that has not happened yet. *Te mau ō mai ʻafē?* When will we come? *Te nau foki mai ʻafē?* When will they return?',
   ],
 }
 
@@ -88,7 +88,7 @@ export const F11_3 = {
   kind: 'fork',
   types: ['fork'],
   title: '*hā* or *fē*?',
-  after: { section: 'postposed-fe-which', block: b => b.type === 'p' && b.text.startsWith('The interrogative *fē*') },
+  after: { section: 'postposed-fe-which', block: b => b.type === 'p' && b.text.startsWith('The question word *fē*') },
   lanes: [
     { label: 'What, what kind', forms: ['hā'] },
     { label: 'Which one', forms: ['fē', 'feé'] },
@@ -102,8 +102,8 @@ export const F11_3 = {
           row: [face('ʻOkú', 'tense'), face('ke', 'pronoun'), face('ngāue', 'verb'), { slot: true, form: face('hā', 'question') }],
         },
         {
-          lane: 1, say: 'Ko e fale fē naʻá ke nofo ai?', en: 'Which house did you live in?',
-          row: [face('Ko e fale', 'quiet'), { slot: true, form: face('fē', 'question') }, face('naʻá ke nofo ai', 'quiet')],
+          lane: 1, say: 'Ko e fale fē naʻá ke nofo aí?', en: 'Which house did you live in?',
+          row: [face('Ko e fale', 'quiet'), { slot: true, form: face('fē', 'question') }, face('naʻá ke nofo aí', 'quiet')],
         },
       ],
     },
@@ -123,7 +123,7 @@ export const F11_3 = {
   ],
   alt: [
     '*hā* (what, what kind). *ʻOkú ke ngāue hā?* What work do you do? *ʻOkú ke faiako hā?* What do you teach?',
-    '*fē* (which): the noun + *fē* combination asks the listener to specify which one. *Ko e fale fē naʻá ke nofo ai?* Which house did you live in? *ʻA e hele feé?* Which knife?',
+    '*fē* (which): the noun + *fē* combination asks the listener to specify which one. *Ko e fale fē naʻá ke nofo aí?* Which house did you live in? *ʻA e hele feé?* Which knife?',
   ],
 }
 
@@ -147,7 +147,7 @@ export const F11_4 = {
   kind: 'fork',
   types: ['fork'],
   title: '*fēfē* or *fēfeeʻi*?',
-  after: { section: 'fefeei-how-transitive', block: b => b.type === 'p' && b.text.startsWith('The transitive form') },
+  after: { section: 'fefeei-how-transitive', block: b => b.type === 'p' && b.text.includes('The transitive form') },
   lanes: [
     { label: 'A state, or the manner in general', forms: ['fēfē'] },
     { label: 'Doing something to an object', forms: ['fēfeeʻi'] },
@@ -187,7 +187,7 @@ export const OPENING = {
 /** Recall cards, by key rule, in order: book sentences only. */
 export const RECALL = [
   { to: 'Naʻá ne tau mai ʻanefē?', en: 'When did he/she arrive?' },
-  { to: 'Te mau haʻu ʻafē?', en: 'When will we come?' },
+  { to: 'Te mau ō mai ʻafē?', en: 'When will we come?' },
   { to: 'ʻOkú ke fēfē?', en: 'How are you?' },
 ]
 

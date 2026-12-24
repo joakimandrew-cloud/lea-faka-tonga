@@ -34,7 +34,7 @@ export const HOME_SENTENCE_FAMILIES = [
           "lesson": 2,
           "line": 91,
           "quote": "| *na'a* | past | *Na'á ke kai.* | You ate. |",
-          "appLine": 87
+          "appLine": 91
         },
         "change": {
           "kind": "entry",
@@ -73,8 +73,8 @@ export const HOME_SENTENCE_FAMILIES = [
         ],
         "source": {
           "lesson": 2,
-          "line": 92,
-          "quote": "| *'oku* | present | *'Okú ke kai.* | You eat. |",
+          "line": 14,
+          "quote": "*'Okú ke kai.* You eat.",
           "appLine": 14
         },
         "change": {
@@ -111,9 +111,9 @@ export const HOME_SENTENCE_FAMILIES = [
         ],
         "source": {
           "lesson": 2,
-          "line": 93,
-          "quote": "| *kuo* | perfect | *Kuó ke kai.* | You have eaten. |",
-          "appLine": 44
+          "line": 46,
+          "quote": "*Kuó ke kai.* You have eaten.",
+          "appLine": 46
         },
         "change": {
           "kind": "single",
@@ -149,9 +149,9 @@ export const HOME_SENTENCE_FAMILIES = [
         ],
         "source": {
           "lesson": 2,
-          "line": 94,
-          "quote": "| *te* | future | *Té ke kai.* | You will eat. |",
-          "appLine": 36
+          "line": 38,
+          "quote": "*Té ke kai.* You will eat.",
+          "appLine": 38
         },
         "change": {
           "kind": "single",
@@ -189,7 +189,7 @@ export const HOME_SENTENCE_FAMILIES = [
           "lesson": 2,
           "line": 109,
           "quote": "| *te* | *u* | *Té u kai.* | I will eat. |",
-          "appLine": 105
+          "appLine": 109
         },
         "change": {
           "kind": "single",
@@ -227,7 +227,7 @@ export const HOME_SENTENCE_FAMILIES = [
           "lesson": 2,
           "line": 108,
           "quote": "| *kuo* | *u* | *Kuó u kai.* | I have eaten. |",
-          "appLine": 104
+          "appLine": 108
         },
         "change": {
           "kind": "single",
@@ -263,8 +263,8 @@ export const HOME_SENTENCE_FAMILIES = [
         ],
         "source": {
           "lesson": 2,
-          "line": 107,
-          "quote": "| *'oku* | *ou* | *'Oku ou kai.* | I eat. |",
+          "line": 22,
+          "quote": "*'Oku ou kai.* I eat. (Something I do regularly, not \"I am eating right now.\")",
           "appLine": 22
         },
         "change": {
@@ -309,7 +309,7 @@ export const HOME_SENTENCE_FAMILIES = [
           "lesson": 2,
           "line": 106,
           "quote": "| *na'a* | *ku* | *Na'á ku kai.* | I ate. |",
-          "appLine": 102
+          "appLine": 106
         },
         "change": {
           "kind": "linked",
@@ -427,8 +427,8 @@ export const HOME_SENTENCE_FAMILIES = [
         ],
         "source": {
           "lesson": 2,
-          "line": 107,
-          "quote": "| *'oku* | *ou* | *'Oku ou kai.* | I eat. |",
+          "line": 22,
+          "quote": "*'Oku ou kai.* I eat. (Something I do regularly, not \"I am eating right now.\")",
           "appLine": 22
         },
         "change": {
@@ -968,8 +968,8 @@ export const HOME_SENTENCE_FAMILIES = [
         ],
         "source": {
           "lesson": 1,
-          "line": 129,
-          "quote": "*Na'á ke kai.* = You ate.",
+          "line": 55,
+          "quote": "*Na'á ke kai.* You ate. (Lit. \"Past you eat.\")",
           "appLine": 55
         },
         "change": {
@@ -1009,8 +1009,8 @@ export const HOME_SENTENCE_FAMILIES = [
         ],
         "source": {
           "lesson": 1,
-          "line": 130,
-          "quote": "*Na'á ke kai?* = Did you eat?",
+          "line": 3,
+          "quote": "*Na'á ke kai?* (\"Did you eat?\")",
           "appLine": 3
         },
         "change": {
@@ -1092,7 +1092,7 @@ export const HOME_SENTENCE_FAMILIES = [
           "lesson": 6,
           "line": 69,
           "quote": "*Na'á ke mohe 'i fē?* Where did you sleep?",
-          "appLine": 72
+          "appLine": 69
         },
         "change": {
           "kind": "reset",
@@ -1195,7 +1195,7 @@ export const HOME_SENTENCE_FAMILIES = [
         "id": "questions-where-running",
         "phase": "where",
         "cue": "New example",
-        "english": "Where are you running to?",
+        "english": "Where will you run to?",
         "punctuation": "?",
         "parts": [
           {
@@ -1222,7 +1222,7 @@ export const HOME_SENTENCE_FAMILIES = [
         "source": {
           "lesson": 11,
           "line": 14,
-          "quote": "*Té ke lele ki fē?* Where are you running to?",
+          "quote": "*Té ke lele ki fē?* Where will you run to?",
           "appLine": 14
         },
         "change": {
@@ -1263,7 +1263,7 @@ export const HOME_SENTENCE_FAMILIES = [
           "lesson": 11,
           "line": 102,
           "quote": "*'Okú ke fēfē?* How are you? (Lit. \"You are how?\")",
-          "appLine": 100
+          "appLine": 102
         },
         "change": {
           "kind": "reset",

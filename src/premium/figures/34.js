@@ -39,7 +39,7 @@ export const F34_1 = {
   title: 'No word for "that" between the two clauses',
   after: { section: 'reporting-what-you-hear-know-or-believe', block: b => b.type === 'p' && b.text.startsWith('There is no word for') },
   scenes: [
-    noThatScene('fanongo', 'ʻOku', 'ou', 'fanongo', 'ko e kolō lelei ʻa Nukuʻalofa', 'ʻOku ou fanongo ko e kolō lelei ʻa Nukuʻalofa.', 'I hear that Nukuʻalofa is a good town.'),
+    noThatScene('fanongo', 'ʻOku', 'ou', 'fanongo', 'ko e kolo lelei ʻa Nukuʻalofa', 'ʻOku ou fanongo ko e kolo lelei ʻa Nukuʻalofa.', 'I hear that Nukuʻalofa is a good town.'),
     noThatScene('ilo', 'Naʻá', 'ku', 'ʻilo', 'ʻe tōmui ʻa Seini', 'Naʻá ku ʻilo ʻe tōmui ʻa Seini.', 'I knew that Seini would be late.'),
   ],
 }
@@ -132,7 +132,7 @@ export const F34_4 = {
   types: ['fork'],
   title: 'Which meaning? *pehē* or *peheʻi*',
   // After the last examples of the peheʻi section: all three uses have now been met.
-  after: { section: 'pehei-to-do-or-treat-in-this-way', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('Tuku pehe')) },
+  after: { section: 'pehei-to-do-or-treat-in-this-way', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Tuku pehe')) },
   lanes: [
     { label: 'to say, to think', forms: ['pehē'] },
     { label: 'thus, like this, like that', forms: ['pehē'] },
@@ -194,7 +194,7 @@ export const F34_5 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Where *tokua* sits, and how much it colours',
-  after: { section: 'tokua-they-say-it-is-said', block: b => b.type === 'p' && b.text.includes('colours the whole sentence') },
+  after: { section: 'tokua-they-say-it-is-said', block: b => b.type === 'p' && b.text.startsWith('In either position') },
   lanes: [
     { label: 'At the start: the whole sentence', forms: ['Tokua'] },
     { label: 'After the verb: only that clause', forms: ['tokua'] },
@@ -229,7 +229,7 @@ export const OPENING = {
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
-  { to: 'ʻOku ou fanongo ko e kolō lelei ʻa Nukuʻalofa.', en: 'I hear that Nukuʻalofa is a good town.' },
+  { to: 'ʻOku ou fanongo ko e kolo lelei ʻa Nukuʻalofa.', en: 'I hear that Nukuʻalofa is a good town.' },
   { to: 'Naʻe pehē ʻe Tēvita ʻe foki ʻa Mele.', en: 'Tēvita thought Mele would return.' },
   { to: 'Tokua kuo foki ʻa Sione ki Fisi.', en: 'It is said that Sione has returned to Fiji.' },
 ]

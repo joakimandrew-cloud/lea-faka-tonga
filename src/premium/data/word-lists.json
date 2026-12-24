@@ -48,7 +48,7 @@
       "id": "wl-body-004",
       "theme": "parts-of-body",
       "tongan": "ngutu",
-      "english": "mouth, lips",
+      "english": "mouth",
       "part_of_speech": "noun",
       "register": "",
       "course_id": "book-v0032"
@@ -101,7 +101,7 @@
     {
       "id": "wl-body-010",
       "theme": "parts-of-body",
-      "tongan": "louulu",
+      "tongan": "lou'ulu",
       "english": "hair (of head)",
       "part_of_speech": "noun",
       "register": "",

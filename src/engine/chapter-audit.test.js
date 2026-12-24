@@ -61,7 +61,7 @@ function availableTokens(pattern, chapter) {
   // Stress-accent synthesis: assembleSentence accents te/kuo/ʻoku/naʻa when
   // the next part starts with a one-syllable enclitic pronoun (Ch 2 + Ch 9:22),
   // so examples may carry the accented forms wherever the bare marker exists.
-  const STRESS_PAIRS = [['te', 'té'], ['kuo', 'kuó'], ["'oku", "'okú"], ["na'a", "na'á"]]
+  const STRESS_PAIRS = [['te', 'té'], ['kuo', 'kuó'], ["'oku", "'okú"], ["na'a", "na'á"], ['fānau', 'fānaú']]
   // Optative patterns (s43, Ch 38) also accent the subordinator ke → ké before a
   // one-syllable enclitic pronoun ("Tuku ké u"), matching assembleSentence.
   if (pattern.assembly_rules?.sentence_type === 'optative') STRESS_PAIRS.push(['ke', 'ké'])

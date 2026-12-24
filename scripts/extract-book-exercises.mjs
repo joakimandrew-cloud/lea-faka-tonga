@@ -42,6 +42,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { acceptedOptions } from './lib/accepted-options.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const BOOK_DIR = path.resolve(__dirname, '..', '..', 'book')
@@ -341,13 +342,18 @@ function parseTableMatching(body, ansBody) {
   const key = {}
   const keyRe = /\b(\d+)\s*[-:.]\s*([a-h])\b/g
   let km
-  while ((km = keyRe.exec(ansBody || '')) !== null) key[km[1]] = km[2]
+  // "Also right: 2-d with 4-a" names pairs that may change places. The main key stands in front of it.
+  const [mainKey, alsoKey = ''] = (ansBody || '').split(/also right:/i)
+  while ((km = keyRe.exec(mainKey)) !== null) key[km[1]] = km[2]
+  const also = {}
+  while ((km = keyRe.exec(alsoKey)) !== null) (also[km[1]] ??= []).push(km[2])
 
   return order
     .filter((n) => numToPrompt[n])
     .map((n) => ({
       prompt: numToPrompt[n],
       answer: key[n] && letterToOption[key[n]] ? letterToOption[key[n]] : null,
+      ...(also[n] ? { alsoAnswers: also[n].map((l) => letterToOption[l]).filter(Boolean) } : {}),
     }))
 }
 
@@ -467,20 +473,12 @@ function tryInlineMcq(pairs) {
 function trySharedMcq(head, pairs) {
   const opts = collectItalics(head)
   if (opts.length < 2) return null
-  const optNorm = opts.map(normForCmp)
+  const options = opts.map((o) => `*${o}*`)
   const out = []
   for (const p of pairs) {
-    const ansNorm = collectItalics(p.answer).map(normForCmp)
-    const hit = optNorm.filter((o) => ansNorm.includes(o))
-    const uniq = [...new Set(hit)]
-    if (uniq.length !== 1) return null
-    const correct = opts[optNorm.indexOf(uniq[0])]
-    out.push({
-      prompt: p.prompt,
-      answer: p.answer,
-      options: opts.map((o) => `*${o}*`),
-      correct: `*${correct}*`,
-    })
+    const [correct, ...also] = acceptedOptions(p, options)
+    if (!correct) return null
+    out.push({ prompt: p.prompt, answer: p.answer, options, correct, ...(also.length ? { alsoCorrect: also } : {}) })
   }
   return out
 }
@@ -509,34 +507,31 @@ function tryMcq(title, instructions, pairs) {
 // prompt's inline "(*a* / *b* / *c*)" list. No invention. No-op when the id has
 // no decision (the prior heuristic mcqs keep their own path).
 // ---------------------------------------------------------------------------
-const _leadItalic = (s) => { const m = (s || '').match(/^\s*\*([^*]+)\*/); return m ? m[1] : null }
 const _stripGloss = (o) => o.replace(/\s*\([^)]*\)\s*$/, '')
 const _escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-const _spans = (s) => { const out = []; const re = /\*([^*]+)\*/g; let m; while ((m = re.exec(s || '')) !== null) out.push(m[1]); return out }
 
-// Which option an item's answer corresponds to. Tongan: an italic-marked span
-// (or clean accept[0]) equals an option. Labels: a word-bounded substring of the
-// answer (the label may sit after the stimulus word); slash-options match any
-// part. Ties break to the earliest, then longest. Mirrors build-interaction-decisions.mjs.
-function decisionCorrect(item, options, isLabel) {
+// Which label an item's answer names: a word-bounded substring of the answer (the
+// label may sit after the stimulus word); slash-options match any part. Ties break
+// to the earliest, then longest. Tongan options go through acceptedOptions instead.
+function decisionCorrect(item, options) {
   const full = normForCmp(item.answer)
   const cands = []
-  if (isLabel) {
-    for (const o of options) {
-      for (const sub of normForCmp(_stripGloss(o)).split('/').map((s) => s.trim()).filter(Boolean)) {
-        const idx = full.search(new RegExp('\\b' + _escapeRe(sub) + '\\b'))
-        if (idx >= 0) cands.push({ o, idx, len: sub.length })
-      }
+  for (const o of options) {
+    for (const sub of normForCmp(_stripGloss(o)).split('/').map((s) => s.trim()).filter(Boolean)) {
+      const idx = full.search(new RegExp('\\b' + _escapeRe(sub) + '\\b'))
+      if (idx >= 0) cands.push({ o, idx, len: sub.length })
     }
-  } else {
-    const spans = _spans(item.answer).map(normForCmp)
-    const a0 = item.accept && item.accept[0]
-    if (a0) spans.push(normForCmp(_leadItalic(a0) || a0))
-    for (const o of options) { const on = normForCmp(_stripGloss(o)); if (on && spans.includes(on)) cands.push({ o, idx: 0, len: on.length }) }
   }
   if (!cands.length) return null
   cands.sort((a, b) => (a.idx - b.idx) || (b.len - a.len))
   return cands[0].o
+}
+
+// Set an item's right answer, and any others its key accepts.
+function mark(it, options, isLabel) {
+  const [correct = null, ...also] = isLabel ? [decisionCorrect(it, options)].filter(Boolean) : acceptedOptions(it, options)
+  it.correct = correct
+  if (also.length) it.alsoCorrect = also
 }
 
 // Parse a per-item inline option list "(*a* / *b* / *c*)" -> { options, strip }.
@@ -562,14 +557,14 @@ function applyInteractionDecision(ex) {
       const p = parseInlineList(it.prompt)
       if (!p) { console.warn(`[mcq] ${it.id}: inline options not found`); return }
       it.options = p.options
-      it.correct = decisionCorrect(it, p.options, false)
+      mark(it, p.options, false)
       it.prompt = cleanText(it.prompt.replace(p.strip, '').replace(/\s{2,}/g, ' ').trim())
       if (!it.correct) console.warn(`[mcq] ${it.id}: no correct match (inline)`)
     }
   } else {
     for (const it of ex.items) {
       it.options = d.options
-      it.correct = decisionCorrect(it, d.options, !!d.labels)
+      mark(it, d.options, !!d.labels)
       if (it.answer && !it.correct) console.warn(`[mcq] ${it.id}: no correct match (shared)`)
     }
   }
@@ -644,7 +639,9 @@ function extractChapter(chapterNum, md) {
       if (pair.options) {
         item.options = pair.options
         item.correct = pair.correct
+        if (pair.alsoCorrect) item.alsoCorrect = pair.alsoCorrect
       }
+      if (pair.alsoAnswers) item.alsoAnswers = pair.alsoAnswers
       if (pair.answer) {
         const accept = expandAnswerVariants(pair.answer).filter((v) => v !== pair.answer)
         if (accept.length > 0) item.accept = accept

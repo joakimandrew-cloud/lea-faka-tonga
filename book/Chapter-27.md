@@ -6,7 +6,7 @@ This lesson introduces comparison: how to say something is bigger, better, the s
 
 ### Comparative: adjective + *ange*
 
-In English, the adjective itself changes form: tall → taller, fast → faster. In Tongan, the adjective stays the same. You add the word *ange* after it.
+In English, the adjective itself changes form: tall → taller, fast → faster. In Tongan, the adjective stays the same. You usually add the word *ange* after it.
 
 *Mālohi* *(strong)*. *Vave* *(fast)*.
 
@@ -37,15 +37,15 @@ The pattern: adjective + *ange* + *'a* + first thing + *'i* + second thing.
 
 ### The "than" phrase with *'i*
 
-The *'i* phrase tells you what the comparison is against. Before a proper noun, use *'ia*. Before a common noun with an article, use *'i he* (or *'i e*).
+The *'i* phrase tells you what the comparison is against. Before a person's name, use *'ia*; a place name keeps plain *'i* (*'a Tonga 'i Fisi*, Exercise 3 item 1). Before a common noun with the definite article, use *'i he*.
 
 ::: {.examples}
 *'Oku talavou ange 'a Peni 'ia Tēvita.* Peni is better-looking than Tēvita.
 
-*'Oku ngāue lahi ange 'a e kau tamaikí 'i he faiakó.* The children work harder than the teacher.
+*'Oku ngāue lahi ange 'a e fanga tamaikí 'i he faiakó.* The children work harder than the teacher.
 :::
 
-Some adjectives need an adverb like *lahi* before *ange* to form the comparison. You cannot say *'oku 'ita ange*. Instead, say *'oku 'ita lahi ange* (more angry).
+Many verbs and adjectives need an adverb like *lahi* before *ange* to form the comparison. You cannot say *'oku 'ita ange*. Instead, say *'oku 'ita lahi ange* (more angry).
 
 ---
 
@@ -54,7 +54,7 @@ Some adjectives need an adverb like *lahi* before *ange* to form the comparison.
 To say something is the most or the best, place *taha* after the adjective.
 
 ::: {.examples}
-*'Oku lelei taha e ngāué 'a Seini.* Seini's work is the best of all.
+*'Oku lelei taha 'a e ngāué 'a Seini.* Seini's work is the best of all.
 
 *'Oku mālohi taha 'a Siaosi.* Siaosi is the strongest.
 :::
@@ -67,7 +67,7 @@ To say something is the most or the best, place *taha* after the adjective.
 | *vave taha* | fastest |
 | *sai taha* | best |
 
-The superlative does not use an *'i* phrase. It stands alone: the thing described is the most within its group.
+The superlative takes no "than" phrase. It often stands alone, meaning the most within its group, but an *'i* phrase may name the group.
 
 ---
 
@@ -82,6 +82,8 @@ Three words can go before the adjective to strengthen or soften the comparison. 
 
 *'Oku toe lahi ange 'a e falé ni 'i he fale ko iá.* This house is still bigger than that house.
 :::
+
+*Ko iá* after a noun means "that" (the one already mentioned); Lesson 39 teaches it.
 
 | Modifier | Meaning | Example |
 |---|---|---|
@@ -119,7 +121,7 @@ With a dual pronoun subject:
 Choose the right word for each blank.
 
 1. *'Oku lōloa \_\_\_ 'a Mele 'ia 'Ana.* Mele is taller than 'Ana.
-2. *'Oku vave \_\_\_ 'a e hoosi 'a Sione.* Sione's horse is the fastest.
+2. *'Oku vave \_\_\_ 'a e hoosi 'a Sione.* Sione's horse is the fastest. (*hoosi* = horse)
 3. *'Oku \_\_\_ 'a e ongo kató.* The two baskets are the same.
 4. *'Oku \_\_\_ talavou ange 'a Peni 'ia Sione.* Peni is a little better-looking than Sione.
 5. *'Oku fu'u si'i \_\_\_ 'a e fale ko iá 'i he falé ni.* That house is much smaller than this house.
@@ -133,31 +135,31 @@ Choose the right word for each blank.
 The expression *fai kehekehe* means "different" or "to differ." Like *tatau*, it takes *mo* to introduce the second item.
 
 ::: {.examples}
-*'Oku fai kehekehe 'a e ngāue faka-faiakó mo e ngāue faka-toketā.* The work of a teacher is different from the work of a doctor.
+*'Oku fai kehekehe 'a e ngāue fakafaiakó mo e ngāue fakatōketā.* The work of a teacher is different from the work of a doctor.
 
 *'Okú na fai kehekehe 'aupito.* They are very different.
 :::
 
-> **Preview:** The prefix *faka-* attached to a noun means "in the manner of" or "related to." *Faka-faiakó* = "teacher-related / pertaining to a teacher," *faka-toketā* = "doctor-related." It also appears in phrases like *lea faka-Tongá* ("the Tongan language") and *hiva faka-Tongá* ("Tongan-style singing"). The full *faka-* prefix system is covered formally in Lesson 32: The *Faka-* Prefix. For now, recognize *faka-X* as "of the X kind" or "X-style."
+> **Preview:** The prefix *faka-* attached to a noun often means "in the manner of" or "related to." *Fakafaiakó* = "teacher-related / pertaining to a teacher," *fakatōketā* = "doctor-related." It also appears in phrases like *lea faka-Tongá* ("the Tongan language") and *hiva faka-Tongá* ("Tongan-style singing") and *lea faka-Pālangi* ("the English language"; *Pālangi* = European). The full *faka-* prefix system is covered formally in Lesson 32: The *Faka-* Prefix. For now, recognize *faka-X* as "of the X kind" or "X-style."
 
 To ask about the difference between two things:
 
 ::: {.examples}
-*Ko e hā hono fai kehekehe 'o e akó mo e vaʻingá?* What is the difference between study and sport?
+*Ko e hā hono fai kehekehe 'o e akó mo e va'ingá?* What is the difference between study and sport?
 :::
 
-The possessive preposition *'o* (of, ho-class) links *fai kehekehe* to the two things being compared.
+The possessive preposition *'o* (of, ho-class) links *fai kehekehe* to the two things being compared. Here *fai kehekehe* is a noun, "difference", and *hono* is "its" (Lesson 17).
 
 ---
 
 ### *meimei* and *mei*: almost
 
-The words *meimei* and *mei* mean "almost" or "nearly." Both come before the verb or adjective they modify. (The form *meinei* also appears and is the same word.)
+The words *meimei* and *mei* mean "almost" or "nearly." Both come before the verb or adjective they modify.
 
 ::: {.examples}
-*Na'á ku meimei tō 'anepō.* I almost fell last night.
+*Na'á ku meimei tō 'anepō.* I almost fell last night. (this *tō* means "fall", a different sense from Lesson 17's *tō* "plant")
 
-*Na'e meimei motu 'a e maeá.* The rope almost broke.
+*Na'e meimei motu 'a e maeá.* The rope almost broke. (*maea* = rope)
 
 *Kuó ne mei foki mai.* He has nearly come back.
 
@@ -172,45 +174,45 @@ With a negative, *meimei* means "hardly" or "very nearly not":
 *Na'e 'ikai té u meimei lava ke ha'u.* I was hardly able to come.
 :::
 
-The two forms differ slightly: *mei* is the lighter form. *Meimei* is stronger and more common in everyday speech.
+The two forms differ slightly: *mei* is the lighter form, and *meimei* the stronger one.
 
 ---
 
-### *matu'aki*: extremely
+### *mātu'aki*: extremely
 
-The preposed modifier *matu'aki* means "extremely," "exceedingly," or "absolutely." It goes before the verb or adjective it intensifies.
+The preposed modifier *mātu'aki* means "extremely," "exceedingly," or "absolutely." It goes before the verb or adjective it intensifies.
 
 ::: {.examples}
-*'Oku matu'aki 'ita 'a Seini.* Seini is exceedingly angry.
+*'Oku mātu'aki 'ita 'a Seini.* Seini is exceedingly angry.
 
-*'Oku matu'aki totonu ke tau ngāue.* It is absolutely right that we work.
+*'Oku mātu'aki totonu ke tau ngāue.* It is absolutely right that we work.
 :::
 
-*Matu'aki* can combine with *fu'u* for extra emphasis, with *fu'u* first:
+*Mātu'aki* can combine with *fu'u* for extra emphasis, with *fu'u* first:
 
 ::: {.examples}
-*Na'e fu'u matu'aki lelei e akó 'a Taniela.* Taniela's schoolwork was absolutely outstanding.
+*Na'e fu'u mātu'aki lelei 'a e akó 'a Taniela.* Taniela's schoolwork was absolutely outstanding.
 :::
 
 ---
 
-### Quick Practice B: *fai kehekehe*, *meimei*/*mei*, *matu'aki*
+### Quick Practice B: *fai kehekehe*, *meimei*/*mei*, *mātu'aki*
 
 Fill in the blank with the correct word.
 
 1. *'Oku \_\_\_ 'a e ngāue 'a e tamasi'í mo e ngāue 'a e ta'ahiné.* The boy's work is different from the girl's work.
-2. *Na'á ku \_\_\_ tō 'i he ngoué.* I almost fell in the garden.
-3. *Kuo \_\_\_ 'osi 'a e me'akaí.* The food is nearly finished.
+2. *Na'á ku \_\_\_ tō 'i he ngoué.* I almost fell in the garden. (the stronger form)
+3. *Kuo \_\_\_ 'osi 'a e me'akaí.* The food is nearly finished. (the lighter form)
 4. *'Oku \_\_\_ vela 'a e 'ahó.* The day is extremely hot.
 5. *'Oku \_\_\_ 'a e ongo tohí.* The two books are different.
 
-**Answers:** 1. *fai kehekehe*. 2. *meimei*. 3. *mei*. 4. *matu'aki*. 5. *fai kehekehe*
+**Answers:** 1. *fai kehekehe*. 2. *meimei*. 3. *mei*. 4. *mātu'aki*. 5. *fai kehekehe*
 
 ---
 
 ### *hangē*: to be like, seem like
 
-The word *hangē* means "to be like" or "to seem like." When it modifies a verb, it is preceded by the conjunction *'o*.
+The word *hangē* means "to be like" or "to seem like." When it modifies a verb, it is usually preceded by the conjunction *'o*.
 
 ::: {.examples}
 *Na'e ngāue 'a Sēmisi 'o hangē ha fu'u hoosí.* Sēmisi worked like a big horse.
@@ -218,7 +220,9 @@ The word *hangē* means "to be like" or "to seem like." When it modifies a verb,
 *'Oku lea 'a e tamasi'í 'o hangē kuo 'ita.* The boy talks as though he is angry.
 :::
 
-When *hangē* introduces a noun directly (not a clause), *ko* goes before the noun:
+Before a noun, *fu'u* means "big, great" (the counterpart of *ki'i* "small"), a different use from *fu'u ... ange* "much more"; Lesson 35 teaches it. After *hangē*, the last word usually takes the final accent even with *ha* (*ha fu'u hoosí*), though this book sometimes leaves it off.
+
+When *hangē* introduces a definite noun or a name directly (not a clause), *ko* goes before the noun. Before an indefinite *ha* noun the *ko* may be left out, as in the first example above and the table below:
 
 ::: {.examples}
 *Na'e hiva 'a Neomai 'o hangē ko e ta'ahine.* Neomai sang like a young woman.
@@ -227,24 +231,24 @@ When *hangē* introduces a noun directly (not a clause), *ko* goes before the no
 | Pattern | Structure | Example |
 |---|---|---|
 | Like + noun | *'o hangē* + *ko* + noun | *'o hangē ko e faiako* = like a teacher |
-| Like + noun (indefinite) | *'o hangē* + *ha* + noun | *'o hangē ha fu'u laione* = like a great lion |
+| Like + noun (indefinite) | *'o hangē* + *ha* + noun | *'o hangē ha fu'u laioné* = like a great lion |
 | As though + clause | *'o hangē* + clause | *'o hangē kuo 'ita* = as though angry |
 
 ---
 
 #### Awareness items
 
-Two more comparison words appear in formal Tongan. They are not common in everyday speech, but you may encounter them in reading.
+Two more comparison words are worth recognizing.
 
 *'Āsili* means "all the more" or "still greater." It intensifies a comparison beyond what *ange* alone expresses.
 
-*Laka 'i* means "to surpass" or "exceed." It expresses comparison by saying one thing goes beyond another.
+*Laka 'i* can mean "to surpass" or "exceed." It expresses comparison by saying one thing goes beyond another.
 
 ---
 
-### *Hangē* with *'o*: extended uses
+### *Hangē* with *'o*: more examples
 
-The word *hangē* was introduced earlier as "like" or "as if" in comparisons. When followed by a clause introduced by *'o*, *hangē* means "as if" or "like":
+The word *hangē* was introduced earlier as "like" or "as if" in comparisons. When *hangē* follows a verb, it is usually linked to that verb by a preceding *'o*, and then means "as if" or "like":
 
 ::: {.examples}
 *Na'á ne lea 'o hangē ko e faiakó.* He spoke as though he were the teacher.
@@ -260,8 +264,8 @@ The *'o* links *hangē* to the preceding verb, creating a comparison within the 
 
 Translate each Tongan sentence to English.
 
-1. *Na'e lele 'a e kulī 'o hangē ha hoosi.* ___
-2. *'Okú ne lea 'o hangē kuo helaʻia.* ___
+1. *Na'e lele 'a e kulií 'o hangē ha hoosi.* ___
+2. *'Okú ne lea 'o hangē kuo hela'ia.* ___
 3. *Na'e fai 'e Mele 'a e ngāué 'o hangē ko e faiako.* ___
 4. *Na'á ne kai 'o hangē kuo fiekaia.* ___
 
@@ -272,7 +276,7 @@ Translate each Tongan sentence to English.
 ### *'Ange'ange* (to be surpassed by)
 
 ::: {.examples}
-*'Oku 'ange'ange 'a e momoko 'i heni he momoko 'i Ha'amoá.* The cold here is surpassed by the cold in Samoa. (Samoa is colder.)
+*'Oku 'ange'ange 'a e momoko 'i hení he momoko 'i Ha'amoá* *(Samoa)*. The cold here is surpassed by the cold in Samoa. (Samoa is colder.)
 :::
 
 The verb *'ange'ange* *(to be surpassed by)* expresses that one thing exceeds another. It is followed by an *'i*-phrase or *he*-phrase naming the thing that does the surpassing.
@@ -281,10 +285,12 @@ The verb *'ange'ange* *(to be surpassed by)* expresses that one thing exceeds an
 *'Oku 'ange'ange ho'o potó he'eku potó.* My skill surpasses yours. (Lit. Your skill is surpassed by my skill.)
 :::
 
+*He'eku* is *he* plus *'eku* "my" (Lesson 17), written as one word after an understood *'i* "by"; Lesson 29 covers possessives after prepositions.
+
 The word order may feel inverted compared to English. The thing named first is the one being surpassed, not the one doing the surpassing. In the example above, "your skill" is surpassed by "my skill."
 
 ::: {.examples}
-*'Oku 'ange'ange 'a e vela 'i heni he vela 'i 'Ameliká.* The heat here is surpassed by the heat in America. (America is hotter.)
+*'Oku 'ange'ange 'a e vela 'i hení he vela 'i 'Ameliká* *(America)*. The heat here is surpassed by the heat in America. (America is hotter.)
 :::
 
 ---
@@ -294,15 +300,15 @@ The word order may feel inverted compared to English. The thing named first is t
 > **Preview:** *Kapau* means "if." It opens the first (lesser) clause of the *huanoa* pattern below. *Kapau* and the full conditional system are taught formally in Lesson 30: Temporal, Conditional, and Concessive Conjunctions. For now, just read *kapau* as "if."
 
 ::: {.examples}
-*Kapau 'okú ne 'ofa ki he fanga puaká, huanoa 'ene 'ofa ki he kakaí!* If he loves the pigs, how much more does he love the people.
+*Kapau 'okú ne 'ofa ki he fanga puaká, huanoa 'ene 'ofa ki he kakaí!* If he loves the pigs, how much more does he love the people. (*kakai* = people)
 :::
 
-The word *huanoa* *(how much more)* introduces a comparison that amplifies the first statement. The pattern is: *kapau* (if) + first clause, *huanoa* + second clause. The logic is: if the lesser thing is true, how much more must the greater thing be true.
+The word *huanoa* *(how much more)* introduces a comparison that amplifies the first statement. The pattern is: *kapau* (if) + first clause, *huanoa* + second clause, or only the person or thing compared (*huanoa 'a Sione*). The logic is: if the lesser thing is true, how much more must the greater thing be true.
 
 ::: {.examples}
 *Kapau na'e lava ia 'e Mele, huanoa 'a Sione.* If Mele was able to do it, how much more Sione.
 
-*Kapau 'oku momoko 'a e 'aho ní, huanoa 'a Kanata.* If today is cold, how much more so is Canada.
+*Kapau 'oku momoko 'a e 'ahó ni, huanoa 'a Kanata.* If today is cold, how much more so is Canada.
 :::
 
 *Huanoa* does not always require *kapau*. It can appear after a standalone statement for rhetorical emphasis:
@@ -311,11 +317,13 @@ The word *huanoa* *(how much more)* introduces a comparison that amplifies the f
 *Na'a mo eni 'oku faka'ofo'ofa. Kae huanoa 'i he taimi ko iá!* Even now it is beautiful. But how much more at that time.
 :::
 
+*Na'a mo* means "even" and *eni* here means "now" (both taught in Lesson 39); *faka'ofo'ofa* means "beautiful".
+
 ---
 
 ### *lahi pē*: mostly
 
-The expression *lahi pē* means "mostly" or "mainly." The literal force is "much, only," indicating that one activity or place dominates.
+The expression *lahi pē* means "mostly" or "mainly." The literal force is "much, only," indicating that one activity or place dominates. It takes two shapes: *lahi pē* together before a possessive (*lahi pē 'ene nofó*), or *lahi* before the verb and *pē* after it (*lahi ngāue pē*).
 
 ::: {.examples}
 *'Oku 'i heni hono 'apí, ka 'oku lahi pē 'ene nofó ki Vava'u.* His home is here, but he lives mostly in Vava'u.
@@ -332,10 +340,12 @@ The expression *lahi pē* means "mostly" or "mainly." The literal force is "much
 The expression *tautefito ki* means "especially," "particularly," or "mainly." It narrows a general statement to one specific case. It typically appears after a broad claim, introduced by *kae* (but):
 
 ::: {.examples}
-*'Oku lahi 'aupito 'a e fiekaiá 'i māmani, kae tautefito ki 'Eulopé.* There is great hunger in the world, particularly in Europe.
+*'Oku lahi 'aupito 'a e fiekaiá 'i māmani, kae tautefito ki 'Eulopé.* There is great hunger in the world, particularly in Europe. (*māmani* = the world)
 
-*'Oku totonu ke tau tokoni ki he kakai vaivai, kae tautefito kiate kinautolu 'oku nau puké.* We should help people who are weak, especially those who are sick.
+*'Oku totonu ke tau tokoni ki he kakai vaivaí, kae tautefito kiate kinautolu 'oku nau puké.* We should help people who are weak, especially those who are sick.
 :::
+
+*Kinautolu* followed directly by a clause (*'oku nau puké*) means "those who ..."; Lesson 51 teaches this.
 
 ---
 
@@ -358,15 +368,15 @@ The expression *tautefito ki* means "especially," "particularly," or "mainly." I
 | *vave* | adjective | fast |
 | *talavou* | adjective | handsome, good-looking (also "young man" (Lesson 18)) |
 | *maea* | noun | rope |
-| *kehekehe* | adjective | different |
+| *kehekehe* | adjective | different from one another, various |
 | *mātu'a* | noun | parents |
 | *meimei* | adverb | almost, nearly |
 | *mei* | adverb | almost (lighter form of *meimei*) (also "from" (Lesson 7)) |
-| *matu'aki* | adverb | extremely, absolutely |
+| *mātu'aki* | adverb | extremely, absolutely |
 | *lahi pē* | adverb phrase | mostly, mainly |
-| *tautefito ki* | adverb phrase | especially, particularly |
-| *'āsili* | adverb | more so, increasingly |
-| *laka 'i* | verb phrase | surpass, exceed |
+| *tautefito ki* | verb phrase | especially, particularly |
+| *'āsili* | verb | all the more, still greater |
+| *laka 'i* | verb phrase | go past; sometimes surpass, exceed |
 | *māmani* | noun | world |
 | *kakai* | noun | people |
 
@@ -381,16 +391,16 @@ The expression *tautefito ki* means "especially," "particularly," or "mainly." I
 3. *'Okú na tatau.*
 4. *Na'e lele 'a Siaosi 'o hangē ha fu'u hoosí.*
 5. *'Oku ki'i sai ange 'a e me'akaí 'a Mele 'i he me'akaí 'a 'Ana.*
-6. *'Oku fai kehekehe 'a e lea faka-Tongá mo e lea faka-Pālangi.*
-7. *'Oku meinei tatau 'a e ongo falé.*
+6. *'Oku fai kehekehe 'a e lea faka-Tongá mo e lea faka-Pālangí.*
+7. *'Oku meimei tatau 'a e ongo falé.*
 8. *'Oku fu'u vave ange 'a e vakapuná 'i he vaká.*
 
 #### Exercise 2: Translate English to Tongan
 
 1. Sione is taller than Tēvita.
 2. This house is the biggest.
-3. They are very different.
-4. The children are almost the same.
+3. They (two) are very different.
+4. The children (*fanga tamaiki*) are almost the same.
 5. She works like a teacher.
 6. The truck is a little faster than the bicycle.
 7. Mele's food is still better than 'Ana's food.
@@ -400,16 +410,16 @@ The expression *tautefito ki* means "especially," "particularly," or "mainly." I
 
 Choose *ange*, *taha*, *tatau*, *fai kehekehe*, or *hangē* to complete each sentence.
 
-1. *'Oku sai \_\_\_\_\_\_ 'a Tonga 'i Fisi.*
-2. *'Oku lelei \_\_\_\_\_\_ 'a e ngāué 'a Fifita.*
-3. *'Okú na \_\_\_\_\_\_ 'aupito.*
-4. *'Oku \_\_\_\_\_\_ 'a e ongo valá.*
+1. *'Oku sai \_\_\_\_\_\_ 'a Tonga 'i Fisi* *(Fiji)*.
+2. *'Oku lelei \_\_\_\_\_\_ 'a e ngāué 'a Fifita.* Fifita's work is the best.
+3. *'Okú na \_\_\_\_\_\_ 'aupito.* They are very different.
+4. *'Oku \_\_\_\_\_\_ 'a e ongo valá.* The two garments are the same.
 5. *Na'e lea 'a Peni 'o \_\_\_\_\_\_ ko e faiako.*
 6. *'Oku fu'u lahi \_\_\_\_\_\_ 'a e falé ni.*
 
 #### Exercise 4: Transform sentences
 
-Change each sentence from comparative to superlative, or from superlative to comparative (adding an *'i* phrase where needed).
+Change each sentence from comparative to superlative, or from superlative to comparative (adding or dropping the *'i* "than" phrase as needed).
 
 1. *'Oku mālohi taha 'a Sēmisi.* → (comparative, comparing with Peni)
 2. *'Oku vave ange 'a e lolí 'i he vaká.* → (superlative)
@@ -419,14 +429,14 @@ Change each sentence from comparative to superlative, or from superlative to com
 #### Exercise 5: Translate Tongan to English
 
 1. *Ko e hā hono fai kehekehe 'o e ngāué 'a Sione mo e ngāué 'a Mele?*
-2. *'Oku meinei tatau 'a e ongo me'akaí.*
+2. *'Oku meimei tatau 'a e ongo me'akaí.*
 3. *Na'e hiva 'a e fefiné 'o hangē ko e ta'ahine.*
 4. *'Oku toe mālohi ange 'a Tēvita 'ia Siaosi.*
 5. *'Oku sai taha 'a e akó 'a Fifita.*
 
 #### Exercise 6: Translate Tongan to English
 
-1. *'Oku 'ange'ange 'a e momoko 'i Tongá he momoko 'i Nūsīlá.*
+1. *'Oku 'ange'ange 'a e momoko 'i Tongá he momoko 'i Nu'u Sila.* (*Nu'u Sila* = New Zealand)
 2. *Kapau na'e lava ia 'e 'Ana, huanoa 'a Sione.*
 3. *'Oku 'ange'ange ho'o ngāué he'eku ngāué.*
 4. *Kapau 'oku mālohi 'a Simi, huanoa 'a Lōpeti.*
@@ -434,7 +444,7 @@ Change each sentence from comparative to superlative, or from superlative to com
 
 #### Exercise 7: Fill in the blank with *'ange'ange*, *huanoa*, or *hangē*
 
-1. *'Oku \_\_\_ 'a e vela 'i Fisi he vela 'i Ha'amoá.* The heat in Fiji is surpassed by the heat in Samoa.
+1. *'Oku \_\_\_ 'a e vela 'i Fisí he vela 'i Ha'amoá.* The heat in Fiji is surpassed by the heat in Samoa.
 2. *Kapau na'e lava ia 'e Mele, \_\_\_ 'a Tēvita.* If Mele could do it, how much more Tēvita.
 3. *Na'á ne lea 'o \_\_\_ ko e faiakó.* He spoke as though he were the teacher.
 4. *Kapau 'oku fiefia 'a e tamaikí, \_\_\_ 'a e mātu'á.* If the children are happy, how much more the parents.
@@ -443,9 +453,9 @@ Change each sentence from comparative to superlative, or from superlative to com
 #### Exercise 8: Translate Tongan to English
 
 1. *Na'á ku meimei tō 'i he halá.*
-2. *'Oku matu'aki mālohi 'a e matangí.*
+2. *'Oku mātu'aki mālohi 'a e matangí.* (*matangi* = wind)
 3. *'Okú ne lahi mohe pē he 'ahó ni.*
-4. *'Oku nau sai'ia he hiva, kae tautefito ki he hiva faka-Tongá.*
+4. *'Oku nau sai'ia he hivá, kae tautefito ki he hiva faka-Tongá.*
 5. *Kuo mei 'osi 'a e ngāué.*
 
 ---
@@ -468,8 +478,8 @@ Change each sentence from comparative to superlative, or from superlative to com
 1. *'Oku lōloa ange 'a Sione 'ia Tēvita.*
 2. *'Oku lahi taha 'a e falé ni.*
 3. *'Okú na fai kehekehe 'aupito.*
-4. *'Oku meinei tatau 'a e kau tamaikí.*
-5. *'Okú ne ngāue 'o hangē ko e faiako.*
+4. *'Oku meimei tatau 'a e fanga tamaikí.*
+5. *'Okú ne ngāue 'o hangē ko e faiako.* (or *'Okú ne ngāue 'o hangē ha faiako.*)
 6. *'Oku ki'i vave ange 'a e lolí 'i he pasikalá.*
 7. *'Oku toe sai ange 'a e me'akaí 'a Mele 'i he me'akaí 'a 'Ana.*
 8. *'Oku mālohi taha 'a Lōpeti.*

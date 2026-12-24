@@ -23,7 +23,7 @@ const MENU_IDS = Object.values(MENU).flat()
 const MOVED = [
   ['introduce-yourself', 14, "Asking Someone's Age"],
   ['auxiliary-picker', 21, "*sai'ia*: to like"],
-  ['negative-obligation', 23, 'All obligation patterns'],
+  ['negative-obligation', 23, 'The main obligation patterns'],
   ['plural-marker-picker', 25, '*ongo*: the dual marker (exactly two)'],
   ['same-as-like', 27, '*hangē*: to be like, seem like'],
   ['reporting-picker', 34, '*Ko ia*: That is it / Therefore'],

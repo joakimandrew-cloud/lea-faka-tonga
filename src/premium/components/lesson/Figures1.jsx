@@ -145,7 +145,7 @@ export function CombinatorFigure({ tables }) {
   const english = q ? `Did ${subj === 'I' ? 'I' : 'you'} ${V.en}?` : `${subj} ${PAST[V.en] || V.en}.`
 
   return (
-    <Frame k="Figure 1.2" title="Build any sentence from this lesson" caption={`${grid.pronouns.length} pronouns × ${grid.verbs.length} verbs = ${grid.pronouns.length * grid.verbs.length} sentences, and every one follows the same pattern. Asking someone “Did you…?” is the same words with a rising voice.`} takeOver={takeOver}>
+    <Frame k="Figure 1.2" title="Build any sentence from this lesson" caption={`${grid.pronouns.length} pronouns × ${grid.verbs.length} verbs = ${grid.pronouns.length * grid.verbs.length} sentences, and every one follows the same pattern. Asking someone “Did you…?” is the same words with question intonation.`} takeOver={takeOver}>
       <div className="cb" ref={rootRef}>
         <div className="cb-out">
           <div className="cb-sentence">
@@ -181,8 +181,8 @@ export function CombinatorFigure({ tables }) {
           <div className="cb-row">
             <span className="cb-label">Say it as</span>
             <div className="cb-toggle" role="radiogroup">
-              <button role="radio" aria-checked={!q} className={!q ? 'is-on' : ''} onClick={() => askAs(false)}>A statement ↘</button>
-              <button role="radio" aria-checked={q} className={q ? 'is-on' : ''} onClick={() => askAs(true)}>A question ↗</button>
+              <button role="radio" aria-checked={!q} className={!q ? 'is-on' : ''} onClick={() => askAs(false)}>A statement</button>
+              <button role="radio" aria-checked={q} className={q ? 'is-on' : ''} onClick={() => askAs(true)}>A question</button>
             </div>
           </div>
         </div>
@@ -191,10 +191,11 @@ export function CombinatorFigure({ tables }) {
   )
 }
 
-/* 3 · Same words, different voice. */
+/* 3 · Same words, different voice. No source says which way the voice goes in a
+   Tongan question, so the figure draws no rise or fall (ruled 2 October 2026, D-010). */
 export function IntonationFigure({ pairs }) {
-  const statement = pairs.find(p => p.english.startsWith('↘'))
-  const question = pairs.find(p => p.english.startsWith('↗'))
+  const statement = pairs.find(p => p.tongan.endsWith('.'))
+  const question = pairs.find(p => p.tongan.endsWith('?'))
   const [q, setQ] = useState(false)
   // It says the sentence one way, then the other.
   const { rootRef, takeOver } = useLoop({
@@ -205,10 +206,9 @@ export function IntonationFigure({ pairs }) {
   })
   if (!statement || !question) return null
   const cur = q ? question : statement
-  const clean = s => s.replace(/^[↘↗]\s*=?\s*/, '')
-  const words = okinafy(cur.tongan).split(' ')
+  const words = okinafy(cur.tongan).slice(0, -1).split(' ')
   return (
-    <Frame k="Figure 1.3" title="Only the voice changes" caption="Same three words. A falling voice makes a statement; a rising voice at the end makes a question." takeOver={takeOver}>
+    <Frame k="Figure 1.3" title="Only the voice changes" caption="The same words in the same order. Say them with question intonation and they ask instead of tell." takeOver={takeOver}>
       <div className="into" ref={rootRef}>
         <div className="into-toggle" role="radiogroup" aria-label="Sentence type">
           <button role="radio" aria-checked={!q} className={!q ? 'is-on' : ''} onClick={() => setQ(false)}>Statement</button>
@@ -216,22 +216,14 @@ export function IntonationFigure({ pairs }) {
           <Motion.span className="into-pill" animate={{ x: q ? '100%' : '0%' }} transition={{ type: 'spring', stiffness: 500, damping: 40 }} />
         </div>
         <div className="into-stage">
-          <svg viewBox="0 0 640 150" className="into-svg" aria-hidden="true">
-            <path d="M20 118 H620" className="into-base" />
-            <Motion.path
-              initial={false}
-              animate={{ d: q ? 'M40 78 C 180 76, 330 76, 450 72 S 570 26, 610 14' : 'M40 50 C 180 50, 330 56, 450 70 S 570 104, 610 112' }}
-              transition={{ duration: .8, ease: [.16, 1, .3, 1] }}
-              className="into-line"
-            />
-            <Motion.circle initial={false} animate={{ cx: 610, cy: q ? 14 : 112 }} r="7" className="into-dot" transition={{ duration: .8, ease: [.16, 1, .3, 1] }} />
-          </svg>
           <p className="into-words" lang="to">
             {words.map((w, i) => (
-              <Motion.span key={i + w} className="to" initial={false} animate={{ y: i === words.length - 1 ? (q ? -10 : 6) : 0 }} transition={{ duration: .6, ease: [.16, 1, .3, 1] }}>{w}</Motion.span>
+              <span key={i + w} className="to">{w}{i === words.length - 1 && (
+                <Motion.span key={q ? 'ask' : 'tell'} className="into-mark" initial={{ opacity: 0, y: -14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .45, ease: [.16, 1, .3, 1] }}>{q ? '?' : '.'}</Motion.span>
+              )}</span>
             ))}
           </p>
-          <p className="into-en">{clean(cur.english)}</p>
+          <p className="into-en">{cur.english}</p>
         </div>
       </div>
     </Frame>

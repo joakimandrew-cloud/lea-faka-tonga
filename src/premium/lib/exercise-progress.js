@@ -1,3 +1,5 @@
+import { isRightOption } from '../../lib/exercise-marking.js'
+
 export const EXERCISE_STATE_VERSION = 1
 export const EXERCISE_STORAGE_KEY = 'lft-premium-exercises-v1'
 
@@ -14,6 +16,8 @@ function sourceShape(ex) {
       options: item.options ?? null,
       correct: item.correct ?? null,
       answer: item.answer ?? null,
+      ...(item.alsoCorrect ? { alsoCorrect: item.alsoCorrect } : {}),
+      ...(item.alsoAnswers ? { alsoAnswers: item.alsoAnswers } : {}),
     })),
   }
 }
@@ -41,7 +45,7 @@ function validMcqRecord(item, value) {
   const tries = value.tries
   if (tries.some(tryValue => typeof tryValue !== 'string' || !item.options.includes(tryValue))) return null
   if (new Set(tries).size !== tries.length) return null
-  const correctIndex = tries.indexOf(item.correct)
+  const correctIndex = tries.findIndex(option => isRightOption(item, option))
   if (correctIndex >= 0 && correctIndex !== tries.length - 1) return null
   return { kind: 'mcq', tries: [...tries] }
 }
@@ -78,6 +82,79 @@ export function validateExerciseSnapshot(ex, value) {
   return { ...empty, items }
 }
 
+// ---------------------------------------------------------------------------
+// When a set's text has changed since the answers were saved
+// ---------------------------------------------------------------------------
+
+// The letters of a line, without its markup, punctuation, capitals, apostrophe style or stress marks.
+const letters = value => String(value ?? '')
+  .replace(/\\?[*_]+/g, ' ')
+  .replace(/[‘’ʻ`]/g, "'")
+  .normalize('NFD').replace(/\u0301/g, '').normalize('NFC')
+  .replace(/[.,;:!?"“”()[\]…–-]+/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim()
+  .toLowerCase()
+const loose = value => letters(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+
+// Two wordings of one question share most of their words.
+function mostlySame(a, b) {
+  const [one, two] = [a, b].map(value => letters(value).split(' ').filter(Boolean))
+  const left = [...two]
+  const shared = one.filter(word => { const at = left.indexOf(word); if (at < 0) return false; left.splice(at, 1); return true }).length
+  return shared * 2 >= (one.length + two.length) * 0.6
+}
+
+function carryItem(item, kind, was, record) {
+  const sameQuestion = letters(item.prompt) === letters(was.prompt)
+  const sameNumber = item.id === was.id
+  if (kind !== 'mcq') {
+    // The learner marked this against the answer they saw. It stands while that answer does:
+    // the same one, or the same one with another right answer added after it.
+    if (!sameQuestion && !sameNumber) return null
+    const before = letters(was.answer)
+    const today = letters(item.answer)
+    return before && (today === before || (kind === 'reveal' && today.startsWith(`${before} `))) ? record : null
+  }
+  if (!sameQuestion && !(sameNumber && mostlySame(item.prompt, was.prompt))) return null
+  // The same question with the same choices is marked again by today's key.
+  if (!Array.isArray(was.options) || was.options.length !== item.options.length) return null
+  const today = option => item.options.find(o => o === option) ?? item.options.find(o => loose(o) === loose(option))
+  const choices = was.options.map(today)
+  if (new Set(choices).size !== item.options.length || choices.includes(undefined)) return null
+  const tries = Array.isArray(record?.tries) ? record.tries.map(today) : []
+  const right = tries.findIndex(option => isRightOption(item, option))
+  return { kind: 'mcq', tries: right < 0 ? tries : tries.slice(0, right + 1) }
+}
+
+/**
+ * The saved answers of a set whose text has been corrected since. The saved signature
+ * is the old set written out, so each question can be compared with today's: the ones
+ * that are still the same question keep their answer, and the others start fresh.
+ */
+export function carryExerciseSnapshot(ex, value) {
+  const empty = emptyExerciseSnapshot(ex)
+  if (!isObject(value) || value.version !== EXERCISE_STATE_VERSION || !isObject(value.items)) return empty
+  let old
+  try { old = JSON.parse(value.signature) } catch { return empty }
+  if (!isObject(old) || old.id !== ex.id || !Array.isArray(old.items) || !old.items.every(isObject)) return empty
+  const kind = exerciseKind(ex)
+  if (exerciseKind({ type: old.type, items: old.items }) !== kind) return empty
+  const items = {}
+  const used = new Set()
+  for (const item of ex.items) {
+    const candidates = old.items.filter(was => !used.has(was.id) && value.items[was.id])
+    for (const was of [...candidates.filter(c => c.id === item.id), ...candidates.filter(c => c.id !== item.id)]) {
+      const record = carryItem(item, kind, was, value.items[was.id])
+      if (!record) continue
+      items[item.id] = record
+      used.add(was.id)
+      break
+    }
+  }
+  return validateExerciseSnapshot(ex, { ...empty, items })
+}
+
 function browserStorage(storage) {
   if (storage !== undefined) return storage
   try {
@@ -101,7 +178,10 @@ function readRoot(storage) {
 export function readExerciseSnapshot(ex, storage) {
   const target = browserStorage(storage)
   const root = readRoot(target)
-  return validateExerciseSnapshot(ex, root?.sets?.[ex.id])
+  const stored = root?.sets?.[ex.id]
+  return isObject(stored) && stored.signature !== exerciseSignature(ex)
+    ? carryExerciseSnapshot(ex, stored)
+    : validateExerciseSnapshot(ex, stored)
 }
 
 export function initialExerciseSnapshot(ex, compact = false, storage) {
@@ -157,8 +237,8 @@ export function exerciseStateFromSnapshot(ex, snapshot) {
     const stored = valid.items[item.id]
     if (!stored) continue
     if (kind === 'mcq') {
-      const solved = stored.tries.at(-1) === item.correct
-      if (solved) state[item.id] = stored.tries.length === 1 && stored.tries[0] === item.correct
+      const solved = isRightOption(item, stored.tries.at(-1))
+      if (solved) state[item.id] = stored.tries.length === 1
     } else if (kind === 'matching') {
       state[item.id] = true
     } else if (stored.self !== null) {

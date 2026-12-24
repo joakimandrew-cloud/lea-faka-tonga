@@ -25,7 +25,7 @@
       "id": "second_person_question",
       "trigger": { "any_node_value": { "pronoun": ["ke", "mou", "mo"] } },
       "title": "Questions Use the Same Word Order",
-      "text": "With second-person pronouns (ke, mou, mo), the sentence becomes a question when spoken with rising intonation. Na'a ke kai? = Did you eat? The words are identical to 'You ate' -- only the voice goes up at the end.",
+      "text": "With second-person pronouns (ke, mou, mo), the sentence becomes a question when spoken with question intonation. Na'a ke kai? = Did you eat? The words are identical to 'You ate' -- only the voice changes.",
       "min_chapter": 1
     },
     {

@@ -81,18 +81,18 @@ test('all 20 market, garden and everyday food meanings have direct results, prec
   }
 })
 
-test('breadfruit is the Lesson 35 noun and all three Lesson 7 examples still illustrate from', () => {
+test('breadfruit is the Lesson 35 noun and the Lesson 7 examples still illustrate from', () => {
   const [from, fruit] = index.pageBySlug.get('mei').entries
   assert.deepEqual([from.id, from.english, from.lesson.number], ['book-v0141', 'from', 7])
   assert.deepEqual([fruit.id, fruit.english, fruit.lesson.href], ['cw-0367', 'breadfruit', '/lessons/35'])
   assert.deepEqual(ids('mei'), [from.id, fruit.id, 'book-v0186'])
   assert.deepEqual(ids('almost'), ['book-v0351'])
   assert.equal(word('book-v0351').display, 'meimei')
-  assert.match(lessons[27].split('\n')[363], /mei.*almost/)
+  assert.match(lessons[27].split('\n')[373], /mei.*almost/)
   assert.match(lessons[35].split('\n')[105], /mei.*breadfruit tree.*mei.*a breadfruit/)
-  assert.match(lessons[35].split('\n')[268], /mei.*noun.*breadfruit/)
+  assert.match(lessons[35].split('\n')[263], /mei.*noun.*breadfruit/)
   const pairs = drawExamples()
-  assert.deepEqual(pairs[from.id].map(pair => pair.line), [33, 35, 211])
+  assert.deepEqual(pairs[from.id].map(pair => pair.line), [35, 213])
   for (const pair of pairs[from.id]) {
     assert.equal('*' + pair.tongan + '* ' + pair.english, lessons[7].split('\n')[pair.line - 1])
     assert.equal(pair.tongan.slice(...pair.at), 'mei')
@@ -105,18 +105,18 @@ test('the reviewed mei example is tied to its line, lesson and exactly two meani
   const a = { ...word('book-v0141'), lesson: 7 }
   const b = { ...word('cw-0367'), lesson: 35 }
   const lines = lessons[7].split('\n')
-  const rule = { owner: a.id, meaning: 'from', other: b.id, otherMeaning: 'breadfruit', lesson: 7, lines: { 33: lines[32] } }
+  const rule = { owner: a.id, meaning: 'from', other: b.id, otherMeaning: 'breadfruit', lesson: 7, lines: { 35: lines[34] } }
   const keep = (changes = {}, rows = [a, b], text = lines) => selectExamples({
     rows, lessons: { 7: text.join('\n') }, reviewedOverlaps: [{ ...rule, ...changes }],
   })[a.id]?.map(pair => pair.line) ?? []
-  assert.deepEqual(keep(), [33])
+  assert.deepEqual(keep(), [35])
   for (const change of [{ owner: '' }, { other: '' }, { meaning: '' }, { otherMeaning: '' }, { lesson: 0 }, { lines: {} }]) {
     assert.deepEqual(keep(change), [])
   }
   assert.deepEqual(keep({}, [a, b, { ...b, id: 'extra' }]), [])
   const edited = [...lines]
-  edited[32] = edited[32].replace('* ', '*  ')
-  assert.notEqual(edited[32], lines[32])
+  edited[34] = edited[34].replace('* ', '*  ')
+  assert.notEqual(edited[34], lines[34])
   assert.deepEqual(keep({}, [a, b], edited), [])
 })
 

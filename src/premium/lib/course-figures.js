@@ -7,8 +7,8 @@
 export const COURSE_FIGURES = [
   // src/data/chapters.json: 52 lessons. Level names: src/lib/lesson-browser.js (LESSON_TIERS).
   { key: 'lessons', value: 52, label: 'lessons, Basic to Advanced', to: '/lessons' },
-  // src/data/book-exercises.json: 1,605 exercise items, each with a non-empty answer.
-  { key: 'exercises', value: 1605, label: 'exercise items, each with its answer', to: '/lessons/1#exercises' },
+  // src/data/book-exercises.json: 1,589 exercise items, each with a non-empty answer.
+  { key: 'exercises', value: 1589, label: 'exercise items, each with its answer', to: '/lessons/1#exercises' },
   // src/data/quizzes.json: 52 quizzes of 10 questions; 2,080 of 2,080 answer options carry an explanation.
   { key: 'quiz-questions', value: 520, label: 'quiz questions, every answer explained', to: '/quizzes' },
   // src/data/drills-catalog.js: 18 menu drills in 4 groups (2026-11-26: the rest live in their lessons).

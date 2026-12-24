@@ -37,10 +37,10 @@ export const F5_1 = {
   kind: 'row',
   types: ['add'],
   title: 'To a group, *mou* goes before the verb',
-  after: { section: 'commands-to-a-group-mou', block: b => b.type === 'p' && b.text.startsWith('When speaking to three or more') },
+  after: { section: 'commands-to-a-group-mou', block: b => b.type === 'p' && b.text.startsWith('When a command applies to a group') },
   scenes: [
-    groupScene('nofo', 'Nofo', 'nofo', 'Nofo!', 'Stay!', 'Mou nofo!', 'Stay! (all of you)'),
-    groupScene('kai', 'Kai', 'kai', 'Kai!', 'Eat!', 'Mou kai!', 'Eat! (all of you)'),
+    groupScene('nofo', 'Nofo', 'nofo', 'Nofo!', 'Stay!', 'Mou nofo!', 'Stay!'),
+    groupScene('kai', 'Kai', 'kai', 'Kai!', 'Eat!', 'Mou kai!', 'Eat!'),
   ],
 }
 
@@ -85,22 +85,22 @@ export const F5_2 = {
       before: null,
       after: null,
       lines: [
-        { say: 'Mou ō!', en: 'Go! (all)' },
-        { say: 'ʻOua te mou ō!', en: "Don't go! (all)" },
+        { say: 'Mou ō!', en: 'Go! (group of three or more)' },
+        { say: 'ʻOua te mou ō!', en: "Don't go! (group of three or more)" },
       ],
       states: [
         [['pron', 0], ['verb', 0]],
         [['oua', 0], ['te', 0], ['pron', 1], ['verb', 0]],
       ],
       beats: [{ kind: 'add', tile: ['oua', 'te'], roll: 'pron', to: 1 }],
-      alt: ['*Mou ō!* Go! (all) *ʻOua te mou ō!* Don\'t go! (all) For a group, the pronoun is *mou*.'],
+      alt: ['*Mou ō!* Go! (group of three or more) *ʻOua te mou ō!* Don\'t go! (all) For a group, the pronoun is *mou*.'],
     },
   ],
 }
 
 const please = () => face('muʻa', 'particle', 'please')
 
-function pleaseScene(key, tiles, row, say, en, sayPlease, enPlease) {
+function pleaseScene(key, tiles, row, say, en, sayPlease, enPlease, polite = [...row, ['mua', 0]]) {
   return {
     key,
     tiles: { ...tiles, mua: [please()] },
@@ -110,7 +110,7 @@ function pleaseScene(key, tiles, row, say, en, sayPlease, enPlease) {
       { say, en },
       { say: sayPlease, en: enPlease },
     ],
-    states: [row, [...row, ['mua', 0]]],
+    states: [row, polite],
     beats: [{ kind: 'add', tile: 'mua', to: 1 }],
     alt: [`*${say}* ${en} *${sayPlease}* ${enPlease}`],
   }
@@ -121,20 +121,20 @@ export const F5_3 = {
   id: '5.3',
   kind: 'row',
   types: ['add'],
-  title: '*Muʻa* comes after the verb',
+  title: '*Muʻa* comes after the verb, or straight after *ʻoua*',
   after: { section: 'adding-please-mua', block: b => b.type === 'p' && b.text.startsWith('The word') },
   scenes: [
     pleaseScene('nofo', { verb: [face('Nofo', 'verb')] }, [['verb', 0]],
       'Nofo!', 'Stay!', 'Nofo muʻa!', 'Please stay!'),
     pleaseScene('mou-o', { pron: [face('Mou', 'pronoun')], verb: [face('ō', 'verb')] }, [['pron', 0], ['verb', 0]],
-      'Mou ō!', 'Go! (to a group)', 'Mou ō muʻa!', 'Please go! (all of you)'),
+      'Mou ō!', 'Go! (to a group)', 'Mou ō muʻa!', 'Please go! (for a group of three or more)'),
     pleaseScene('oua', {
       oua: [face('ʻOua', 'quiet', 'don’t')],
       te: [face('té', 'quiet', '')],
       pron: [face('ke', 'pronoun')],
       verb: [face('kai', 'verb')],
     }, [['oua', 0], ['te', 0], ['pron', 0], ['verb', 0]],
-    'ʻOua té ke kai!', "Don't eat!", 'ʻOua té ke kai muʻa.', "Please don't eat."),
+    'ʻOua té ke kai!', "Don't eat!", 'ʻOua muʻa té ke kai!', "Please don't eat.", [['oua', 0], ['mua', 0], ['te', 0], ['pron', 0], ['verb', 0]]),
   ],
 }
 
@@ -210,7 +210,7 @@ export const F5_5 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Who is the command for?',
-  after: { section: 'emphasis-in-commands-alu-koe', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('Mou kai kimoutolu')) },
+  after: { section: 'emphasis-in-commands-alu-koe', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Mou kai kimoutolu')) },
   lanes: [
     { label: 'To one person', forms: ['koe'] },
     { label: 'To a group', forms: ['kimoutolu'] },
@@ -220,20 +220,20 @@ export const F5_5 = {
       key: 'go',
       cases: [
         oneCase('ʻAlu', 'ʻAlu koe!', 'Go! (I mean you!)'),
-        groupCase('ō', 'Mou ō kimoutolu!', 'Go! (all of you, I mean it!)'),
+        groupCase('ō', 'Mou ō kimoutolu!', 'Go! (emphasis on the group)'),
       ],
     },
     {
       key: 'eat',
       cases: [
         oneCase('Kai', 'Kai koe!', 'Eat! (you!)'),
-        groupCase('kai', 'Mou kai kimoutolu!', 'Eat! (all of you!)'),
+        groupCase('kai', 'Mou kai kimoutolu!', 'Eat! (emphasis on the group)'),
       ],
     },
   ],
   alt: [
     'To one person: *koe*. *ʻAlu koe!* Go! (I mean you!) *Kai koe!* Eat! (you!)',
-    'To a group: *kimoutolu*, with *mou* already before the verb. *Mou ō kimoutolu!* Go! (all of you, I mean it!) *Mou kai kimoutolu!* Eat! (all of you!)',
+    'To a group: *kimoutolu*, with *mou* already before the verb. *Mou ō kimoutolu!* Go! (emphasis on the group) *Mou kai kimoutolu!* Eat! (emphasis on the group)',
   ],
 }
 
@@ -241,13 +241,13 @@ export const F5_5 = {
 export const OPENING = {
   row: [face('Mou', 'pronoun'), face('ō', 'verb'), face('kimoutolu', 'pronoun', 'postposed')],
   say: 'Mou ō kimoutolu!',
-  en: 'Go! (all of you, I mean it!)',
+  en: 'Go! (emphasis on the group)',
 }
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
   { to: 'Kai!', en: 'Eat!' },
-  { to: 'Mou hiva!', en: 'Sing! (all of you)' },
+  { to: 'Mou hiva!', en: 'Sing!' },
   { to: 'ʻOua té ke kai!', en: "Don't eat!" },
   { to: 'Haʻu muʻa!', en: 'Please come!' },
 ]

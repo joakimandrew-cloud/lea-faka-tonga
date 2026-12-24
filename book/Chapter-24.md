@@ -1,12 +1,12 @@
 # Lesson 24: Conjunctions
 
-Conjunctions are words that link clauses into longer sentences. Where English uses one word for "and," Tongan has three (*pea*, *mo*, *'o*), each with a different meaning. Tongan also splits "but" into two words (*ka* and *kae*), depending on what follows.
+Conjunctions are words that link clauses into longer sentences. Where English uses one word for "and," Tongan has three (*pea*, *mo*, *'o*), each with a different meaning, besides the *mā* that joins numbers (Lesson 20). Tongan also splits "but" into two words (*ka* and *kae*), depending on what follows.
 
 ---
 
 ### *pea*: and then
 
-*Pea* joins two actions in sequence. The first happens, then the next follows.
+*Pea* joins two actions in sequence. The first happens, then the next follows. It can also add a second statement, as you saw in Lesson 16.
 
 ::: {.examples}
 *Mohe pea ngāue.* Sleep and then work.
@@ -14,18 +14,18 @@ Conjunctions are words that link clauses into longer sentences. Where English us
 
 Two commands joined by *pea*: first sleep, then work. Each half could stand alone as a separate imperative.
 
-*Pea* also joins full clauses, each with its own tense marker and pronoun:
+*Pea* also joins two clauses. When both have pronoun subjects, the second clause often drops its tense marker and keeps only the pronoun (see "Dropping the tense marker after *pea*" below):
 
 ::: {.examples}
 *Na'á ku lotu peá u mohe.* I prayed and then I slept.
 :::
 
-This sentence has two complete clauses: *Na'á ku lotu* (I prayed) + *peá u mohe* (and then I slept). Notice the accent on *peá*: when *pea* is immediately followed by a one-syllable pronoun (*u*), the stress shifts to its final vowel. This follows the same accent pattern you know from tense markers.
+This sentence joins two clauses: *Na'á ku lotu* (I prayed) + *peá u mohe* (and then I slept); the second has the pronoun *u* but no tense marker of its own. Notice the accent on *peá*: when *pea* is immediately followed by a one-syllable pronoun (*u*), the stress shifts to its final vowel. This follows the same accent pattern you know from tense markers.
 
 | Tongan | English |
 |---|---|
 | *Na'á ku ako peá u foki ki 'api.* | I studied and then went home. |
-| *Na'á ku ha'u peá u kamata 'eku ngāué.* | I arrived and then began my work. |
+| *Na'á ku ha'u peá u kamata 'eku ngāué.* | I came and then began my work. |
 
 ---
 
@@ -42,7 +42,7 @@ The coming and the eating are one event: you come in order to eat. Compare *Ha'u
 ::: {.examples}
 *'Alu 'o ako.* Go and study.
 
-*Té u foki mai 'o kamata 'eku ngāué.* I will go back and start my work.
+*Té u foki mai 'o kamata 'eku ngāué.* I will come back and start my work.
 :::
 
 In each case, *'o* signals that the second action is a natural result or continuation of the first, not a separate event.
@@ -53,7 +53,7 @@ In each case, *'o* signals that the second action is a natural result or continu
 
 #### *'o* in time expressions
 
-*'O* can introduce phrases that work like time expressions in English. The most common is *'o fuoloa*, where *fuoloa* means "long in duration."
+*'O* can introduce phrases that work like time expressions in English. One example is *'o fuoloa*, where *fuoloa* means "long in duration."
 
 ::: {.examples}
 *Té ke ako heni 'o fuoloa?* Will you study here for a long time?
@@ -69,7 +69,7 @@ Although *'o fuoloa* is technically a conjunction linking a second clause ("and 
 
 Tongan has two words for "but." The choice depends on the word that comes immediately after.
 
-**Use *ka*** before a tense marker, a pronoun, or a preposition:
+**Use *ka*** before a tense marker, a pronoun, or a preposition (see the one exception after the table):
 
 ::: {.examples}
 *'Oku ou sai'ia he hivá, ka 'oku 'ikai té u sai'ia he ngāué.* I like singing, but I don't like working.
@@ -78,12 +78,12 @@ Tongan has two words for "but." The choice depends on the word that comes immedi
 After the comma, *ka* is followed by the tense marker *'oku*, so *ka* is correct.
 
 ::: {.examples}
-*'Alu koe, ka ke foki mai he fā.* Go, but come back at four.
+*'Alu koe, ka ke foki mai he faá.* Go, but come back at four.
 :::
 
 Here *ka* is followed by the pronoun *ke* (you).
 
-**Use *kae*** before a verb, an adjective (stative), or an adverb:
+**Use *kae*** before a verb, an adjective (stative), an adverb, or a phrase that acts as the verb of its clause:
 
 ::: {.examples}
 *Na'e 'alu 'a Sione kae nofo 'a Mele.* Sione went but Mele stayed.
@@ -97,21 +97,23 @@ After *kae*, the next word is the verb *nofo*.
 
 Here *kae* is followed by the stative *puke*.
 
-*Kae* can also mean "while," depending on context:
+*Ka* and *kae* can also mean "while," depending on context:
 
 ::: {.examples}
 *Na'e hiva 'a Sēmisi kae fanongo 'a 'Ana.* Sēmisi sang while 'Ana listened.
 :::
 
-The rule is straightforward: look at the word immediately after "but." If it is a tense marker, pronoun, or preposition, use *ka*. If it is a verb, adjective, or adverb, use *kae*.
+For the sentences in this lesson, look at the word immediately after "but." If it is a tense marker, pronoun, or preposition, use *ka*. If it is a verb, adjective, or adverb, use *kae*.
 
 | Next word is... | Use | Example |
 |---|---|---|
 | tense marker | *ka* | *...ka 'oku 'ikai...* |
 | pronoun | *ka* | *...ka ke foki...* |
-| preposition | *ka* | *...ka 'i kolo...* |
+| preposition (not starting the verb) | *ka* | *...ka 'i kolo...* |
 | verb | *kae* | *...kae nofo...* |
 | stative | *kae* | *...kae puke...* |
+
+> *Note:* One exception: when a preposition begins a phrase that acts as the verb of its clause, such as *'i ai* (is there, Lesson 7; there is, Lesson 31) or a location phrase meaning "is at," use *kae*, not *ka* (Churchward 8.15-8.16).
 
 ---
 
@@ -145,13 +147,13 @@ Full form (both tense markers present):
 *Té u ngāue, pea té u toe foki.* I will work, and then I will go back again.
 :::
 
-Standard form (second tense marker dropped):
+Short form (second tense marker dropped):
 
 ::: {.examples}
 *Té u ngāue peá u toe foki.* I will work and then go back again.
 :::
 
-The meaning is the same. The tense of the second clause is understood from the first. This shortened form is standard in everyday speech.
+The meaning is the same. The tense of the second clause is understood from the first. This short form is very common, especially in the past tense.
 
 ::: {.examples}
 *Na'á ku ako peá u 'alu ki kolo.* I studied and then went to town.
@@ -169,10 +171,10 @@ With first-person singular, the pronoun form *u* is used after *pea* (the same f
 
 | Conjunction | Meaning | Used for |
 |---|---|---|
-| *pea* | and then | Sequential actions |
+| *pea* | and then | Sequential actions; adding a second statement |
 | *'o* | and (one event) | Actions treated as a single event; time expressions (*'o fuoloa*) |
-| *ka* | but | Before tense markers, pronouns, prepositions |
-| *kae* | but, while | Before verbs, adjectives, adverbs |
+| *ka* | but, while | Before tense markers, pronouns, most prepositions |
+| *kae* | but, while | Before verbs (or a phrase used as the verb), adjectives, adverbs |
 | *pe* | or, whether | Alternatives; indirect questions |
 
 ---
@@ -183,8 +185,8 @@ With first-person singular, the pronoun form *u* is used after *pea* (the same f
 
 | Tongan | Function | English |
 |--------|----------|---------|
-| *ka* | conjunction | but (before tense markers, pronouns, prepositions) |
-| *kae* | conjunction | but, while (before verbs, adjectives, adverbs) |
+| *ka* | conjunction | but, while (before tense markers, pronouns, most prepositions) |
+| *kae* | conjunction | but, while (before verbs or a phrase used as the verb, adjectives, adverbs) |
 | *pe* | conjunction | or, whether |
 
 **New vocabulary** (memorize these meanings):
@@ -216,7 +218,7 @@ With first-person singular, the pronoun form *u* is used after *pea* (the same f
 3. I will work and then sleep again.
 4. Is she happy or angry?
 5. I like working, but I don't like singing. (use *ka*)
-6. They studied in town for a long time.
+6. They (three or more) studied in town for a long time.
 7. I prayed and then went home.
 8. I don't know whether he is strong or weak.
 
@@ -240,8 +242,8 @@ With first-person singular, the pronoun form *u* is used after *pea* (the same f
 
 1. *'Alu \_\_\_ hiva.*
 2. *Na'á ku 'alu ki kolo \_\_\_ u fakatau mai ha me'a.*
-3. *'Oku ou fie ako, \_\_\_ 'oku 'ikai té u fie ngāue.*
-4. *Na'e 'alu 'a Tēvita \_\_\_ nofo 'a 'Ana.*
+3. *'Oku ou fie ako, \_\_\_ 'oku 'ikai té u fie ngāue.* (I want to study, but I don't want to work.)
+4. *Na'e 'alu 'a Tēvita \_\_\_ nofo 'a 'Ana.* (Tēvita went but 'Ana stayed.)
 5. *'Oku fiefia \_\_\_ 'ita?*
 6. *Na'a mau nofo 'i 'api \_\_\_ fuoloa.*
 
@@ -268,7 +270,7 @@ With first-person singular, the pronoun form *u* is used after *pea* (the same f
 4. *'Oku fiefia pe 'ita?*
 5. *'Oku ou sai'ia he ngāué, ka 'oku 'ikai té u sai'ia he hivá.*
 6. *Na'a nau ako 'i kolo 'o fuoloa.*
-7. *Na'á ku lotu peá u foki ki 'api.*
+7. *Na'á ku lotu peá u foki ki 'api.* (or *'alu ki 'api*)
 8. *'Oku 'ikai té u 'ilo pe 'oku mālohi pe vaivai.*
 
 #### Exercise 3
@@ -289,8 +291,8 @@ With first-person singular, the pronoun form *u* is used after *pea* (the same f
 
 #### Exercise 5
 
-1. *'o* (going and singing as one event)
-2. *pea* (sequential: went to town, then bought something)
+1. *'o* (going and singing as one event; *pea* is also correct: go, and then sing)
+2. *peá* (sequential: went to town, then bought something; *'o* is also correct if the two actions are seen as one event)
 3. *ka* (but, before tense marker *'oku*)
 4. *kae* (but, before verb *nofo*)
 5. *pe* (or)

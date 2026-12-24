@@ -2,7 +2,7 @@
 
 This lesson covers a broad pattern in Tongan: the same word can serve as a noun, a verb, an adjective, or an adverb depending on how it is used in a sentence.
 
-English keeps its word classes fairly separate. The word "rain" is a noun, and "to rain" needs a different form ("it rained"). In Tongan, the word *'uha* means both "rain" (the thing) and "to rain" (the event), with no change to the word itself. The sentence structure tells you which role the word is playing.
+Some English words can change class: "rain" is both a noun and a verb. Tongan does this even more. The word *'uha* means both "rain" (the thing) and "to rain" (the event), with no change to the word itself. The sentence structure tells you which role the word is playing.
 
 ::: {.examples}
 *'uha*. rain (noun)
@@ -10,14 +10,14 @@ English keeps its word classes fairly separate. The word "rain" is a noun, and "
 *Na'e 'uha 'anepō.* It rained last night. (verb, introduced by a tense marker)
 :::
 
-The noun *'uha* becomes a verb simply by appearing after a tense marker. No suffix, no conjugation. This flexibility runs through the entire language.
+The noun *'uha* becomes a verb simply by appearing after a tense marker. No suffix, no conjugation. Many Tongan words have this flexibility.
 
 ### Nouns used as verbs
 
-Weather and nature words shift naturally between noun and verb. When a tense marker introduces them, they describe an event rather than a thing.
+Some nouns, including a few weather words such as *'uha*, *la'ā* and *matangi*, can also be used as verbs. When a tense marker introduces them, they describe an event or a state rather than a thing.
 
 ::: {.examples}
-*Na'e lā'ā 'aneafi.* It was sunny yesterday. (Lit. "Was sun yesterday")
+*Na'e la'ā 'aneafi.* It was sunny yesterday. (Lit. "Was sun yesterday")
 
 *Mahalo 'e matangi.* Perhaps it will be windy.
 :::
@@ -33,13 +33,13 @@ The difference between *'okú ne 'eiki* (he is a chief, verb) and *ko ha 'eiki i
 | Noun meaning | Verb meaning | Example |
 |---|---|---|
 | *'uha*, rain | to rain | *Na'e 'uha.*<br><span class="translation">It rained.</span> |
-| *lā'ā*, sun | to be sunny | *'Oku lā'ā.*<br><span class="translation">It is sunny.</span> |
+| *la'ā*, sun | to be sunny | *'Oku la'ā.*<br><span class="translation">It is sunny.</span> |
 | *matangi*, wind | to be windy | *'E matangi.*<br><span class="translation">It will be windy.</span> |
 | *tu'i*, king | to be king | *'Okú ne tu'i.*<br><span class="translation">He is king.</span> |
 
 ### Verbs used as nouns
 
-Most Tongan verbs double as nouns. The noun form typically refers to the action itself, the person who does it, or the thing produced by the action.
+Most Tongan verbs double as nouns. Such a noun may refer to the action itself (perhaps the most common case), the person who does it, the instrument, or the thing done.
 
 ::: {.examples}
 *tohi*. to write → *ha tohi*. a book, a letter (the thing written)
@@ -47,17 +47,17 @@ Most Tongan verbs double as nouns. The noun form typically refers to the action 
 *'alu*. to go → *'ene 'alu*. his going (the action)
 :::
 
-You already know this pattern from possessive constructions: *Ko ho'o 'alu ki fē?* (Where are you going?) uses *'alu* as a noun meaning "your going."
+You already know this pattern from possessive constructions: *Ko ho'o 'alu ki fē?* (Where are you going?) uses *'alu* as a noun: *ho'o 'alu* means "your going."
 
 | Verb meaning | Noun meaning | Example |
 |---|---|---|
 | *tohi*, to write | book, letter | *Na'á ku lau ha tohi.*<br><span class="translation">I read a book.</span> |
 | *hiva*, to sing | song | *Ha hiva lelei.*<br><span class="translation">A good song.</span> |
-| *ngāue*, to work | work | *'Okú ne fai e ngāué.*<br><span class="translation">He is doing the work.</span> |
+| *ngāue*, to work | work | *'Okú ne fai 'a e ngāué.*<br><span class="translation">He is doing the work.</span> |
 
 ### Verbs used as adjectives
 
-A verb placed directly after a noun describes a quality of that noun, forming a compound.
+Most verbs can be placed directly after a noun to describe it, forming a compound.
 
 ::: {.examples}
 *ha tangata tau*. a fighting man, a soldier (Lit. "a man [who] fights")
@@ -88,12 +88,12 @@ Nouns placed after another noun can describe a quality of the first noun, typica
 ::: {.examples}
 *ha 'ā maka*. a stone fence (Lit. "a fence [of] stone")
 
-*ha 'aho lā'ā*. a sunny day (Lit. "a day [of] sun")
+*ha 'aho la'ā*. a sunny day (Lit. "a day [of] sun")
 
 *ha pō māhina*. a moonlight night (Lit. "a night [of] moon")
 :::
 
-This pattern overlaps with compound nouns from earlier lessons (*fale mohe*, *fale kai*). The structural mechanism is the same: the second word specifies the first.
+This pattern is like the *fale* + verb compounds of Lesson 6 (*fale mohe*, *fale kai*), except that there the second word is a verb. The structural mechanism is the same: the second word specifies the first.
 
 ### Nouns used as adverbs
 
@@ -102,12 +102,12 @@ Some nouns appear directly after a verb to modify it, filling the role of an Eng
 ::: {.examples}
 *'Okú ne mohe 'aho.* He sleeps during the day. (*'aho*, day, acts as "during the day")
 
-*'Oku nau nofo tahi.* They live by the sea. (*tahi*, sea, acts as "by the sea")
+*'Oku nau nofo 'uta.* They live inland. (*'uta*, inland, acts as "in the interior")
 
-*'Oku mau nofo matatahi.* We live on the coast. (*matatahi*, coast, acts as "on the coast")
+*'Oku mau nofo matātahi.* We live on the coast. (*matātahi*, coast, acts as "on the coast"; *'uta*, interior, does the same: *'Oku mau nofo 'uta.* We live in the interior.)
 :::
 
-This is similar to the travel compound pattern (*ha'u vakapuna*, come by aeroplane), where the noun tells you how or where the action happens.
+This is similar to the travel compound pattern (*ha'u vakapuna*, come by aeroplane), where the noun tells you how, when, or where the action happens.
 
 ---
 
@@ -116,12 +116,14 @@ This is similar to the travel compound pattern (*ha'u vakapuna*, come by aeropla
 The verb *fai* (to do) combines with a verbal noun as its object to form an idiom meaning "to carry out" or "to perform" the action.
 
 ::: {.examples}
-*'Okú ne fai ngāue.* He is working. (Lit. "He does work")
+*Ko ia 'okú ne fai ho tauhí.* He (or she) who looks after you. (*tauhi* = look after)
 
-*Na'a mau fai lotu.* We prayed. (Lit. "We did prayer")
+*'E 'ikai ke toe fai ha fakatau koa.* No more soap will be sold. (*fakatau* = sell here, and elsewhere also "buy"; *koa* = soap)
+
+*'Oku fai 'ena pena kupenga.* They (two) are mending a net. (*pena* = mending, a verbal noun; *kupenga* = net)
 :::
 
-The verbal noun after *fai* is a bare indefinite object. Together, *fai* + noun functions as a single intransitive verb, following the same pattern as *kai ma* (eat bread) or *inu kava* (drink kava).
+In these examples, *fai* takes the verbal noun as its object, with an article or possessive before that object.
 
 ### *'Ai*: a versatile verb
 
@@ -137,23 +139,25 @@ The verb *'ai* means "to put," "to do," or "to make." It substitutes freely for 
 
 In everyday speech, *'ai* often replaces *fai* and many other transitive verbs when the specific action is understood from context.
 
-> *Note:* Some Tongan verbs fall into finer categories than simply "transitive" and "intransitive." Verbs like *kai* (to eat) and *inu* (to drink) can be used in three ways: intransitive (*Na'á ku kai*, I ate), transitive (*Na'á ku kai e iká*, I ate the fish), or with a bare indefinite object (*Na'á ku kai ika*, I ate fish). In this last use, the verb and its object function together as a single unit, which grammarians call a semi-transitive construction. These distinctions do not change how you build sentences, but they explain why certain verb + bare noun combinations behave as a single intransitive verb.
+> *Note:* Some Tongan verbs fall into finer categories than simply "transitive" and "intransitive." Verbs like *kai* (to eat) and *inu* (to drink) can be used in three ways: intransitive (*Na'á ku kai*, I ate), transitive (*Na'á ku kai 'a e iká*, I ate the fish), or with a bare indefinite object (*Na'á ku kai ika*, I ate fish). In this last use, the verb and its object function together as a single unit. Churchward calls the verb in this use semi-transitive. These distinctions decide how a noun subject is marked (*Na'e inu kava 'a Sione*, Sione drank kava, but *Na'e inu 'a e kavá 'e Sione*, Sione drank the kava), and they explain why certain verb + bare noun combinations behave as a single intransitive verb.
 
-> *Note:* Some Tongan intransitive verbs translate as passives in English, but they are not passive in Tongan. *Ngalo* (to be forgotten) is intransitive: *Na'e ngalo 'iate au* means "I forgot" (Lit. "was-forgotten at me"), with no object. Similarly, *mole* (to be lost, to perish) is simply intransitive: *Na'a nau mole* means "they were lost." Tongan does not have a passive voice in the English sense. When a transitive sentence drops its agent (*Na'e langa e falé*, "the house was built"), the structure changes, but the verb form does not.
+> *Note:* Some Tongan intransitive verbs translate as passives in English, but they are not passive in Tongan. *Ngalo* (to be forgotten) is intransitive: *Na'e ngalo 'iate au* means "I forgot" (Lit. "was-forgotten at me"), with no object. Similarly, *mole* (to be lost, to perish) is simply intransitive: *Na'a nau mole* means "they were lost." Tongan does not have a passive voice in the English sense. When a transitive sentence drops its agent (*Na'e langa 'a e falé*, "the house was built"), the doer is left out, but the verb form does not change.
 
 ---
+
+*Malanga* *(sermon)*.
 
 ### Quick Practice: *fai* + verbal noun
 
 Translate each Tongan sentence to English.
 
-1. *Na'á ku fai ngāue 'aneafi.*
-2. *'Okú ne fai lotu pē.*
-3. *Te tau fai hiva.*
-4. *Kuo 'osi fai ako 'a Tēvita.*
-5. *Na'a nau fai malanga 'i he Sāpaté.*
+1. *Na'á ku fai 'eku ngāué 'aneafi.*
+2. *'Okú ne fai 'ene lotú.*
+3. *Te tau fai 'etau hivá.*
+4. *Kuo 'osi fai 'e Tēvita 'a 'ene akó.*
+5. *Na'a nau fai ha malanga 'i he Sāpaté.*
 
-**Answers:** 1. I worked yesterday.; 2. She is just praying.; 3. We will sing.; 4. Tēvita has already studied.; 5. They preached on Sunday.
+**Answers:** 1. I worked yesterday; also accept “I did my work yesterday”.; 2. She is praying.; 3. We will sing; also accept “We will sing our song”.; 4. Tēvita has already studied. Literal: Tēvita has already done his studying.; 5. They preached on Sunday.
 
 ---
 
@@ -163,12 +167,12 @@ Translate each Tongan sentence to English.
 *'Oku ngali faingata'a 'a e ngāué.* The work looks difficult.
 :::
 
-The word *ngali* *(to seem, to look like)* appears before an adjective or stative to express how something appears, rather than how it actually is. The pattern is: TM + *ngali* + adjective (+ subject).
+The word *ngali* *(to seem, to look like)* appears before an adjective or stative to express how something appears, rather than how it actually is. The pattern is: TM + *ngali* + adjective (+ subject). Like *ngalingali* below, *ngali* can also be followed by a full clause.
 
 ::: {.examples}
-*'Oku ngali totonu 'ene ma'u 'a e 'apí.* His getting the home seems right. (Lit. is apparently right his getting the home)
+*'Oku ngali totonu 'ene ma'u 'a e 'apí.* His getting the home seems right. (Lit. is apparently right his getting the home) (*ma'u* = get)
 
-*'Oku ngali fe'unga 'a e me'akaí.* The food looks like enough.
+*'Oku ngali fe'unga 'a e me'akaí.* The food looks like enough. (*fe'unga* = enough)
 :::
 
 The word *ngali* can also express suitability or fittingness when followed by *mo* (with):
@@ -182,7 +186,7 @@ The negative form *ta'e ngali* means "unbecoming" or "not fitting":
 ::: {.examples}
 *'Oku ta'e ngali 'aupito ho'o leá.* Your speech is not becoming at all.
 
-*'Oku ta'e ngali 'a e fuhu 'a e lahí mo e si'í.* It is not fitting for the big one to fight the little one.
+*'Oku ta'e ngali 'a e fuhu 'a e lahí mo e si'í.* It is not fitting for the big one to fight the little one. (*fuhu* = fight)
 :::
 
 > *Note:* In compounds, *ngali tangata* means "manly" or "like a man," and *ngali fefine* means "ladylike" or "like a woman." These function as fixed expressions.
@@ -197,7 +201,7 @@ The negative form *ta'e ngali* means "unbecoming" or "not fitting":
 *'Oku ngalingali 'e 'uha he 'ahó ni.* It looks like it will rain today.
 :::
 
-As a verb, *ngalingali* is followed by a full clause:
+As a verb, *ngalingali* can be followed by a full clause, as in the first of these two examples:
 
 ::: {.examples}
 *'Oku ngalingali 'e 'ikai ke lava 'a e ngāué.* It looks like the work will not get done.
@@ -223,8 +227,8 @@ The difference between *ngali* and *ngalingali* is one of certainty. *Ngali* is 
 
 | Tongan | Function | English |
 |--------|----------|---------|
-| *ngali* | particle | to seem, to look like |
-| *ngalingali* | particle | to seem (tentative, extended form) |
+| *ngali* | verb; preposed modifier | to seem, to look like |
+| *ngalingali* | verb; preposed modifier | to seem (tentative, extended form) |
 
 **New vocabulary** (memorize these meanings):
 
@@ -233,11 +237,11 @@ The difference between *ngali* and *ngalingali* is one of certainty. *Ngali* is 
 | *tu'i* | noun/verb | king; to be king |
 | *taki* | verb | lead |
 | *malanga* | noun/verb | sermon; to preach |
-| *fakakaukau* | noun/verb | thought; to think |
+| *fakakaukau* | noun/verb | thought; to think (the verb is from Lesson 38) |
 | *fe'unga* | adjective | enough; suitable |
-| *tunu* | verb | to roast, to grill |
+| *tunu* | verb | to roast, to grill (from Lesson 19) |
 | *ta'o* | verb | to bake |
-| *ta'ofi* | noun/verb | a brake; to hinder, to stop |
+| *ta'ofi* | verb | to hinder, to stop |
 | *fuhu* | noun/verb | a fight; to box |
 
 ---
@@ -250,17 +254,17 @@ State whether the word in parentheses functions as a noun, verb, adjective, or a
 
 1. *Na'e 'uha lahi 'anepō.* It rained hard last night. (*'uha*)
 2. *Ha tohi lelei.* A good book. (*tohi*)
-3. *'Oku nau nofo matatahi.* They live on the coast. (*matatahi*)
+3. *'Oku nau nofo matātahi.* They live on the coast. (*matātahi*)
 4. *Ha tangata tau.* A fighting man. (*tau*)
 5. *Ha 'ā maka.* A stone fence. (*maka*)
 6. *Ha pō māhina.* A moonlight night. (*māhina*)
 
 #### Exercise 2: Translate Tongan to English
 
-1. *'Oku lā'ā he 'ahó ni.*
+1. *'Oku la'ā he 'ahó ni.*
 2. *Na'á ku mohe 'aho.*
 3. *Ha loki tohi.*
-4. *'Oku nau fai ngāue.*
+4. *'Oku nau fai 'enau ngāué.*
 5. *Ko ho'o 'ai ke hā?*
 6. *Ika tunu.*
 
@@ -269,7 +273,7 @@ State whether the word in parentheses functions as a noun, verb, adjective, or a
 1. It rained last night.
 2. A bedroom.
 3. A stone fence.
-4. We prayed. (use *fai* + *lotu*)
+4. We prayed. Use fai with our praying as its object; use the first-person exclusive plural.
 5. He sleeps during the day.
 6. A sunny day.
 
@@ -285,7 +289,7 @@ State whether the word in parentheses functions as a noun, verb, adjective, or a
 #### Exercise 5: Translate Tongan to English
 
 1. *'Oku ngali mālohi 'a e matangí.*
-2. *'Oku ngalingali 'e lā'ā 'apongipongi.*
+2. *'Oku ngalingali 'e la'ā 'apongipongi.*
 3. *'Oku ta'e ngali 'aupito 'ene leá.*
 4. *Na'e ngalingali sai ange 'a e vaká.*
 5. *'Oku ngalingali 'e 'ikai ke 'osi 'a e ngāué.*
@@ -298,7 +302,7 @@ State whether the word in parentheses functions as a noun, verb, adjective, or a
 
 1. verb: *'uha* (rain) takes a tense marker, so it is acting as a verb
 2. noun: *tohi* (book) is introduced by the article *ha*
-3. adverb: *matatahi* (coast) modifies the verb *nofo*, telling where
+3. adverb: *matātahi* (coast) modifies the verb *nofo*, telling where
 4. adjective: *tau* (fight) modifies *tangata*, describing the type of man
 5. adjective: *maka* (stone) modifies *'ā*, describing the type of fence
 6. adjective: *māhina* (moon) modifies *pō*, describing the type of night
@@ -308,7 +312,7 @@ State whether the word in parentheses functions as a noun, verb, adjective, or a
 1. It is sunny today.
 2. I slept during the day.
 3. A writing room (a study).
-4. They are working.
+4. They are working; also accept “They are doing their work”.
 5. What are you doing that for?
 6. Roasted fish.
 
@@ -317,18 +321,18 @@ State whether the word in parentheses functions as a noun, verb, adjective, or a
 1. *Na'e 'uha 'anepō.*
 2. *Ha loki mohe.*
 3. *Ha 'ā maka.*
-4. *Na'a mau fai lotu.*
+4. *Na'a mau fai 'emau lotú.*
 5. *'Okú ne mohe 'aho.*
-6. *Ha 'aho lā'ā.*
+6. *Ha 'aho la'ā.*
 
 #### Exercise 4
 
-1. *ngali*. firm assessment, adjective follows directly
-2. *ngalingali*. tentative, full clause with *'e* follows
+1. *ngali / ngalingali*.
+2. *ngali / ngalingali*.
 3. *ngali*. fixed expression *ta'e ngali*
-4. *ngalingali*. tentative, full clause with *'e 'ikai ke* follows
-5. *ngali*. firm assessment, adjective follows directly
-6. *ngalingali*. tentative assessment as preposed modifier
+4. *ngali / ngalingali*.
+5. *ngali / ngalingali*.
+6. *ngali / ngalingali*.
 
 #### Exercise 5
 

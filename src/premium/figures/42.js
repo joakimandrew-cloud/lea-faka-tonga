@@ -12,7 +12,7 @@ export const F42_1 = {
   types: ['fork'],
   title: 'A day of the week takes *he*, a month takes *ʻi*',
   // After the month sentences, so the day sentence above and the month sentences meet in one picture.
-  after: { section: 'months-with-i', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('Nōvema')) },
+  after: { section: 'months-with-i', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Nōvema')) },
   lanes: [
     { label: 'A day of the week', forms: ['he'] },
     { label: 'A month', forms: ['ʻi'] },
@@ -46,38 +46,6 @@ export const F42_1 = {
   ],
 }
 
-/** Fuofua against ʻuluaki: a question about meaning, so nothing is ringed. */
-export const F42_2 = {
-  id: '42.2',
-  kind: 'fork',
-  types: ['fork'],
-  title: 'A first-ever event, or first in a series',
-  after: { section: 'fuofua-and-fua-first-initial', block: b => b.type === 'p' && b.text.includes('first-ever') },
-  lanes: [
-    { label: 'First-ever, a new event', forms: ['fuofua'] },
-    { label: 'First in a series', forms: ['ʻuluaki'] },
-  ],
-  scenes: [
-    {
-      key: 'fakataha',
-      cases: [
-        {
-          lane: 0, say: 'Ko e fuofua fakataha', en: 'the first-ever meeting',
-          row: [face('Ko e', 'quiet'), { slot: true, form: face('fuofua', 'quiet'), label: 'first' }, face('fakataha', 'quiet')],
-        },
-        {
-          lane: 1, say: 'ko e ʻuluaki fakataha', en: 'the first meeting',
-          row: [face('ko e', 'quiet'), { slot: true, form: face('ʻuluaki', 'quiet'), label: 'first' }, face('fakataha', 'quiet')],
-        },
-      ],
-    },
-  ],
-  alt: [
-    '*Ko e fuofua fakataha* means the first-ever meeting, emphasising that this is a new event.',
-    '*ko e ʻuluaki fakataha* means the first meeting, in a series, with a second and third to follow.',
-  ],
-}
-
 export const OPENING = {
   row: [face('Naʻá', 'tense'), face('ku', 'pronoun'), face('haʻu', 'verb'), face('ʻi', 'quiet', 'preposition'), face('Maʻasi', 'quiet', 'month')],
   say: 'Naʻá ku haʻu ʻi Maʻasi.',
@@ -89,8 +57,8 @@ export const OPENING = {
 export const RECALL = [
   null,
   { to: 'Naʻá ku haʻu ʻi Maʻasi.', en: 'I came in March.' },
-  { to: 'Talu hoʻo haʻú mo ʻene momoko.', en: 'Ever since you came, it has been cold.' },
+  { to: 'Talu hoʻo haʻú mo ʻene momokó.', en: 'Ever since you came, it has been cold.' },
   { to: 'Ko hono tolu ʻo e himí.', en: 'The third hymn.' },
 ]
 
-export const FIGURES = [F42_1, F42_2]
+export const FIGURES = [F42_1]

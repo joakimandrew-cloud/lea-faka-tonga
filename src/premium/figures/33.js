@@ -1,6 +1,6 @@
 // Lesson 33's figures, as data. Every Tongan and English string is copied from
 // book/Chapter-33.md at origin/main, as the site renders it (straight ' to U+02BB),
-// with its stress accents and macrons kept. Note falá, ngāué, iká, and ʻene ʻu falá with
+// with its stress accents and macrons kept. Note falá, ngāué, iká, and ʻene ʻū falá with
 // the book's plain u. Labels are the book's words: preposition, object, instrument,
 // intransitive, transitive. The ʻa of 33.2 takes the focus look and its default label,
 // as in Lesson 19 (the book: "The focus marker 'a on objects").
@@ -110,13 +110,13 @@ export const F33_3 = {
       key: 'lupe',
       cases: [
         rememberCase(0, 'manatu', 'kia Lupe', 'ʻOku ou manatu kia Lupe.', 'I remember Lupe. (with feeling, reminiscing)'),
-        rememberCase(1, 'manatuʻi', 'ʻa Lupe', 'ʻOku ou manatuʻi ʻa Lupe.', 'I remember Lupe. (I can recall her)'),
+        rememberCase(1, 'manatuʻi', 'ʻa Lupe', 'ʻOku ou manatuʻi ʻa Lupe.', 'I remember Lupe.'),
       ],
     },
   ],
   alt: [
     '*manatu* without *-ʻi* suggests emotional remembering, and takes *kia* before a name. *ʻOku ou manatu kia Lupe.* I remember Lupe. (with feeling, reminiscing)',
-    '*manatuʻi* with *-ʻi* suggests factual recall, and takes a direct object. *ʻOku ou manatuʻi ʻa Lupe.* I remember Lupe. (I can recall her)',
+    '*manatuʻi* with *-ʻi* suggests factual recall, and takes a direct object. *ʻOku ou manatuʻi ʻa Lupe.* I remember Lupe.',
   ],
 }
 
@@ -149,8 +149,8 @@ export const F33_4 = {
   title: 'Already transitive: *-ʻi* emphasizes completion',
   after: { section: 'executive-i-emphasis-on-completion', block: b => b.type === 'p' && b.text.startsWith('With *t') },
   scenes: [
-    completionScene('tapuni', 'Naʻá', 'ku', 'tāpuni', 'tāpuniʻi', 'e katō',
-      'Naʻá ku tāpuni e katō.', 'I closed the basket.', 'Naʻá ku tāpuniʻi e katō.', 'I closed the basket completely.'),
+    completionScene('tapuni', 'Naʻá', 'ku', 'tāpuni', 'tāpuniʻi', 'ʻa e katō',
+      'Naʻá ku tāpuni ʻa e katō.', 'I closed the basket.', 'Naʻá ku tāpuniʻi ʻa e katō.', 'I closed the basket completely.'),
     completionScene('vahe', 'Naʻá', 'ne', 'vahe', 'vaheʻi', 'ʻa e iká',
       'Naʻá ne vahe ʻa e iká.', 'She divided the fish.', 'Naʻá ne vaheʻi ʻa e iká.', 'She divided up the fish. (into portions, completely)'),
   ],
@@ -167,7 +167,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'Fufulu ʻaki ho falá e vai māfaná.', en: 'Wash your mat with warm water.' },
   { to: 'Naʻá ku tokoniʻi ʻa Seini.', en: 'I helped Seini.' },
-  { to: 'ʻOku mau ngāueʻaki ʻene ʻu falá.', en: 'We are using his mats.' },
+  { to: 'ʻOku mau ngāueʻaki ʻene ʻū falá.', en: 'We are using his mats.' },
 ]
 
 export const FIGURES = [F33_1, F33_2, F33_3, F33_4]

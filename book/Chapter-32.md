@@ -7,34 +7,35 @@ This lesson introduces *faka-*, one of the most productive word-building tools i
 
 ### Manner and likeness: *faka-* with nouns
 
-When *faka-* is attached to a noun, it creates an adjective or adverb meaning "in the manner of" or "pertaining to" that noun.
+One common use of *faka-* with a noun is to make an adjective or adverb meaning "in the manner of" or "pertaining to" that noun. (*Faka-* has other uses with nouns too, such as the time words later in this lesson.)
 
 *Tonga* → *faka-Tonga* (Tongan, in the Tongan way)
 
 ::: {.examples}
-*'Okú ke poto he hiva faka-Tonga?* Are you good at Tongan singing?
+*'Okú ke poto he hiva faka-Tongá?* Are you good at Tongan singing?
 :::
 
 Here *faka-Tonga* describes the style of *hiva* *(singing)* as Tongan.
 
-When *faka-* is attached to a proper place name, it is written with a hyphen: *faka-Tonga*, *faka-Pālangi*. With common nouns, it is written as one word: *fakatangata*, *fakaako*.
+When *faka-* is attached to a place name, or to another word written with a capital letter, it is usually written with a hyphen: *faka-Tonga*, *faka-'Amelika*, *faka-Pālangi*. With common nouns, it is written as one word: *fakatangata* (in a human manner), *fakaako* (educational).
 
 | Noun | *faka-* form | Meaning |
 |---|---|---|
-| *tangata* (man) | *fakatangata* | human, in a human manner |
+| *tangata* (man) | *fakatangata* | human, in a human manner; also like a man |
 | *ako* (school, learning) | *fakaako* | pertaining to school, educational |
+| *tu'i* (king) | *fakatu'i* | kingly, royal, in a kingly manner |
 | *Tonga* | *faka-Tonga* | Tongan, in the Tongan way |
 | *Pālangi* (European) | *faka-Pālangi* | in the European way |
 
 ::: {.examples}
-*'Okú ne haka fakatangata.* He dances in a human (not stylized) manner.
+*'Okú ne haka fakatangata.* He dances in a human manner.
 :::
 
 ---
 
 ### Causative verbs: making things happen
 
-The second function of *faka-* is causative. When attached to an adjective or an intransitive verb, it creates a verb meaning "to make" or "to cause." A causative verb expresses making something happen rather than doing it yourself.
+The second function of *faka-* is causative. When attached to an adjective or an intransitive verb, it usually creates a verb meaning "to make" or "to cause." A causative verb expresses making something happen rather than doing it yourself.
 
 *mohe* (to sleep) → *fakamohe* (to put to sleep)
 
@@ -44,7 +45,7 @@ The second function of *faka-* is causative. When attached to an adjective or an
 
 The word *mohe* means "to sleep," something you do yourself. Adding *faka-* makes it causative: *fakamohe* means "to cause to sleep," to put someone to sleep.
 
-*totonu* *(straight, correct)* → *fakatotonu* (to straighten)
+*totonu* *(straight, right)* → *fakatotonu* (to straighten)
 
 ::: {.examples}
 *Na'á ku fakatotonu 'a e falá.* I straightened the mat.
@@ -64,18 +65,18 @@ The word *mohe* means "to sleep," something you do yourself. Adding *faka-* make
 | *fo'ou* (new) | new | *fakafo'ou* | restore, make new |
 | *foki* (return) | return | *fakafoki* | send back, return (something) |
 
-The pattern is consistent: *faka-* + adjective = "to make [adjective]," and *faka-* + intransitive verb = "to cause [verb] to happen."
+The most common pattern is *faka-* + adjective = "to make [adjective]," and *faka-* + intransitive verb = "to cause [verb] to happen." Not every *faka-* verb follows it: some are reflexive (next section), and some have other senses, such as "to declare or show to be" (true, and so on).
 
 ---
 
 ### Reflexive causatives: causing oneself
 
-Some *faka-* verbs are intransitive: the subject causes the action upon themselves, or a group does it collectively.
+Some *faka-* verbs are intransitive with a reflexive sense: the subject causes the action upon themselves, or a group does it collectively. (Not every intransitive *faka-* verb is reflexive: some simply mean "to be [something]" to someone, such as "to be surprising".)
 
 *taha* (one) → *fakataha* (to assemble, to gather together)
 
 ::: {.examples}
-*Kuo nau fakataha 'i he fale lotú.* They have assembled in the church.
+*Kuo nau fakataha 'i he fale lotú.* They have assembled in the church. (*fale lotu* = church building)
 :::
 
 The idea behind *fakataha* is "to cause oneself to become one," to come together as a group. No separate object is needed.
@@ -86,13 +87,13 @@ The idea behind *fakataha* is "to cause oneself to become one," to come together
 *Na'á ne fakamama'o mei he kolō.* He departed from the village.
 :::
 
-Whether a *faka-* causative comes out transitive or reflexive is a property of the individual word and is best learned verb by verb. *Fakamohe* and *fakalelei* are transitive: the subject causes the action on someone or something else. *Fakataha* and *fakamama'o* are reflexive: the subject causes the action on themselves, or a group does it collectively.
+Among the verbs in this lesson, *fakamohe* and *fakalelei* are transitive: the subject causes the action on someone or something else. *Fakataha* is reflexive: a group causes itself to come together. *Fakamama'o* works both ways: reflexive "to depart" (as above) and transitive "to put at a distance". How a *faka-* verb behaves is a property of the individual word and is best learned verb by verb.
 
 ---
 
 ### Temporal adverbs: *faka-* with time nouns
 
-When *faka-* is attached to a noun naming a period of time, it creates an adverb meaning "every [time period]."
+When *faka-* is attached to *'aho*, *uike*, *māhina* or *ta'u*, it creates an adverb meaning "every [time period]."
 
 | Time noun | *faka-* form | Meaning |
 |---|---|---|
@@ -112,19 +113,19 @@ These temporal adverbs sit after the verb, in the same position as other adverbs
 
 ### Narrowing the sense: *faka-e-*
 
-The compound prefix *faka-e-* is a more specific version of *faka-*. Where *faka-* means "pertaining to [noun] in general," *faka-e-* narrows the meaning to "pertaining to one particular [noun]."
+The compound prefix *faka-e-* usually means "pertaining to" or "as", like *faka-*, but gives the word a narrower, more restricted sense. Often, though not always, it singles out one particular [noun].
 
 ::: {.examples}
 *ha me'a fakakolo*. a village matter (relating to villages in general)
 
-*ha me'a fakaekolo*. a matter pertaining to one particular village
+*ha me'a fakaekolo*. a matter pertaining to one particular village, or to each individual village
 :::
 
-*Fakakolo* describes something that relates to villages as a category. *Fakaekolo* singles out one specific village, distinguishing it from others.
+*Fakakolo* describes something that relates to villages as a category. *Fakaekolo* singles out one specific village, or each village on its own, distinguishing it from others.
 
 ---
 
-> **Preview:** When *faka-* is combined with a reduplicated (repeated) form of a word, the meaning shifts. For example, *poto* (clever) becomes *fakapotopoto* (sensible, prudent, wise), not simply "to make clever." The combination of *faka-* with reduplication is covered formally in Lesson 50: Reduplication and Expressive Sound Devices. Recognize words like *fakapotopoto* as having a nuanced meaning built from the base word.
+> **Preview:** When *faka-* is combined with a reduplicated (repeated) form of a word, the meaning can shift. For example, *poto* (clever) becomes *fakapotopoto* (sensible, prudent, wise), not simply "to make clever." The combination of *faka-* with reduplication is covered formally in Lesson 50: Reduplication and Expressive Sound Devices. Recognize words like *fakapotopoto* as having a nuanced meaning built from the base word.
 
 ---
 
@@ -132,11 +133,11 @@ The compound prefix *faka-e-* is a more specific version of *faka-*. Where *faka
 
 | Pattern | Function | Example |
 |---|---|---|
-| *faka-* + noun | manner/likeness | *faka-Tonga*<br><span class="translation">Tongan, in the Tongan way</span> |
+| *faka-* + noun | manner/likeness (a common use) | *faka-Tonga*<br><span class="translation">Tongan, in the Tongan way</span> |
 | *faka-* + adjective/verb | causative (transitive) | *fakamohe*<br><span class="translation">to put to sleep</span> |
-| *faka-* + adjective/verb | causative reflexive (intransitive) | *fakataha*<br><span class="translation">to assemble</span> |
+| *faka-* + adjective/verb | causative reflexive (intransitive; not every intransitive *faka-* verb is reflexive) | *fakataha*<br><span class="translation">to assemble</span> |
 | *faka-* + time noun | temporal adverb | *faka'aho*<br><span class="translation">daily</span> |
-| *faka-e-* + noun | pertaining to one particular | *fakaekolo*<br><span class="translation">pertaining to this village</span> |
+| *faka-e-* + noun | pertaining to (narrower sense, often one particular) | *fakaekolo*<br><span class="translation">pertaining to one particular village, or to each individual village</span> |
 
 ---
 
@@ -153,24 +154,21 @@ The compound prefix *faka-e-* is a more specific version of *faka-*. Where *faka
 
 | Tongan | Type | English |
 |--------|------|---------|
-| *faka-Tonga* | adverb | in Tongan style |
-| *faka-Pālangi* | adverb | in European style |
+| *faka-Tonga* | adjective or adverb | in Tongan style |
+| *faka-Pālangi* | adjective or adverb | in European style |
 | *fakalelei* | verb | to fix, to make good |
-| *fakatotonu* | verb | to straighten, to correct |
+| *fakatotonu* | verb | to straighten |
 | *fakafo'ou* | verb | to renew |
-| *fakamamā* | verb | to lighten, to relieve |
 | *fakamālohi* | verb | to strengthen |
-| *fakamamafa* | verb | to make heavy, to emphasize |
-| *fakamama'o* | verb | to distance |
+| *fakamamafa* | verb | to emphasize |
+| *fakamama'o* | verb | to depart, to move oneself away; also (transitive) to put at a distance |
 | *faka'aho* | adverb | daily |
 | *fakauike* | adverb | weekly |
 | *fakamāhina* | adverb | monthly |
-| *fakamaheni* | adjective | familiar, accustomed |
-| *faka'atā* | verb | to make free, to open |
+| *faka'atā* | verb | to make free |
 | *uike* | noun | week |
 | *mama'o* | adjective | far, distant |
 | *mamafa* | adjective | heavy |
-| *mamā* | adjective | light (weight) |
 | *'atā* | adjective | free, clear |
 
 ---
@@ -199,9 +197,9 @@ The compound prefix *faka-e-* is a more specific version of *faka-*. Where *faka
 
 #### Exercise 3: Translate into Tongan
 
-1. I put my child to sleep.
+1. I put my child to sleep. (past)
 2. I pray daily.
-3. They have assembled in the school.
+3. They (three or more) have assembled in the school.
 4. Are you good at Tongan dance?
 5. He has straightened the mat.
 6. He came yearly.
@@ -233,7 +231,7 @@ The compound prefix *faka-e-* is a more specific version of *faka-*. Where *faka
 1. *faka-Tonga*. Tongan, in the Tongan way
 2. *fakamohe*. to put to sleep
 3. *faka'aho*. daily
-4. *fakatangata*. human, in a human manner
+4. *fakatangata*. human, in a human manner (or like a man)
 5. *fakalelei*. to mend, to make good
 6. *fakauike*. weekly
 7. *fakataha*. to assemble, to gather together
@@ -253,7 +251,7 @@ The compound prefix *faka-e-* is a more specific version of *faka-*. Where *faka
 1. *Na'á ku fakamohe 'eku tamasi'í.*
 2. *'Oku ou lotu faka'aho.*
 3. *Kuo nau fakataha 'i he fale akó.*
-4. *'Okú ke poto he haka faka-Tonga?*
+4. *'Okú ke poto he haka faka-Tongá?*
 5. *Kuó ne fakatotonu 'a e falá.*
 6. *Na'e ha'u fakata'u.*
 

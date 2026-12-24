@@ -45,7 +45,7 @@ const word = id => index.entries.find(entry => entry.id === id)
 const english = query => index.englishBySlug.get(englishSlug(query))
 
 const lessons = readLessons()
-const usedIn = new Map([['cw-0363', 14], ['cw-0364', 41], ['cw-0365', 38]])
+const usedIn = new Map([['cw-0363', 41], ['cw-0364', 41], ['cw-0365', 38]])
 
 test('all 20 land and weather meanings have direct results, precise links and distinct supporting works', () => {
   assert.equal(cases.length, 20)
@@ -55,7 +55,7 @@ test('all 20 land and weather meanings have direct results, precise links and di
     const number = usedIn.get(id)
     assert.deepEqual([row.display, row.english, row.partOfSpeech, row.examples], [form, gloss, pos, []], query)
     if (number) {
-      assert.deepEqual([row.kind, row.lesson.number, row.foundIn], ['course-word', number, query === 'sun' ? 'workbook' : null])
+      assert.deepEqual([row.kind, row.lesson.number, row.foundIn], ['course-word', number, null])
     } else {
       assert.deepEqual([row.kind, row.added.note, row.lesson], ['added', ADDED_WORD_LABEL, null])
     }
@@ -96,8 +96,8 @@ test('plain forms share an address while marked spellings and earlier meanings s
     assert.equal(english(q1).entries[0], word(first))
     assert.equal(english(q2).entries[0], word(second))
   }
-  for (const q of ['laʻā', "la'ā"]) assert.equal(ids(q)[0], 'cw-0363')
-  assert.equal(ids('lāʻā')[0], 'book-v0097')
+  // Since 2026-12-24 both are spelled laʻā: sunny from Lesson 4, the noun sun from Lesson 41.
+  for (const q of ['laʻā', "la'ā"]) assert.deepEqual(ids(q).slice(0, 2), ['book-v0097', 'cw-0363'])
   assert.deepEqual(ids('laʻalaʻā'), ['add-0139'])
   assert.deepEqual(ids('laalaa'), ['add-0139'])
   assert.deepEqual(ids('kakā'), ['add-0149', 'add-0148'])
@@ -119,15 +119,15 @@ test('the three alternate English lookups find the same senses and the same page
   assert.equal(search('bat').matches[1].wordHref, word('add-0150').path)
 })
 
-test('the sun credits its workbook, the moon and island credit the printed lesson, with no borrowed examples', () => {
+test('the sun, the moon and island credit the printed lesson, with no borrowed examples', () => {
   const sun = word('cw-0363')
-  assert.deepEqual([sun.foundIn, sun.lesson.href, sun.examples], ['workbook', '/lessons/14', []])
-  assert.equal(search('sun').matches[0].foundIn, 'workbook')
-  assert.ok(index.pages.every(p => p.sameLesson.every(group => group.words.every(link => link.path !== sun.path || group.lesson?.number !== 14))))
+  assert.deepEqual([sun.foundIn, sun.lesson.href, sun.examples], [null, '/lessons/41', []])
+  assert.equal(search('sun').matches[0].foundIn ?? null, null)
+  assert.match(lessons[41].split('\n')[35], /la'ā.*sun/)
   assert.match(lessons[41].split('\n')[92], /māhina.*moon/)
   assert.match(lessons[38].split('\n')[49], /motú\.\* May you all be happy on our little island\./)
   const pairs = drawExamples()
-  for (const [id, n] of [['book-v0097', 104], ['book-v0193', 169]]) {
+  for (const [id, n] of [['book-v0097', 104], ['book-v0193', 175]]) {
     const [example] = pairs[id]
     assert.deepEqual(pairs[id].map(pair => pair.line), [n])
     assert.equal('*' + example.tongan + '* ' + example.english, lessons[word(id).lesson.number].split('\n')[n - 1])
@@ -139,17 +139,17 @@ test('only the exact reviewed month question survives the new overlap with moon'
   const a = { ...word('book-v0193'), lesson: 11 }
   const b = { ...word('cw-0364'), lesson: 41 }
   const lines = lessons[11].split('\n')
-  const rule = { owner: a.id, meaning: 'month', other: b.id, otherMeaning: 'moon', lesson: 11, lines: { 169: lines[168] } }
+  const rule = { owner: a.id, meaning: 'month', other: b.id, otherMeaning: 'moon', lesson: 11, lines: { 175: lines[174] } }
   const saved = (overrides = {}, rows = [a, b], text = lines) => selectExamples({
     rows, lessons: { 11: text.join('\n') }, reviewedOverlaps: [{ ...rule, ...overrides }],
-  })[a.id]?.some(pair => pair.line === 169)
+  })[a.id]?.some(pair => pair.line === 175)
   assert.ok(saved())
   for (const changes of [{ meaning: '' }, { otherMeaning: '' }, { other: 'absent' }, { lesson: 0 }, { lines: {} }]) {
     assert.ok(!saved(changes))
   }
   assert.ok(!saved({}, [a, b, { ...b, id: 'extra' }]))
   const changed = [...lines]
-  changed[168] = lines[168].replace('* ', '*  ')
-  assert.notEqual(changed[168], lines[168])
+  changed[174] = lines[174].replace('* ', '*  ')
+  assert.notEqual(changed[174], lines[174])
   assert.ok(!saved({}, [a, b], changed))
 })

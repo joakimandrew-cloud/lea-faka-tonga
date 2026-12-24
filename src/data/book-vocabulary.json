@@ -1,7 +1,7 @@
 [
   {
     "id": "book-v0001",
-    "tongan": "'aho ni",
+    "tongan": "'ahó ni",
     "english": "today",
     "part_of_speech": "time phrase",
     "category": "adverbs",
@@ -38,7 +38,7 @@
   {
     "id": "book-v0004",
     "tongan": "afi",
-    "english": "fire",
+    "english": "fire (a rather impolite word)",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "supplemental",
@@ -50,7 +50,7 @@
   {
     "id": "book-v0005",
     "tongan": "akonaki",
-    "english": "teach",
+    "english": "teach (esp. morals and religion)",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "supplemental",
@@ -170,7 +170,7 @@
   {
     "id": "book-v0015",
     "tongan": "husepāniti",
-    "english": "husband",
+    "english": "husband (respectful word)",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "supplemental",
@@ -277,7 +277,7 @@
   },
   {
     "id": "book-v0024",
-    "tongan": "louulu",
+    "tongan": "lou'ulu",
     "english": "hair (of head)",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -313,7 +313,7 @@
   },
   {
     "id": "book-v0027",
-    "tongan": "masima",
+    "tongan": "māsima",
     "english": "salt",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -374,7 +374,7 @@
   {
     "id": "book-v0032",
     "tongan": "ngutu",
-    "english": "mouth, lips",
+    "english": "mouth",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "supplemental",
@@ -469,7 +469,7 @@
   },
   {
     "id": "book-v0040",
-    "tongan": "tā'o",
+    "tongan": "ta'o",
     "english": "cook, bake",
     "part_of_speech": "verb",
     "category": "verbs",
@@ -505,7 +505,7 @@
   },
   {
     "id": "book-v0043",
-    "tongan": "taimi ni",
+    "tongan": "taimí ni",
     "english": "now",
     "part_of_speech": "time phrase",
     "category": "adverbs",
@@ -566,7 +566,7 @@
   {
     "id": "book-v0048",
     "tongan": "uaifi",
-    "english": "wife",
+    "english": "wife (respectful word)",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "supplemental",
@@ -770,7 +770,7 @@
   {
     "id": "book-v0065",
     "tongan": "kuo",
-    "english": "marks a completed action",
+    "english": "marks that something has happened, and usually that the situation is now different",
     "part_of_speech": "perfect tense marker",
     "category": "grammar",
     "notes": "",
@@ -794,7 +794,7 @@
   {
     "id": "book-v0067",
     "tongan": "ō",
-    "english": "go (plural of 'alu)",
+    "english": "go (plural of 'alu, for two or more people)",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -1034,7 +1034,7 @@
   {
     "id": "book-v0087",
     "tongan": "he",
-    "english": "the (before time phrases)",
+    "english": "the (after 'i, ki, mei and 'e)",
     "part_of_speech": "definite article (preview)",
     "category": "grammar",
     "notes": "Also in Ch 26",
@@ -1094,7 +1094,7 @@
   {
     "id": "book-v0092",
     "tongan": "'anenai",
-    "english": "a while ago",
+    "english": "a short time ago",
     "part_of_speech": "time word",
     "category": "adverbs",
     "notes": "",
@@ -1118,7 +1118,7 @@
   {
     "id": "book-v0094",
     "tongan": "'apō",
-    "english": "tonight",
+    "english": "tonight (said during the day)",
     "part_of_speech": "time word",
     "category": "adverbs",
     "notes": "",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "book-v0097",
-    "tongan": "lā'ā",
+    "tongan": "la'ā",
     "english": "sunny",
     "part_of_speech": "adjective",
     "category": "adjectives",
@@ -1262,8 +1262,8 @@
   {
     "id": "book-v0106",
     "tongan": "'a",
-    "english": "marks the object",
-    "part_of_speech": "object marker (preview)",
+    "english": "marks the object, or the subject when the verb has no object",
+    "part_of_speech": "object and subject marker (preview)",
     "category": "grammar",
     "notes": "Also in Ch 15",
     "source": "book",
@@ -1298,7 +1298,7 @@
   {
     "id": "book-v0109",
     "tongan": "ange",
-    "english": "(adds politeness)",
+    "english": "toward him, her or them; (adds politeness)",
     "part_of_speech": "directional particle (deference)",
     "category": "grammar",
     "notes": "Also in Ch 27",
@@ -1454,7 +1454,7 @@
   {
     "id": "book-v0122",
     "tongan": "hē",
-    "english": "over there",
+    "english": "over there, or wherever the speaker points (near or far)",
     "part_of_speech": "demonstrative (place)",
     "category": "grammar",
     "notes": "",
@@ -1562,7 +1562,7 @@
   {
     "id": "book-v0131",
     "tongan": "siasi",
-    "english": "church",
+    "english": "church (the organization and its people)",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "Also in Ch 11",
@@ -1623,7 +1623,7 @@
     "id": "book-v0136",
     "tongan": "ai",
     "english": "there, it (replaces noun after preposition)",
-    "part_of_speech": "noun particle",
+    "part_of_speech": "noun substitute",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -1634,7 +1634,7 @@
   {
     "id": "book-v0137",
     "tongan": "hā",
-    "english": "by what means, how",
+    "english": "by what means, how (after a verb of travel)",
     "part_of_speech": "question word",
     "category": "grammar",
     "notes": "",
@@ -1801,7 +1801,7 @@
   },
   {
     "id": "book-v0151",
-    "tongan": "pasī",
+    "tongan": "pasi",
     "english": "bus",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -1946,7 +1946,7 @@
   {
     "id": "book-v0163",
     "tongan": "'e",
-    "english": "will",
+    "english": "marks the future (when no pronoun follows)",
     "part_of_speech": "future tense marker (before non-pronouns)",
     "category": "grammar",
     "notes": "Also in Ch 14; also in Ch 20",
@@ -1958,7 +1958,7 @@
   {
     "id": "book-v0164",
     "tongan": "na'e",
-    "english": "was, did",
+    "english": "marks the past (when no pronoun follows)",
     "part_of_speech": "past tense marker (before non-pronouns)",
     "category": "grammar",
     "notes": "",
@@ -1994,8 +1994,8 @@
   {
     "id": "book-v0167",
     "tongan": "matangi",
-    "english": "windy",
-    "part_of_speech": "adjective",
+    "english": "be windy",
+    "part_of_speech": "verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -2185,7 +2185,7 @@
   },
   {
     "id": "book-v0183",
-    "tongan": "fīha",
+    "tongan": "fiha",
     "english": "how many, at what time",
     "part_of_speech": "question word",
     "category": "grammar",
@@ -2318,7 +2318,7 @@
   {
     "id": "book-v0194",
     "tongan": "tau mai",
-    "english": "arrive",
+    "english": "arrive (esp. by sea or air)",
     "part_of_speech": "verb phrase",
     "category": "verbs",
     "notes": "",
@@ -2354,7 +2354,7 @@
   {
     "id": "book-v0197",
     "tongan": "'ena",
-    "english": "that (near you)",
+    "english": "that (near you, or where you are looking)",
     "part_of_speech": "demonstrative",
     "category": "grammar",
     "notes": "Also in Ch 17",
@@ -2378,7 +2378,7 @@
   {
     "id": "book-v0199",
     "tongan": "ē",
-    "english": "that (over there, general)",
+    "english": "that (or this): over there, or wherever the speaker points, near or far",
     "part_of_speech": "demonstrative",
     "category": "grammar",
     "notes": "",
@@ -2390,7 +2390,7 @@
   {
     "id": "book-v0200",
     "tongan": "ko",
-    "english": "marks identity (it is, this is)",
+    "english": "marks identity (it is)",
     "part_of_speech": "identification marker",
     "category": "grammar",
     "notes": "",
@@ -2426,7 +2426,7 @@
   {
     "id": "book-v0203",
     "tongan": "ko'ena",
-    "english": "there it is (near you)",
+    "english": "there it is (near you, or where you are looking)",
     "part_of_speech": "fixed demonstrative phrase",
     "category": "grammar",
     "notes": "",
@@ -2534,7 +2534,7 @@
   {
     "id": "book-v0212",
     "tongan": "ā",
-    "english": "softens commands, adds warmth",
+    "english": "makes a command more polite or more emphatic, by tone",
     "part_of_speech": "tonal adverb",
     "category": "grammar",
     "notes": "",
@@ -2594,7 +2594,7 @@
   {
     "id": "book-v0217",
     "tongan": "mālō",
-    "english": "congratulations, worthy of praise",
+    "english": "congratulations, worthy of praise; thank you",
     "part_of_speech": "greeting word",
     "category": "nouns",
     "notes": "",
@@ -2762,8 +2762,8 @@
   {
     "id": "book-v0235",
     "tongan": "lālanga",
-    "english": "weave",
-    "part_of_speech": "verb",
+    "english": "weaving",
+    "part_of_speech": "noun",
     "category": "verbs",
     "notes": "",
     "source": "book",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "book-v0237",
-    "tongan": "manioke",
+    "tongan": "mānioke",
     "english": "cassava",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -3110,7 +3110,7 @@
   {
     "id": "book-v0266",
     "tongan": "toko",
-    "english": "precedes number when counting people",
+    "english": "usually precedes the number when counting people or living animals",
     "part_of_speech": "people counter",
     "category": "grammar",
     "notes": "",
@@ -3134,7 +3134,7 @@
   {
     "id": "book-v0268",
     "tongan": "afe",
-    "english": "one thousand",
+    "english": "thousand (one thousand = taha afe)",
     "part_of_speech": "number",
     "category": "numbers",
     "notes": "",
@@ -3182,7 +3182,7 @@
   {
     "id": "book-v0272",
     "tongan": "fo'i",
-    "english": "piece, individual item",
+    "english": "single, individual item",
     "part_of_speech": "classifier",
     "category": "numbers",
     "notes": "",
@@ -3301,7 +3301,7 @@
   },
   {
     "id": "book-v0282",
-    "tongan": "seniti",
+    "tongan": "sēniti",
     "english": "cent",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -3325,7 +3325,7 @@
   },
   {
     "id": "book-v0284",
-    "tongan": "sotē",
+    "tongan": "sote",
     "english": "shirt",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -3338,7 +3338,7 @@
   {
     "id": "book-v0285",
     "tongan": "taimi",
-    "english": "time, clock",
+    "english": "time",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "",
@@ -3374,7 +3374,7 @@
   {
     "id": "book-v0288",
     "tongan": "tokolahi",
-    "english": "many (people)",
+    "english": "many (people or living animals)",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "",
@@ -3386,7 +3386,7 @@
   {
     "id": "book-v0289",
     "tongan": "tokosi'i",
-    "english": "few (people)",
+    "english": "few (people or living animals)",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "",
@@ -3494,7 +3494,7 @@
   {
     "id": "book-v0298",
     "tongan": "kakau",
-    "english": "swim",
+    "english": "swim (of people, ducks and the like; of fish, lele)",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -3506,7 +3506,7 @@
   {
     "id": "book-v0299",
     "tongan": "sai'ia",
-    "english": "like, be pleased with",
+    "english": "like",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -3626,8 +3626,8 @@
   {
     "id": "book-v0310",
     "tongan": "'oua na'a",
-    "english": "should not (emphatic)",
-    "part_of_speech": "emphatic prohibition",
+    "english": "should not (with 'oku totonu ke); don't (polite, less abrupt)",
+    "part_of_speech": "prohibition word (polite, less abrupt)",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -3639,7 +3639,7 @@
     "id": "book-v0311",
     "tongan": "pau",
     "english": "certain, must (kuo pau ke)",
-    "part_of_speech": "stative (in obligation)",
+    "part_of_speech": "adjective (in obligation)",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -3650,8 +3650,8 @@
   {
     "id": "book-v0312",
     "tongan": "totonu",
-    "english": "correct, should ('oku totonu ke)",
-    "part_of_speech": "stative (in obligation)",
+    "english": "right, proper (but a right answer is tonu); should ('oku totonu ke)",
+    "part_of_speech": "adjective (in obligation)",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -3674,7 +3674,7 @@
   {
     "id": "book-v0314",
     "tongan": "ka",
-    "english": "but (before tense markers, pronouns, prepositions)",
+    "english": "but, while (before tense markers, pronouns, most prepositions)",
     "part_of_speech": "conjunction",
     "category": "grammar",
     "notes": "Also in Ch 47",
@@ -3734,7 +3734,7 @@
   {
     "id": "book-v0319",
     "tongan": "'ū",
-    "english": "the (plural, small group)",
+    "english": "marks plural (things, a smaller number)",
     "part_of_speech": "plural marker",
     "category": "grammar",
     "notes": "",
@@ -3746,7 +3746,7 @@
   {
     "id": "book-v0320",
     "tongan": "fanga",
-    "english": "the (plural, animals)",
+    "english": "marks plural (animals)",
     "part_of_speech": "plural marker",
     "category": "grammar",
     "notes": "",
@@ -3770,7 +3770,7 @@
   {
     "id": "book-v0322",
     "tongan": "ngaahi",
-    "english": "the (plural, general)",
+    "english": "marks plural (general)",
     "part_of_speech": "plural marker",
     "category": "grammar",
     "notes": "",
@@ -3782,7 +3782,7 @@
   {
     "id": "book-v0323",
     "tongan": "ongo",
-    "english": "the two, both",
+    "english": "marks dual (two)",
     "part_of_speech": "dual marker",
     "category": "grammar",
     "notes": "",
@@ -3806,7 +3806,7 @@
   {
     "id": "book-v0325",
     "tongan": "fafine",
-    "english": "women (plural of fefine)",
+    "english": "two women (dual of fefine); in courteous speech also women",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "",
@@ -3818,7 +3818,7 @@
   {
     "id": "book-v0326",
     "tongan": "faifekau",
-    "english": "minister",
+    "english": "minister (of religion)",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "",
@@ -3842,7 +3842,7 @@
   {
     "id": "book-v0328",
     "tongan": "iiki",
-    "english": "small (plural of si'i)",
+    "english": "small (dual or plural of si'i)",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "",
@@ -3854,7 +3854,7 @@
   {
     "id": "book-v0329",
     "tongan": "lalahi",
-    "english": "big (plural of lahi)",
+    "english": "big (dual or plural of lahi)",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "",
@@ -3866,7 +3866,7 @@
   {
     "id": "book-v0330",
     "tongan": "lōloa",
-    "english": "long, tall",
+    "english": "long; tall (of people and posts)",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "",
@@ -3878,7 +3878,7 @@
   {
     "id": "book-v0331",
     "tongan": "nonofo",
-    "english": "live together (plural of nofo)",
+    "english": "live together (dual or plural of nofo)",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -4058,8 +4058,8 @@
   {
     "id": "book-v0346",
     "tongan": "'āsili",
-    "english": "more so, increasingly",
-    "part_of_speech": "adverb",
+    "english": "all the more, still greater",
+    "part_of_speech": "verb",
     "category": "adverbs",
     "notes": "",
     "source": "book",
@@ -4070,7 +4070,7 @@
   {
     "id": "book-v0347",
     "tongan": "kehekehe",
-    "english": "different",
+    "english": "different from one another, various",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "Also in Ch 50",
@@ -4094,7 +4094,7 @@
   {
     "id": "book-v0349",
     "tongan": "laka 'i",
-    "english": "surpass, exceed",
+    "english": "go past; sometimes surpass, exceed",
     "part_of_speech": "verb phrase",
     "category": "verbs",
     "notes": "",
@@ -4105,7 +4105,7 @@
   },
   {
     "id": "book-v0350",
-    "tongan": "matu'aki",
+    "tongan": "mātu'aki",
     "english": "extremely, absolutely",
     "part_of_speech": "adverb",
     "category": "adverbs",
@@ -4131,7 +4131,7 @@
     "id": "book-v0352",
     "tongan": "tautefito ki",
     "english": "especially, particularly",
-    "part_of_speech": "adverb phrase",
+    "part_of_speech": "verb phrase",
     "category": "adverbs",
     "notes": "",
     "source": "book",
@@ -4214,7 +4214,7 @@
   {
     "id": "book-v0359",
     "tongan": "fā'ele",
-    "english": "be born",
+    "english": "give birth",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "book-v0364",
-    "tongan": "li",
+    "tongan": "lī",
     "english": "throw",
     "part_of_speech": "verb",
     "category": "verbs",
@@ -4286,7 +4286,7 @@
   {
     "id": "book-v0365",
     "tongan": "mamahi",
-    "english": "be in pain",
+    "english": "be in pain; be sad, upset",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -4418,7 +4418,7 @@
   {
     "id": "book-v0376",
     "tongan": "'o kapau",
-    "english": "if (when condition comes second)",
+    "english": "if (usual when the condition comes second)",
     "part_of_speech": "conjunction phrase",
     "category": "grammar",
     "notes": "",
@@ -4429,9 +4429,9 @@
   },
   {
     "id": "book-v0377",
-    "tongan": "hilí",
+    "tongan": "hili",
     "english": "after",
-    "part_of_speech": "conjunction",
+    "part_of_speech": "used like a preposition",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -4479,7 +4479,7 @@
     "id": "book-v0381",
     "tongan": "'ilonga",
     "english": "whoever, whatever, whichever",
-    "part_of_speech": "pronoun",
+    "part_of_speech": "adjective, used like \"-ever\"",
     "category": "nouns",
     "notes": "",
     "source": "book",
@@ -4514,7 +4514,7 @@
   {
     "id": "book-v0384",
     "tongan": "'i ai",
-    "english": "there is, there are (with tense marker)",
+    "english": "there is, there are (with any tense marker)",
     "part_of_speech": "existential marker",
     "category": "grammar",
     "notes": "",
@@ -4525,7 +4525,7 @@
   },
   {
     "id": "book-v0385",
-    "tongan": "'oku 'iai",
+    "tongan": "'oku 'i ai",
     "english": "there is/are",
     "part_of_speech": "existential phrase",
     "category": "grammar",
@@ -4539,7 +4539,7 @@
     "id": "book-v0386",
     "tongan": "lahi",
     "english": "many, much",
-    "part_of_speech": "quantifier (in existentials)",
+    "part_of_speech": "quantifier",
     "category": "grammar",
     "notes": "Also vocabulary in Ch 3",
     "source": "book",
@@ -4549,7 +4549,7 @@
   },
   {
     "id": "book-v0387",
-    "tongan": "na'e 'iai",
+    "tongan": "na'e 'i ai",
     "english": "there was/were",
     "part_of_speech": "existential phrase (past)",
     "category": "grammar",
@@ -4563,7 +4563,7 @@
     "id": "book-v0388",
     "tongan": "si'i",
     "english": "few, little",
-    "part_of_speech": "quantifier (in existentials)",
+    "part_of_speech": "quantifier",
     "category": "grammar",
     "notes": "Also vocabulary in Ch 16; also in Ch 52",
     "source": "book",
@@ -4621,7 +4621,7 @@
   },
   {
     "id": "book-v0393",
-    "tongan": "palopalema",
+    "tongan": "palōpalema",
     "english": "problem",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -4659,7 +4659,7 @@
     "id": "book-v0396",
     "tongan": "faka-Pālangi",
     "english": "in European style",
-    "part_of_speech": "adverb",
+    "part_of_speech": "adjective or adverb",
     "category": "adverbs",
     "notes": "",
     "source": "book",
@@ -4671,7 +4671,7 @@
     "id": "book-v0397",
     "tongan": "faka-Tonga",
     "english": "in Tongan style",
-    "part_of_speech": "adverb",
+    "part_of_speech": "adjective or adverb",
     "category": "adverbs",
     "notes": "",
     "source": "book",
@@ -4694,7 +4694,7 @@
   {
     "id": "book-v0399",
     "tongan": "faka'atā",
-    "english": "to make free, to open",
+    "english": "to make free",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -4730,8 +4730,8 @@
   {
     "id": "book-v0402",
     "tongan": "fakamaheni",
-    "english": "familiar, accustomed",
-    "part_of_speech": "adjective",
+    "english": "accustom, familiarize",
+    "part_of_speech": "verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -4765,7 +4765,7 @@
   },
   {
     "id": "book-v0405",
-    "tongan": "fakamamā",
+    "tongan": "fakama'ama'a",
     "english": "to lighten, to relieve",
     "part_of_speech": "verb",
     "category": "verbs",
@@ -4778,7 +4778,7 @@
   {
     "id": "book-v0406",
     "tongan": "fakamama'o",
-    "english": "to distance",
+    "english": "to depart, to move oneself away; to distance",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -4790,7 +4790,7 @@
   {
     "id": "book-v0407",
     "tongan": "fakamamafa",
-    "english": "to make heavy, to emphasize",
+    "english": "to emphasize",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -4802,7 +4802,7 @@
   {
     "id": "book-v0408",
     "tongan": "fakatotonu",
-    "english": "to straighten, to correct",
+    "english": "to straighten",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "book-v0410",
-    "tongan": "mamā",
+    "tongan": "ma'ama'a",
     "english": "light (weight)",
     "part_of_speech": "adjective",
     "category": "adjectives",
@@ -4874,7 +4874,7 @@
   {
     "id": "book-v0414",
     "tongan": "-'aki",
-    "english": "to use as, to treat as",
+    "english": "(on a noun) to use as, to treat as; (on some verbs) with, about",
     "part_of_speech": "suffix",
     "category": "grammar",
     "notes": "",
@@ -4886,7 +4886,7 @@
   {
     "id": "book-v0415",
     "tongan": "-'i",
-    "english": "makes verb transitive",
+    "english": "makes a verb transitive; on a verb already transitive, stresses completion",
     "part_of_speech": "transitive suffix",
     "category": "grammar",
     "notes": "Also in Ch 48",
@@ -4958,7 +4958,7 @@
   {
     "id": "book-v0421",
     "tongan": "langa'i",
-    "english": "build (transitive)",
+    "english": "raise, bring up (a subject)",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -4993,8 +4993,8 @@
   },
   {
     "id": "book-v0424",
-    "tongan": "matā",
-    "english": "watch, observe",
+    "tongan": "mātā",
+    "english": "look at, especially with respect or reverence",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -5041,7 +5041,7 @@
   },
   {
     "id": "book-v0428",
-    "tongan": "sipinga",
+    "tongan": "sīpinga",
     "english": "pattern, model",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -5066,7 +5066,7 @@
   {
     "id": "book-v0430",
     "tongan": "tokoni'i",
-    "english": "help (transitive, specific person)",
+    "english": "help (transitive)",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -5103,7 +5103,7 @@
     "id": "book-v0433",
     "tongan": "pehē",
     "english": "say, think; thus",
-    "part_of_speech": "verb/adverb",
+    "part_of_speech": "verb/adjective/adverb",
     "category": "grammar",
     "notes": "Also in Ch 39",
     "source": "book",
@@ -5114,7 +5114,7 @@
   {
     "id": "book-v0434",
     "tongan": "pehe'i",
-    "english": "say to, do thus to",
+    "english": "do in this way, treat in this way",
     "part_of_speech": "transitive form of pehē",
     "category": "grammar",
     "notes": "",
@@ -5174,7 +5174,7 @@
   {
     "id": "book-v0439",
     "tongan": "fakapapau",
-    "english": "confirm, make certain",
+    "english": "decide, make up one's mind",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -5209,7 +5209,7 @@
   },
   {
     "id": "book-v0442",
-    "tongan": "angé",
+    "tongan": "ange",
     "english": "more (comparative)",
     "part_of_speech": "postposed comparative",
     "category": "grammar",
@@ -5222,7 +5222,7 @@
   {
     "id": "book-v0443",
     "tongan": "fu'u",
-    "english": "very big; a ... tree",
+    "english": "big (before a noun); very, too (before an adjective); a ... tree (before a plant name)",
     "part_of_speech": "preposed intensifier / tree classifier",
     "category": "grammar",
     "notes": "",
@@ -5245,7 +5245,7 @@
   },
   {
     "id": "book-v0445",
-    "tongan": "tahá",
+    "tongan": "taha",
     "english": "most (superlative)",
     "part_of_speech": "postposed superlative",
     "category": "grammar",
@@ -5414,7 +5414,7 @@
   {
     "id": "book-v0459",
     "tongan": "loto kovi",
-    "english": "malicious",
+    "english": "malicious, ill-disposed",
     "part_of_speech": "compound (loto)",
     "category": "adjectives",
     "notes": "",
@@ -5426,7 +5426,7 @@
   {
     "id": "book-v0460",
     "tongan": "loto lahi",
-    "english": "brave, eager",
+    "english": "brave, bold, eager",
     "part_of_speech": "compound (loto)",
     "category": "adjectives",
     "notes": "",
@@ -5522,7 +5522,7 @@
   {
     "id": "book-v0468",
     "tongan": "tupenu",
-    "english": "waist-cloth, lava-lava",
+    "english": "cloth; waist-cloth, lava-lava",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "",
@@ -5582,7 +5582,7 @@
   {
     "id": "book-v0473",
     "tongan": "'ofa ke",
-    "english": "may, I hope that",
+    "english": "may",
     "part_of_speech": "optative phrase",
     "category": "grammar",
     "notes": "",
@@ -5631,7 +5631,7 @@
     "id": "book-v0477",
     "tongan": "telia",
     "english": "for the sake of, out of respect for",
-    "part_of_speech": "preposition",
+    "part_of_speech": "used like a preposition",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -5642,8 +5642,8 @@
   {
     "id": "book-v0478",
     "tongan": "telia na'a",
-    "english": "lest (stronger)",
-    "part_of_speech": "emphatic warning",
+    "english": "lest (same as na'a)",
+    "part_of_speech": "warning phrase",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -5701,7 +5701,7 @@
   },
   {
     "id": "book-v0483",
-    "tongan": "siví",
+    "tongan": "sivi",
     "english": "exam, test",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -5726,7 +5726,7 @@
   {
     "id": "book-v0485",
     "tongan": "tauange",
-    "english": "may (formal)",
+    "english": "may (more hortative)",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -5739,7 +5739,7 @@
     "id": "book-v0486",
     "tongan": "tokaange",
     "english": "undoubtedly",
-    "part_of_speech": "adverb",
+    "part_of_speech": "word of prediction",
     "category": "adverbs",
     "notes": "",
     "source": "book",
@@ -5761,8 +5761,8 @@
   },
   {
     "id": "book-v0488",
-    "tongan": "kae'uma'a",
-    "english": "not to mention, let alone",
+    "tongan": "kae 'uma'ā",
+    "english": "and also, not to mention",
     "part_of_speech": "conjunction",
     "category": "grammar",
     "notes": "",
@@ -5774,7 +5774,7 @@
   {
     "id": "book-v0489",
     "tongan": "na'a mo",
-    "english": "even",
+    "english": "even (at the beginning of a sentence)",
     "part_of_speech": "emphatic phrase",
     "category": "grammar",
     "notes": "",
@@ -5821,7 +5821,7 @@
   },
   {
     "id": "book-v0493",
-    "tongan": "maketi",
+    "tongan": "māketi",
     "english": "market",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -5930,7 +5930,7 @@
   {
     "id": "book-v0502",
     "tongan": "ve'e",
-    "english": "beside, at the foot of",
+    "english": "beside",
     "part_of_speech": "spatial noun",
     "category": "grammar",
     "notes": "",
@@ -5965,7 +5965,7 @@
   },
   {
     "id": "book-v0505",
-    "tongan": "matatahi",
+    "tongan": "matātahi",
     "english": "beach",
     "part_of_speech": "noun",
     "category": "nouns",
@@ -5990,7 +5990,7 @@
   {
     "id": "book-v0507",
     "tongan": "puha",
-    "english": "box, chest",
+    "english": "box",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "",
@@ -6051,7 +6051,7 @@
     "id": "book-v0512",
     "tongan": "ngali",
     "english": "to seem, to look like",
-    "part_of_speech": "particle",
+    "part_of_speech": "verb; preposed modifier",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -6063,7 +6063,7 @@
     "id": "book-v0513",
     "tongan": "ngalingali",
     "english": "to seem (tentative, extended form)",
-    "part_of_speech": "particle",
+    "part_of_speech": "verb; preposed modifier",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -6135,7 +6135,7 @@
     "id": "book-v0519",
     "tongan": "talu",
     "english": "since, ever since",
-    "part_of_speech": "conjunction",
+    "part_of_speech": "works like a preposition",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -6277,7 +6277,7 @@
   },
   {
     "id": "book-v0531",
-    "tongan": "Sepitema",
+    "tongan": "Sēpitema",
     "english": "September",
     "part_of_speech": "month name",
     "category": "nouns",
@@ -6339,7 +6339,7 @@
     "id": "book-v0536",
     "tongan": "koloto",
     "english": "not at all (surprise/disappointment)",
-    "part_of_speech": "adverb",
+    "part_of_speech": "negative expression",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -6421,7 +6421,7 @@
   },
   {
     "id": "book-v0543",
-    "tongan": "ta'efiemālie",
+    "tongan": "ta'e fiemālie",
     "english": "uncomfortable, dissatisfied",
     "part_of_speech": "adjective",
     "category": "adjectives",
@@ -6434,7 +6434,7 @@
   {
     "id": "book-v0544",
     "tongan": "ta'etotonu",
-    "english": "unjust, incorrect",
+    "english": "unjust, wrong",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "",
@@ -6506,7 +6506,7 @@
   {
     "id": "book-v0550",
     "tongan": "tanu",
-    "english": "plant, bury",
+    "english": "bury",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -6542,7 +6542,7 @@
   {
     "id": "book-v0553",
     "tongan": "toafa",
-    "english": "wilderness, bush",
+    "english": "wilderness; uncultivated land without trees or bushes",
     "part_of_speech": "noun (quasi-local)",
     "category": "nouns",
     "notes": "",
@@ -6566,7 +6566,7 @@
   {
     "id": "book-v0555",
     "tongan": "ka ne",
-    "english": "if ... had (counterfactual)",
+    "english": "if ... were, if ... had (counterfactual)",
     "part_of_speech": "past conditional form",
     "category": "grammar",
     "notes": "",
@@ -6662,7 +6662,7 @@
   {
     "id": "book-v0563",
     "tongan": "-nga",
-    "english": "result or product (not place)",
+    "english": "thing (not place)",
     "part_of_speech": "suffix",
     "category": "grammar",
     "notes": "",
@@ -6722,7 +6722,7 @@
   {
     "id": "book-v0568",
     "tongan": "ākonga",
-    "english": "student, pupil",
+    "english": "disciple",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "",
@@ -6747,7 +6747,7 @@
     "id": "book-v0570",
     "tongan": "halaia",
     "english": "guilty",
-    "part_of_speech": "adjective",
+    "part_of_speech": "intransitive verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -6759,7 +6759,7 @@
     "id": "book-v0571",
     "tongan": "ilifia",
     "english": "afraid",
-    "part_of_speech": "adjective",
+    "part_of_speech": "intransitive verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -6782,8 +6782,8 @@
   {
     "id": "book-v0573",
     "tongan": "mamahi'ia",
-    "english": "in pain, aggrieved",
-    "part_of_speech": "adjective",
+    "english": "in pain",
+    "part_of_speech": "intransitive verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -6854,8 +6854,8 @@
   {
     "id": "book-v0579",
     "tongan": "tonuhia",
-    "english": "justified, righteous",
-    "part_of_speech": "adjective",
+    "english": "innocent, not guilty",
+    "part_of_speech": "intransitive verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -6926,7 +6926,7 @@
   {
     "id": "book-v0585",
     "tongan": "ma-",
-    "english": "able to be (discovered by trial)",
+    "english": "able to do (discovered by trial)",
     "part_of_speech": "prefix (potential)",
     "category": "grammar",
     "notes": "",
@@ -7022,7 +7022,7 @@
   {
     "id": "book-v0593",
     "tongan": "fetongi",
-    "english": "exchange, take turns",
+    "english": "replace, take the place of",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -7058,7 +7058,7 @@
   {
     "id": "book-v0596",
     "tongan": "kaungāme'a",
-    "english": "companion, friend",
+    "english": "associate, companion",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "",
@@ -7081,8 +7081,8 @@
   },
   {
     "id": "book-v0598",
-    "tongan": "mafai",
-    "english": "be able to be done",
+    "tongan": "mafua",
+    "english": "be able to carry",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -7119,7 +7119,7 @@
     "id": "book-v0601",
     "tongan": "māvae",
     "english": "separated",
-    "part_of_speech": "adjective",
+    "part_of_speech": "verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -7143,7 +7143,7 @@
     "id": "book-v0603",
     "tongan": "movete",
     "english": "fallen apart",
-    "part_of_speech": "adjective",
+    "part_of_speech": "verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -7166,7 +7166,7 @@
   {
     "id": "book-v0605",
     "tongan": "fakaalaala",
-    "english": "be alert, be cautious",
+    "english": "be careful, be cautious",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -7178,7 +7178,7 @@
   {
     "id": "book-v0606",
     "tongan": "fakama'uma'u",
-    "english": "be moderate, be restrained",
+    "english": "restrain oneself",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -7190,8 +7190,8 @@
   {
     "id": "book-v0607",
     "tongan": "fakapotopoto",
-    "english": "be careful, be wise",
-    "part_of_speech": "verb",
+    "english": "sensible, wise",
+    "part_of_speech": "adjective",
     "category": "verbs",
     "notes": "",
     "source": "book",
@@ -7214,7 +7214,7 @@
   {
     "id": "book-v0609",
     "tongan": "fifili",
-    "english": "hesitate, be uncertain",
+    "english": "ponder, wonder (whether)",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -7238,7 +7238,7 @@
   {
     "id": "book-v0611",
     "tongan": "mamata",
-    "english": "look at, watch",
+    "english": "look at (with ki or 'i), watch",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -7262,8 +7262,8 @@
   {
     "id": "book-v0613",
     "tongan": "mu'omu'a",
-    "english": "early, in good time",
-    "part_of_speech": "adjective",
+    "english": "be or go in front",
+    "part_of_speech": "verb",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -7286,7 +7286,7 @@
   {
     "id": "book-v0615",
     "tongan": "tataki",
-    "english": "lead, guide",
+    "english": "guide",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -7310,7 +7310,7 @@
   {
     "id": "book-v0617",
     "tongan": "vakavakai",
-    "english": "investigate",
+    "english": "keep on looking",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "",
@@ -7322,8 +7322,8 @@
   {
     "id": "book-v0618",
     "tongan": "valevale",
-    "english": "confused, foolish",
-    "part_of_speech": "adjective",
+    "english": "baby; not yet able to think for itself",
+    "part_of_speech": "noun, adjective",
     "category": "adjectives",
     "notes": "",
     "source": "book",
@@ -7346,8 +7346,8 @@
   {
     "id": "book-v0620",
     "tongan": "ta'esiokita",
-    "english": "be unselfish",
-    "part_of_speech": "verb",
+    "english": "unselfish",
+    "part_of_speech": "adjective",
     "category": "verbs",
     "notes": "",
     "source": "book",
@@ -7358,7 +7358,7 @@
   {
     "id": "book-v0621",
     "tongan": "pango",
-    "english": "pity, pitiable",
+    "english": "a pity; regrettable, unfortunate (of things)",
     "part_of_speech": "noun/adjective",
     "category": "nouns",
     "notes": "",
@@ -7370,7 +7370,7 @@
   {
     "id": "book-v0622",
     "tongan": "faka'ofo'ofa",
-    "english": "beautiful, admirable",
+    "english": "beautiful, lovely",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "",
@@ -7393,15 +7393,15 @@
   },
   {
     "id": "book-v0636",
-    "tongan": "kuki",
-    "english": "cook",
+    "tongan": "fei'umu",
+    "english": "prepare food in an earth oven, cook",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "supplemental (Phase M/M3)",
     "source": "book",
     "audio": null,
     "tier": 1,
-    "chapter": 19
+    "chapter": 30
   },
   {
     "id": "book-v0637",
@@ -7418,8 +7418,8 @@
   {
     "id": "book-v0638",
     "tongan": "fa'iteliha",
-    "english": "as one pleases, at will",
-    "part_of_speech": "adverb",
+    "english": "do as one pleases, decide for oneself",
+    "part_of_speech": "verb",
     "category": "adverbs",
     "notes": "supplemental (Phase M/M3)",
     "source": "book",
@@ -7526,7 +7526,7 @@
   {
     "id": "book-v0647",
     "tongan": "ongoongo",
-    "english": "news, announcement",
+    "english": "news, report",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "supplemental (Phase M/M3)",
@@ -7610,8 +7610,8 @@
   {
     "id": "book-v0654",
     "tongan": "ta'ofi",
-    "english": "a brake; to hinder, to stop",
-    "part_of_speech": "noun/verb",
+    "english": "to hinder, to stop",
+    "part_of_speech": "verb",
     "category": "nouns",
     "notes": "supplemental (Phase M/M3)",
     "source": "book",
@@ -7622,7 +7622,7 @@
   {
     "id": "book-v0655",
     "tongan": "tunu",
-    "english": "to roast, to grill",
+    "english": "to cook over a fire, roast, grill",
     "part_of_speech": "verb",
     "category": "verbs",
     "notes": "supplemental (Phase M/M3)",
@@ -7658,7 +7658,7 @@
   {
     "id": "book-v0658",
     "tongan": "mālie",
-    "english": "superb, well done",
+    "english": "superb, splendid",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "supplemental (Phase M/M3)",
@@ -7706,7 +7706,7 @@
   {
     "id": "book-v0662",
     "tongan": "pepa",
-    "english": "paper; a sheet of paper",
+    "english": "paper",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "supplemental (Phase M/M3)",
@@ -7742,7 +7742,7 @@
   {
     "id": "book-v0665",
     "tongan": "afā",
-    "english": "storm, cyclone",
+    "english": "hurricane, very severe storm",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "supplemental (Phase M/M3)",
@@ -7766,7 +7766,7 @@
   {
     "id": "book-v0667",
     "tongan": "foha",
-    "english": "son",
+    "english": "a man's son",
     "part_of_speech": "noun",
     "category": "nouns",
     "notes": "supplemental (Phase M/M3)",

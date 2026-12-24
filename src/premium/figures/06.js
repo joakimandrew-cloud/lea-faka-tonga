@@ -68,7 +68,7 @@ export const F6_2 = {
   kind: 'row',
   types: ['swap'],
   title: '*ʻI fē* goes in the same position as the answer',
-  after: { section: 'asking-where-i-fe', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('fale mohe')) },
+  after: { section: 'asking-where-i-fe', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('fale mohe')) },
   scenes: [
     answerScene('mohe', 'Naʻá', 'ke', 'ku', 'mohe', 'ʻi fē', 'ʻi fale mohe',
       { say: 'Naʻá ke mohe ʻi fē?', en: 'Where did you sleep?' },
@@ -85,7 +85,7 @@ export const F6_3 = {
   kind: 'row',
   types: ['drop'],
   title: 'With *heni*, *hena* and *hē*, *ʻi* is sometimes omitted',
-  after: { section: 'here-there-over-there', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('Tau nofo heni')) },
+  after: { section: 'here-there-over-there', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Tau nofo heni')) },
   scenes: [
     {
       key: 'heni',

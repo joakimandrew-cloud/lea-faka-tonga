@@ -390,7 +390,7 @@ export const drillRegistry = {
   },
   'introduce-yourself': {
     Core: IntroduceYourselfCore,
-    meta: { title: `Introduce yourself`, blurb: `Ask and answer name and age: Ko hai ho hingoa? Ko ho taʻu fiha eni?` },
+    meta: { title: `Introduce yourself`, blurb: `Ask and answer name and age: Ko hai ho hingoā? Ko ho taʻu fiha eni?` },
   },
 
   // ── Drills-Pedagogical-Review 2026-06-17: new drill types ──

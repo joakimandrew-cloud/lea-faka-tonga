@@ -47,7 +47,7 @@ export default {
       k: 'ex',
       items: [
         { ton: 'Na\'e \'alu \'a Sione.', en: 'Sione went.' },
-        { ton: 'Na\'e kai \'e Sione \'a e mā.', en: 'Sione ate the bread.' },
+        { ton: 'Na\'e kai \'e Sione \'a e maá.', en: 'Sione ate the bread.' },
       ],
     },
     {
@@ -212,7 +212,7 @@ export default {
       k: 'ex',
       items: [
         { ton: 'Na\'e \'ave \'e Pita \'a Mele.', en: 'Pita took Mele.' },
-        { ton: 'Na\'e tohi \'e he tamasi\'í \'a e tohí.', en: 'The boy wrote the book.' },
+        { ton: 'Na\'e lau \'e he tamasi\'í \'a e tohí.', en: 'The boy read the book.' },
       ],
     },
     {
@@ -234,7 +234,7 @@ export default {
     {
       k: 'ex',
       items: [
-        { ton: 'Na\'e kai \'e Sione \'a e mā.', en: 'Sione ate the bread.' },
+        { ton: 'Na\'e kai \'e Sione \'a e maá.', en: 'Sione ate the bread.' },
         { ton: 'Na\'á ku lau \'a e tohí.', en: 'I read the book.' },
         { ton: 'Té ke \'ave \'a Mele?', en: 'Are you taking Mele?' },
       ],
@@ -284,7 +284,7 @@ export default {
       items: [
         { ton: 'Na\'e langa \'e Sione \'a e falé.', en: 'Sione built the house.' },
         { ton: 'Na\'e langa \'a e falé.', en: 'The house was built.' },
-        { ton: 'Kuo kai \'e he kulī \'a e moá.', en: 'The dog has eaten the chicken.' },
+        { ton: 'Kuo kai \'e he kulií \'a e moá.', en: 'The dog has eaten the chicken.' },
         { ton: 'Kuo kai \'a e moá.', en: 'The chicken has been eaten.' },
       ],
     },
@@ -318,14 +318,14 @@ export default {
       k: 'p',
       text:
         'Weather sentences have no subject at all. *Na\'e \'uha* is "it rained" and *\'Oku ' +
-        'lā\'ā* is "it is sunny", each one a tense marker and a verb and nothing else. English ' +
+        'la\'ā* is "it is sunny", each one a tense marker and a verb and nothing else. English ' +
         'needs the word "it" in that slot and Tongan does not.',
     },
     {
       k: 'ex',
       items: [
         { ton: 'Na\'e \'uha.', en: 'It rained.' },
-        { ton: '\'Oku lā\'ā.', en: 'It is sunny.' },
+        { ton: '\'Oku la\'ā.', en: 'It is sunny.' },
       ],
     },
     {

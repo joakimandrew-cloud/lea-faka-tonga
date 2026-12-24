@@ -22,8 +22,8 @@ function expectCount(id, expected) {
 }
 
 describe('meaning groups', () => {
-  it('has exactly four groups: hiva, nima, taha, lava', () => {
-    expect([...meaningGroups.keys()].sort()).toEqual(['hiva', 'lava', 'nima', 'taha'])
+  it('has exactly five groups: ange, hiva, nima, taha, lava', () => {
+    expect([...meaningGroups.keys()].sort()).toEqual(['ange', 'hiva', 'lava', 'nima', 'taha'])
   })
 
   it('hiva is nine and sing; nima is five and hand', () => {
@@ -51,7 +51,7 @@ describe('themed lists', () => {
   it('numbers is the exact 17-gloss sequence with distinct ids', () => {
     expect(glosses('numbers')).toEqual([
       'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine',
-      'ten', 'twenty', 'thirty', 'forty', 'fifty', 'one hundred', 'one thousand',
+      'ten', 'twenty', 'thirty', 'forty', 'fifty', 'one hundred', 'thousand (one thousand = taha afe)',
     ])
     expect(new Set(list('numbers').ids).size).toBe(17)
   })

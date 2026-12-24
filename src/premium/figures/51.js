@@ -7,10 +7,10 @@
 
 const face = (text, role, label) => ({ text, role, ...(label ? { label } : {}) })
 
-function possCase(lane, lead, link, form, noun, say, en) {
+function possCase(lane, lead, form, noun, say, en) {
   return {
     lane, say, en,
-    row: [face(lead, 'quiet'), face(link, 'quiet'), { slot: true, form: face(form, 'pronoun'), label: true }, face(noun, 'quiet')],
+    row: [face(lead, 'quiet'), { slot: true, form: face(form, 'pronoun'), label: true }, face(noun, 'quiet')],
   }
 }
 
@@ -29,13 +29,13 @@ export const F51_1 = {
     {
       key: 'ete-hoto',
       cases: [
-        possCase(0, 'ʻOku totonu ke tauhi', 'ʻe te', 'ʻete', 'ngāué', 'ʻOku totonu ke tauhi ʻe te ʻete ngāué.', "One should take care of one's work."),
-        possCase(1, 'ʻOku totonu ke tokanga', 'ki', 'hoto', 'fāmilí', 'ʻOku totonu ke tokanga ki hoto fāmilí.', "One should care for one's family."),
+        possCase(0, 'ʻOku totonu ke te tauhi', 'ʻete', 'ngāué', 'ʻOku totonu ke te tauhi ʻete ngāué.', "One should take care of one's work."),
+        possCase(1, 'ʻOku totonu ke tokanga ki', 'hoto', 'fāmilí', 'ʻOku totonu ke tokanga ki hoto fāmilí.', "One should care for one's family."),
       ],
     },
   ],
   alt: [
-    '*ʻete*, ʻe-class, for things you act upon or control: *ʻOku totonu ke tauhi ʻe te ʻete ngāué.* One should take care of one\'s work.',
+    '*ʻete*, ʻe-class, for things you act upon or control: *ʻOku totonu ke te tauhi ʻete ngāué.* One should take care of one\'s work.',
     '*hoto*, ho-class, for things that belong to you by nature or shelter you: *ʻOku totonu ke tokanga ki hoto fāmilí.* One should care for one\'s family.',
   ],
 }

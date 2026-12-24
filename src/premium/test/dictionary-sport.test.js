@@ -88,8 +88,8 @@ test('game, play and sport refer to the right use and the right lesson', () => {
   assert.deepEqual([noun.id, noun.english, noun.partOfSpeech, noun.lesson.number], ['book-v0176', 'game', 'noun', 10])
   assert.deepEqual([verb.id, verb.partOfSpeech, verb.lesson.href], ['cw-0366', 'verb', '/lessons/24'])
   assert.match(lessons[10].split('\n')[172], /va'inga.*noun.*game/)
-  assert.match(lessons[24].split('\n')[225], /fie va'inga/)
-  assert.match(lessons[27].split('\n')[145], /vaʻingá.*study and sport/)
+  assert.match(lessons[24].split('\n')[227], /fie va'inga/)
+  assert.match(lessons[27].split('\n')[147], /va.ingá.*study and sport/)
   assert.match(lessons[40].split('\n')[47], /va'inga.*We played/)
   for (const form of ['vaʻinga', "va'inga", 'vainga']) assert.deepEqual(ids(form), [noun.id, verb.id])
   assert.deepEqual(ids('game'), [noun.id])
@@ -117,7 +117,7 @@ test('cricket and tennis equipment, games and the animal stay distinct', () => {
 test('the full expression for a ball, the two uses of foʻi and the marks in haʻu matter', () => {
   for (const typed of ['ball', 'foʻi pulu', "fo'i pulu", 'foi pulu', 'foipulu']) assert.deepEqual(ids(typed), ['add-0155'])
   assert.deepEqual(index.pageBySlug.get('pulu').entries.map(r => r.english), ['cow', 'blue', 'beef'])
-  assert.deepEqual(index.pageBySlug.get('foi').entries.map(r => r.english), ['piece, individual item', 'to lose (a contest)'])
+  assert.deepEqual(index.pageBySlug.get('foi').entries.map(r => r.english), ['single, individual item', 'to lose (a contest)'])
   assert.deepEqual(ids('foʻi').slice(0, 2), ['book-v0272', 'add-0167'])
   assert.deepEqual(ids('hau'), ['add-0168', 'book-v0055'])
   for (const form of ['haʻu', "ha'u"]) assert.deepEqual(ids(form), ['book-v0055', 'add-0168'])
@@ -138,7 +138,7 @@ test('all three examples of kolo still belong to town in Lesson 6', () => {
   assert.deepEqual(ids('goal'), [goal.id])
   assert.deepEqual(ids('wicket'), [wicket.id])
   const pairs = drawExamples()
-  assert.deepEqual(pairs[town.id].map(pair => pair.line), [34, 86, 145])
+  assert.deepEqual(pairs[town.id].map(pair => pair.line), [33, 83, 142])
   for (const pair of pairs[town.id]) {
     assert.equal('*' + pair.tongan + '* ' + pair.english, lessons[6].split('\n')[pair.line - 1])
     assert.equal(pair.tongan.slice(...pair.at), 'kolo')
@@ -150,12 +150,12 @@ test('a multi-sense example requires one review of the exact set and the exact p
   const [town, goal, wicket] = index.pageBySlug.get('kolo').entries.map(row => ({ ...row, lesson: row.lesson?.number ?? null }))
   const lines = lessons[6].split('\n')
   const others = [goal, wicket].map(row => ({ id: row.id, meaning: row.english }))
-  const rule = { owner: town.id, meaning: town.english, others, lesson: 6, lines: { 34: lines[33] } }
+  const rule = { owner: town.id, meaning: town.english, others, lesson: 6, lines: { 33: lines[32] } }
   const keep = (peers = [goal, wicket], reviews = [rule], text = lines) => selectExamples({
     rows: [town, ...peers], lessons: { 6: text.join('\n') }, reviewedOverlaps: reviews,
   })[town.id]?.map(pair => pair.line) || []
-  assert.deepEqual(keep(), [34])
-  assert.deepEqual(keep([wicket, goal]), [34])
+  assert.deepEqual(keep(), [33])
+  assert.deepEqual(keep([wicket, goal]), [33])
   for (const peers of [[goal], [wicket], [goal, goal], [goal, wicket, { ...goal, id: 'extra' }],
     [{ ...goal, english: '' }, wicket], [goal, { ...wicket, id: 'changed' }]]) {
     assert.deepEqual(keep(peers), [])
@@ -166,7 +166,7 @@ test('a multi-sense example requires one review of the exact set and the exact p
   const separate = others.map(other => ({ ...rule, others: [other] }))
   assert.deepEqual(keep(undefined, separate), [])
   const edited = [...lines]
-  edited[33] = edited[33].replace('* ', '*  ')
-  assert.notEqual(edited[33], lines[33])
+  edited[32] = edited[32].replace('* ', '*  ')
+  assert.notEqual(edited[32], lines[32])
   assert.deepEqual(keep(undefined, undefined, edited), [])
 })

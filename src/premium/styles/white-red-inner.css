@@ -144,7 +144,6 @@
 .wr-inner :is(.cb-toggle button, .into-toggle button) { color: var(--muted); }
 .wr-inner :is(.cb-toggle button.is-on, .into-toggle button.is-on) { color: white; }
 .wr-inner :is(.cb-toggle button.is-on, .into-pill) { background: var(--red); }
-.wr-inner .into-base { stroke: var(--line-strong); }
 .wr-inner .st-syl.is-counted .st-count { background: var(--line); color: var(--ink); }
 .wr-inner .st-syl.is-stress .st-count { background: var(--red); color: white; }
 .wr-inner .st-replay:hover { color: var(--red); }

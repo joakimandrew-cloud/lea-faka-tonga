@@ -76,7 +76,7 @@ test('established meanings remain distinct even when a spelling or a search term
   for (const [query, previous] of [
     ['basket', 'book-v0161'], ['cow', 'book-v0333'], ['blue', 'wl-colour-003'],
     ['paper', 'book-v0662'], ['front', 'book-v0498'], ['eyes', 'wl-body-012'], ['face', 'wl-body-012'],
-    ['watch', 'book-v0424'], ['sweet potato', 'book-v0190'], ['exchange', 'book-v0593'], ['fetongi', 'book-v0593'],
+    ['watch', 'book-v0611'], ['sweet potato', 'book-v0190'], ['replace', 'book-v0593'], ['fetongi', 'book-v0593'],
   ]) {
     const answers = ids(search(query).matches)
     assert.ok(answers.includes(previous), query)
@@ -104,7 +104,7 @@ test('the reviewed Lesson 46 example stays with paper alone and requires the exa
   }
   assert.ok(retained([rule]))
   assert.equal(retained([]), false)
-  for (const change of [{ lesson: 45 }, { otherMeaning: 'pepper' }, { meaning: 'paper' }, { other: 'third' }]) {
+  for (const change of [{ lesson: 45 }, { otherMeaning: 'pepper' }, { meaning: 'a sheet of paper' }, { other: 'third' }]) {
     assert.equal(retained([{ ...rule, ...change }]), false)
   }
   assert.equal(retained([rule], [owner, other, { ...other, id: 'third' }]), false)

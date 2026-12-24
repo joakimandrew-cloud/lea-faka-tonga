@@ -37,7 +37,7 @@ Here are some verbs you will use:
 | *foki* | return, go back |
 | *tangi* | cry, weep |
 
-In English, verbs change form to show when something happened: "eat" becomes "ate," "go" becomes "went," "sleep" becomes "slept." The verb itself is different each time. In Tongan, the verb never changes. *Kai* is always *kai*. It can mean "eat," "ate," "eating," or "eaten," depending on the tense marker in front of it. *Inu* is always *inu*: "drink," "drank," "drinking," or "drunk." Whether the action happened yesterday, is happening now, or will happen tomorrow, the verb looks exactly the same.
+In English, verbs change form to show when something happened: "eat" becomes "ate," "go" becomes "went," "sleep" becomes "slept." The verb itself is different each time. In Tongan, the verb does not change form to show tense. For tense, *kai* is always *kai*. It can mean "eat," "ate," "eating," or "eaten," depending on the tense marker in front of it. *Inu* is always *inu*: "drink," "drank," "drinking," or "drunk." Whether the action happened yesterday, is happening now, or will happen tomorrow, the verb looks exactly the same.
 
 *Na'á ku kai.* I ate.
 
@@ -47,7 +47,7 @@ In English, verbs change form to show when something happened: "eat" becomes "at
 
 A **tense marker** is a word that tells you when an action happened. In English, you change the verb itself to show time: "eat" becomes "ate." In Tongan, the verb stays the same and a tense marker does that job instead. In the pattern you are learning, the tense marker is placed before the verb.
 
-This lesson introduces one tense marker: *na'a*. It marks the past tense, meaning the action already happened.
+This lesson introduces one tense marker: *na'a*. It marks the past tense, meaning the action already happened. In the example sentences it is written *na'á*: the accent shows the stress and is explained under Pronunciation below.
 
 *Na'a* always comes first in this pattern.
 
@@ -57,13 +57,13 @@ This lesson introduces one tense marker: *na'a*. It marks the past tense, meanin
 
 The literal translation shows how the three parts line up. *Na'a* = past. *Ke* = you. *Kai* = eat. In this pattern, the tense marker comes first, then who did it, then what they did.
 
-> *Note:* Tongan has a second past tense marker, *na'e*, used when no pronoun follows directly. You will learn it in Lesson 9: The Negative. Every past tense sentence you build will use *na'a* followed by a pronoun.
+> *Note:* Tongan has a second past tense marker, *na'e*, used when no pronoun follows directly. You will learn it in Lesson 9: The Negative. Every past tense sentence in this lesson uses *na'a* followed by a pronoun.
 
 #### What a Pronoun Is
 
 A **pronoun** is a word that takes the place of a name. Instead of saying "Sione ate," you can say "he ate." The word "he" is a pronoun.
 
-Tongan has two types of pronouns. A preposed pronoun comes before the verb and tells you who is doing the action. A postposed pronoun follows the verb or another key word in the sentence, rather than coming before it. You will learn postposed pronouns in Lesson 5: Commands and Emphasis.
+The pronouns for "I", "you", "he" and so on come in two sets. A preposed pronoun comes before the verb and tells you who is doing the action. A postposed pronoun follows the verb or another key word in the sentence, rather than coming before it. You will learn postposed pronouns in Lesson 5: Commands and Emphasis.
 
 The two preposed pronouns you will use are:
 
@@ -74,7 +74,7 @@ The two preposed pronouns you will use are:
 
 In this pattern, the preposed pronoun goes between the tense marker and the verb. It tells you who did the action. The person doing the action is called the **subject**.
 
-*Ku* is the form of "I" used only after the past tense marker *na'a*. Other tense markers use different forms of "I." You will learn those in Lesson 2: Tense Markers and Pronouns.
+*Ku* is the form of "I" used after the past tense marker *na'a*; among the tense markers, *na'a* is the only one that takes *ku*. Other tense markers use different forms of "I." You will learn those in Lesson 2: Tense Markers and Pronouns.
 
 ---
 
@@ -94,7 +94,7 @@ Change the pronoun to change who did the action. Change the verb to change what 
 *Na'á ke inu.* You drank.
 :::
 
-Here is the full set of combinations. Every cell in the table follows the same pattern.
+Here are the combinations for seven of these verbs. Every cell in the table follows the same pattern.
 
 | | *kai* (eat) | *inu* (drink) | *'alu* (go) | *ha'u* (come) | *mohe* (sleep) | *lea* (speak) | *hiva* (sing) |
 |---|---|---|---|---|---|---|---|
@@ -124,28 +124,28 @@ The same pattern works with the five additional verbs:
 
 ### Asking Questions
 
-In this pattern, you form a yes/no question the simplest way possible: say the same sentence with a rising voice at the end. The words do not change. Only your intonation changes.
+In this pattern, you form a yes/no question by saying the same sentence with question intonation. The words do not change. Only your intonation changes.
 
-*Na'á ke kai.* ↘ = You ate.
-*Na'á ke kai?* ↗ = Did you eat?
+*Na'á ke kai.* = You ate.
+*Na'á ke kai?* = Did you eat?
 
 A typical exchange follows this pattern:
 
 ::: {.examples}
-*Na'á ke kai?* ↗ Did you eat?
+*Na'á ke kai?* Did you eat?
 
-*'Io, na'á ku kai.* ↘ Yes, I ate.
+*'Io, na'á ku kai.* Yes, I ate.
 :::
 
-*'Io* *(yes)* is the standard Tongan word for "yes." To answer "no," use *'ikai*.
+*'Io* *(yes)* is the standard Tongan word for "yes." To answer "no" to the questions in this lesson, use *'ikai*.
 
 ::: {.examples}
-*Na'á ke inu?* ↗ Did you drink?
+*Na'á ke inu?* Did you drink?
 
-*'Ikai, na'á ku mohe.* ↘ No, I slept.
+*'Ikai, na'á ku mohe.* No, I slept.
 :::
 
-> *Note:* *'Ikai* as a full negative sentence pattern is taught in Lesson 9: The Negative. Use it simply to mean "no" when answering a question.
+> *Note:* *'Ikai* as a full negative sentence pattern is taught in Lesson 9: The Negative. For now, use it simply to mean "no" when answering a question like the ones above. Answers to negative questions ("Didn't you go?") work differently; Lesson 14 shows them.
 
 ---
 
@@ -155,9 +155,9 @@ In Tongan, stress normally falls on the second-to-last vowel of a word. You can 
 
 When *na'a* is followed by a pronoun like *ke* or *ku*, the two words are pronounced as if they were one. As Shumway puts it, "the accent falls as though the combination were one word, on the next to the last syllable."
 
-Say *na'á ku* as one unit: na-'a-ku. Where does the stress go? Count back to the second-to-last vowel of the combined unit. That vowel is the second *a* of *na'a*. The same applies to *na'á ke*: na-'a-ke, stress on the second *a*.
+Say *na'á ku* as one unit: *na-'a-ku*. Count back to the second-to-last vowel of the combined unit. That vowel is the second *a* of *na'a*. The same applies to *na'á ke*: *na-'a-ke*, stress on the second *a*.
 
-Words like *ke* and *ku* that attach to the word before them this way are called **enclitics**. The term comes from a Greek word meaning "to lean on." An enclitic is a grammatical word that cannot carry its own stress, so it leans on the word before it. Because the enclitic adds a syllable to the combined unit, the normal stress rule (second-to-last vowel) lands in a new place: what was the last vowel of the original word.
+Words like *ke* and *ku* that attach to the word before them this way are called **enclitics**. The term comes from a Greek word meaning "to lean on." An enclitic is a grammatical word that leans on the word before it, so that the two are pronounced as if they were one. Because the enclitic adds a syllable to the combined unit, the normal stress rule (second-to-last vowel) lands in a new place: what was the last vowel of the original word.
 
 Both *ke* and *ku* are enclitics, along with several other preposed pronouns. You will meet more enclitics as the book progresses.
 
@@ -166,8 +166,8 @@ Throughout this book, an acute accent (´) on the tense marker shows where the s
 Practice saying these out loud:
 
 ::: {.examples}
-*Na'á ku kai.* (stress: na-**'a**-ku kai)
-*Na'á ke kai?* (stress: na-**'a**-ke kai)
+*Na'á ku kai.* (stress: *na-**'a**-ku kai*)
+*Na'á ke kai?* (stress: *na-**'a**-ke kai*)
 :::
 
 ---
@@ -180,7 +180,7 @@ Practice saying these out loud:
 |--------|----------|---------|
 | *na'a* | past tense marker | marks an action as past |
 | *ku* | preposed pronoun: I (after *na'a*) | I |
-| *ke* | preposed pronoun: you (after *na'a*) | you |
+| *ke* | preposed pronoun: you (one person) | you |
 | *'io* | affirmative response | yes |
 | *'ikai* | negative response | no |
 
@@ -237,11 +237,11 @@ Model: *Na'á ke kai?* → *'Io, na'á ku kai.*
 
 Complete each sentence with the correct pronoun (*ke* or *ku*).
 
-1. *Na'a \_\_\_ kai.* (I ate.)
-2. *Na'a \_\_\_ inu?* (Did you drink?)
-3. *Na'a \_\_\_ mohe.* (I slept.)
-4. *Na'a \_\_\_ lea?* (Did you speak?)
-5. *Na'a \_\_\_ ha'u.* (I came.)
+1. *Na'á \_\_\_ kai.* (I ate.)
+2. *Na'á \_\_\_ inu.* (You drank.)
+3. *Na'á \_\_\_ mohe.* (I slept.)
+4. *Na'á \_\_\_ lea?* (Did you speak?)
+5. *Na'á \_\_\_ ha'u.* (I came.)
 
 ---
 

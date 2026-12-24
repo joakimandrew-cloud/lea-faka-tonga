@@ -12,13 +12,13 @@ This lesson expands the tense marker + pronoun + verb pattern by showing that th
 *'Oku ou vaivai.* I am weak. (Lit. "Present I weak")
 :::
 
-Both sentences follow the same pattern as *'Oku ou kai* (I eat): tense marker + pronoun + verb. But *fiefia* *(happy)* and *hela'ia* *(tired)* are not actions. They are **adjectives**: words that describe a quality or state. In English, adjectives typically describe nouns ("a happy child," "a strong person"). In Tongan, adjectives can also fill the verb position, which is the pattern taught in this lesson. Happy, tired, hungry, strong, angry are all adjectives.
+Both sentences follow the same pattern as *'Oku ou kai* (I eat): tense marker + pronoun + verb. Here *mālohi* *(strong)* and *vaivai* *(weak)* fill the verb slot, but they are not actions. They are **adjectives**: words that describe a quality or state. In English, adjectives typically describe nouns ("a happy child," "a strong person"). In Tongan, adjectives can also fill the verb position, which is the pattern taught in this lesson. Happy, tired, hungry, strong, angry are all adjectives.
 
 In English, you need a helper verb to connect an adjective to its subject: "I **am** happy." Tongan does not. The adjective goes directly into the verb position. In this pattern, there is no separate word for "am," "is," or "are." The tense marker and the pronoun do the job on their own.
 
-In Lesson 2: Tense Markers and Pronouns, you learned that *'oku* with action verbs like *kai* carries a habitual sense: *'Oku ou kai* means "I eat (regularly)," not "I am eating right now." With adjectives, *'oku* works differently. *'Oku ou fiefia* means "I am happy" at this moment, not "I am generally a happy person." The reason is straightforward: action verbs describe things you do, and doing something regularly is the unmarked case; adjectives describe states you are in, and a state is something you are in right now unless otherwise marked.
+In Lesson 2: Tense Markers and Pronouns, you learned that *'oku* with action verbs like *kai* carries a habitual sense: *'Oku ou kai* means "I eat (regularly)," not "I am eating right now." With adjectives, *'oku* works differently: it describes a state or quality that holds at the present time, whether a passing feeling (happy, hungry) or a lasting quality (strong). The reason: action verbs describe things you do, and doing something regularly is the unmarked case; adjectives describe a state or quality you have now, whether it passes or lasts.
 
-Grammatically, an adjective in the verb slot works exactly like a verb. Compare *na'á ku masiva* (I was poor) with *na'á ku 'alu* (I went): same tense marker, same pronoun, same position. The grammar treats them identically.
+Grammatically, an adjective in the verb slot works exactly like a verb. Compare *na'á ku masiva* (I was poor; *masiva* = poor) with *na'á ku 'alu* (I went): same tense marker, same pronoun, same position. The grammar treats them identically.
 
 The word *fiekaia* *(hungry)* works the same way. Because adjectives function as verbs, they take any tense marker:
 
@@ -29,7 +29,7 @@ The word *fiekaia* *(hungry)* works the same way. Because adjectives function as
 | *Kuó u fiekaia.* | I have become hungry. |
 | *Té u fiekaia.* | I will be hungry. |
 
-With *kuo*, an adjective implies a change of state. *'Oku fiekaia* states a current condition. *Kuo fiekaia* means the person has become hungry: they were not hungry before.
+With *kuo*, an adjective implies a change of state. *'Oku ou fiekaia* states a current condition. *Kuó u fiekaia* means I have become hungry: I was not hungry before.
 
 Here are adjectives to use in the verb slot. All follow the pattern: tense marker + pronoun + adjective.
 
@@ -87,7 +87,7 @@ These modifiers work after adjectives in the verb slot too:
 
 #### *'Aupito*
 
-*'Aupito* *(very, extremely)* makes the meaning of the word before it stronger. It always comes last, after any other modifier.
+*'Aupito* *(very, extremely)* makes the meaning of the word before it stronger. It comes after the other modifiers taught in this lesson (after *lahi* or *mālohi*, for example); a time word can still follow it.
 
 ::: {.examples}
 *'Oku ou hela'ia 'aupito.* I am very tired.
@@ -103,7 +103,7 @@ In the second sentence, *lahi* and *'aupito* combine to form *lahi 'aupito* (ver
 
 #### *Pē*
 
-*Pē* *(just, only)* narrows the meaning of the word it follows. It eliminates other possibilities: whatever *pē* attaches to is the only thing in play.
+*Pē* *(just, only)* narrows the meaning of the word it follows. In these sentences it eliminates other possibilities: whatever *pē* attaches to is the only thing in play.
 
 ::: {.examples}
 *Na'a mau mohe pē.* We just slept.
@@ -123,7 +123,7 @@ In the first sentence, *pē* follows the verb: we did nothing but sleep. In the 
 
 An **object** is the thing an action is done to. In this sentence, *kava* is what was drunk.
 
-When the object is general (not a specific item), it follows the verb directly with nothing between them. Expressions like *kai mā*, *inu kava*, and *inu vai* behave as single grammatical units. Even though each contains a verb and a noun, the pair functions together like one intransitive verb.
+When the object is completely indefinite, a kind of thing in general (eat bread, drink kava), it follows the verb directly with nothing between them. A non-specific item ("a letter", "some taro") takes the indefinite article instead, taught in Lesson 8. Expressions like *kai mā*, *inu kava*, and *inu vai* (*vai* = water) behave as single grammatical units. Even though each contains a verb and a noun, the pair works like a single verb with no separate object.
 
 | Compound   | Meaning     |
 | ---------- | ----------- |
@@ -156,7 +156,7 @@ These compounds take modifiers and *pē* just as any verb does. The modifier goe
 
 *Fa'a* *(often, habitually)* sits before the verb, between the pronoun and the verb. This is the reverse of the postposed modifiers above.
 
-The pattern: TM + pronoun + *fa'a* + verb.
+The pattern: tense marker + pronoun + *fa'a* + verb.
 
 ::: {.examples}
 *'Okú ke fa'a tokoni?* Do you often help?
@@ -172,7 +172,7 @@ The verb *tokoni* *(help)* appears here without a specific object.
 *'Okú ne fa'a kai lahi.* He often eats a lot.
 :::
 
-The most complex sentence you can now build stacks every element from this lesson:
+The most complex sentence you can now build stacks most of the elements from this lesson:
 
 ::: {.examples}
 *'Oku ou fa'a kai mā lahi 'aupito.* I often eat a great deal of bread.
@@ -204,7 +204,7 @@ This combines: present tense marker + first person pronoun + preposed modifier +
 | *vaivai* | adjective | weak |
 | *masiva* | adjective | poor |
 | *mālohi* | adjective/modifier | strong; hard, strongly |
-| *lelei* | modifier | well, good |
+| *lelei* | adjective/modifier | good; well |
 | *lahi* | modifier | much, a lot |
 | *ngāue* | verb | work |
 | *tokoni* | verb | help |
@@ -234,8 +234,8 @@ This combines: present tense marker + first person pronoun + preposed modifier +
 
 1. She is happy.
 2. I worked hard.
-3. We (not including you) often eat fish.
-4. They were very tired.
+3. We (three or more, not including you) often eat fish.
+4. They (three or more) were very tired.
 5. You (one person) drank only water.
 6. He is very strong.
 7. I am thirsty.
@@ -284,7 +284,7 @@ Arrange the words into a correct Tongan sentence, then translate to English.
 2. I slept a lot.
 3. He/She is very angry.
 4. They drank only kava.
-5. Do you often speak loudly?
+5. Do you often speak strongly?
 6. I have become tired.
 7. We (not including you) ate a great deal of taro.
 8. We (including you) are weak.
@@ -294,9 +294,9 @@ Arrange the words into a correct Tongan sentence, then translate to English.
 1. *'Okú ne fiefia.*
 2. *Na'á ku ngāue mālohi.*
 3. *'Oku mau fa'a kai ika.*
-4. *Na'a nau hela'ia 'aupito.*
+4. *Na'a nau hela'ia 'aupito.* (or *lahi* in place of *'aupito*)
 5. *Na'á ke inu vai pē.*
-6. *'Okú ne mālohi 'aupito.*
+6. *'Okú ne mālohi 'aupito.* (or *lahi* in place of *'aupito*)
 7. *'Oku ou fieinua.*
 8. *Na'á ke fa'a hiva?*
 
@@ -315,7 +315,7 @@ Arrange the words into a correct Tongan sentence, then translate to English.
 2. *fa'a*
 3. *lelei*
 4. *mālohi*
-5. *'aupito*
+5. *'aupito* (or *lahi*)
 6. *lahi*
 
 #### Exercise 5

@@ -6,16 +6,16 @@ Building on the basic 'e-class / ho-class possessive division, this lesson expla
 
 ### The deeper principle: doer and receiver
 
-The two possessive classes follow a single principle. The 'e-class marks the possessor as the doer, the one who acts. The ho-class marks the possessor as the receiver, the one who is acted upon.
+The two possessive classes follow a general principle. The 'e-class marks the possessor as the doer, the one who acts. The ho-class marks the possessor as the receiver, the one who is acted upon.
 
-The clearest demonstration is with verbal nouns. A verbal noun is a verb used as a noun by placing a possessive pronoun before it (as in *Ko ho'o 'alu ki fē?*, Where are you going?). The possessive class tells you whether the person does the action or receives it.
+The clearest demonstration is with verbal nouns. A verbal noun is a verb used as a noun, here with a possessive pronoun before it (as in *Ko ho'o 'alu ki fē?*, Where are you going?). The possessive class tells you whether the person does the action or receives it.
 
-Take the verb *tokoni* (to help):
+Take the verb *taki* (to lead):
 
 ::: {.examples}
-*'Eku tokoni*. my helping (I do the helping)
+*'Eku taki*. my leading (I do the leading)
 
-*Hoku tokoni*. my being helped (the helping is done to me)
+*Hoku taki*. my being led (the leading is done to me)
 :::
 
 Both phrases contain the word "my." *'Eku* ('e-class) puts me in the doer role. *Hoku* (ho-class) puts me in the receiver role.
@@ -30,18 +30,18 @@ Another pair, using *fili* (to choose):
 
 Or think of it this way:
 
-*'eku tokoni* = the helping done **by** me
-*hoku tokoni* = the helping done **to** me
+*'eku taki* = the leading done **by** me
+*hoku taki* = the leading done **to** me
 *'ene fili* = the choosing done **by** him
 *hono fili* = the choosing done **to** him
 
 | 'E-class (doer) | Ho-class (receiver) |
 |---|---|
-| *'eku tokoni*<br><span class="translation">my helping</span> | *hoku tokoni*<br><span class="translation">my being helped</span> |
+| *'eku taki*<br><span class="translation">my leading</span> | *hoku taki*<br><span class="translation">my being led</span> |
 | *'ene fili*<br><span class="translation">his choosing</span> | *hono fili*<br><span class="translation">his being chosen</span> |
-| *'ene tohi*<br><span class="translation">his writing</span> | *hono tohi*<br><span class="translation">his being written about</span> |
+| *'ene taki*<br><span class="translation">his leading</span> | *hono taki*<br><span class="translation">his being led</span> |
 
-When the verb has no object (an intransitive verb like *ngāue*, to work, or *fiefia*, to be happy), the person is always the doer. Only the 'e-class applies:
+When the verb has no object (an intransitive verb like *ngāue*, to work, or *fiefia*, to be happy), the person is the subject and counts as the doer, whatever the verb means, so the verbal noun takes only the 'e-class:
 
 ::: {.examples}
 *'Ene ngāue*. his working
@@ -53,7 +53,7 @@ When the verb has no object (an intransitive verb like *ngāue*, to work, or *fi
 
 ### The principle with everyday nouns
 
-The doer/receiver principle extends to all possessive choices, not only verbal nouns. An earlier lesson introduced the two possessive classes and listed which nouns fall into each. That division follows the same principle: you are the doer with your knife (*'eku hele*), but the receiver with your clothes (*hoku kofu*).
+The doer/receiver principle also explains most everyday possessive choices, and many apparent exceptions, not only verbal nouns. An earlier lesson introduced the two possessive classes and listed which nouns fall into each. That division follows the same principle: you are the doer with your knife (*'eku hele*), but the receiver with your clothes (*hoku kofu*). Some exceptions remain and have to be learned noun by noun; the Note below gives one set.
 
 Some nouns change class depending on your relationship to them:
 
@@ -62,18 +62,18 @@ Some nouns change class depending on your relationship to them:
 
 *Hoku vala*. the clothes I wear (they cover me)
 
-*'Ene hiva*. the song he sings (he produces it)
+*'Ene talanoa*. the story which he tells (he produces it) (*talanoa* = story)
 
-*Hono hiva*. the song sung about him (it is about him)
+*Hono talanoa*. the story told about him (it is about him)
 :::
 
-> *Note:* Most relatives take the ho-class: *hoku tokoua* (my sibling), *hoku kāinga* (my relative). Parents and children are exceptions and take the 'e-class: *'eku tamai* (my father), *'eku fa'ē* (my mother), *'eku fānau* (my children).
+> *Note:* As a rule, relatives take the ho-class: *hoku tokoua* (my sibling), *hoku kāinga* (my relative). The commonest kin words are exceptions and take the 'e-class, among them the words for father, mother, children and grandparents: *'eku tamai* (my father), *'eku fa'ē* (my mother), *'eku fānau* (my children). A man's *foha* (son) and *'ofefine* (daughter) stay ho-class.
 
 ---
 
 ### Possessives with plants
 
-Plants follow the doer/receiver principle with a specific pattern. Crops and fruit take the 'e-class, because you tend and harvest them. Trees take the ho-class, because they stand over you and provide for you.
+Plants follow the doer/receiver principle with a specific pattern. Crops and fruit take the 'e-class. Trees generally take the ho-class, because they stand over you and provide for you, and banana plants count as trees. The exception is a tree you are looking after with particular care, which generally takes the 'e-class.
 
 ::: {.examples}
 *'Eku 'ufi*. my yam plants (crops, 'e-class)
@@ -95,7 +95,7 @@ The same plant word can switch class depending on whether you mean the fruit or 
 
 ### Indefinite possessives
 
-The possessive forms taught so far (*'eku*, *ho'o*, *'ene*...) are definite: they refer to specific things. Tongan also has indefinite possessive forms, used when the thing is not specific. These appear most often in questions and negatives.
+The possessive forms taught so far (*'eku*, *ho'o*, *'ene*...) are definite: they refer to specific things. Tongan also has indefinite possessive forms, used when the thing is not specific. They are especially common in questions and negatives.
 
 #### 'E-class indefinite forms
 
@@ -109,9 +109,9 @@ The possessive forms taught so far (*'eku*, *ho'o*, *'ene*...) are definite: the
 | *ho'omou* | *ha'amou* | your (pl) |
 | *'enau* | *ha'anau* | their |
 
-> **Preview:** The construction *'oku 'i ai* ("there is / there exists") appears below minimally for the "to have" pattern. You met *'i ai* in Lesson 7 as a back-reference particle with a pronoun subject (*'Oku ou 'i ai*. "I am there"). The subjectless existential form used here is covered formally in Lesson 31: Existential Expressions. For now, treat *'Oku 'i ai ha'o X?* as the set question-frame meaning "Do you have X?"
+> **Preview:** The construction *'oku 'i ai* ("there is / there exists") appears below minimally for the "to have" pattern. You met *'i ai* in Lesson 7 with a pronoun subject (*'Oku ou 'i ai*. "I am there"). The existential form used here is covered formally in Lesson 31: Existential Expressions. For now, treat *'Oku 'i ai ha'o X?* as the set question-frame meaning "Do you have X?"
 
-Tongan has no verb meaning "to have." Instead, it combines *'oku 'i ai* (there is, there exists) with a possessive pronoun:
+The usual way to say "have" in Tongan combines *'oku 'i ai* (there is, there exists) with a possessive pronoun:
 
 ::: {.examples}
 *'Oku 'i ai ha'o kato?* Do you have a basket? (Lit. "Is there a-your basket?")
@@ -147,7 +147,7 @@ The indefinite form appears in the question (the speaker does not know if you ha
 
 The same class rules apply to indefinite possessives. Use the 'e-class indefinite (*ha'o*) for things you control, and the ho-class indefinite (*hao*) for things that shelter or define you.
 
-> **Preview:** Indefinite possessives can also appear before verbal nouns, as in *ha'aku toe lea* (my speaking again). This pattern is covered formally in Lesson 45: Verbal Nouns.
+> **Preview:** Indefinite possessives can also appear before verbal nouns, as in *ha'aku toe lea* (my speaking again). Verbal nouns with possessives are covered formally in Lesson 45: Verbal Nouns, there with the definite forms.
 
 ---
 
@@ -160,12 +160,12 @@ An earlier lesson showed that ho-class possessives connect directly to *ki* and 
 ::: {.examples}
 *mei he'eku tamaí*. from my father
 
-*ki he 'ene faiakó*. to his teacher
+*ki he'ene faiakó*. to his teacher
 
-*'e he 'enau mātu'á*. by their parents
+*'e he'enau mātu'á*. by their parents
 :::
 
-> *Note:* Dual possessive forms also exist: *'eta*/*hota* (ours, yours and mine), *'ema*/*homa* (ours, his/hers and mine), *ho'omo*/*homo* (yours, two people), *'ena*/*hona* (theirs, two people). They follow the same class rules as the plural forms.
+> *Note:* Dual possessive forms also exist: *'eta*/*hota* (our, yours and mine), *'ema*/*homa* (our, his/hers and mine), *ho'omo*/*homo* (your, two people), *'ena*/*hona* (their, two people). They follow the same class rules as the plural forms.
 
 ---
 
@@ -214,7 +214,7 @@ For each verbal noun phrase, state whether the possessor is the doer or the rece
 3. *'ene hiva*
 4. *hoku fili*
 5. *'enau ngāue*
-6. *hono tohi*
+6. *hono taki*
 
 #### Exercise 2: Choose the correct possessive class
 
@@ -231,18 +231,18 @@ Fill in the blank with *'eku* or *hoku* to complete each phrase.
 
 #### Exercise 3: Indefinite possessives
 
-Translate into Tongan using the correct indefinite possessive form.
+Translate into Tongan, choosing the possessive form each sentence needs.
 
-1. Do you have a knife? ('e-class)
+1. Do you have a knife?
 2. I don't have a basket.
 3. Does he have a book?
-4. Do you have a house? (ho-class)
+4. Do you have a house?
 5. I don't have any relatives.
-6. She has a lot of money. (affirmative, use definite form)
+6. She has a lot of money.
 
 #### Exercise 4: Possessives with prepositions
 
-Fill in the blank with the correct preposition and possessive combination. The class is given in parentheses.
+Fill in the blank with the correct preposition and possessive combination. The class is given in parentheses. "Their" and "our" here mean three or more people.
 
 1. *\_\_\_\_\_\_\_ falé*. to my house (*ki* + ho-class)
 2. *\_\_\_\_\_\_\_ tamaí*. from my father (*mei* + 'e-class)
@@ -252,12 +252,11 @@ Fill in the blank with the correct preposition and possessive combination. The c
 
 #### Exercise 5: Translate English to Tongan
 
-1. His writing (he does the writing)
+1. His leading
 2. His being chosen
-3. Do you have a mat? ('e-class)
+3. Do you have a mat (one you are making)?
 4. I don't have any food.
 5. I like his sibling. (use *sai'ia* with *'i*)
-6. Their choosing of Siale was correct.
 
 ---
 
@@ -270,18 +269,18 @@ Fill in the blank with the correct preposition and possessive combination. The c
 3. *'ene hiva*. doer: his singing (he does the singing)
 4. *hoku fili*. receiver: my being chosen
 5. *'enau ngāue*. doer: their working
-6. *hono tohi*. receiver: his being written about
+6. *hono taki*. receiver: his being led
 
 #### Exercise 2
 
-1. *'eku* hele ('e-class, tool)
-2. *hoku* fale (ho-class, shelter)
-3. *'eku* me'akai ('e-class, food)
-4. *hoku* kofu (ho-class, clothing)
-5. *'eku* kumala ('e-class, crop)
-6. *hoku* niu (ho-class, tree)
-7. *'eku* tamai ('e-class, parent exception)
-8. *hoku* tokoua (ho-class, relative)
+1. ***'eku** hele* ('e-class, tool)
+2. ***hoku** fale* (ho-class, shelter)
+3. ***'eku** me'akai* ('e-class, food)
+4. ***hoku** kofu* (ho-class, clothing)
+5. ***'eku** kumala* ('e-class, crop)
+6. ***hoku** niu* (ho-class, tree)
+7. ***'eku** tamai* ('e-class, parent exception)
+8. ***hoku** tokoua* (ho-class, relative)
 
 #### Exercise 3
 
@@ -294,17 +293,16 @@ Fill in the blank with the correct preposition and possessive combination. The c
 
 #### Exercise 4
 
-1. *ki hoku* falé
-2. *mei he'eku* tamaí
-3. *'i hono* lokí
-4. *'e he 'enau* faiakó
-5. *mei homau* 'apí
+1. ***ki hoku** falé*
+2. ***mei he'eku** tamaí*
+3. ***'i hono** lokí*
+4. ***'e he'enau** faiakó*
+5. ***mei homau** 'apí*
 
 #### Exercise 5
 
-1. *'Ene tohi*
+1. *'Ene taki*
 2. *Hono fili*
 3. *'Oku 'i ai ha'o fala?*
 4. *'Oku 'ikai ke 'i ai ha'aku me'akai.*
 5. *'Oku ou sai'ia 'i hono tokoua.*
-6. *Na'e tonu 'enau fili 'a Siale.*

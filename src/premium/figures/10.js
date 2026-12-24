@@ -12,7 +12,7 @@ export const F10_1 = {
   kind: 'row',
   types: ['add'],
   title: 'Where the *mo* phrase sits',
-  after: { section: 'mo-with-together-with', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('hiva mo Mele')) },
+  after: { section: 'mo-with-together-with', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('hiva mo Mele')) },
   scenes: [
     {
       key: 'place',
@@ -111,7 +111,7 @@ export const F10_3 = {
   kind: 'path',
   types: ['path'],
   title: 'A motion verb, *mo* and a thing: bringing or taking',
-  after: { section: 'taking-something-along', block: b => b.type === 'p' && b.text.startsWith('When a motion verb') },
+  after: { section: 'taking-something-along', block: b => b.type === 'p' && b.text.includes('When a motion verb') },
   marks: ['speaker', 'listener'],
   scenes: [
     {

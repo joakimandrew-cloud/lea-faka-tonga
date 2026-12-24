@@ -9,7 +9,7 @@ Building on the *ko* identification pattern, this lesson adds deeper structures:
 In the previous lesson, *'a* appeared as the marker before noun subjects in verb-first sentences: *'E 'alu 'a Sione* (Sione will go). The same marker works in equational sentences. When the subject is a proper noun, *'a* introduces it at the end of the equational sentence:
 
 ::: {.examples}
-*Ko e tangata ngāue 'a Mafi?* Is Mafi a worker? (Lit. "Identity-marker a worker focus Mafi")
+*Ko e tangata ngāue 'a Mafi?* Is Mafi a worker? (Lit. "Identity-marker a worker focus Mafi") (*tangata* = man; *tangata ngāue* = a working man, a worker)
 
 *Ko e ta'ahine mālohi 'a Seini.* Seini is a strong girl. The word *mālohi* *(strong)* describes the noun.
 :::
@@ -18,16 +18,16 @@ Compare the parallel between verbal and equational constructions:
 
 | Verbal sentence | Equational sentence |
 |---|---|
-| *'Oku fiefia 'a Lātū.* | *Ko e tamasi'i fiefia 'a Lātū.* |
-| Lātū is happy. | Lātū is a happy boy. |
+| *'Oku fiefia 'a Lātu.* | *Ko e tamasi'i fiefia 'a Lātu.* |
+| Lātu is happy. | Lātu is a happy boy. |
 | *'Oku mālohi 'a 'Ofa.* | *Ko e ta'ahine mālohi 'a 'Ofa.* |
 | 'Ofa is strong. | 'Ofa is a strong girl. |
 
-The left column uses *'oku* + adjective + *'a* + name. The right column uses *ko e* + noun phrase + *'a* + name. In both cases, *'a* marks the subject. The difference is the sentence type: one is verbal (using a tense marker), the other is equational (using *ko*).
+The noun *tamasi'i* *(boy)* is new. The left column uses *'oku* + adjective + *'a* + name. The right column uses *ko e* + noun phrase + *'a* + name. In both cases, *'a* marks the subject. The difference is the sentence type: one is verbal (using a tense marker), the other is equational (using *ko*).
 
 The pattern:
 
-**Ko e + predicate noun (+ adjective) + *'a* + proper noun subject**
+***Ko e* + predicate noun (+ adjective) + *'a* + proper noun subject**
 
 This also works with *ko fē* (where, which):
 
@@ -39,7 +39,7 @@ This also works with *ko fē* (where, which):
 
 ### Pronoun subjects in equational sentences
 
-When the subject is a pronoun rather than a proper noun, the focus marker *'a* drops away. The postposed pronoun appears directly after the predicate:
+When the subject is a pronoun rather than a proper noun, the focus marker *'a* is normally left out. The postposed pronoun appears directly after the predicate:
 
 ::: {.examples}
 *Ko e tangata ngāue au.* I am a worker. (Lit. "Identity-marker a worker I")
@@ -47,7 +47,7 @@ When the subject is a pronoun rather than a proper noun, the focus marker *'a* d
 *Ko e tōketā koe?* Are you a doctor?
 :::
 
-The focus marker *'a* is always dropped before postposed pronouns in equational sentences. Compare:
+The noun *tōketā* *(doctor)* is new. In these equational sentences the focus marker *'a* is normally left out before a postposed pronoun, and you should leave it out. (Churchward notes it occasionally appears, as a matter of style.) Compare:
 
 | With noun subject | With pronoun subject |
 |---|---|
@@ -56,11 +56,11 @@ The focus marker *'a* is always dropped before postposed pronouns in equational 
 | *Ko e ta'ahine mālohi 'a Seini.* | *Ko e ta'ahine mālohi ia.* |
 | Seini is a strong girl. | She is a strong girl. |
 
-The postposed pronouns are the same forms you learned earlier: *au* (I), *koe* (you), *ia* (he/she). The pronoun *ia* appears here as a subject in equational sentences. In verbal sentences, third-person subjects use the preposed pronoun *ne* (*'okú ne kai*, he eats). In equational sentences, third-person subjects use the postposed form *ia*.
+The postposed pronouns are the same forms you learned earlier: *au* (I), *koe* (you), *ia* (he/she). The pronoun *ia* appears here as a subject in equational sentences. In the verbal sentences you have met so far, the third-person singular subject is usually the preposed pronoun *ne* (*'okú ne kai*, he eats). In equational sentences, the third-person singular subject is the postposed form *ia*, which can be left out when it is clear who is meant.
 
 The pattern:
 
-**Ko e + predicate noun (+ adjective) + postposed pronoun**
+***Ko e* + predicate noun (+ adjective) + postposed pronoun**
 
 ---
 
@@ -69,13 +69,13 @@ The pattern:
 The normal equational order places the predicate first and the subject second:
 
 ::: {.examples}
-*Ko e faiako 'a Lisiate.* Lisiate is the teacher.
+*Ko e faiako 'a Lisiate.* Lisiate is a teacher.
 :::
 
 A reversed order emphasises the subject. Placing the subject first, followed by *ko e* + predicate, stresses *who* the person is rather than *what* they are:
 
 ::: {.examples}
-*Ko Lisiate ko e faiako.* Lisiate is the teacher. (emphasis: Lisiate, and no one else)
+*Ko Lisiate ko e faiako.* Lisiate is a teacher. (emphasis: Lisiate, and no one else)
 :::
 
 Compare the two:
@@ -87,11 +87,11 @@ Compare the two:
 | *Ko e fale motu'a 'a e falé ni.* | *Ko e falé ni ko e fale motu'a.* |
 | This house is an old house. | This house is an old house. |
 
-The English translations look the same, but the Tongan sentences carry different emphasis. In speech, the difference is clear from context and stress: the subject-first order spotlights the subject.
+*Motu'a* *(old)* describes the house. The subject can also be a thing: here *'a* stands before *e falé ni* *(this house)*. The English translations look the same, but the Tongan sentences carry different emphasis. In speech, the difference is clear from context and stress: the subject-first order spotlights the subject.
 
 The pattern:
 
-**Ko + subject + ko e + predicate noun (+ adjective)**
+***Ko* + subject + *ko e* + noun (+ adjective)**
 
 > *Note:* The subject-first pattern uses *ko* twice. The first *ko* introduces the subject, the second *ko e* introduces the predicate. Both are the identifying *ko* you already know.
 
@@ -141,7 +141,7 @@ This is the same negation pattern introduced with *ko* earlier. The tense marker
 
 ### Diminutives: *ki'i* and *si'isi'i*
 
-Tongan has two common words for expressing smallness, each working in a different position. *Ki'i* goes before the noun (preposed). *Si'isi'i* goes after the noun (postposed). Both can appear with the same noun to intensify the meaning: *ha ki'i me'a si'i*, a little tiny thing.
+This lesson uses two words for expressing smallness, each working in a different position. *Ki'i* goes before the noun (preposed). *Si'isi'i* goes after the noun (postposed). Both can appear with the same noun to intensify the meaning, as the last row of the table below shows. (Churchward's example *ha ki'i me'a si'i*, a little tiny thing, pairs *ki'i* with *si'i* (small), the base word of *si'isi'i*, which also goes after the noun.)
 
 Compare the contrast in equational sentences:
 
@@ -160,7 +160,7 @@ Compare the contrast in equational sentences:
 *Ko e ki'i tohi motu'a pē.* It is just a small old book. (*motu'a* = old)
 :::
 
-> *Note:* The word *si'isi'i* is the reduplicated form of *si'i* (small). Reduplication often intensifies meaning in Tongan. The full system of reduplication is covered in Lesson 50: Reduplication and Expressive Sound Devices.
+> *Note:* The word *si'isi'i* is the reduplicated form of *si'i* (small). Reduplication can change a word's meaning in several ways; for *si'isi'i*, Churchward says it may either strengthen or soften the meaning of *si'i*, depending on context or tone. The full system of reduplication is covered in Lesson 50: Reduplication and Expressive Sound Devices.
 
 ---
 
@@ -217,14 +217,14 @@ Some equational sentences use *pea* to connect two statements:
 
 #### Exercise 2: Translate English to Tongan
 
-1. I am a farmer.
+1. I am a farmer. (*tangata faama* = farmer)
 2. Is Siale a teacher?
-3. Lātū is a happy boy.
+3. Lātu is a happy boy.
 4. It is a small basket.
 5. Where is Mele?
 6. Sione is not a doctor.
 7. This is a small mat.
-8. Sione is the teacher. (subject emphasis)
+8. Sione is a teacher. (subject emphasis)
 
 #### Exercise 3: Transform the sentence from normal word order to subject-first emphasis
 
@@ -255,17 +255,17 @@ Some equational sentences use *pea* to connect two statements:
 5. What is that?
 6. It is a very small book.
 7. Tēvita is not a teacher.
-8. Taniela is the teacher. (subject emphasis)
+8. Taniela is a teacher. (subject emphasis)
 
 #### Exercise 2
 
 1. *Ko e tangata faama au.*
 2. *Ko e faiako 'a Siale?*
-3. *Ko e tamasi'i fiefia 'a Lātū.*
-4. *Ko e ki'i kato.*
+3. *Ko e tamasi'i fiefia 'a Lātu.*
+4. *Ko e ki'i kato.* (or, after the noun, *si'isi'i* or *si'i*: *Ko e kato si'isi'i.*)
 5. *Ko fē 'a Mele?*
 6. *'Oku 'ikai ko e tōketā 'a Sione.*
-7. *Ko e ki'i fala 'eni.*
+7. *Ko e ki'i fala 'eni.* (or, in place of *ki'i*, *si'isi'i* or *si'i* after *fala*)
 8. *Ko Sione ko e faiako.*
 
 #### Exercise 3

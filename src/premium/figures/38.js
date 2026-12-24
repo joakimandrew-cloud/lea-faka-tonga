@@ -1,7 +1,7 @@
 // Lesson 38's figures, as data. Every Tongan and English string is copied from
 // book/Chapter-38.md at origin/main, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. Note ké before a one-syllable pronoun, and
-// teliá against telia, each as the book prints it.
+// telia against telia, each as the book prints it.
 // No figure in the warning section (38.3 carries its position rule, after the table in the
 // next section), in the telia naʻa section (same meaning as naʻa, and the book prints no
 // one sentence both ways), or for Words to Learn and Exercises.
@@ -36,9 +36,9 @@ export const F38_1 = {
   kind: 'row',
   types: ['add'],
   title: 'When a pronoun follows *ke*, the verb comes after it',
-  after: { section: 'granting-permission-tuku-ke', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('nofo heni')) },
+  after: { section: 'granting-permission-tuku-ke', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('nofo heni')) },
   scenes: [
-    permitScene('ke', ['nofo', 'heni', 'place'], 'ke', true, 'Tuku ké ke nofo heni.', 'Let yourself stay here.'),
+    permitScene('u', ['nofo', 'heni', 'place'], 'u', true, 'Tuku ké u nofo heni.', 'Let me stay here.'),
     permitScene('nau', ['ō', 'kinautolu', 'pronoun'], 'nau', false, 'Tuku ke nau ō kinautolu.', 'Let them go.'),
   ],
 }
@@ -57,7 +57,7 @@ export const F38_2 = {
   kind: 'fork',
   types: ['fork'],
   title: 'What follows *ʻofa pē*?',
-  after: { section: 'expressing-hopes-ofa-ke-and-ofa-pe-ke', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('foki')) },
+  after: { section: 'expressing-hopes-ofa-ke-and-ofa-pe-ke', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('foki')) },
   lanes: [
     { label: 'A wish or hope', forms: ['ke'] },
     { label: 'Something that may already be true or may have happened', forms: ['ʻoku', 'kuo'] },
@@ -73,13 +73,13 @@ export const F38_2 = {
     {
       key: 'oku',
       cases: [
-        hopeCase(0, 'ke', 'quiet', null, [face('tau', 'pronoun'), face('aʻusia', 'verb'), face('e taʻu foʻoú', 'quiet')], 'ʻOfa pē ke tau aʻusia e taʻu foʻoú.', 'May we all live until the new year.'),
+        hopeCase(0, 'ke', 'quiet', null, [face('tau', 'pronoun'), face('aʻusia', 'verb'), face('ʻa e taʻu foʻoú', 'quiet')], 'ʻOfa pē ke tau aʻusia ʻa e taʻu foʻoú.', 'May we all live until the new year.'),
         hopeCase(1, 'ʻoku', 'tense', 'tense', [face('ʻikai puke', 'quiet')], 'ʻOfa pē ʻoku ʻikai puke.', 'I hope he is not sick.'),
       ],
     },
   ],
   alt: [
-    'A wish or hope: *ke*. *ʻOfa pē ke mou fiefia ʻi homau kiʻi motú.* May you all be happy on our little island. *ʻOfa pē ke tau aʻusia e taʻu foʻoú.* May we all live until the new year.',
+    'A wish or hope: *ke*. *ʻOfa pē ke mou fiefia ʻi homau kiʻi motú.* May you all be happy on our little island. *ʻOfa pē ke tau aʻusia ʻa e taʻu foʻoú.* May we all live until the new year.',
     'Something that may already be true or may have happened: a tense marker instead of *ke*. *ʻOfa pē kuo nau aʻu ki ai.* I hope they have arrived there. *ʻOfa pē ʻoku ʻikai puke.* I hope he is not sick.',
   ],
 }
@@ -148,8 +148,8 @@ export const F38_4 = {
       key: 'book-nuku',
       cases: [
         {
-          lane: 0, say: 'Tokanga ki hoʻo tohí teliá naʻa mole.', en: 'Take care of your book lest it be lost.',
-          row: [face('Tokanga ki hoʻo tohí', 'quiet'), { slot: true, form: face('teliá', 'quiet') }, { ...face('naʻa', 'quiet'), ring: true, label: 'warning word' }, face('mole', 'verb')],
+          lane: 0, say: 'Tokanga ki hoʻo tohí telia naʻa mole.', en: 'Take care of your book lest it be lost.',
+          row: [face('Tokanga ki hoʻo tohí', 'quiet'), { slot: true, form: face('telia', 'quiet') }, { ...face('naʻa', 'quiet'), ring: true, label: 'warning word' }, face('mole', 'verb')],
         },
         {
           lane: 1, say: 'ʻAi homou taʻovala telia ʻa Nuku.', en: 'Put on your taʻovalas out of respect for Nuku.',
@@ -172,7 +172,7 @@ export const F38_4 = {
     },
   ],
   alt: [
-    'With *naʻa*, *telia* gives a warning: lest. *Tokanga ki hoʻo tohí teliá naʻa mole.* Take care of your book lest it be lost. *Fakaleleiʻi ʻa e kaá telia naʻa maumau he halá.* Fix the car well lest it break down on the road.',
+    'With *naʻa*, *telia* gives a warning: lest. *Tokanga ki hoʻo tohí telia naʻa mole.* Take care of your book lest it be lost. *Fakaleleiʻi ʻa e kaá telia naʻa maumau he halá.* Fix the car well lest it break down on the road.',
     'Without *naʻa*, *telia* means for the sake of, or out of respect for. *ʻAi homou taʻovala telia ʻa Nuku.* Put on your taʻovalas out of respect for Nuku. *Kuo fai eni ʻe he tuʻí telia ʻa e fonuá.* The king has done this for the sake of the country.',
   ],
 }
@@ -183,7 +183,7 @@ export const F38_5 = {
   kind: 'row',
   types: ['swap'],
   title: '*Ke* changes to match the audience',
-  after: { section: 'fai-mo-ke-hurry-up-and', block: b => b.type === 'p' && b.text.startsWith('When addressing multiple') },
+  after: { section: 'fai-mo-ke-hurry-up-and', block: b => b.type === 'p' && b.text.startsWith('When the speaker joins in') },
   scenes: [
     {
       key: 'tau',
@@ -232,7 +232,7 @@ export const F38_6 = {
     {
       key: 'nai-ape',
       cases: [
-        adverbCase(0, [face('ʻOku', 'tense'), face('toko fiha', 'question'), adverb('nai'), face('hoʻo fānau', 'quiet')], 'ʻOku toko fiha nai hoʻo fānau?', 'How many children do you have? (polite, softened)'),
+        adverbCase(0, [face('ʻOku', 'tense'), face('toko fiha', 'question'), adverb('nai'), face('hoʻo fānaú', 'quiet')], 'ʻOku toko fiha nai hoʻo fānaú?', 'How many children do you have?'),
         adverbCase(1, [face('ʻE', 'tense'), face('haʻu', 'verb'), adverb('ʻapē'), face('ʻa e vakapuná', 'quiet'), face('ʻapongipongi', 'quiet')], 'ʻE haʻu ʻapē ʻa e vakapuná ʻapongipongi?', 'Is the airplane coming tomorrow? (I guess it might)'),
       ],
     },
@@ -245,7 +245,7 @@ export const F38_6 = {
     },
   ],
   alt: [
-    '*nai*, gentle uncertainty. *ʻOku toko fiha nai hoʻo fānau?* How many children do you have? (polite, softened) *Té ke fie ʻalu nai?* I wonder whether you would like to go.',
+    '*nai*, gentle uncertainty. *ʻOku toko fiha nai hoʻo fānaú?* How many children do you have? *Té ke fie ʻalu nai?* I wonder whether you would like to go.',
     '*ʻapē*, conjecture or suggestion. *ʻE haʻu ʻapē ʻa e vakapuná ʻapongipongi?* Is the airplane coming tomorrow? (I guess it might)',
     '*koā*, requests a definite answer. *Té ke haʻu koā pe ʻikai?* Are you coming or not? (I need a clear answer)',
   ],
@@ -260,7 +260,7 @@ export const OPENING = {
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
-  { to: 'Tuku ké ke nofo heni.', en: 'Let yourself stay here.' },
+  { to: 'Tuku ké u nofo heni.', en: 'Let me stay here.' },
   { to: 'ʻOfa pē ke mou fiefia ʻi homau kiʻi motú.', en: 'May you all be happy on our little island.' },
   { to: 'Hola naʻá ke lavea.', en: 'Run away lest you get hurt.' },
 ]

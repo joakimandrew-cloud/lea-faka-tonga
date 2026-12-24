@@ -14,7 +14,7 @@ With *'i* (at, in) already in place, this lesson adds *ki* (to, toward) and *mei
 
 These three prepositions form a natural set: where you are (*'i*), where you are going (*ki*), and where you came from (*mei*).
 
-Tongan classifies nouns into types, and the type determines which form of the preposition to use. The nouns in the table below are **local nouns**: place names like *Tonga* and *Nuku'alofa*, and familiar locations like *'api* (home), *kolo* (town), *fale* (house), and *tahi* (sea). Local nouns refer to places everyone knows without needing "the," and they take the standard preposition forms: *'i*, *ki*, *mei*.
+Tongan classifies nouns into types, and the type regularly determines which form of the preposition to use. The nouns in the table below are **local nouns**: place names like *Tonga* and *Nuku'alofa*, and familiar locations like *'api* (home), *kolo* (town), *fale* (house), and *tahi* (sea). Local nouns refer to places everyone knows without needing "the," and they take the standard preposition forms: *'i*, *ki*, *mei*.
 
 | | *'i* (at, in) | *ki* (to) | *mei* (from) |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Every *'i* phrase from the previous lesson has a *ki* counterpart and a *mei* co
 With *mei* and *ki* together, you can describe a complete journey:
 
 ::: {.examples}
-*Na'á ku ha'u mei Fisi ki Tonga.* I came from Fiji to Tonga.
+*Na'á ku ha'u mei Fisi* *(Fiji)* *ki Tonga.* I came from Fiji to Tonga.
 
 *Na'a mau 'alu mei 'api ki kolo 'aneafi.* We went from home to town yesterday.
 :::
@@ -45,7 +45,7 @@ With *mei* and *ki* together, you can describe a complete journey:
 
 People's names belong to a second noun type: **personal nouns**. Before a personal noun, the prepositions add *-a*: *ki* becomes *kia*, *'i* becomes *'ia*, and *mei* becomes *meia*.
 
-| Local noun (place) | Personal noun (person) |
+| Local noun (place) | Personal noun (person's name) |
 |---|---|
 | *ki Tonga* | *kia Sione* |
 | *'i kolo* | *'ia Mele* |
@@ -66,11 +66,11 @@ Several common verbs connect to their target with *ki* or *kia* rather than taki
 | Verb | Meaning | Example |
 |---|---|---|
 | *lea* | speak | *Na'á ku lea kia Tēvita.* I spoke to Tēvita. |
-| *tokoni* | help | *Té u tokoni kia 'Ofa.* I will help Ofa. |
+| *tokoni* | help | *Té u tokoni kia 'Ofa.* I will help 'Ofa. |
 | *sio* | see, look at | *Na'á ne sio kia Lupe.* She saw Lupe. |
 | *fanongo* | listen | *'Oku ou fanongo kia Sēmisi.* I listen to Sēmisi. |
 
-In English, you "help someone" or "see someone" directly. In Tongan, you "help to someone" or "look to someone." The preposition is always required with these verbs.
+In English, you "help someone" or "see someone" directly. With these verbs, Tongan says "help to someone" or "look to someone." When you name the person, the preposition is required with these verbs. (A separate verb for "help" that takes a direct object comes in Lesson 33.)
 
 ---
 
@@ -78,21 +78,21 @@ In English, you "help someone" or "see someone" directly. In Tongan, you "help t
 
 ::: {.examples}
 *Na'á ku tokoni kiate ia.* I helped him.
-*'Okú ne nofo 'iate au.* He stays with me.
+*'Okú ne nofo 'iate au.* He stays with me. (*'Iate* can also mean "with.")
 *Na'á ne ha'u meiate kimautolu.* He came from us.
 :::
 
-When the target of a preposition is a pronoun instead of a name, add *-ate*: *ki* becomes *kiate*, *'i* becomes *'iate*, and *mei* becomes *meiate*.
+When the target of a preposition is a pronoun instead of a name, the regular form adds *-ate*: *ki* becomes *kiate*, *'i* becomes *'iate*, and *mei* becomes *meiate*.
 
-Here is the full pattern across all three form types:
+Here is the regular pattern across all three form types:
 
-| | Before a place | Before a person | Before a pronoun |
+| | Before a place | Before a person's name | Before a pronoun |
 |---|---|---|---|
 | at, in | *'i* | *'ia* | *'iate* |
 | to, toward | *ki* | *kia* | *kiate* |
 | from | *mei* | *meia* | *meiate* |
 
-The pronouns that follow *kiate*, *'iate*, and *meiate* are the postposed (long) forms you learned in the previous lesson: *au*, *koe*, *ia*, *kitaua*, *kimaua*, *kimoua*, *kinaua*, *kitautolu*, *kimautolu*, *kimoutolu*, *kinautolu*.
+The pronouns that follow *kiate*, *'iate*, and *meiate* are the postposed (long) forms you learned in Lesson 5: *au*, *koe*, *ia*, *kitaua*, *kimaua*, *kimoua*, *kinaua*, *kitautolu*, *kimautolu*, *kimoutolu*, *kinautolu*.
 
 | Pronoun | *kiate* (to) | *'iate* (in/at) | *meiate* (from) |
 |---|---|---|---|
@@ -103,25 +103,25 @@ The pronouns that follow *kiate*, *'iate*, and *meiate* are the postposed (long)
 | *kimoutolu* | *kiate kimoutolu* | *'iate kimoutolu* | *meiate kimoutolu* |
 | *kinautolu* | *kiate kinautolu* | *'iate kinautolu* | *meiate kinautolu* |
 
-The same pattern applies to all postposed pronouns: *kitaua*, *kimaua*, *kimoua*, and *kinaua*.
+The same pattern applies to the other postposed pronouns: *kitaua*, *kimaua*, *kimoua*, *kinaua*, and *kimautolu*.
 
 > *Note:* The *meiate* forms are less common in everyday speech than *kiate* and *'iate*, but they follow the same rule.
 
-The noun type determines the preposition form:
+As a rule, the noun type determines the preposition form (Churchward notes that the name forms are sometimes used before a pronoun, especially *au*: *kia au* for *kiate au*):
 
 | Noun type | *'i* form | *ki* form | *mei* form | Example |
 |---|---|---|---|---|
 | **Local** (places) | *'i* | *ki* | *mei* | *ki Tonga* |
-| **Personal** (people) | *'ia* | *kia* | *meia* | *kia Sione* |
+| **Personal** (people's names) | *'ia* | *kia* | *meia* | *kia Sione* |
 | **Pronoun** | *'iate* | *kiate* | *meiate* | *kiate au* |
 
-> *Preview:* There is a third noun type, **common nouns**, which covers everything that is not a place or a person's name. Common nouns use the article *he* between the preposition and the noun: *ki he falé* (to the house). The next lesson covers articles.
+> *Preview:* There is a third noun type, **common nouns**, which use the article *he* between the preposition and the noun: *ki he falé* (to the house). Many of the place nouns above, *fale* and *kolo* among them, can also be used as common nouns in this way (Churchward 14.9), so *ki fale* and *ki he falé* are both correct, with a difference: Churchward's dictionary gives *'alu ki fale* as "go inside" and *'alu ki he falé* as "go to the house". The next lesson covers articles.
 
 ::: {.examples}
 *'Oku ou 'ofa lahi 'iate koe.* I love you very much.
 :::
 
-The verb *'ofa* *(to love)* uses *'iate* before a pronoun, just as *sio* and *lea* use *kia* before a person's name.
+The verb *'ofa* *(to love)* is found with both *'iate* and *kiate* before a pronoun (Churchward's dictionary gives both, and calls *'ofa 'i* the more intimate), so either is accepted here.
 
 #### *Mahino*: To Be Understandable
 
@@ -147,7 +147,9 @@ With a person's name, *mahino* uses *kia* (not *kiate*), because a name is a per
 *Na'e ngalo 'iate au.* I forgot. (Lit. "Was forgotten in me.")
 :::
 
-The verb *ngalo* *(to be forgotten)* follows a similar pattern. The person who forgot appears after *'iate* (or *'ia* before a name). Where English says "I forgot," Tongan says the equivalent of "it was forgotten from within me."
+*Na'e* is the past marker used when no pronoun follows it (here the verb *ngalo* comes next); Lesson 9 teaches it.
+
+The verb *ngalo* *(to be forgotten)* follows a similar pattern. The person who forgot appears after *'iate* (or *'ia* before a name). Where English says "I forgot," Tongan says the equivalent of "it was forgotten in me."
 
 ::: {.examples}
 *Kuo ngalo 'ia 'Ana.* 'Ana has forgotten. (Lit. "Has been forgotten in 'Ana.")
@@ -161,7 +163,7 @@ Both *mahino* and *ngalo* come up constantly in conversation. The pattern is the
 
 ---
 
-### The Noun Particle *Ai*
+### The Noun Substitute *Ai*
 
 ::: {.examples}
 *Té ke 'alu ki Vava'u?* Will you go to Vava'u?
@@ -175,8 +177,8 @@ The particle *ai* takes the place of a noun after a preposition. Instead of repe
 | Phrase | Meaning | Replaces |
 |---|---|---|
 | *ki ai* | to there, to him/her | *ki* + place or *kia* + name |
-| *'i ai* | there, in it | *'i* + place |
-| *mei ai* | from there, from it | *mei* + place |
+| *'i ai* | there, in it, in him/her | *'i* + place or *'ia* + name, where there is no other verb |
+| *mei ai* | from there, from it, from him/her | *mei* + place or *meia* + name |
 
 #### *Ki ai*
 
@@ -199,7 +201,7 @@ The particle *ai* takes the place of a noun after a preposition. Instead of repe
 *'Io, 'okú ne 'i ai.* Yes, he is there.
 :::
 
-*'I ai* replaces *'i* + place. Where *'i Tonga* means "in Tonga," *'i ai* means "there." In this pattern, *'i ai* acts like a verb meaning "is there."
+Where there is no other verb, *'i ai* replaces *'i* + place, and also *'ia* + a person's name. Where *'i Tonga* means "in Tonga," *'i ai* means "there." In this pattern, *'i ai* acts like a verb meaning "is there." After another verb, such as *nofo*, Tongan usually has *ai* alone: *'Oku ou nofo ai.* I live there. (Lesson 39 returns to this.)
 
 ::: {.examples}
 *'Oku ou 'i ai.* I am there.
@@ -212,7 +214,7 @@ The particle *ai* takes the place of a noun after a preposition. Instead of repe
 *'Io, na'á ku ha'u mei ai.* Yes, I came from there.
 :::
 
-*Mei ai* replaces *mei* + place. Where *mei Fisi* means "from Fiji," *mei ai* means "from there."
+*Mei ai* replaces *mei* + place, and also *meia* + a person's name. Where *mei Fisi* means "from Fiji," *mei ai* means "from there."
 
 ::: {.examples}
 *Na'a mau 'alu mei ai 'aneafi.* We left there yesterday.
@@ -250,25 +252,25 @@ This is one of the most common expressions in spoken Tongan. It is a greeting: T
 
 ::: {.examples}
 *Na'á ku ha'u vakapuna.* I came by plane.
-*Na'á ku ha'u pasī.* I came by bus.
+*Na'á ku ha'u pasi.* I came by bus.
 :::
 
-When you travel by a specific means of transport, Tongan places the transport noun directly after the travel verb with no preposition. The noun *vakapuna* *(aeroplane)* sits right after *ha'u* (come), forming a single unit. This works the same way as the indefinite objects you already know (*kai mā* = eat bread, *inu vai* = drink water): the verb and the noun combine into one idea.
+To say what kind of transport you travel by, Tongan can place the transport noun directly after the travel verb with no preposition. The nouns *vakapuna* *(aeroplane)* and *pasi* *(bus)* sit right after *ha'u* (come), forming a single unit. This works the same way as the indefinite objects you already know (*kai mā* = eat bread, *inu vai* = drink water): the verb and the noun combine into one idea.
 
 | Tongan | English |
 |---|---|
 | *ha'u vakapuna* | come by plane |
 | *'alu loli* | go by truck |
-| *ha'u pasī* | come by bus |
+| *ha'u pasi* | come by bus |
 | *'alu pasikala* | go by bicycle |
 | *folau vaka* | travel by boat |
 
-The nouns *loli* *(truck)*, *pasī* *(bus)*, and *pasikala* *(bicycle)* are loanwords. The verb *folau* *(to sail, to travel)* pairs naturally with *vaka* *(boat)*.
+The nouns *loli* *(truck)*, *pasi* *(bus)*, and *pasikala* *(bicycle)* are loanwords. The verb *folau* *(to sail, to travel)* pairs naturally with *vaka* *(boat)*.
 
 ::: {.examples}
 *Na'á ne 'alu loli ki kolo.* He went by truck to town.
 
-*Na'a mau ha'u pasī mei Nuku'alofa.* We came by bus from Nuku'alofa.
+*Na'a mau ha'u pasi mei Nuku'alofa.* We came by bus from Nuku'alofa.
 :::
 
 Travel compounds fit into longer sentences alongside *ki* and *mei* phrases. The compound comes right after the pronoun, and the prepositional phrases follow.
@@ -279,7 +281,7 @@ Travel compounds fit into longer sentences alongside *ki* and *mei* phrases. The
 *Na'á ke ha'u hā mei Fisi?* How did you come from Fiji? (Lit. "You came what from Fiji?")
 :::
 
-The interrogative *hā* placed after a travel verb asks "by what means?" or "how?" The answer is a travel compound:
+The question word *hā* placed after a travel verb asks "by what means?" or "how?" The answer is a travel compound:
 
 *Na'á ke ha'u hā mei Fisi?*
 
@@ -305,8 +307,8 @@ The interrogative *hā* placed after a travel verb asks "by what means?" or "how
 | *kiate* | preposition (*ki* + pronoun) | to (before a pronoun) |
 | *'iate* | preposition (*'i* + pronoun) | at (before a pronoun) |
 | *meiate* | preposition (*mei* + pronoun) | from (before a pronoun) |
-| *ai* | noun particle | there, it (replaces noun after preposition) |
-| *hā* | question word | by what means, how |
+| *ai* | noun substitute | there, it (replaces noun after preposition) |
+| *hā* | question word | by what means, how (after a verb of travel) |
 
 **New vocabulary** (memorize these meanings):
 
@@ -321,7 +323,7 @@ The interrogative *hā* placed after a travel verb asks "by what means?" or "how
 | *vaka* | noun | boat |
 | *vakapuna* | noun | aeroplane |
 | *loli* | noun | truck |
-| *pasī* | noun | bus |
+| *pasi* | noun | bus |
 | *pasikala* | noun | bicycle |
 | *fale mohe* | noun | dormitory |
 
@@ -355,7 +357,7 @@ Choose from: *ki / kia / kiate*, *'i / 'ia / 'iate*, *mei / meia / meiate*.
 
 1. *Na'á ku lea kia Sione.*
 2. *Té ke 'alu ki fē?*
-3. *Na'a mau ha'u vakapuna mei 'Amelika.*
+3. *Na'a mau ha'u vakapuna mei 'Amelika* *(America)*.
 4. *'Oku ou fanongo kia 'Ana.*
 5. *Na'á ne 'alu loli ki kolo.*
 6. *'Okú ne 'i ai.*
@@ -373,7 +375,7 @@ Replace the place or name with the correct *ai* form.
 
 #### Exercise 5: Translate into Tongan
 
-1. I spoke to Ofa.
+1. I spoke to 'Ofa.
 2. Where did you go?
 3. We came from Ha'apai by boat.
 4. She will help Seini.
@@ -387,24 +389,24 @@ Replace the place or name with the correct *ai* form.
 
 #### Exercise 1
 
-1. *ki*. I went to Vava'u.
+1. *ki*. I went to Vava'u. (Also correct: *mei*. I went from Vava'u.)
 2. *'i*. We live at home.
-3. *mei*. He came from Fiji.
-4. *ki*. Will you sail to Ha'apai?
+3. *mei*. He came from Fiji. (Also correct: *ki*. He came to Fiji.)
+4. *ki*. Will you sail to Ha'apai? (Also correct: *mei*. Will you sail from Ha'apai?)
 5. *'i*. I slept in the dormitory.
-6. *mei*. We came from town.
-7. *ki*. We will go to the sea.
+6. *mei*. We came from town. (Also correct: *ki*. We came to town.)
+7. *ki*. We will go to the sea. (Also correct: *mei*. We will leave the sea.)
 
 #### Exercise 2
 
 1. *kia*. Sione is a personal noun.
-2. *ki*. Kolo is a local noun.
+2. *ki* (or *mei*). *Kolo* is a local noun. Will you go to town? / Will you leave town?
 3. *kia*. 'Ana is a personal noun.
-4. *kiate*. Au is a pronoun. (*mahino* takes *kiate*)
-5. *'iate*. Au is a pronoun. (*ngalo* takes *'iate*)
-6. *'iate*. Koe is a pronoun. (*'ofa* takes *'iate*)
-7. *meiate*. Kimautolu is a pronoun.
-8. *kiate*. Ia is a pronoun.
+4. *kiate* (also accepted: *kia*, as in *kia au*). *Au* is a pronoun, and *kiate* is the regular form before it. (*mahino* takes *kiate*)
+5. *'iate*. *Au* is a pronoun. (*ngalo* takes *'iate*)
+6. *'iate* (or *kiate*). *Koe* is a pronoun. (*'ofa* is found with both *'iate* and *kiate*)
+7. *meiate* (or *kiate*). *Kimautolu* is a pronoun. He came from us. / He came to us.
+8. *kiate*. *Ia* is a pronoun.
 
 #### Exercise 3
 
@@ -412,18 +414,18 @@ Replace the place or name with the correct *ai* form.
 2. Where will you go?
 3. We came by plane from America.
 4. I listen to 'Ana.
-5. He went by truck to town.
-6. He is there.
+5. He/she went by truck to town.
+6. He/she is there.
 7. I helped him/her.
 
 #### Exercise 4
 
-1. *ki ai*. Ki ai replaces *ki Vava'u*.
-2. *'i ai*. 'I ai replaces *'i Tonga*.
-3. *mei ai*. Mei ai replaces *mei Fisi*.
-4. *ki ai*. Ki ai replaces *kia Mele*.
-5. *mei ai*. Mei ai replaces *mei 'api*.
-6. *'i ai*. 'I ai replaces *'i kolo*.
+1. *ki ai*. *Ki ai* replaces *ki Vava'u*.
+2. *'i ai*. *'I ai* replaces *'i Tonga*.
+3. *mei ai*. *Mei ai* replaces *mei Fisi*.
+4. *ki ai*. *Ki ai* replaces *kia Mele*.
+5. *mei ai*. *Mei ai* replaces *mei 'api*.
+6. *'i ai*. *'I ai* replaces *'i kolo*.
 
 #### Exercise 5
 

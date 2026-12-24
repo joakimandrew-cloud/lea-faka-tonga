@@ -11,7 +11,7 @@ export const F7_1 = {
   kind: 'row',
   types: ['add'],
   title: 'A complete journey: *mei* and *ki*',
-  after: { section: 'three-prepositions-with-places', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan.includes('mei Fisi ki Tonga')) },
+  after: { section: 'three-prepositions-with-places', block: b => b.type === 'examples' && b.pairs.some(p => p.line?.includes('mei Fisi')) },
   scenes: [
     {
       key: 'fisi-tonga',
@@ -166,7 +166,7 @@ export const F7_4 = {
   kind: 'row',
   types: ['swap'],
   title: '*Ai* takes the place of a noun after a preposition',
-  after: { section: 'the-noun-particle-ai', block: b => b.type === 'p' && b.text.startsWith('The particle') },
+  after: { section: 'the-noun-substitute-ai', block: b => b.type === 'p' && b.text.startsWith('The particle') },
   scenes: [
     aiScene(
       'ki-vavau',
@@ -287,7 +287,7 @@ export const F7_5 = {
   after: { section: 'travel-compounds', block: b => b.type === 'p' && b.text.startsWith('Travel compounds fit') },
   scenes: [
     travelScene('loli', 'Naʻá', 'ne', 'ʻalu', 'loli', 'ki kolo', 'Naʻá ne ʻalu loli ki kolo.', 'He went by truck to town.'),
-    travelScene('pasi', 'Naʻa', 'mau', 'haʻu', 'pasī', 'mei Nukuʻalofa', 'Naʻa mau haʻu pasī mei Nukuʻalofa.', 'We came by bus from Nukuʻalofa.'),
+    travelScene('pasi', 'Naʻa', 'mau', 'haʻu', 'pasi', 'mei Nukuʻalofa', 'Naʻa mau haʻu pasi mei Nukuʻalofa.', 'We came by bus from Nukuʻalofa.'),
   ],
 }
 

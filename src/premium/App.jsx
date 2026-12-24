@@ -8,6 +8,7 @@ import NotBuilt from './pages/NotBuilt.jsx'
 import LoadFailure from './components/LoadFailure.jsx'
 import { BESPOKE } from '@app/lib/drill-routes.js'
 import { previewNoticeMode } from './lib/membership-offer.js'
+import { currentSection } from './lib/renamed-sections.js'
 
 // Each inner page loads with its own data, so the homepage stays light.
 const Lessons = lazy(() => import('./pages/Lessons.jsx'))
@@ -67,6 +68,7 @@ function Page({ children, still = false }) {
     if (!loc.hash || mountedPath.current !== loc.pathname) return
     let anchor
     try { anchor = decodeURIComponent(loc.hash.slice(1)) } catch { return }
+    anchor = currentSection(/^\/lessons\/(\d+)/.exec(loc.pathname)?.[1], anchor)
     const root = pageRef.current
     let frame
     let cancelled = false

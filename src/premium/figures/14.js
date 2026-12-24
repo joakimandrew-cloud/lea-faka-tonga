@@ -258,7 +258,7 @@ export const RECALL = [
   { to: 'Mālō e lelei!', en: 'Hello.' },
   { to: 'Fēfē hake?', en: 'How are you?' },
   { to: 'ʻAlu ā!', en: 'Goodbye. (Said to the person who is leaving.)' },
-  { to: 'Ko hai ho hingoa?', en: 'What is your name?' },
+  { to: 'Ko hai ho hingoā?', en: 'What is your name?' },
 ]
 
 export const FIGURES = [F14_1, F14_2, F14_3, F14_4, F14_5, F14_6]

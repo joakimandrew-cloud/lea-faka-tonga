@@ -13,36 +13,24 @@ import { isNextWord } from './rounds.js'
 const byId = new Map(allItems(exercises).map(({ item, chapter }) => [item.id, { item, chapter }]))
 
 describe('Sentence Tiles deck', () => {
-  it('keeps 270 of the 411 translate_to_tongan items', () => {
-    expect(byId.size).toBe(411)
-    expect(SENTENCES.length).toBe(270)
+  it('keeps 290 of the 409 translate_to_tongan items', () => {
+    expect(byId.size).toBe(409)
+    expect(SENTENCES.length).toBe(290)
     const why = {}
     for (const { item } of byId.values()) {
       const w = whyLeftOut(item)
       if (w) why[w] = (why[w] ?? 0) + 1
     }
-    expect(why).toEqual({ length: 53, 'not one Tongan span': 24, 'prompt note': 1, stale: 61 })
+    expect(why).toEqual({ length: 48, 'not one Tongan span': 67, 'prompt note': 1 })
   })
 
-  it('leaves the 61 stale items out today, and lets one back in when its text changes', () => {
-    const ids = Object.keys(staleItems.items)
-    expect(ids.length).toBe(61)
-    const kept = new Set(SENTENCES.map(s => s.id))
-    for (const id of ids) {
-      expect(byId.has(id), id).toBe(true)
-      expect(isStale(byId.get(id).item), id).toBe(true)
-      expect(whyLeftOut(byId.get(id).item), id).toBe('stale')
-      expect(kept.has(id), id).toBe(false)
-    }
-    // After a data re-sync the text differs: the item is let back in.
-    const changed = (id, over) => ({ ...byId.get(id).item, ...over })
-    const id = ids.find(i => byId.get(i).item.answer.trim().split(/\s+/).length >= MIN_WORDS + 1) ?? ids[0]
-    const src = byId.get(id).item
-    expect(isStale(changed(id, { prompt: `${src.prompt} (revised)` }))).toBe(false)
-    expect(isStale(changed(id, { answer: src.answer.replace(/\*$/, ' alpha*') }))).toBe(false)
-    const data = { 1: [{ type: 'translate_to_tongan', items: [{ id, prompt: `${src.prompt} (revised)`, answer: src.answer }] }] }
-    const back = buildSentences(data)
-    expect(back.map(s => s.id)).toEqual([id])
+  it('has no stale item since the 2026-12-24 corrections, and still leaves a listed one out until its text changes', () => {
+    expect(Object.keys(staleItems.items)).toEqual([])
+    const item = byId.get('ch26-ex4-6').item
+    const list = { [item.id]: { prompt: item.prompt, answer: item.answer } }
+    expect(isStale(item, list)).toBe(true)
+    expect(isStale({ ...item, prompt: `${item.prompt} (revised)` }, list)).toBe(false)
+    expect(isStale({ ...item, answer: item.answer.replace(/\*$/, ' alpha*') }, list)).toBe(false)
   })
 
   it('keeps only the first copy of a repeated answer', () => {
@@ -75,8 +63,8 @@ describe('Sentence Tiles deck', () => {
     expect(splitAnswer('Alpha Beta Gamma?').words).toEqual(['alpha', 'Beta', 'Gamma'])
   })
 
-  it('accepts the second order the judge named for each of seven items, and only those', () => {
-    const want = ['ch19-ex4-1', 'ch19-ex4-4', 'ch19-ex4-5', 'ch48-ex3-4', 'ch34-ex2-3', 'ch33-ex2-4', 'ch42-ex2-4']
+  it('accepts the second order the judge named for each of six items, and only those', () => {
+    const want = ['ch19-ex4-1', 'ch19-ex4-4', 'ch19-ex4-5', 'ch34-ex2-3', 'ch33-ex2-4', 'ch42-ex2-4']
     expect(Object.keys(secondOrders.orders).sort()).toEqual([...want].sort())
     const more = SENTENCES.filter(s => s.orders.length > 1).map(s => s.id).sort()
     expect(more).toEqual([...want].sort())
@@ -95,7 +83,7 @@ describe('Sentence Tiles deck', () => {
     const at = id => SENTENCES.find(x => x.id === id).orders[1]
     const w = id => SENTENCES.find(x => x.id === id).words
     // Ch 19: the doer and the thing acted on swap (the object's group first)
-    for (const id of ['ch19-ex4-1', 'ch19-ex4-4', 'ch48-ex3-4']) {
+    for (const id of ['ch19-ex4-1', 'ch19-ex4-4']) {
       expect(at(id).slice(0, 2)).toEqual(w(id).slice(0, 2))
       expect(at(id)[2]).toBe(w(id)[4])
       expect(at(id)[5]).toBe(w(id)[2])

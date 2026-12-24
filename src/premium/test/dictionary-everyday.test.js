@@ -89,7 +89,7 @@ test('six existing pages keep their earlier rows and separate the new senses', (
   const shared = {
     anga: ['book-v0556', 'add-0011'],
     fakatau: ['book-v0296', 'add-0026'],
-    maamaa: ['wl-body-046', 'add-0027'],
+    maamaa: ['book-v0410', 'wl-body-046', 'add-0027'],
     mamafa: ['book-v0412', 'add-0028'],
     mahuinga: ['cw-0286', 'add-0029'],
     ma: ['book-v0265', 'book-v0585', 'cw-0358'],

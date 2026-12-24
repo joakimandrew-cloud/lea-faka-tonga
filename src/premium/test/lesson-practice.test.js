@@ -24,9 +24,9 @@ test('all seven end-exercise types keep exact IDs, answers, and supplied options
     'fill_blank', 'free', 'matching', 'mcq', 'transform', 'translate_to_english', 'translate_to_tongan',
   ])
   assert.equal(sets.length, 278)
-  assert.equal(items.length, 1605)
+  assert.equal(items.length, 1589)
   assert.equal(new Set(sets.map(set => set.id)).size, 278)
-  assert.equal(new Set(items.map(item => item.id)).size, 1605)
+  assert.equal(new Set(items.map(item => item.id)).size, 1589)
   assert.ok(sets.filter(set => set.type === 'mcq').every(set => set.items.every(item => item.options?.includes(item.correct))))
   assert.ok(sets.filter(set => set.type !== 'mcq').every(set => set.items.every(item => item.answer)))
 })

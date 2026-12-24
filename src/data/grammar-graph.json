@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.10",
-    "description": "Tongan sentence grammar graph: Chapters 1-15 + 2C.1 (§§16-20: transitive, conjunctions, conditionals, cleft, noun classes) + 2C.2 (§§21-25: equational, aspect markers, reason clauses, benefactive) + 2C.3a (§26: cardinal numerals + toko personal counter) + 2C.3b (§27: fie + lava ʻo auxiliary verbs) + 2C.3c (§28: obligation totonu ke / kuo pau ke) + 2C.3d (§29: plural_marker reference node + irregular plural_form tagging pass) + 2C.3e (§30: post-verb directional particle slot) + 2C.4a (§31: comparative ange + superlative taha post-adjective slot) + 2C.4b (§32: existential entry point ʻoku ʻi ai ha + negation ʻoku ʻikai ke ʻi ai ha) + 2C.4c (§33: attributive_adjective postposed slot on prep_phrase + existential_noun) + 2C.4d (§34: permission tuku ke + optative ʻofa ke / ʻofa pē ke entry points reusing obligation_pronoun paradigm) + 2C.4e (§35: full 4×4 demonstrative grid reference node + emphatic discourse naʻa mo / kaeʻumaʻa reference node + ia added to demonstrative pronoun row) + 2C.4e-2 (§35: relative clause with ai, extension on demonstrative opens sub-walk tense→pronoun→verb, render pass auto-appends bare ai) + 2C.5b (§36: have construction ʻoku ʻi ai + possessive pronoun with polarity-driven indefinite/definite form selection) + 2C.7d (§50: exclamatory_ko_ka entry point, ko e X ka ko ha X! magnitude construction with FINISH_EXCLAMATION terminator) + 2C.7e (§50: exclamatory_me_a entry point, meʻa + modifier + ko e X evaluative admiration construction with FINISH_STATEMENT terminator)",
+    "description": "Tongan sentence grammar graph: Chapters 1-15 + 2C.1 (§§16-20: transitive, conjunctions, conditionals, cleft, noun classes) + 2C.2 (§§21-25: equational, aspect markers, reason clauses, benefactive) + 2C.3a (§26: cardinal numerals + toko personal counter) + 2C.3b (§27: fie + lava ʻo auxiliary verbs) + 2C.3c (§28: obligation totonu ke / kuo pau ke) + 2C.3d (§29: plural_marker reference node + irregular plural_form tagging pass) + 2C.3e (§30: post-verb directional particle slot) + 2C.4a (§31: comparative ange + superlative taha post-adjective slot) + 2C.4b (§32: existential entry point ʻoku ʻi ai ha + negation ʻoku ʻikai ke ʻi ai ha) + 2C.4c (§33: attributive_adjective postposed slot on prep_phrase + existential_noun) + 2C.4d (§34: permission tuku ke + optative ʻofa ke / ʻofa pē ke entry points reusing obligation_pronoun paradigm) + 2C.4e (§35: full 4×4 demonstrative grid reference node + emphatic discourse naʻa mo / kae ʻumaʻā reference node + ia added to demonstrative pronoun row) + 2C.4e-2 (§35: relative clause with ai, extension on demonstrative opens sub-walk tense→pronoun→verb, render pass auto-appends bare ai) + 2C.5b (§36: have construction ʻoku ʻi ai + possessive pronoun with polarity-driven indefinite/definite form selection) + 2C.7d (§50: exclamatory_ko_ka entry point, ko e X ka ko ha X! magnitude construction with FINISH_EXCLAMATION terminator) + 2C.7e (§50: exclamatory_me_a entry point, meʻa + modifier + ko e X evaluative admiration construction with FINISH_STATEMENT terminator)",
     "useAdjunctHub": true
   },
 
@@ -781,7 +781,7 @@
         { "tongan": "ʻuha", "english": "rain", "min_chapter": 9 },
         { "tongan": "matangi", "english": "be windy", "min_chapter": 9 },
         { "tongan": "momoko", "english": "be cold", "min_chapter": 9 },
-        { "tongan": "lāʻā", "english": "be sunny", "min_chapter": 15 },
+        { "tongan": "laʻā", "english": "be sunny", "min_chapter": 15 },
         { "tongan": "vela", "english": "be hot", "min_chapter": 15 }
       ],
       "next": [
@@ -1373,8 +1373,7 @@
         { "tongan": "kumi",      "english": "search for",  "min_chapter": 19, "tags": ["transitive"], "fe_form": { "tongan": "fekumi", "english": "search together", "function": "communal", "requires_plural_subject": true, "min_chapter": 49 } },
         { "tongan": "ui",        "english": "call",        "min_chapter": 19, "tags": ["transitive"] },
         { "tongan": "fai",       "english": "do, make",    "min_chapter": 19, "tags": ["transitive"], "ma_potential_form": { "tongan": "mafai", "english": "able to manage, able to do", "min_chapter": 49 } },
-        { "tongan": "fufulu",    "english": "wash",        "min_chapter": 19, "tags": ["transitive", "cloth_obj"] },
-        { "tongan": "kuki",      "english": "cook",        "min_chapter": 19, "tags": ["transitive", "food_obj"] },
+        { "tongan": "fō",        "english": "wash",        "min_chapter": 26, "tags": ["transitive", "cloth_obj"] },
         { "tongan": "langa",     "english": "build",       "min_chapter": 19, "tags": ["transitive"] },
         { "tongan": "fakaʻosi",  "english": "finish",      "min_chapter": 19, "tags": ["transitive"] },
         { "tongan": "manatuʻi",  "english": "remember",    "min_chapter": 19, "tags": ["transitive"] },
@@ -1602,7 +1601,7 @@
         { "tongan": "inu",     "english": "drink", "min_chapter": 36, "tags": ["transitive", "drink_obj"] },
         { "tongan": "lau",     "english": "read",  "min_chapter": 36, "tags": ["transitive", "text_obj"] },
         { "tongan": "tohi",    "english": "write", "min_chapter": 36, "tags": ["transitive", "text_obj"] },
-        { "tongan": "fufulu",  "english": "wash",  "min_chapter": 36, "tags": ["transitive", "cloth_obj"] },
+        { "tongan": "fō",      "english": "wash",  "min_chapter": 36, "tags": ["transitive", "cloth_obj"] },
         { "tongan": "fakatau", "english": "buy",   "min_chapter": 36, "tags": ["transitive"] },
         { "tongan": "ʻave",    "english": "take",  "min_chapter": 36, "tags": ["transitive"] },
         { "tongan": "fai",     "english": "do",    "min_chapter": 36, "tags": ["transitive"], "ma_potential_form": { "tongan": "mafai", "english": "able to manage, able to do", "min_chapter": 49 } },
@@ -2209,11 +2208,11 @@
 
     "emphatic_discourse": {
       "label": "Emphatic discourse particles",
-      "description": "Two emphatic discourse expressions per spec §35 (Ch 39): naʻa mo (even) and kaeʻumaʻa (and also / not to mention). naʻa mo appears in two surface forms: bare naʻa mo before personal nouns and pronouns, and naʻa mo e (with article) before common nouns: same noun-class auto-rendering as Rule 3. kaeʻumaʻa is a coordinator that joins a noun phrase to the main clause with additive emphasis, distinct from mo (with) and pea (and then). This slice declares the node as reference data only, it is deliberately NOT wired as an extension edge in the current graph. Wiring naʻa mo requires a clause-initial extension slot (it precedes the entire sentence, not a specific node). Wiring kaeʻumaʻa requires a coordinator slot on noun-bearing nodes (it joins an additional noun phrase with emphasis). Deferred alongside: (a) naʻa mo auto-selection between bare and e-article forms (needs the clause-initial wiring first); (b) kaeʻumaʻa + subsequent noun phrase (needs coordinator wiring).",
+      "description": "Two emphatic discourse expressions per spec §35 (Ch 39): naʻa mo (even) and kae ʻumaʻā (and also / not to mention). naʻa mo appears in two surface forms: bare naʻa mo before personal nouns and pronouns, and naʻa mo e (with article) before common nouns: same noun-class auto-rendering as Rule 3. kae ʻumaʻā is a coordinator that joins a noun phrase to the main clause with additive emphasis, distinct from mo (with) and pea (and then). This slice declares the node as reference data only, it is deliberately NOT wired as an extension edge in the current graph. Wiring naʻa mo requires a clause-initial extension slot (it precedes the entire sentence, not a specific node). Wiring kae ʻumaʻā requires a coordinator slot on noun-bearing nodes (it joins an additional noun phrase with emphasis). Deferred alongside: (a) naʻa mo auto-selection between bare and e-article forms (needs the clause-initial wiring first); (b) kae ʻumaʻā + subsequent noun phrase (needs coordinator wiring).",
       "words": [
         { "tongan": "naʻa mo",   "english": "even (before name/pronoun)", "min_chapter": 39, "tags": ["emphatic_even", "personal"] },
         { "tongan": "naʻa mo e", "english": "even (before common noun)",  "min_chapter": 39, "tags": ["emphatic_even", "common"] },
-        { "tongan": "kaeʻumaʻa", "english": "and also / not to mention", "min_chapter": 39, "tags": ["emphatic_additive"] }
+        { "tongan": "kae ʻumaʻā", "english": "and also / not to mention", "min_chapter": 39, "tags": ["emphatic_additive"] }
       ],
       "next": []
     },

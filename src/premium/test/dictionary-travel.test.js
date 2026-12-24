@@ -71,15 +71,15 @@ test('each travel question has a direct answer, an English page and a Tongan pag
 
 test('direction, timepiece, lost and fare coexist with earlier answers and stay distinct', () => {
   for (const [query, previous, added] of [
-    ['right', ['cw-0074'], 'add-0041'],
-    ['watch', ['book-v0611', 'book-v0424', 'cw-0236'], 'add-0054'],
+    ['right', ['book-v0312', 'cw-0074'], 'add-0041'],
+    ['watch', ['book-v0611', 'cw-0236'], 'add-0054'],
   ]) {
     const rows = ids(search(query).matches)
     assert.deepEqual(rows.slice(0, previous.length + 1), [...previous, added])
     assert.deepEqual(ids(index.englishBySlug.get(query).entries).sort(), [...previous, added].sort())
   }
   assert.deepEqual(index.pageBySlug.get('he').entries.map(row => [row.display, row.english]), [
-    ['he', 'the (before time phrases)'], ['hē', 'over there'], ['hē', 'lost (to lose your way)'],
+    ['he', "the (after 'i, ki, mei and 'e)"], ['hē', 'over there, or wherever the speaker points (near or far)'], ['hē', 'lost (to lose your way)'],
   ])
   assert.deepEqual(index.pageBySlug.get('totongi').entries.map(row => [row.partOfSpeech, row.english]), [
     ['verb', 'pay'], ['noun', 'fare (the cost of a journey)'],
@@ -95,11 +95,11 @@ test('restaurant is attested twice and links to the first printed meaning in Les
   assert.equal(row.sources.length, 2)
   assert.match(row.sources[0], /^Churchward, Tongan Dictionary \(1959\), p\. 137, headword fale kai$/)
   assert.match(row.sources[1], /^EALD .*nouns, entry 1162 counting from 1$/)
-  const line = readLessons()[6].split('\n')[55]
+  const line = readLessons()[6].split('\n')[52]
   assert.ok(line.startsWith('*fale kai*. cafe, restaurant '))
-  const pair = drawExamples()['book-v0126'].find(item => item.line === 56)
+  const pair = drawExamples()['book-v0126'].find(item => item.line === 53)
   assert.deepEqual([pair.tongan, pair.at, '*' + pair.tongan + '*. ' + pair.english], ['fale kai', [0, 4], line])
-  assert.equal(index.pageBySlug.get('fale-kai').entries[0].examples.some(example => example.line === 56), false)
+  assert.equal(index.pageBySlug.get('fale-kai').entries[0].examples.some(example => example.line === 53), false)
 })
 
 test('only the exact reviewed component keeps its compound gloss, with all usual exclusions intact', () => {
@@ -108,7 +108,7 @@ test('only the exact reviewed component keeps its compound gloss, with all usual
   const other = { id: 'cw-0359', tongan: 'fale kai', english: 'restaurant', lesson: 6 }
   const rule = {
     owner: owner.id, other: other.id, meaning: owner.english, otherMeaning: other.english,
-    lesson: 6, component: 'fale', lines: { 56: lines[55] },
+    lesson: 6, component: 'fale', lines: { 53: lines[52] },
   }
   const kept = (rules, rows = [owner, other], printed = lines) => {
     const got = selectExamples({ rows, lessons: { 6: printed.join('\n') }, reviewedOverlaps: rules })
@@ -124,8 +124,8 @@ test('only the exact reviewed component keeps its compound gloss, with all usual
   assert.equal(kept([rule], [owner, other, { ...other, id: 'third' }]), false)
   assert.equal(kept([rule], [owner, other, { ...owner, id: 'third' }]), false)
   const revised = lines.slice()
-  revised[55] = lines[55].replace('cafe,', 'cafe, ')
-  assert.notEqual(revised[55], lines[55])
+  revised[52] = lines[52].replace('cafe,', 'cafe, ')
+  assert.notEqual(revised[52], lines[52])
   assert.equal(kept([rule], [owner, other], revised), false)
   assert.equal(kept([rule], [owner, other], ['', ...lines]), false)
 })

@@ -4,13 +4,13 @@ This lesson introduces location: the preposition *'i* (in, at, on), the question
 
 ### The Preposition *'i*
 
-*Na'á ku mohe 'i fale* *(house).* I slept at the house. (Lit. "Was-I sleep at house")
+*Na'á ku mohe 'i fale* *(house).* I slept in the house. (Lit. "Was-I sleep at house")
 
 The word *'i* means "in," "at," or "on." It goes before a noun to show where something happens. A word that goes before a noun or pronoun to show its relationship to the rest of the sentence is called a preposition. English uses the same idea: "in the house," "at school," "on the table." Tongan *'i* does the work of all three, and has other uses you will meet later.
 
-The location phrase *'i* + place attaches to the end of the sentence patterns you already know:
+The location phrase *'i* + place attaches to the end of the sentence patterns you already know, just before any time word:
 
-TM + pronoun + verb (+ modifier) (+ object) + *'i* + place
+TM + pronoun + verb (+ indefinite object) (+ modifier) + *'i* + place (+ time word)
 
 *'I* appears with place names and with nouns that name a specific, understood location:
 
@@ -20,7 +20,6 @@ TM + pronoun + verb (+ modifier) (+ object) + *'i* + place
 | *'i Nuku'alofa* | in Nuku'alofa |
 | *'i 'api* | at home |
 | *'i kolo* | in town |
-| *'i siasi* | at church |
 | *'i tahi* | at the sea |
 | *'i ngoue* | in the plantation |
 | *'i mala'e* | on the field |
@@ -36,15 +35,13 @@ Two new place words: *'api* *(home)* and *kolo* *(town)*. With *'i*, these refer
 *Té u nofo 'i Tonga.* I will stay in Tonga.
 :::
 
-Five more place words: *siasi* *(church)*, *tahi* *(sea)*, *ngoue* *(plantation, garden)*, *mala'e* *(field, village green)*, and *hala* *(road, path)*. These work with *'i* the same way as *'api* and *kolo*.
-
-*'Oku mau 'alu ki siasi* *(church).* We go to church.
+Four more place words: *tahi* *(sea)*, *ngoue* *(plantation, garden)*, *mala'e* *(field, village green)*, and *hala* *(road, path)*. These work with *'i* the same way as *'api* and *kolo*.
 
 *Na'á ku nofo 'i tahi* *(sea).* I stayed at the sea.
 
 *'Okú ke ngāue 'i ngoue* *(plantation)?* Do you work in the plantation?
 
-*Na'a nau 'alu ki mala'e* *(field).* They went to the field.
+*Na'a nau 'alu ki* *(to)* *mala'e* *(field).* They went to the field.
 
 *Na'á ku lele 'i hala* *(road).* I ran on the road.
 
@@ -100,7 +97,7 @@ This lesson introduces three words for pointing to a place:
 | *hena* | there | near you (the listener) |
 | *hē* | over there | wherever the speaker points |
 
-You met the idea of a demonstrative earlier when you learned that *ni* in *'aho ni* points to something near the speaker. These three words work the same way, but they point to places. *Heni* and *hena* are tied to person: *heni* means where I am, *hena* means where you are. *Hē* is different. It points wherever the speaker indicates, whether near or far, and often comes with a gesture or nod.
+You met the idea of a demonstrative earlier when you learned that *ni* in *'ahó ni* points to something near the speaker. These three words work the same way, but they point to places. *Heni* and *hena* are tied to person: *heni* means where I am, *hena* means where you are. *Hē* is different. It points wherever the speaker indicates, whether near or far. All three words usually come with a pointing gesture or a facial expression.
 
 *Té u tangutu* *(sit down)* *pē hē.* I'll just sit over there.
 
@@ -112,7 +109,7 @@ When paired with *'i*, the words *heni*, *hena*, and *hē* work as part of a loc
 *Tau nofo heni.* Let's stay here.
 :::
 
-Because you already know imperatives from the previous lesson, you can combine a command with *'i* and a demonstrative:
+Because you already know commands from the previous lesson, you can combine a command with *'i* and a demonstrative:
 
 ::: {.examples}
 *Nofo 'i hē!* Sit there.
@@ -122,14 +119,14 @@ Because you already know imperatives from the previous lesson, you can combine a
 
 ### This and That: *ni* and *na*
 
-You already know *ni* from the time expression *'aho ni* (today, lit. "day this"). The word *ni* means "this" and points to something near the speaker. Its companion *na* means "that" and points to something near the listener.
+You already know *ni* from the time expression *'ahó ni* (today, lit. "day this"). The word *ni* means "this" and points to something near the speaker. Its companion *na* means "that" and points to something near the listener.
 
 Both *ni* and *na* are enclitics: they lean on the noun before them so the pair is pronounced as one word (as you learned earlier). The stress shifts to what was the noun's last syllable:
 
 *fále* → *falé ni* ("this house")
 *fále* → *falé na* ("that house, near you")
 
-Think of *falé ni* as a single three-syllable word, fa-le-ni, with stress on the second-to-last vowel.
+Think of *falé ni* as a single three-syllable word, *fa-le-ni*, with stress on the second-to-last vowel.
 
 > *Note:* You may hear the word *eni* used as an adverb meaning "now." It is related to *ni* but more emphatic. Lesson 12: The *Ko* Pattern introduces the demonstrative pronouns *'eni*, *'ena*, and *ē* with *ko* sentences.
 
@@ -139,7 +136,7 @@ Think of *falé ni* as a single three-syllable word, fa-le-ni, with stress on th
 *Na'á ke 'i fē?* Where have you been? (Lit. "Were-you at where?")
 :::
 
-In the sentences so far, *'i* has followed a verb: *Na'á ku mohe 'i fale* (I slept at the house). Tongan can also place the *'i* phrase directly after the pronoun, with no verb. The location phrase fills the verb slot and works as the predicate on its own, with no separate word for "is" or "was."
+In the sentences so far, *'i* has followed a verb: *Na'á ku mohe 'i fale* (I slept in the house). Tongan can also place the *'i* phrase directly after the pronoun, with no verb. The location phrase fills the verb slot and works as the predicate on its own, with no separate word for "is" or "was."
 
 ::: {.examples}
 *Na'á ku 'i kolo.* I was in town. (Lit. "Was-I in town")
@@ -149,14 +146,14 @@ In the sentences so far, *'i* has followed a verb: *Na'á ku mohe 'i fale* (I sl
 *Té u 'i heni 'apō.* I will be here tonight. (Lit. "Will-I at here tonight")
 :::
 
-This works the same way as the predicate adjectives you learned earlier. Compare:
+This works the same way as the adjectives in the verb slot that you learned earlier. Compare:
 
 | Tongan | English | What fills the verb slot |
 |---|---|---|
-| *Na'á ku fiefia.* | I was happy. | stative (*fiefia*) |
+| *Na'á ku fiefia.* | I was happy. | adjective (*fiefia*) |
 | *Na'á ku 'i kolo.* | I was in town. | location (*'i kolo*) |
 
-Both follow the same structure: tense marker + pronoun + [what fills the verb slot]. A locational phrase like *'i Fisi* (in Fiji) in this position works as a verbal equivalent, just as a predicate adjective does.
+Both follow the same structure: tense marker + pronoun + [what fills the verb slot]. A location phrase like *'i Fisi* (in Fiji) in this position fills the verb slot, just as an adjective does.
 
 The question *Na'á ke 'i fē?* is one of the most common greetings in Tongan, a natural way to start a conversation when you meet someone.
 
@@ -172,7 +169,7 @@ The question *Na'á ke 'i fē?* is one of the most common greetings in Tongan, a
 | *fē* | question word | where |
 | *heni* | demonstrative (place) | here |
 | *hena* | demonstrative (place) | there (near you) |
-| *hē* | demonstrative (place) | over there |
+| *hē* | demonstrative (place) | there, where the speaker points (near or far) |
 | *na* | demonstrative enclitic | that (near you) (also "they two" (Lesson 2)) |
 
 **New vocabulary** (memorize these meanings):
@@ -183,7 +180,7 @@ The question *Na'á ke 'i fē?* is one of the most common greetings in Tongan, a
 | *kolo* | noun | town |
 | *fale* | noun | house, building |
 | *tangutu* | verb | sit down |
-| *siasi* | noun | church |
+| *siasi* | noun | church (the organization and its people) |
 | *tahi* | noun | sea, ocean |
 | *ngoue* | noun | plantation, garden |
 | *mala'e* | noun | field, village green |
@@ -192,6 +189,8 @@ The question *Na'á ke 'i fē?* is one of the most common greetings in Tongan, a
 ---
 
 ### Exercises
+
+In the translation exercises from here on, English "you" means one person, "we" does not include the person you are talking to, and a command is spoken to one person, unless the item says otherwise. "We," "they," "our" and "let's" mean three or more people, unless the item says or shows that there are two.
 
 #### Exercise 1: Translate into English
 
@@ -207,17 +206,17 @@ The question *Na'á ke 'i fē?* is one of the most common greetings in Tongan, a
 #### Exercise 2: Translate into Tongan
 
 1. I slept in the dormitory.
-2. Where do you work?
-3. We will stay here.
+2. Where do you (one person) work?
+3. We (not including you, 3+) will stay here.
 4. She was at home yesterday.
-5. Let's sing over there.
+5. Let's (3+) sing over there.
 6. I am in town.
-7. Where did they eat?
+7. Where did they (3+) eat?
 8. I'll just sit over there.
 
 #### Exercise 3: Fill in the blank
 
-Supply the missing word so the Tongan matches the English.
+Supply the missing word or words so the Tongan matches the English.
 
 1. *Na'á ku mohe \_\_\_ fale mohe.* (I slept in the dormitory.)
 2. *'Okú ke ngāue \_\_\_?* (Where do you work?)
@@ -256,7 +255,7 @@ Answer each question using the location in parentheses.
 2. *'Okú ke ngāue 'i fē?*
 3. *Te mau nofo heni.* (or *Te mau nofo 'i heni.*)
 4. *Na'á ne 'i 'api 'aneafi.*
-5. *Tau hiva hē.*
+5. *Tau hiva hē.* (or *Tau hiva 'i hē.*)
 6. *'Oku ou 'i kolo.*
 7. *Na'a nau kai 'i fē?*
 8. *Té u tangutu pē hē.*
@@ -265,7 +264,7 @@ Answer each question using the location in parentheses.
 
 1. *'i*
 2. *'i fē*
-3. *heni*
+3. *heni* (or *'i heni*)
 4. *hē*
 5. *'i*
 6. *'i fē*

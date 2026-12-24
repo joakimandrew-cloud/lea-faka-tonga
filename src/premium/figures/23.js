@@ -175,7 +175,7 @@ export const F23_5 = {
   kind: 'fork',
   types: ['fork'],
   title: 'Both say “should not”, but the tone differs',
-  after: { section: 'emphatic-should-not-oku-totonu-ke-oua-naa', block: b => b.type === 'p' && b.text.startsWith('Both negative forms') },
+  after: { section: 'a-second-should-not-oku-totonu-ke-oua-naa', block: b => b.type === 'p' && b.text.startsWith('Both negative forms') },
   lanes: [
     { label: 'A plain statement of what is not proper', forms: ['ʻikai'] },
     { label: 'Carries more weight', forms: ['ʻoua naʻa'] },
@@ -211,7 +211,7 @@ export const OPENING = {
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
   { to: 'ʻOku totonu ke ke feinga.', en: 'You should try.' },
-  { to: 'Kuo pau ke u foki ki fale.', en: 'I must go home.' },
+  { to: 'Kuo pau ke u foki ki fale.', en: 'I must go back to the house.' },
   { to: 'ʻOku ʻikai totonu ke ke nofo heni.', en: 'You should not stay here.' },
 ]
 

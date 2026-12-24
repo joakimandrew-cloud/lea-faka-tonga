@@ -5,7 +5,7 @@
  * structurally differently based on whether its object is indefinite
  * or definite:
  *   - "ate bread"        → kai mā ʻa Sione    (intransitive compound: verb+noun fuse, subject = ʻa)
- *   - "ate the bread"    → kai ʻe Sione ʻa e mā (transitive: object splits off, subject = ʻe)
+ *   - "ate the bread"    → kai ʻe Sione ʻa e maá (transitive: object splits off, subject = ʻe)
  *
  * Two-mode drill:
  *   1. EXPLORE — toggle "some" ↔ "the" on an English sentence and
@@ -31,11 +31,11 @@ const EXAMPLES = [
     },
     definite: {
       english: 'Sione ate the bread.',
-      tongan: 'Naʻe kai ʻe Sione ʻa e mā.',
+      tongan: 'Naʻe kai ʻe Sione ʻa e maá.',
     },
     lead: 'Sione ate',
     principle: { indefinite: 'verb + noun fused, subject takes ʻa', definite: 'object splits off (ʻa e …), subject takes ʻe' },
-    why: 'With "bread" (indef): the verb-noun pair kai+mā fuses into one intransitive unit. The subject takes ʻa (Sione is treated like the only argument).\nWith "the bread" (def): the object splits off as a separate phrase ʻa e mā. The verb is now transitive: the subject takes ʻe.',
+    why: 'With "bread" (indef): the verb-noun pair kai+mā fuses into one intransitive unit. The subject takes ʻa (Sione is treated like the only argument).\nWith "the bread" (def): the object splits off as a separate phrase ʻa e maá. The verb is now transitive: the subject takes ʻe.',
   },
   {
     id: 'mele-fish',

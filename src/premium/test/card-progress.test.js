@@ -68,7 +68,7 @@ test('a deck persists direction, order, position, piles, finish and affected-dec
   assert.equal(missed.finished, false)
 })
 
-test('shuffle is a saved order and changed sources safely restart only that stale deck', () => {
+test('shuffle is a saved order, and a corrected card restarts the order without losing the other cards', () => {
   const storage = new MemoryStorage()
   const sample = cards.slice(0, 4)
   const shuffled = shuffleDeck(freshDeck(sample), sample, () => 0)
@@ -77,8 +77,11 @@ test('shuffle is a saved order and changed sources safely restart only that stal
   saveDeck('two', freshDeck(cards.slice(4, 7)), storage)
   const changed = [...sample.slice(0, 3), { ...sample[3], en: `${sample[3].en} changed` }]
   const reset = loadDeck('one', changed, storage)
-  assert.equal(reset.position, 0)
-  assert.deepEqual(reset.known, [])
+  assert.deepEqual(reset.order, changed.map(card => card.id), 'the order is the deck\'s own again')
+  assert.deepEqual(reset.known, [shuffled.order[0]], 'a card already known stays known')
+  assert.equal(reset.position, reset.order.findIndex(id => id !== shuffled.order[0]))
+  assert.equal(reset.finished, false)
+  assert.deepEqual(loadDeck('one', cards.slice(5, 7), storage), freshDeck(cards.slice(5, 7)), 'none of its cards left: a fresh deck')
   assert.deepEqual(loadDeck('two', cards.slice(4, 7), storage), freshDeck(cards.slice(4, 7)))
 })
 

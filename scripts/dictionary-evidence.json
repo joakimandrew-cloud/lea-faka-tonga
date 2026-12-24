@@ -2012,13 +2012,6 @@
       ]
     },
     {
-      "id": "cw-0090",
-      "sources": [
-        "Churchward, Tongan Grammar, source-materials/Churchward/30.md:190",
-        "Churchward, Tongan Dictionary (1959), p. 432, headword sīpingaʻaki"
-      ]
-    },
-    {
       "id": "cw-0091",
       "sources": [
         "Shumway, Intensive Course in Tongan, source-materials/Shumway/shumway_L091-L120.md:1009",
@@ -3983,13 +3976,6 @@
       ]
     },
     {
-      "id": "cw-0351",
-      "sources": [
-        "Churchward, Tongan Dictionary (1959), p. 313, headword mafua³ (v.t., to be able to carry; pot. of fua¹)",
-        "Churchward, Tongan Grammar, source-materials/Churchward/29.md:315"
-      ]
-    },
-    {
       "id": "cw-0352",
       "sources": [
         "Churchward, Tongan Dictionary (1959), p. 331, headword manifi",
@@ -4135,14 +4121,6 @@
       "row": "book-v0035",
       "support": {
         "meaning": "goodbye (to person staying)"
-      }
-    },
-    {
-      "english": "thank you",
-      "row": "book-v0217",
-      "support": {
-        "source": "Churchward, Tongan Dictionary (1959)",
-        "location": "p. 802, English-Tongan headword thank you"
       }
     },
     {

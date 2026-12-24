@@ -101,6 +101,8 @@ function Bespoke({ k, children }) {
   )
 }
 
+const SAME_WORDS = /^\*([^*]+[.?])\* = (.+)$/
+
 /* Lesson 1 figures, placed after the block they illustrate. */
 function figureAfter(n, sectionId, block, index, section) {
   if (n !== 1) return null
@@ -109,12 +111,13 @@ function figureAfter(n, sectionId, block, index, section) {
   if (sectionId === 'building-sentences' && block.type === 'table' && nth('table') === 2) {
     return <Bespoke k={2}><CombinatorFigure tables={section.blocks.filter(b => b.type === 'table')} /></Bespoke>
   }
-  if (sectionId === 'asking-questions' && block.type === 'pairs' && nth('pairs') === 2) {
-    const intonationPairs = section.blocks.filter(candidate => candidate.type === 'pairs').slice(0, 2).flatMap(candidate => candidate.pairs).map(pair => {
-      const tone = pair.tongan.match(/\s([↗↘])(?:\s*=)?$/)
-      return tone ? { ...pair, tongan: pair.tongan.slice(0, tone.index), english: `${tone[1]} ${pair.english}` } : pair
+  // The lesson prints the two on their own lines: the words, "=", the English; then the same words with a question mark.
+  if (sectionId === 'asking-questions' && SAME_WORDS.test(block.text || '')) {
+    const pairs = section.blocks.slice(0, index + 1).flatMap(candidate => {
+      const found = SAME_WORDS.exec(candidate.text || '')
+      return found ? [{ tongan: found[1], english: found[2] }] : []
     })
-    return <Bespoke k={3}><IntonationFigure pairs={intonationPairs} /></Bespoke>
+    if (pairs.length === 2) return <Bespoke k={3}><IntonationFigure pairs={pairs} /></Bespoke>
   }
   if (sectionId.startsWith('pronunciation') && block.type === 'examples' && index === section.blocks.map(b => b.type).lastIndexOf('examples')) return <Bespoke k={4}><StressFigure /></Bespoke>
   return null

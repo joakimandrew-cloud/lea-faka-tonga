@@ -8,7 +8,7 @@ A possessive (sometimes called a "possessive pronoun") is a word that shows who 
 
 ### Two classes of possession
 
-Tongan possessives come in two classes: the **'e-class** and the **ho-class**. Which one you use depends on your relationship to the thing, not on the thing itself.
+Tongan possessives come in two classes: the **'e-class** and the **ho-class**. Which one you use depends on your relationship to the thing.
 
 **'E-class** is for things you act upon, control, create, or consume. Your money, your food, your work, your animals, your tools.
 
@@ -44,11 +44,11 @@ The 'e-class pronouns go before the noun they modify:
 | *ho'o* | your (sg.) | *ho'o tohi* (your book) |
 | *'ene* | his, her, its | *'ene kato* (his/her basket) |
 | *'etau* | our (incl.) | *'etau ngāue* (our work) |
-| *'emau* | our (excl.) | *'emau vaka* (our boat) |
-| *ho'omou* | your (pl.) | *ho'omou fala* (your mat) |
+| *'emau* | our (excl.) | *'emau ngāue* (our work) |
+| *ho'omou* | your (pl.) | *ho'omou fala* (your mat, the one you make) |
 | *'enau* | their | *'enau me'akai* (their food) |
 
-Inclusive *'etau* includes the listener ("our, yours and mine"). Exclusive *'emau* excludes the listener ("our, but not yours"). This mirrors the distinction in the personal pronouns taught earlier.
+Inclusive *'etau* includes the listener ("our, yours and mine"). Exclusive *'emau* excludes the listener ("our, but not yours"). This mirrors the distinction in the personal pronouns *tau* and *mau* taught earlier, and like them these two are for three or more people.
 
 ---
 
@@ -64,7 +64,7 @@ Inclusive *'etau* includes the listener ("our, yours and mine"). Exclusive *'ema
 | *homou* | your (pl.) | *homou fale* (your house) |
 | *honau* | their | *honau 'api* (their home) |
 
-Notice the pattern: every 'e-class pronoun contains a glottal stop in the possessive element (*'eku*, *'ene*, *'etau*), while no ho-class pronoun does (*hoku*, *hono*, *hotau*). The reliable test is the glottal stop, not the first letter: the 'e-class second-person forms *ho'o*, *ho'omo*, and *ho'omou* also begin with *h*, but each still carries a glottal stop. This test is for the table above; Lesson 37 has ho-class forms that carry one too.
+Notice the pattern: every 'e-class pronoun contains a glottal stop in the possessive element (*'eku*, *'ene*, *'etau*), while no ho-class pronoun does (*hoku*, *hono*, *hotau*). The reliable test is the glottal stop, not the first letter: the 'e-class second-person forms *ho'o* and *ho'omou* also begin with *h*, but each still carries a glottal stop. This test is for the table above; Lesson 37 has ho-class forms that carry one too.
 
 When the prepositions *ki* or *'i* appear before a ho-class possessive pronoun, the article *he* does not intervene. The preposition goes directly before the possessive:
 
@@ -78,15 +78,15 @@ Compare this with ordinary nouns, where *ki* and *'i* combine with the article *
 
 ---
 
-#### Cross-reference: *Ko hai ho hingoa?*
+#### Cross-reference: *Ko hai ho hingoá?*
 
-Lesson 14: Greetings and Social Formulas introduced the greeting *Ko hai ho hingoa?* (What is your name?). The word *ho* is now explained: it is the ho-class possessive pronoun for "your." A name characterizes you, so it takes ho-class.
+Lesson 14: Greetings and Social Formulas introduced the question *Ko hai ho hingoá?* (What is your name?). The word *ho* is now explained: it is the ho-class possessive pronoun for "your." A name characterizes you, so it takes ho-class.
 
 ---
 
 ### Dual possessive pronouns
 
-Tongan also has dual forms for "our (two)" and "their (two)":
+Tongan also has dual forms for "our (two)," "your (two)," and "their (two)":
 
 | 'E-class | Ho-class | Meaning |
 |---|---|---|
@@ -96,7 +96,7 @@ Tongan also has dual forms for "our (two)" and "their (two)":
 | *'ena* | *hona* | their (two) |
 
 ::: {.examples}
-*Ko fē hona kote?* Where are their coats (the two of them)?
+*Ko fē hona koté?* Where are their coats (the two of them)? (*kote* = coat)
 
 *Kuo ngalo homa kote.* We (he and I) have forgotten our coats.
 :::
@@ -115,7 +115,7 @@ To show possession with a noun (not a pronoun), Tongan uses two prepositions: *'
 *Ko e vaka 'o Tēvita.* Tēvita's boat. (Ho-class: a boat shelters and carries you.)
 :::
 
-The distinction is clearest with abstract nouns: *ko e tokoni 'a e faiako* means the help given by the teacher, but *ko e tokoni 'o e fonua* means the help given to the country. The teacher produces the help ('e-class), while the country receives it (ho-class).
+The distinction is clearest with nouns that name an action: *ko e taki 'a e faiakó* means the guidance given by the teacher, but *ko e taki 'o e fonuá* means the guidance given to the country. The teacher gives the guidance ('e-class), while the country receives it (ho-class).
 
 ---
 
@@ -123,27 +123,27 @@ The distinction is clearest with abstract nouns: *ko e tokoni 'a e faiako* means
 
 A verbal noun is a verb being used as a noun. The word *'alu* (to go) is normally a verb, but when paired with a possessive pronoun, it becomes a noun meaning "going," as in "your going." Tongan uses this construction with *ko* to describe what someone is doing right now.
 
-The pattern: **ko + possessive pronoun + verb (as verbal noun)**
+The pattern: ***ko* + possessive pronoun + verb (as verbal noun)**. Two related shapes are among the examples too: the question *Ko e hā ho'o me'a 'oku fai?*, and *ko e fai* + possessive pronoun + verb.
 
 ::: {.examples}
-*Ko ho'o huo?* Are you hoeing? (Lit. "It is your hoeing?")
+*Ko ho'o huo?* Are you hoeing? (Lit. "It is your hoeing?") (*huo* = hoe)
 *Ko ho'o ako?* Are you studying? (Lit. "It is your studying?")
 
 *Ko 'eku 'alu ki Nukunuku.* I am going to Nukunuku. (Lit. "It is my going to Nukunuku.")
 *Ko 'eku 'alu ki Nuku'alofa.* I am going to Nuku'alofa. (Lit. "It is my going to Nuku'alofa.")
 
-*Ko e hā ho'o me'a 'oku fai?* What are you doing? (Lit. "What is your thing that is doing?")
+*Ko e hā ho'o me'a 'oku fai?* What are you doing? (Lit. "What is your thing that is doing?") (*fai* = do, make)
 *Ko e hā 'ene me'a 'oku fai?* What is he/she doing? (Lit. "What is his/her thing that is doing?")
 
-*Ko e fai 'eku tō manioke.* I am planting cassava. (Lit. "It is the doing of my planting cassava.")
+*Ko e fai 'eku tō mānioke.* I am planting cassava. (Lit. "It is the doing of my planting cassava.") (*tō* = plant; *mānioke* = cassava)
 *Ko e fai 'eku tō kumala.* I am planting sweet potato. (Lit. "It is the doing of my planting sweet potato.")
 :::
 
 This pattern is a common and polite greeting. When you see someone working, you observe what they are doing and ask about it:
 
 ::: {.examples}
-*Ko ho'o lālanga?* Are you weaving?
-*Ko ho'o haka?* Are you dancing?
+*Ko ho'o lālanga?* Are you weaving? (*lālanga* = weaving)
+*Ko ho'o haka?* Are you dancing? (*haka* = dance)
 
 *Ko ho'o ngāue?* Are you working?
 :::
@@ -153,11 +153,11 @@ One important difference:
 | Construction | Meaning |
 |---|---|
 | *Ko e fai 'eku huo.* | I am hoeing. (right now) |
-| *'Oku fai 'eku huo.* | I am hoeing. (generally, not at this exact moment) |
+| *'Oku fai 'eku huo.* | I am hoeing. (these days, not necessarily at this exact moment) |
 
-With *ko*, the action is happening at this very moment. With *'oku*, the statement is about a general or habitual activity.
+In this *fai* + possessive pattern, the *ko* form names the action going on right now. The *'oku* form can name what someone is doing these days, not necessarily at this moment, but it is also used for something going on now: *'Oku fai 'enau kai* means "They are eating."
 
-> *Note:* The subjective/objective distinction with verbal nouns is covered in Lesson 29: The Possessive System in Full, and the full verbal noun construction system is covered in Lesson 45: Verbal Nouns.
+> *Note:* Which class a verbal noun takes ('e-class or ho-class) is covered in Lesson 29: The Possessive System in Full, and the full verbal noun construction system is covered in Lesson 45: Verbal Nouns.
 
 ---
 
@@ -200,6 +200,7 @@ With *ko*, the action is happening at this very moment. With *'oku*, the stateme
 | *'ena* | 'e-class dual possessive | their (two) (also "that" (Lesson 12)) |
 | *hona* | ho-class dual possessive | their (two) |
 | *'o* | possessive preposition (ho-class) | of |
+| *'a* | possessive preposition ('e-class) | of (not the focus marker *'a* of Lesson 15) |
 
 **New vocabulary** (memorize these meanings):
 
@@ -217,8 +218,8 @@ With *ko*, the action is happening at this very moment. With *'oku*, the stateme
 | *fa'ē* | noun | mother |
 | *huo* | verb | hoe |
 | *fai* | verb | do, make |
-| *tō* | verb | plant, sow |
-| *manioke* | noun | cassava |
+| *tō* | verb | plant |
+| *mānioke* | noun | cassava |
 | *lālanga* | noun | weaving |
 | *haka* | verb | dance |
 | *kote* | noun | coat |
@@ -231,52 +232,52 @@ With *ko*, the action is happening at this very moment. With *'oku*, the stateme
 
 For each noun, write the correct possessive pronoun for "my" ('e-class *'eku* or ho-class *hoku*).
 
-1. \_\_\_ pa'anga (money)
-2. \_\_\_ tatā (hat)
-3. \_\_\_ moa (chicken)
-4. \_\_\_ nima (hand)
-5. \_\_\_ ngāue (work)
-6. \_\_\_ kofu (clothes)
-7. \_\_\_ fonua (country)
-8. \_\_\_ talo (taro)
+1. \_\_\_ *pa'anga* (money)
+2. \_\_\_ *tatā* (hat)
+3. \_\_\_ *moa* (chicken)
+4. \_\_\_ *nima* (hand)
+5. \_\_\_ *ngāue* (work)
+6. \_\_\_ *kofu* (clothes)
+7. \_\_\_ *fonua* (country)
+8. \_\_\_ *talo* (taro)
 
 #### Exercise 2: Complete with *'a* or *'o*
 
 Fill in the blank with the correct possessive preposition.
 
-1. Ko e hele \_\_\_ Mele. (Mele's knife)
-2. Ko e fale \_\_\_ Sione. (Sione's house)
-3. Ko e vaka \_\_\_ Tēvita. (Tēvita's boat)
-4. Ko e ngāue \_\_\_ Siale. (Siale's work)
-5. Ko e kofu \_\_\_ 'Ofa. ('Ofa's clothes)
-6. Ko e kato \_\_\_ 'Ana. ('Ana's basket)
+1. *Ko e hele \_\_\_ Mele.* (Mele's knife)
+2. *Ko e fale \_\_\_ Sione.* (Sione's house)
+3. *Ko e vaka \_\_\_ Tēvita.* (Tēvita's boat)
+4. *Ko e ngāue \_\_\_ Siale.* (Siale's work)
+5. *Ko e kofu \_\_\_ 'Ofa.* ('Ofa's clothes)
+6. *Ko e kato \_\_\_ 'Ana.* ('Ana's basket)
 
 #### Exercise 3: Translate Tongan to English
 
 1. *Ko ho'o 'alu ki fē?*
-2. *Ko 'eku 'alu ki he fale kai.*
+2. *Ko 'eku 'alu ki he fale kaí.*
 3. *Ko e hā ho'o me'a 'oku fai?*
 4. *Ko fē hoku tatā?*
 5. *Ko e vaka 'o Mele.*
-6. *'Oku 'i fē ho'o kato?*
+6. *'Oku 'i fē ho'o kató?*
 
 #### Exercise 4: Translate English to Tongan
 
 1. Where is my hat?
 2. Sione's money.
 3. Are you hoeing?
-4. Her house is big.
-5. Our (inclusive) country.
-6. Their food.
+4. Her house is big. (*lahi*: big)
+5. Our (inclusive, pl.) country.
+6. Their (pl.) food.
 
 #### Exercise 5: Fill in the correct possessive pronoun
 
-Use the 'e-class or ho-class pronoun given in parentheses.
+Fill in the possessive pronoun for the person given in parentheses, choosing the 'e-class or ho-class form.
 
-1. Ko fē \_\_\_ tohi? (your, sg.: a book is a thing you use)
-2. *'Oku mālohi \_\_\_ fale.* (his: a house shelters him)
+1. *Ko fē \_\_\_ tohi?* (your, sg.)
+2. *'Oku mālohi \_\_\_ fale.* (his)
 3. *Ko e hā \_\_\_ me'a 'oku fai?* (your, pl.)
-4. *Kuo 'osi \_\_\_ ngāue.* (our, excl.: work is something we do)
+4. *Kuo 'osi \_\_\_ ngāue.* (our, excl., pl.; *'osi* = be finished)
 5. *Ko \_\_\_ 'alu ki Nuku'alofa.* (my)
 
 #### Exercise 6: Match the Tongan with its English translation
@@ -294,14 +295,14 @@ Use the 'e-class or ho-class pronoun given in parentheses.
 ### Answers
 
 #### Exercise 1
-1. *'eku* pa'anga (money: you control it)
-2. *hoku* tatā (hat: clothing, characterizes you)
-3. *'eku* moa (chicken: animal, you own it)
-4. *hoku* nima (hand: body part)
-5. *'eku* ngāue (work: activity, you perform it)
-6. *hoku* kofu (clothes: clothing, characterizes you)
-7. *hoku* fonua (country: shelters you)
-8. *'eku* talo (taro: food, you consume it)
+1. ***'eku** pa'anga* (money: you control it)
+2. ***hoku** tatā* (hat: clothing, characterizes you)
+3. ***'eku** moa* (chicken: animal, you own it)
+4. ***hoku** nima* (hand: body part)
+5. ***'eku** ngāue* (work: activity, you perform it)
+6. ***hoku** kofu* (clothes: clothing, characterizes you)
+7. ***hoku** fonua* (country: shelters you)
+8. ***'eku** talo* (taro: food, you consume it)
 
 #### Exercise 2
 1. *'a* (knife: 'e-class, tool)

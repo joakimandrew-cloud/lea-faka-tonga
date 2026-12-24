@@ -104,7 +104,7 @@ const PHRASES = [
     english: 'Mele washed the clothes.',
     parts: [
       { id: 'tm', tongan: 'Naʻe', gloss: 'past' },
-      { id: 'v',  tongan: 'fufulu', gloss: 'washed' },
+      { id: 'v',  tongan: 'fō', gloss: 'washed' },
       { id: 'dm', tongan: 'ʻe',   gloss: '' },
       { id: 'doer', tongan: 'Mele', gloss: 'Mele' },
       { id: 'om', tongan: 'ʻa e', gloss: '' },

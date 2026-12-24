@@ -69,7 +69,7 @@ export const F48_2 = {
       before: null,
       after: null,
       lines: [
-        { say: 'Naʻe foaʻi ʻa e ipú.', en: 'The cup was broken, by someone.' },
+        { say: 'Naʻe foaʻi ʻa e ipú.', en: 'The cup was broken, by someone or something.' },
         { say: 'Naʻe mafoa ʻa e ipú.', en: 'The cup broke, it is in a broken state.' },
       ],
       states: [
@@ -78,8 +78,8 @@ export const F48_2 = {
       ],
       beats: [{ kind: 'swap', tile: 'verb', to: 1 }],
       alt: [
-        '*Naʻe foaʻi ʻa e ipú.* The cup was broken, by someone. The impersonal transitive: a transitive verb without naming the agent.',
-        '*Naʻe mafoa ʻa e ipú.* The cup broke, it is in a broken state. A state-describing intransitive verb. The first implies someone broke it; the second describes the result.',
+        '*Naʻe foaʻi ʻa e ipú.* The cup was broken, by someone or something. The impersonal transitive: a transitive verb without naming the agent.',
+        '*Naʻe mafoa ʻa e ipú.* The cup broke, it is in a broken state. A state-describing intransitive verb. The first implies someone or something broke it; the second describes the result.',
       ],
     },
   ],
@@ -126,7 +126,7 @@ export const F48_3 = {
 export const RECALL = [
   null,
   null,
-  { to: 'ʻOku kumāʻia e ngouē.', en: 'The garden is infested with rats.' },
+  { to: 'ʻOku kumāʻia ʻa e ngouē.', en: 'The garden is infested with rats.' },
 ]
 
 export const FIGURES = [F48_1, F48_2, F48_3]

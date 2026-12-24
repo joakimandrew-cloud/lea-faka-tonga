@@ -3,23 +3,23 @@
  *
  * Two jobs in one picker:
  *   1. "since" vs "after" — talu (mei) opens a clause that has CONTINUED
- *      from a past point; hilí opens an event already FINISHED, with the
+ *      from a past point; hili opens an event already FINISHED, with the
  *      main clause following on pea.
- *   2. The focus-marker rule after hilí: a definite common noun takes ʻa
- *      (hilí ʻa e fakatahá), but a pronoun/possessive does not
- *      (hilí ʻeku puké). talu never takes ʻa here — it links onto a
+ *   2. The focus-marker rule after hili: a definite common noun takes ʻa
+ *      (hili ʻa e fakatahá), but a pronoun/possessive does not
+ *      (hili ʻeku puké). talu never takes ʻa here — it links onto a
  *      possessive verbal noun.
  *
  * Every Tongan phrase is taken verbatim from book/Chapter-42.md
- * (talu L56-85; hilí L87-99, the ʻa rule at L99).
+ * (talu L56-85; hili L87-99, the ʻa rule at L99).
  */
 
 import PickerCore from './PickerCore'
 
 const OPTIONS = [
   { id: 'talu',   label: 'talu (mei)', detail: 'since / ever since (action has continued)' },
-  { id: 'hili',   label: 'hilí',       detail: 'after + pronoun/possessive (no ʻa)' },
-  { id: 'hili_a', label: 'hilí ʻa',    detail: 'after + definite common noun (takes ʻa)' },
+  { id: 'hili',   label: 'hili',       detail: 'after + pronoun/possessive (no ʻa)' },
+  { id: 'hili_a', label: 'hili ʻa',    detail: 'after + definite common noun (takes ʻa)' },
 ]
 
 const PROMPTS = [
@@ -33,19 +33,19 @@ const PROMPTS = [
     tongan: '___ e fakatahá pea mau ō ʻo kai.',
     english: 'After the meeting we went and ate.',
     answer: 'hili_a',
-    why: 'hilí = "after" a finished event, and fakataha is a definite common noun, so the focus marker ʻa appears: hilí ʻa e fakatahá. The main clause follows on pea.',
+    why: 'hili = "after" a finished event, and fakataha is a definite common noun, so the focus marker ʻa appears: hili ʻa e fakatahá. The main clause follows on pea.',
   },
   {
     tongan: '___ ʻeku puké peá u foki ʻo ngāue.',
     english: 'After my sickness I returned to work.',
     answer: 'hili',
-    why: 'hilí = "after," but the object is the possessive ʻeku puké (my sickness), so NO ʻa is used: hilí ʻeku puké.',
+    why: 'hili = "after," but the object is the possessive ʻeku puké (my sickness), so NO ʻa is used: hili ʻeku puké.',
   },
   {
     tongan: '___ ʻa e pekia ʻa Mosesé.',
     english: 'After the death of Moses.',
     answer: 'hili_a',
-    why: 'pekia is a definite common noun here, so hilí takes the focus marker ʻa: hilí ʻa e pekia ʻa Mosesé.',
+    why: 'pekia is a definite common noun here, so hili takes the focus marker ʻa: hili ʻa e pekia ʻa Mosesé.',
   },
   {
     tongan: '___ mei he taʻu kuo ʻosí ʻoku ou kei moʻui lelei pē.',
@@ -63,7 +63,7 @@ const PROMPTS = [
     tongan: '___ ia, naʻe toki lea leva ʻa e faiakó.',
     english: 'After that, the teacher spoke immediately.',
     answer: 'hili',
-    why: 'hilí ia = "after that." ia is a pronoun, not a definite common noun, so it takes no focus marker ʻa.',
+    why: 'hili ia = "after that." ia is a pronoun, not a definite common noun, so it takes no focus marker ʻa.',
   },
   {
     tongan: '___ ʻenau folaú mo ʻene hakō.',
