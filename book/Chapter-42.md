@@ -305,13 +305,10 @@ Match each Tongan expression with its English meaning.
 
 #### Exercise 5: Spatial words as time expressions
 
-**Translate into English:**
+Translate items 1 and 2 into English and items 3 to 9 into Tongan.
 
 1. *Tau toki 'ilo 'amui.*
 2. *Na'á ne tōmu'a 'alu ki he fakatahá.*
-
-**Translate into Tongan:**
-
 3. She came before Sione. (use *ki mu'a*)
 4. There are many things that will happen in the future. (use *'amui*)
 5. I read the letter first and then gave it to 'Ana. (use *ki mu'a*)

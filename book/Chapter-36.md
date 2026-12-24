@@ -215,7 +215,7 @@ Choose the correct word to complete each sentence.
 2. *Ko e tangata* ______ *na'e 'itá.* (*ia* / *ai* / *eni*) (He was the man who was angry.)
 3. *Ko e me'a ia 'oku ou loto mamahi* ______. (*ia* / *ai* / *eni*)
 4. *Ko e me'a* ______ *'oku ou hela'ia ai.* (*ia* / *eni* / *foki*) (That's why I am tired.)
-5. *Ko Mele* ______ *faiako.* (*'a* / *ko e* / *'e*)
+5. *Ko Mele* ______ *faiako.* (*'a* / *ko e* / *'e*) (Mele is a teacher.)
 6. *Ko e ika eni na'á ku* ______. (*kaí* / *kai* / *'ita*)
 
 ---

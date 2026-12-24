@@ -39,7 +39,7 @@ const PROMPTS = [
   { tongan: 'Naʻá ne tō ʻa e ʻakaú. → ʻi ___ tō ʻa e ʻakaú',         english: 'when he planted the tree',         answer: 'heene',  why: 'ne → ʻene → heʻene again, this time with the verb tō (plant).' },
   { tongan: 'Naʻá ku ngāue. → ʻi ___ ngāue',                         english: 'when I worked',                    answer: 'heeku',  why: 'ku → ʻeku → heʻeku, here with an intransitive verb and no object.' },
   { tongan: 'Naʻa tau ako. → ʻi ___ ako',                            english: 'when we (incl.) studied',          answer: 'hetau',  why: 'tau → ʻetau → heʻetau. mau would be heʻemau: we, but not you.' },
-  { tongan: 'Naʻe ʻuha. → ʻi ___ ʻuha',                              english: 'when it rained',                   answer: 'heene',  why: 'Impersonal weather verbs have no real subject, but the verbal noun still takes a fixed heʻene ("its"): ʻi heʻene ʻuha (Lesson 45).' },
+  { tongan: 'Naʻe ʻuha. → ʻi ___ ʻuhá',                              english: 'when it rained',                   answer: 'heene',  why: 'Impersonal weather verbs have no real subject, but the verbal noun customarily takes heʻene ("its"), as in ʻi heʻene ʻuhá (Lesson 45).' },
 ]
 
 export default function VerbalNounConverterCore() {

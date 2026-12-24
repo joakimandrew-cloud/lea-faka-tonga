@@ -107,3 +107,27 @@ test('all quiz Markdown and all 52 first-question routes render without text los
     await server.close()
   }
 })
+
+test('Lesson 30 retries explain the construction wherever the right option moves', async () => {
+  const { shuffleOptions } = await import('../lib/quiz-practice.js')
+  for (const [id, original, words] of [['q2', 'C', "'o kapau"], ['q8', 'A', "'ilonga ia"]]) {
+    const question = quizzes[30].questions.find(q => q.id === id)
+    const choice = question.options.find(o => o.label === original)
+    const seen = new Set()
+    for (let i = 0; i < 24; i++) {
+      let seed = i
+      let remaining = 4
+      const retry = shuffleOptions(question, () => {
+        const r = seed % remaining
+        seed = Math.floor(seed / remaining)
+        return r / remaining--
+      })
+      const option = retry.options.find(o => o.text === choice.text)
+      assert.equal(option.correct, false)
+      assert.ok(option.explanation.includes(words))
+      assert.doesNotMatch(option.explanation, /\b[A-D]\b/)
+      seen.add(retry.options.find(o => o.correct).label)
+    }
+    assert.equal(seen.size, 4)
+  }
+})

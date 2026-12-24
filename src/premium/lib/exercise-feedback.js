@@ -46,7 +46,7 @@ export function chapterOnePronounMapping(source = chapterOne) {
 }
 
 export function genericMcqHint(item) {
-  return item.options.length === 2
+  return item.options.length === 2 && /\([A-Za-z][^()]*\)\s*$/.test(item.prompt)
     ? 'Not that one. Check the English in brackets, then try the other.'
     : 'Not that one. Try again.'
 }

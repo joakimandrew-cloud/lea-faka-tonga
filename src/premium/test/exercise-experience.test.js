@@ -296,3 +296,36 @@ test('answers saved before a correction carry over question by question', () => 
   broken.setItem(EXERCISE_STORAGE_KEY, JSON.stringify(root))
   assert.deepEqual(readExerciseSnapshot(typedCorrected, broken).items, {}, 'an unreadable record gives a fresh set, never an error')
 })
+
+test('completed prompts show the selected form in context without changing the buttons', async () => {
+  const server = await createServer({ root: app, server: { middlewareMode: true, hmr: false }, logLevel: 'silent' })
+  try {
+    const { McqPresentation } = await server.ssrLoadModule('/src/premium/components/lesson/Exercises.jsx')
+    const { genericMcqHint } = await server.ssrLoadModule('/src/premium/lib/exercise-feedback.js')
+    const items = new Map(Object.values(bookExercises).flat().flatMap(ex => ex.items.map(item => [item.id, item])))
+    const cases = [
+      ['ch2-ex3-1', 'ku', "Na'á ku"], ['ch2-ex3-3', 'u', 'Té u'],
+      ['ch2-ex3-4', 'u', 'Kuó u'], ['ch2-ex3-6', 'ku', "Na'á ku"],
+      ...[2, 4, 6, 8, 10].map(n => ['ch11-ex5-' + n, 'fē', 'feé']),
+      ['ch24-ex5-2', 'pea', 'peá u'], ['ch24-ex5-2', "'o", "'o u"],
+      ['ch38-ex3-2', "na'a", "mai na'á ke"], ['ch38-ex3-2', "telia na'a", "mai telia na'á ke"],
+      ['ch24-ex5-1', 'pea', 'pea hiva'], ['ch38-ex3-5', "na'a", "na'a mou"],
+    ]
+    for (const [id, choice, expected] of cases) {
+      const item = items.get(id)
+      const render = tries => renderToStaticMarkup(React.createElement(McqPresentation, { item, n: 1, tries }))
+      const prompt = html => text(html.match(/<p class="xi-prompt">([\s\S]*?)<\/p>/)[1])
+      assert.ok(!prompt(render([])).includes(expected), id)
+      const solved = render(['*' + choice + '*'])
+      assert.ok(prompt(solved).includes(expected), id + ' ' + prompt(solved))
+      const marked = solved.match(/<button class="opt\s+is-right"[^>]*>([\s\S]*?)<\/button>/)
+      assert.equal(text(marked[1]).replace('✓', '').trim(), choice)
+    }
+    for (const id of ['ch42-ex3-2', 'ch42-ex3-3', 'ch38-ex4-1', 'ch38-ex4-2', 'ch38-ex4-3', 'ch38-ex4-5', 'ch11-ex5-2']) {
+      assert.equal(genericMcqHint(items.get(id)), 'Not that one. Try again.')
+    }
+    assert.match(genericMcqHint(items.get('ch1-ex4-2')), /English in brackets/)
+  } finally {
+    await server.close()
+  }
+})

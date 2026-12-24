@@ -1,17 +1,17 @@
 {
   "schema": "premium-website-source-inventory/v1",
-  "generatedAt": "2026-12-24T01:53:28.225Z",
+  "generatedAt": "2026-12-24T05:07:18.986Z",
   "summary": {
     "appChapterFiles": 52,
     "rootChapterFiles": 52,
     "rootIdentical": 52,
     "rootDifferent": 0,
     "rootDifferentChapters": [],
-    "semanticBlocks": 5632,
+    "semanticBlocks": 5631,
     "semanticBlockTypes": {
       "examples": 704,
       "heading": 1232,
-      "list": 560,
+      "list": 559,
       "note": 122,
       "paragraph": 2174,
       "rule": 529,
@@ -56,7 +56,7 @@
   "sources": {
     "bookExercises": {
       "path": "lea-faka-tonga-app/src/data/book-exercises.json",
-      "sha256": "c38582f43e0da5aea4600f6e22f888041bf05fed63d70be32268dfd27c84face"
+      "sha256": "59513d1541246942953d6914449a4c74173bbba89f06b2e2dfeaab6ddf2d519a"
     },
     "quickPractice": {
       "path": "lea-faka-tonga-app/src/data/quick-practice.json",
@@ -64,7 +64,7 @@
     },
     "quizzes": {
       "path": "lea-faka-tonga-app/src/data/quizzes.json",
-      "sha256": "582cd39c437f3980bc0137c7baaa84a31ef36649ab918d54038a4e3de6f976a7"
+      "sha256": "8e79763cff6de852a78eb71c0139e9a5e1c3b1f9a898c99a3750a78f46f53fbb"
     },
     "drillMap": {
       "path": "lea-faka-tonga-app/src/data/drill-map.json",
@@ -72,7 +72,7 @@
     },
     "registry": {
       "path": "lea-faka-tonga-app/src/drills/registry.js",
-      "sha256": "f0d2a45c69ce73c573b357cc02999d796e95bbdd0fda9a91c2a6e500801a697b"
+      "sha256": "fdd12603da62a8fa516acd31698230359377e4d936d5e874f7627e0870e38115"
     },
     "vocabulary": {
       "path": "lea-faka-tonga-app/src/data/book-vocabulary.json",
@@ -48140,8 +48140,8 @@
     {
       "chapter": 24,
       "source": "lea-faka-tonga-app/book/Chapter-24.md",
-      "sha256": "cc966c1883d290f098de468918d2e213f1769e59187c04e00c845e92af882716",
-      "bytes": 10774,
+      "sha256": "40b20d1e7ff94b4eb29e9afd3788d84a4824b47018ef00b19ad2e8174ae68115",
+      "bytes": 10881,
       "contentRegions": {
         "reading": {
           "start": 0,
@@ -48149,11 +48149,11 @@
         },
         "exercises": {
           "start": 7503,
-          "end": 9315
+          "end": 9418
         },
         "answers": {
-          "start": 9315,
-          "end": 10689
+          "start": 9418,
+          "end": 10792
         }
       },
       "semanticBlocks": [
@@ -49297,462 +49297,471 @@
         },
         {
           "order": 84,
+          "kind": "paragraph",
+          "text": "In 1 and 2, join the actions with the meaning “and”. You can treat them as one event or as two steps.",
+          "position": {
+            "start": 8980,
+            "end": 9081
+          }
+        },
+        {
+          "order": 85,
           "kind": "list",
           "text": "'Alu ___ hiva.Na'á ku 'alu ki kolo ___ u fakatau mai ha me'a.'Oku ou fie ako, ___ 'oku 'ikai té u fie ngāue. (I want to study, but I don't want to work.)Na'e 'alu 'a Tēvita ___ nofo 'a 'Ana. (Tēvita went but 'Ana stayed.)'Oku fiefia ___ 'ita?Na'a mau nofo 'i 'api ___ fuoloa.",
           "position": {
-            "start": 8980,
-            "end": 9308
+            "start": 9083,
+            "end": 9411
           },
           "ordered": true,
           "items": [
             {
               "text": "'Alu ___ hiva.",
               "position": {
-                "start": 8980,
-                "end": 9002
+                "start": 9083,
+                "end": 9105
               },
               "children": []
             },
             {
               "text": "Na'á ku 'alu ki kolo ___ u fakatau mai ha me'a.",
               "position": {
-                "start": 9003,
-                "end": 9058
+                "start": 9106,
+                "end": 9161
               },
               "children": []
             },
             {
               "text": "'Oku ou fie ako, ___ 'oku 'ikai té u fie ngāue. (I want to study, but I don't want to work.)",
               "position": {
-                "start": 9059,
-                "end": 9159
+                "start": 9162,
+                "end": 9262
               },
               "children": []
             },
             {
               "text": "Na'e 'alu 'a Tēvita ___ nofo 'a 'Ana. (Tēvita went but 'Ana stayed.)",
               "position": {
-                "start": 9160,
-                "end": 9236
+                "start": 9263,
+                "end": 9339
               },
               "children": []
             },
             {
               "text": "'Oku fiefia ___ 'ita?",
               "position": {
-                "start": 9237,
-                "end": 9266
+                "start": 9340,
+                "end": 9369
               },
               "children": []
             },
             {
               "text": "Na'a mau nofo 'i 'api ___ fuoloa.",
               "position": {
-                "start": 9267,
-                "end": 9308
+                "start": 9370,
+                "end": 9411
               },
               "children": []
             }
           ]
         },
         {
-          "order": 85,
+          "order": 86,
           "kind": "rule",
           "text": "",
           "position": {
-            "start": 9310,
-            "end": 9313
+            "start": 9413,
+            "end": 9416
           }
         },
         {
-          "order": 86,
+          "order": 87,
           "kind": "heading",
           "text": "Answers",
           "position": {
-            "start": 9315,
-            "end": 9326
+            "start": 9418,
+            "end": 9429
           },
           "depth": 3,
           "slug": "answers"
         },
         {
-          "order": 87,
+          "order": 88,
           "kind": "heading",
           "text": "Exercise 1",
           "position": {
-            "start": 9328,
-            "end": 9343
+            "start": 9431,
+            "end": 9446
           },
           "depth": 4,
           "slug": "exercise-1"
         },
         {
-          "order": 88,
+          "order": 89,
           "kind": "list",
           "text": "Come and eat.I like singing, but I don't like working.Sione went but Mele stayed.Is he/she strong or weak?I will work and then go back again.They worked in town for a long time.I prayed and then slept.Pita went but Tēvita was sick.",
           "position": {
-            "start": 9345,
-            "end": 9607
+            "start": 9448,
+            "end": 9710
           },
           "ordered": true,
           "items": [
             {
               "text": "Come and eat.",
               "position": {
-                "start": 9345,
-                "end": 9361
+                "start": 9448,
+                "end": 9464
               },
               "children": []
             },
             {
               "text": "I like singing, but I don't like working.",
               "position": {
-                "start": 9362,
-                "end": 9406
+                "start": 9465,
+                "end": 9509
               },
               "children": []
             },
             {
               "text": "Sione went but Mele stayed.",
               "position": {
-                "start": 9407,
-                "end": 9437
+                "start": 9510,
+                "end": 9540
               },
               "children": []
             },
             {
               "text": "Is he/she strong or weak?",
               "position": {
-                "start": 9438,
-                "end": 9466
+                "start": 9541,
+                "end": 9569
               },
               "children": []
             },
             {
               "text": "I will work and then go back again.",
               "position": {
-                "start": 9467,
-                "end": 9505
+                "start": 9570,
+                "end": 9608
               },
               "children": []
             },
             {
               "text": "They worked in town for a long time.",
               "position": {
-                "start": 9506,
-                "end": 9545
+                "start": 9609,
+                "end": 9648
               },
               "children": []
             },
             {
               "text": "I prayed and then slept.",
               "position": {
-                "start": 9546,
-                "end": 9573
+                "start": 9649,
+                "end": 9676
               },
               "children": []
             },
             {
               "text": "Pita went but Tēvita was sick.",
               "position": {
-                "start": 9574,
-                "end": 9607
+                "start": 9677,
+                "end": 9710
               },
               "children": []
             }
           ]
         },
         {
-          "order": 89,
+          "order": 90,
           "kind": "heading",
           "text": "Exercise 2",
           "position": {
-            "start": 9609,
-            "end": 9624
+            "start": 9712,
+            "end": 9727
           },
           "depth": 4,
           "slug": "exercise-2"
         },
         {
-          "order": 90,
+          "order": 91,
           "kind": "list",
           "text": "'Alu 'o ako.Na'e 'alu 'a Siale kae nofo 'a Lupe.Té u ngāue peá u toe mohe.'Oku fiefia pe 'ita?'Oku ou sai'ia he ngāué, ka 'oku 'ikai té u sai'ia he hivá.Na'a nau ako 'i kolo 'o fuoloa.Na'á ku lotu peá u foki ki 'api. (or 'alu ki 'api)'Oku 'ikai té u 'ilo pe 'oku mālohi pe vaivai.",
           "position": {
-            "start": 9626,
-            "end": 9955
+            "start": 9729,
+            "end": 10058
           },
           "ordered": true,
           "items": [
             {
               "text": "'Alu 'o ako.",
               "position": {
-                "start": 9626,
-                "end": 9643
+                "start": 9729,
+                "end": 9746
               },
               "children": []
             },
             {
               "text": "Na'e 'alu 'a Siale kae nofo 'a Lupe.",
               "position": {
-                "start": 9644,
-                "end": 9685
+                "start": 9747,
+                "end": 9788
               },
               "children": []
             },
             {
               "text": "Té u ngāue peá u toe mohe.",
               "position": {
-                "start": 9686,
-                "end": 9717
+                "start": 9789,
+                "end": 9820
               },
               "children": []
             },
             {
               "text": "'Oku fiefia pe 'ita?",
               "position": {
-                "start": 9718,
-                "end": 9743
+                "start": 9821,
+                "end": 9846
               },
               "children": []
             },
             {
               "text": "'Oku ou sai'ia he ngāué, ka 'oku 'ikai té u sai'ia he hivá.",
               "position": {
-                "start": 9744,
-                "end": 9808
+                "start": 9847,
+                "end": 9911
               },
               "children": []
             },
             {
               "text": "Na'a nau ako 'i kolo 'o fuoloa.",
               "position": {
-                "start": 9809,
-                "end": 9845
+                "start": 9912,
+                "end": 9948
               },
               "children": []
             },
             {
               "text": "Na'á ku lotu peá u foki ki 'api. (or 'alu ki 'api)",
               "position": {
-                "start": 9846,
-                "end": 9903
+                "start": 9949,
+                "end": 10006
               },
               "children": []
             },
             {
               "text": "'Oku 'ikai té u 'ilo pe 'oku mālohi pe vaivai.",
               "position": {
-                "start": 9904,
-                "end": 9955
+                "start": 10007,
+                "end": 10058
               },
               "children": []
             }
           ]
         },
         {
-          "order": 91,
+          "order": 92,
           "kind": "heading",
           "text": "Exercise 3",
           "position": {
-            "start": 9957,
-            "end": 9972
+            "start": 10060,
+            "end": 10075
           },
           "depth": 4,
           "slug": "exercise-3"
         },
         {
-          "order": 92,
+          "order": 93,
           "kind": "list",
           "text": "kae (before verb nofo)ka (before tense marker 'oku)ka (before pronoun ke)kae (before verb fanongo)ka (before tense marker kuo)",
           "position": {
-            "start": 9974,
-            "end": 10139
+            "start": 10077,
+            "end": 10242
           },
           "ordered": true,
           "items": [
             {
               "text": "kae (before verb nofo)",
               "position": {
-                "start": 9974,
-                "end": 10003
+                "start": 10077,
+                "end": 10106
               },
               "children": []
             },
             {
               "text": "ka (before tense marker 'oku)",
               "position": {
-                "start": 10004,
-                "end": 10040
+                "start": 10107,
+                "end": 10143
               },
               "children": []
             },
             {
               "text": "ka (before pronoun ke)",
               "position": {
-                "start": 10041,
-                "end": 10070
+                "start": 10144,
+                "end": 10173
               },
               "children": []
             },
             {
               "text": "kae (before verb fanongo)",
               "position": {
-                "start": 10071,
-                "end": 10103
+                "start": 10174,
+                "end": 10206
               },
               "children": []
             },
             {
               "text": "ka (before tense marker kuo)",
               "position": {
-                "start": 10104,
-                "end": 10139
+                "start": 10207,
+                "end": 10242
               },
               "children": []
             }
           ]
         },
         {
-          "order": 93,
+          "order": 94,
           "kind": "heading",
           "text": "Exercise 4",
           "position": {
-            "start": 10141,
-            "end": 10156
+            "start": 10244,
+            "end": 10259
           },
           "depth": 4,
           "slug": "exercise-4"
         },
         {
-          "order": 94,
+          "order": 95,
           "kind": "list",
           "text": "Na'á ku ako peá u 'alu ki 'api.Ha'u 'o hiva.'Oku ou fie mohe, ka kuo pau ke u ngāue.Na'e hiva 'a Siale kae fanongo 'a Lupe.'Oku mālohi pe vaivai?",
           "position": {
-            "start": 10158,
-            "end": 10332
+            "start": 10261,
+            "end": 10435
           },
           "ordered": true,
           "items": [
             {
               "text": "Na'á ku ako peá u 'alu ki 'api.",
               "position": {
-                "start": 10158,
-                "end": 10194
+                "start": 10261,
+                "end": 10297
               },
               "children": []
             },
             {
               "text": "Ha'u 'o hiva.",
               "position": {
-                "start": 10195,
-                "end": 10213
+                "start": 10298,
+                "end": 10316
               },
               "children": []
             },
             {
               "text": "'Oku ou fie mohe, ka kuo pau ke u ngāue.",
               "position": {
-                "start": 10214,
-                "end": 10259
+                "start": 10317,
+                "end": 10362
               },
               "children": []
             },
             {
               "text": "Na'e hiva 'a Siale kae fanongo 'a Lupe.",
               "position": {
-                "start": 10260,
-                "end": 10304
+                "start": 10363,
+                "end": 10407
               },
               "children": []
             },
             {
               "text": "'Oku mālohi pe vaivai?",
               "position": {
-                "start": 10305,
-                "end": 10332
+                "start": 10408,
+                "end": 10435
               },
               "children": []
             }
           ]
         },
         {
-          "order": 95,
+          "order": 96,
           "kind": "heading",
           "text": "Exercise 5",
           "position": {
-            "start": 10334,
-            "end": 10349
+            "start": 10437,
+            "end": 10452
           },
           "depth": 4,
           "slug": "exercise-5"
         },
         {
-          "order": 96,
+          "order": 97,
           "kind": "list",
           "text": "'o (going and singing as one event; pea is also correct: go, and then sing)peá (sequential: went to town, then bought something; 'o is also correct if the two actions are seen as one event)ka (but, before tense marker 'oku)kae (but, before verb nofo)pe (or)'o (time expression: for a long time)",
           "position": {
-            "start": 10351,
-            "end": 10688
+            "start": 10454,
+            "end": 10791
           },
           "ordered": true,
           "items": [
             {
               "text": "'o (going and singing as one event; pea is also correct: go, and then sing)",
               "position": {
-                "start": 10351,
-                "end": 10433
+                "start": 10454,
+                "end": 10536
               },
               "children": []
             },
             {
               "text": "peá (sequential: went to town, then bought something; 'o is also correct if the two actions are seen as one event)",
               "position": {
-                "start": 10434,
-                "end": 10555
+                "start": 10537,
+                "end": 10658
               },
               "children": []
             },
             {
               "text": "ka (but, before tense marker 'oku)",
               "position": {
-                "start": 10556,
-                "end": 10597
+                "start": 10659,
+                "end": 10700
               },
               "children": []
             },
             {
               "text": "kae (but, before verb nofo)",
               "position": {
-                "start": 10598,
-                "end": 10632
+                "start": 10701,
+                "end": 10735
               },
               "children": []
             },
             {
               "text": "pe (or)",
               "position": {
-                "start": 10633,
-                "end": 10645
+                "start": 10736,
+                "end": 10748
               },
               "children": []
             },
             {
               "text": "'o (time expression: for a long time)",
               "position": {
-                "start": 10646,
-                "end": 10688
+                "start": 10749,
+                "end": 10791
               },
               "children": []
             }
           ]
         }
       ],
-      "semanticBlockCount": 97,
+      "semanticBlockCount": 98,
       "rootComparison": {
         "state": "identical",
         "rootSource": "book/Chapter-24.md",
-        "rootSha256": "cc966c1883d290f098de468918d2e213f1769e59187c04e00c845e92af882716",
-        "rootBytes": 10774
+        "rootSha256": "40b20d1e7ff94b4eb29e9afd3788d84a4824b47018ef00b19ad2e8174ae68115",
+        "rootBytes": 10881
       },
       "quickPractice": [],
       "drillAnchors": [
@@ -49982,7 +49991,7 @@
           "number": 5,
           "title": "Choose the correct conjunction (*pea*, *'o*, *ka*, *kae*, *pe*)",
           "type": "mcq",
-          "instructions": "",
+          "instructions": "In 1 and 2, join the actions with the meaning “and”. You can treat them as one event or as two steps.",
           "items": [
             {
               "id": "ch24-ex5-1",
@@ -72809,8 +72818,8 @@
     {
       "chapter": 36,
       "source": "lea-faka-tonga-app/book/Chapter-36.md",
-      "sha256": "6bcde624702ee0d73ee93ca884b60c0866c0455e35438743c6944ac4af4ad4d3",
-      "bytes": 10356,
+      "sha256": "6e2e842d75ff07c8103efada13ab1c0baa2328b087d2cdb96b2c617c262d072c",
+      "bytes": 10377,
       "contentRegions": {
         "reading": {
           "start": 0,
@@ -72818,11 +72827,11 @@
         },
         "exercises": {
           "start": 7120,
-          "end": 8717
+          "end": 8738
         },
         "answers": {
-          "start": 8717,
-          "end": 10257
+          "start": 8738,
+          "end": 10278
         }
       },
       "semanticBlocks": [
@@ -73839,10 +73848,10 @@
         {
           "order": 74,
           "kind": "list",
-          "text": "Ko Sione ______ ne kai 'a e maá. (na'á / na'e / 'e)Ko e tangata ______ na'e 'itá. (ia / ai / eni) (He was the man who was angry.)Ko e me'a ia 'oku ou loto mamahi ______. (ia / ai / eni)Ko e me'a ______ 'oku ou hela'ia ai. (ia / eni / foki) (That's why I am tired.)Ko Mele ______ faiako. ('a / ko e / 'e)Ko e ika eni na'á ku ______. (kaí / kai / 'ita)",
+          "text": "Ko Sione ______ ne kai 'a e maá. (na'á / na'e / 'e)Ko e tangata ______ na'e 'itá. (ia / ai / eni) (He was the man who was angry.)Ko e me'a ia 'oku ou loto mamahi ______. (ia / ai / eni)Ko e me'a ______ 'oku ou hela'ia ai. (ia / eni / foki) (That's why I am tired.)Ko Mele ______ faiako. ('a / ko e / 'e) (Mele is a teacher.)Ko e ika eni na'á ku ______. (kaí / kai / 'ita)",
           "position": {
             "start": 8281,
-            "end": 8710
+            "end": 8731
           },
           "ordered": true,
           "items": [
@@ -73879,18 +73888,18 @@
               "children": []
             },
             {
-              "text": "Ko Mele ______ faiako. ('a / ko e / 'e)",
+              "text": "Ko Mele ______ faiako. ('a / ko e / 'e) (Mele is a teacher.)",
               "position": {
                 "start": 8599,
-                "end": 8651
+                "end": 8672
               },
               "children": []
             },
             {
               "text": "Ko e ika eni na'á ku ______. (kaí / kai / 'ita)",
               "position": {
-                "start": 8652,
-                "end": 8710
+                "start": 8673,
+                "end": 8731
               },
               "children": []
             }
@@ -73901,8 +73910,8 @@
           "kind": "rule",
           "text": "",
           "position": {
-            "start": 8712,
-            "end": 8715
+            "start": 8733,
+            "end": 8736
           }
         },
         {
@@ -73910,8 +73919,8 @@
           "kind": "heading",
           "text": "Answers",
           "position": {
-            "start": 8717,
-            "end": 8728
+            "start": 8738,
+            "end": 8749
           },
           "depth": 3,
           "slug": "answers"
@@ -73921,8 +73930,8 @@
           "kind": "heading",
           "text": "Exercise 1",
           "position": {
-            "start": 8730,
-            "end": 8745
+            "start": 8751,
+            "end": 8766
           },
           "depth": 4,
           "slug": "exercise-1"
@@ -73932,72 +73941,72 @@
           "kind": "list",
           "text": "It was Sione who carried (or took) the fish.She was the woman who sang.That's why I am angry.Seini (and no one else) is a teacher.This is the man whom I found (or knew).It was they who washed the clothes.That's the reason he (or she) came.It is Lupe who studies here.",
           "position": {
-            "start": 8747,
-            "end": 9045
+            "start": 8768,
+            "end": 9066
           },
           "ordered": true,
           "items": [
             {
               "text": "It was Sione who carried (or took) the fish.",
               "position": {
-                "start": 8747,
-                "end": 8794
+                "start": 8768,
+                "end": 8815
               },
               "children": []
             },
             {
               "text": "She was the woman who sang.",
               "position": {
-                "start": 8795,
-                "end": 8825
+                "start": 8816,
+                "end": 8846
               },
               "children": []
             },
             {
               "text": "That's why I am angry.",
               "position": {
-                "start": 8826,
-                "end": 8851
+                "start": 8847,
+                "end": 8872
               },
               "children": []
             },
             {
               "text": "Seini (and no one else) is a teacher.",
               "position": {
-                "start": 8852,
-                "end": 8892
+                "start": 8873,
+                "end": 8913
               },
               "children": []
             },
             {
               "text": "This is the man whom I found (or knew).",
               "position": {
-                "start": 8893,
-                "end": 8935
+                "start": 8914,
+                "end": 8956
               },
               "children": []
             },
             {
               "text": "It was they who washed the clothes.",
               "position": {
-                "start": 8936,
-                "end": 8974
+                "start": 8957,
+                "end": 8995
               },
               "children": []
             },
             {
               "text": "That's the reason he (or she) came.",
               "position": {
-                "start": 8975,
-                "end": 9013
+                "start": 8996,
+                "end": 9034
               },
               "children": []
             },
             {
               "text": "It is Lupe who studies here.",
               "position": {
-                "start": 9014,
-                "end": 9045
+                "start": 9035,
+                "end": 9066
               },
               "children": []
             }
@@ -74008,8 +74017,8 @@
           "kind": "heading",
           "text": "Exercise 2",
           "position": {
-            "start": 9047,
-            "end": 9062
+            "start": 9068,
+            "end": 9083
           },
           "depth": 4,
           "slug": "exercise-2"
@@ -74019,56 +74028,56 @@
           "kind": "list",
           "text": "Ko Mele na'á ne lau 'a e tohí.Ko Mele 'oku ngāue heni.Ko e faiakó na'e lea.Ko Pita na'á ne kai 'a e maá.Ko e fānaú 'oku hiva.Ko Sēmisi na'á ne 'ave 'a e falá.",
           "position": {
-            "start": 9064,
-            "end": 9257
+            "start": 9085,
+            "end": 9278
           },
           "ordered": true,
           "items": [
             {
               "text": "Ko Mele na'á ne lau 'a e tohí.",
               "position": {
-                "start": 9064,
-                "end": 9099
+                "start": 9085,
+                "end": 9120
               },
               "children": []
             },
             {
               "text": "Ko Mele 'oku ngāue heni.",
               "position": {
-                "start": 9100,
-                "end": 9129
+                "start": 9121,
+                "end": 9150
               },
               "children": []
             },
             {
               "text": "Ko e faiakó na'e lea.",
               "position": {
-                "start": 9130,
-                "end": 9156
+                "start": 9151,
+                "end": 9177
               },
               "children": []
             },
             {
               "text": "Ko Pita na'á ne kai 'a e maá.",
               "position": {
-                "start": 9157,
-                "end": 9191
+                "start": 9178,
+                "end": 9212
               },
               "children": []
             },
             {
               "text": "Ko e fānaú 'oku hiva.",
               "position": {
-                "start": 9192,
-                "end": 9218
+                "start": 9213,
+                "end": 9239
               },
               "children": []
             },
             {
               "text": "Ko Sēmisi na'á ne 'ave 'a e falá.",
               "position": {
-                "start": 9219,
-                "end": 9257
+                "start": 9240,
+                "end": 9278
               },
               "children": []
             }
@@ -74079,8 +74088,8 @@
           "kind": "heading",
           "text": "Exercise 3",
           "position": {
-            "start": 9259,
-            "end": 9274
+            "start": 9280,
+            "end": 9295
           },
           "depth": 4,
           "slug": "exercise-3"
@@ -74090,56 +74099,56 @@
           "kind": "list",
           "text": "Ko 'Ana na'á ne inu 'a e tií.Ko e me'a ia na'á ne ha'u ai.Ko e tohi eni na'á ku laú.Ko Mele ko e faiako.Ko e fānaú na'e hiva.Ko e me'a ia 'oku ou 'i heni ai.",
           "position": {
-            "start": 9276,
-            "end": 9468
+            "start": 9297,
+            "end": 9489
           },
           "ordered": true,
           "items": [
             {
               "text": "Ko 'Ana na'á ne inu 'a e tií.",
               "position": {
-                "start": 9276,
-                "end": 9310
+                "start": 9297,
+                "end": 9331
               },
               "children": []
             },
             {
               "text": "Ko e me'a ia na'á ne ha'u ai.",
               "position": {
-                "start": 9311,
-                "end": 9345
+                "start": 9332,
+                "end": 9366
               },
               "children": []
             },
             {
               "text": "Ko e tohi eni na'á ku laú.",
               "position": {
-                "start": 9346,
-                "end": 9377
+                "start": 9367,
+                "end": 9398
               },
               "children": []
             },
             {
               "text": "Ko Mele ko e faiako.",
               "position": {
-                "start": 9378,
-                "end": 9403
+                "start": 9399,
+                "end": 9424
               },
               "children": []
             },
             {
               "text": "Ko e fānaú na'e hiva.",
               "position": {
-                "start": 9404,
-                "end": 9430
+                "start": 9425,
+                "end": 9451
               },
               "children": []
             },
             {
               "text": "Ko e me'a ia 'oku ou 'i heni ai.",
               "position": {
-                "start": 9431,
-                "end": 9468
+                "start": 9452,
+                "end": 9489
               },
               "children": []
             }
@@ -74150,8 +74159,8 @@
           "kind": "heading",
           "text": "Exercise 4",
           "position": {
-            "start": 9470,
-            "end": 9485
+            "start": 9491,
+            "end": 9506
           },
           "depth": 4,
           "slug": "exercise-4"
@@ -74161,40 +74170,40 @@
           "kind": "list",
           "text": "Ko e me'a ia 'oku ou hela'ia ai. (or with hela for hela'ia)Ko e me'a ia na'á ne 'alu ai.Ko e me'a ia 'oku nau ngāue mālohi ai.Ko e me'a ia na'á ku fanongo ai.",
           "position": {
-            "start": 9487,
-            "end": 9704
+            "start": 9508,
+            "end": 9725
           },
           "ordered": true,
           "items": [
             {
               "text": "Ko e me'a ia 'oku ou hela'ia ai. (or with hela for hela'ia)",
               "position": {
-                "start": 9487,
-                "end": 9563
+                "start": 9508,
+                "end": 9584
               },
               "children": []
             },
             {
               "text": "Ko e me'a ia na'á ne 'alu ai.",
               "position": {
-                "start": 9564,
-                "end": 9606
+                "start": 9585,
+                "end": 9627
               },
               "children": []
             },
             {
               "text": "Ko e me'a ia 'oku nau ngāue mālohi ai.",
               "position": {
-                "start": 9607,
-                "end": 9658
+                "start": 9628,
+                "end": 9679
               },
               "children": []
             },
             {
               "text": "Ko e me'a ia na'á ku fanongo ai.",
               "position": {
-                "start": 9659,
-                "end": 9704
+                "start": 9680,
+                "end": 9725
               },
               "children": []
             }
@@ -74205,8 +74214,8 @@
           "kind": "heading",
           "text": "Exercise 5",
           "position": {
-            "start": 9706,
-            "end": 9721
+            "start": 9727,
+            "end": 9742
           },
           "depth": 4,
           "slug": "exercise-5"
@@ -74216,56 +74225,56 @@
           "kind": "list",
           "text": "na'á. the tense marker na'a takes an acute accent before the one-syllable pronoun neia. the emphatic pronoun reinforcing the subject's identityai. refers back to ko e me'a iaia. completing the set phrase ko e me'a ia ... aiko e. the second ko, with the article e, introduces the description in an emphatic equational sentencekaí. a transitive verb with the definitive accent marking the end of the relative clause; 'ita (angry) is intransitive and would not take an unexpressed object",
           "position": {
-            "start": 9723,
-            "end": 10256
+            "start": 9744,
+            "end": 10277
           },
           "ordered": true,
           "items": [
             {
               "text": "na'á. the tense marker na'a takes an acute accent before the one-syllable pronoun ne",
               "position": {
-                "start": 9723,
-                "end": 9816
+                "start": 9744,
+                "end": 9837
               },
               "children": []
             },
             {
               "text": "ia. the emphatic pronoun reinforcing the subject's identity",
               "position": {
-                "start": 9817,
-                "end": 9881
+                "start": 9838,
+                "end": 9902
               },
               "children": []
             },
             {
               "text": "ai. refers back to ko e me'a ia",
               "position": {
-                "start": 9882,
-                "end": 9920
+                "start": 9903,
+                "end": 9941
               },
               "children": []
             },
             {
               "text": "ia. completing the set phrase ko e me'a ia ... ai",
               "position": {
-                "start": 9921,
-                "end": 9977
+                "start": 9942,
+                "end": 9998
               },
               "children": []
             },
             {
               "text": "ko e. the second ko, with the article e, introduces the description in an emphatic equational sentence",
               "position": {
-                "start": 9978,
-                "end": 10089
+                "start": 9999,
+                "end": 10110
               },
               "children": []
             },
             {
               "text": "kaí. a transitive verb with the definitive accent marking the end of the relative clause; 'ita (angry) is intransitive and would not take an unexpressed object",
               "position": {
-                "start": 10090,
-                "end": 10256
+                "start": 10111,
+                "end": 10277
               },
               "children": []
             }
@@ -74276,8 +74285,8 @@
       "rootComparison": {
         "state": "identical",
         "rootSource": "book/Chapter-36.md",
-        "rootSha256": "6bcde624702ee0d73ee93ca884b60c0866c0455e35438743c6944ac4af4ad4d3",
-        "rootBytes": 10356
+        "rootSha256": "6e2e842d75ff07c8103efada13ab1c0baa2328b087d2cdb96b2c617c262d072c",
+        "rootBytes": 10377
       },
       "quickPractice": [],
       "drillAnchors": [
@@ -74530,7 +74539,7 @@
             },
             {
               "id": "ch36-ex5-5",
-              "prompt": "*Ko Mele* ______ *faiako.*",
+              "prompt": "*Ko Mele* ______ *faiako.* (Mele is a teacher.)",
               "answer": "*ko e*. the second *ko*, with the article *e*, introduces the description in an emphatic equational sentence",
               "accept": [
                 "*ko e*"
@@ -86080,8 +86089,8 @@
     {
       "chapter": 42,
       "source": "lea-faka-tonga-app/book/Chapter-42.md",
-      "sha256": "66a01a89107cb464eb64157e6a6745901ed9dcadca34ee0bbd6e89ec4dcc70aa",
-      "bytes": 13605,
+      "sha256": "7cdcc8c2ad10208634c45cfc90d4fb47f4fd53fcac54813d97179162874ae46f",
+      "bytes": 13615,
       "contentRegions": {
         "reading": {
           "start": 0,
@@ -86089,11 +86098,11 @@
         },
         "exercises": {
           "start": 10307,
-          "end": 12087
+          "end": 12097
         },
         "answers": {
-          "start": 12087,
-          "end": 13463
+          "start": 12097,
+          "end": 13473
         }
       },
       "semanticBlocks": [
@@ -87479,35 +87488,91 @@
         {
           "order": 102,
           "kind": "paragraph",
-          "text": "Translate into English:",
+          "text": "Translate items 1 and 2 into English and items 3 to 9 into Tongan.",
           "position": {
             "start": 11563,
-            "end": 11590
+            "end": 11629
           }
         },
         {
           "order": 103,
           "kind": "list",
-          "text": "Tau toki 'ilo 'amui.Na'á ne tōmu'a 'alu ki he fakatahá.",
+          "text": "Tau toki 'ilo 'amui.Na'á ne tōmu'a 'alu ki he fakatahá.She came before Sione. (use ki mu'a)There are many things that will happen in the future. (use 'amui)I read the letter first and then gave it to 'Ana. (use ki mu'a)They (three or more) will go first. (use tōmu'a)Mele came after Sione. (use ki mui)We (including you) will find out later on. (use 'amui)Get ready ahead of time. (to a group; use ki mu'a)",
           "position": {
-            "start": 11592,
-            "end": 11658
+            "start": 11631,
+            "end": 12090
           },
           "ordered": true,
           "items": [
             {
               "text": "Tau toki 'ilo 'amui.",
               "position": {
-                "start": 11592,
-                "end": 11617
+                "start": 11631,
+                "end": 11656
               },
               "children": []
             },
             {
               "text": "Na'á ne tōmu'a 'alu ki he fakatahá.",
               "position": {
-                "start": 11618,
-                "end": 11658
+                "start": 11657,
+                "end": 11697
+              },
+              "children": []
+            },
+            {
+              "text": "She came before Sione. (use ki mu'a)",
+              "position": {
+                "start": 11698,
+                "end": 11739
+              },
+              "children": []
+            },
+            {
+              "text": "There are many things that will happen in the future. (use 'amui)",
+              "position": {
+                "start": 11740,
+                "end": 11810
+              },
+              "children": []
+            },
+            {
+              "text": "I read the letter first and then gave it to 'Ana. (use ki mu'a)",
+              "position": {
+                "start": 11811,
+                "end": 11879
+              },
+              "children": []
+            },
+            {
+              "text": "They (three or more) will go first. (use tōmu'a)",
+              "position": {
+                "start": 11880,
+                "end": 11933
+              },
+              "children": []
+            },
+            {
+              "text": "Mele came after Sione. (use ki mui)",
+              "position": {
+                "start": 11934,
+                "end": 11974
+              },
+              "children": []
+            },
+            {
+              "text": "We (including you) will find out later on. (use 'amui)",
+              "position": {
+                "start": 11975,
+                "end": 12034
+              },
+              "children": []
+            },
+            {
+              "text": "Get ready ahead of time. (to a group; use ki mu'a)",
+              "position": {
+                "start": 12035,
+                "end": 12090
               },
               "children": []
             }
@@ -87515,167 +87580,161 @@
         },
         {
           "order": 104,
-          "kind": "paragraph",
-          "text": "Translate into Tongan:",
+          "kind": "rule",
+          "text": "",
           "position": {
-            "start": 11660,
-            "end": 11686
+            "start": 12092,
+            "end": 12095
           }
         },
         {
           "order": 105,
-          "kind": "list",
-          "text": "She came before Sione. (use ki mu'a)There are many things that will happen in the future. (use 'amui)I read the letter first and then gave it to 'Ana. (use ki mu'a)They (three or more) will go first. (use tōmu'a)Mele came after Sione. (use ki mui)We (including you) will find out later on. (use 'amui)Get ready ahead of time. (to a group; use ki mu'a)",
-          "position": {
-            "start": 11688,
-            "end": 12080
-          },
-          "ordered": true,
-          "items": [
-            {
-              "text": "She came before Sione. (use ki mu'a)",
-              "position": {
-                "start": 11688,
-                "end": 11729
-              },
-              "children": []
-            },
-            {
-              "text": "There are many things that will happen in the future. (use 'amui)",
-              "position": {
-                "start": 11730,
-                "end": 11800
-              },
-              "children": []
-            },
-            {
-              "text": "I read the letter first and then gave it to 'Ana. (use ki mu'a)",
-              "position": {
-                "start": 11801,
-                "end": 11869
-              },
-              "children": []
-            },
-            {
-              "text": "They (three or more) will go first. (use tōmu'a)",
-              "position": {
-                "start": 11870,
-                "end": 11923
-              },
-              "children": []
-            },
-            {
-              "text": "Mele came after Sione. (use ki mui)",
-              "position": {
-                "start": 11924,
-                "end": 11964
-              },
-              "children": []
-            },
-            {
-              "text": "We (including you) will find out later on. (use 'amui)",
-              "position": {
-                "start": 11965,
-                "end": 12024
-              },
-              "children": []
-            },
-            {
-              "text": "Get ready ahead of time. (to a group; use ki mu'a)",
-              "position": {
-                "start": 12025,
-                "end": 12080
-              },
-              "children": []
-            }
-          ]
-        },
-        {
-          "order": 106,
-          "kind": "rule",
-          "text": "",
-          "position": {
-            "start": 12082,
-            "end": 12085
-          }
-        },
-        {
-          "order": 107,
           "kind": "heading",
           "text": "Answers",
           "position": {
-            "start": 12087,
-            "end": 12098
+            "start": 12097,
+            "end": 12108
           },
           "depth": 3,
           "slug": "answers"
         },
         {
-          "order": 108,
+          "order": 106,
           "kind": "heading",
           "text": "Exercise 1",
           "position": {
-            "start": 12100,
-            "end": 12115
+            "start": 12110,
+            "end": 12125
           },
           "depth": 4,
           "slug": "exercise-1"
         },
         {
-          "order": 109,
+          "order": 107,
           "kind": "list",
           "text": "I came in January.After the prayer service we went home.Since I have been living here, I have been happy.The fourth hymn.This is our first meeting.We learn from the past.",
           "position": {
-            "start": 12117,
-            "end": 12310
+            "start": 12127,
+            "end": 12320
           },
           "ordered": true,
           "items": [
             {
               "text": "I came in January.",
               "position": {
-                "start": 12117,
-                "end": 12138
+                "start": 12127,
+                "end": 12148
               },
               "children": []
             },
             {
               "text": "After the prayer service we went home.",
               "position": {
-                "start": 12139,
-                "end": 12180
+                "start": 12149,
+                "end": 12190
               },
               "children": []
             },
             {
               "text": "Since I have been living here, I have been happy.",
               "position": {
-                "start": 12181,
-                "end": 12233
+                "start": 12191,
+                "end": 12243
               },
               "children": []
             },
             {
               "text": "The fourth hymn.",
               "position": {
-                "start": 12234,
-                "end": 12253
+                "start": 12244,
+                "end": 12263
               },
               "children": []
             },
             {
               "text": "This is our first meeting.",
               "position": {
-                "start": 12254,
-                "end": 12283
+                "start": 12264,
+                "end": 12293
               },
               "children": []
             },
             {
               "text": "We learn from the past.",
               "position": {
-                "start": 12284,
-                "end": 12310
+                "start": 12294,
+                "end": 12320
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "order": 108,
+          "kind": "heading",
+          "text": "Exercise 2",
+          "position": {
+            "start": 12322,
+            "end": 12337
+          },
+          "depth": 4,
+          "slug": "exercise-2"
+        },
+        {
+          "order": 109,
+          "kind": "list",
+          "text": "'E foki 'a ia 'i 'Aokosi. (or Té ne foki 'i 'Aokosi.)Hili 'a e ngāué pea mau ō 'o kai.Talu ho'o ha'ú mo 'ene 'uhá.Ko e 'uluaki 'aho 'o Ma'asi.'Oku tau 'amanaki lelei ki he kaha'ú.Ko e 'aho fiha eni 'o e māhiná?",
+          "position": {
+            "start": 12339,
+            "end": 12586
+          },
+          "ordered": true,
+          "items": [
+            {
+              "text": "'E foki 'a ia 'i 'Aokosi. (or Té ne foki 'i 'Aokosi.)",
+              "position": {
+                "start": 12339,
+                "end": 12399
+              },
+              "children": []
+            },
+            {
+              "text": "Hili 'a e ngāué pea mau ō 'o kai.",
+              "position": {
+                "start": 12400,
+                "end": 12438
+              },
+              "children": []
+            },
+            {
+              "text": "Talu ho'o ha'ú mo 'ene 'uhá.",
+              "position": {
+                "start": 12439,
+                "end": 12472
+              },
+              "children": []
+            },
+            {
+              "text": "Ko e 'uluaki 'aho 'o Ma'asi.",
+              "position": {
+                "start": 12473,
+                "end": 12506
+              },
+              "children": []
+            },
+            {
+              "text": "'Oku tau 'amanaki lelei ki he kaha'ú.",
+              "position": {
+                "start": 12507,
+                "end": 12549
+              },
+              "children": []
+            },
+            {
+              "text": "Ko e 'aho fiha eni 'o e māhiná?",
+              "position": {
+                "start": 12550,
+                "end": 12586
               },
               "children": []
             }
@@ -87684,69 +87743,53 @@
         {
           "order": 110,
           "kind": "heading",
-          "text": "Exercise 2",
+          "text": "Exercise 3",
           "position": {
-            "start": 12312,
-            "end": 12327
+            "start": 12588,
+            "end": 12603
           },
           "depth": 4,
-          "slug": "exercise-2"
+          "slug": "exercise-3"
         },
         {
           "order": 111,
           "kind": "list",
-          "text": "'E foki 'a ia 'i 'Aokosi. (or Té ne foki 'i 'Aokosi.)Hili 'a e ngāué pea mau ō 'o kai.Talu ho'o ha'ú mo 'ene 'uhá.Ko e 'uluaki 'aho 'o Ma'asi.'Oku tau 'amanaki lelei ki he kaha'ú.Ko e 'aho fiha eni 'o e māhiná?",
+          "text": "'i. months use 'i alone, with no articleHili. \"after\" an event; talu means \"since\"fuofua. It means “first” before the noun; 'amui means \"later on.\"ho'o. possessive before the verbal noun ha'ú (your coming)",
           "position": {
-            "start": 12329,
-            "end": 12576
+            "start": 12605,
+            "end": 12841
           },
           "ordered": true,
           "items": [
             {
-              "text": "'E foki 'a ia 'i 'Aokosi. (or Té ne foki 'i 'Aokosi.)",
+              "text": "'i. months use 'i alone, with no article",
               "position": {
-                "start": 12329,
-                "end": 12389
+                "start": 12605,
+                "end": 12652
               },
               "children": []
             },
             {
-              "text": "Hili 'a e ngāué pea mau ō 'o kai.",
+              "text": "Hili. \"after\" an event; talu means \"since\"",
               "position": {
-                "start": 12390,
-                "end": 12428
+                "start": 12653,
+                "end": 12702
               },
               "children": []
             },
             {
-              "text": "Talu ho'o ha'ú mo 'ene 'uhá.",
+              "text": "fuofua. It means “first” before the noun; 'amui means \"later on.\"",
               "position": {
-                "start": 12429,
-                "end": 12462
+                "start": 12703,
+                "end": 12775
               },
               "children": []
             },
             {
-              "text": "Ko e 'uluaki 'aho 'o Ma'asi.",
+              "text": "ho'o. possessive before the verbal noun ha'ú (your coming)",
               "position": {
-                "start": 12463,
-                "end": 12496
-              },
-              "children": []
-            },
-            {
-              "text": "'Oku tau 'amanaki lelei ki he kaha'ú.",
-              "position": {
-                "start": 12497,
-                "end": 12539
-              },
-              "children": []
-            },
-            {
-              "text": "Ko e 'aho fiha eni 'o e māhiná?",
-              "position": {
-                "start": 12540,
-                "end": 12576
+                "start": 12776,
+                "end": 12841
               },
               "children": []
             }
@@ -87755,180 +87798,125 @@
         {
           "order": 112,
           "kind": "heading",
-          "text": "Exercise 3",
-          "position": {
-            "start": 12578,
-            "end": 12593
-          },
-          "depth": 4,
-          "slug": "exercise-3"
-        },
-        {
-          "order": 113,
-          "kind": "list",
-          "text": "'i. months use 'i alone, with no articleHili. \"after\" an event; talu means \"since\"fuofua. It means “first” before the noun; 'amui means \"later on.\"ho'o. possessive before the verbal noun ha'ú (your coming)",
-          "position": {
-            "start": 12595,
-            "end": 12831
-          },
-          "ordered": true,
-          "items": [
-            {
-              "text": "'i. months use 'i alone, with no article",
-              "position": {
-                "start": 12595,
-                "end": 12642
-              },
-              "children": []
-            },
-            {
-              "text": "Hili. \"after\" an event; talu means \"since\"",
-              "position": {
-                "start": 12643,
-                "end": 12692
-              },
-              "children": []
-            },
-            {
-              "text": "fuofua. It means “first” before the noun; 'amui means \"later on.\"",
-              "position": {
-                "start": 12693,
-                "end": 12765
-              },
-              "children": []
-            },
-            {
-              "text": "ho'o. possessive before the verbal noun ha'ú (your coming)",
-              "position": {
-                "start": 12766,
-                "end": 12831
-              },
-              "children": []
-            }
-          ]
-        },
-        {
-          "order": 114,
-          "kind": "heading",
           "text": "Exercise 4",
           "position": {
-            "start": 12833,
-            "end": 12848
+            "start": 12843,
+            "end": 12858
           },
           "depth": 4,
           "slug": "exercise-4"
         },
         {
-          "order": 115,
+          "order": 113,
           "kind": "paragraph",
           "text": "1: b (talu mei ai = ever since then)\n2: a (kuo hilí = the past)\n3: d (kaha'u = the future, next)\n4: e (ko hono tolú = the third)\n5: c (fuofua fakataha = the first meeting)",
           "position": {
-            "start": 12850,
-            "end": 13031
+            "start": 12860,
+            "end": 13041
           }
         },
         {
-          "order": 116,
+          "order": 114,
           "kind": "heading",
           "text": "Exercise 5",
           "position": {
-            "start": 13033,
-            "end": 13048
+            "start": 13043,
+            "end": 13058
           },
           "depth": 4,
           "slug": "exercise-5"
         },
         {
-          "order": 117,
+          "order": 115,
           "kind": "list",
           "text": "We will find out later on.He went first to the meeting.Na'á ne ha'u ki mu'a 'ia Sione.'Oku 'i ai ha ngaahi me'a lahi 'e hoko 'amui.Na'á ku lau 'a e tohí ki mu'a peá u toki foaki ia ma'a 'Ana.Te nau tōmu'a ō kinautolu. (or Te nau tōmu'a ō.)Na'e toki ha'u 'a Mele ki mui 'ia Sione. (or Na'e ha'u 'a Mele ki mui 'ia Sione.)Tau toki 'ilo 'amui.Mou teuteu ki mu'a.",
           "position": {
-            "start": 13050,
-            "end": 13462
+            "start": 13060,
+            "end": 13472
           },
           "ordered": true,
           "items": [
             {
               "text": "We will find out later on.",
               "position": {
-                "start": 13050,
-                "end": 13079
+                "start": 13060,
+                "end": 13089
               },
               "children": []
             },
             {
               "text": "He went first to the meeting.",
               "position": {
-                "start": 13080,
-                "end": 13112
+                "start": 13090,
+                "end": 13122
               },
               "children": []
             },
             {
               "text": "Na'á ne ha'u ki mu'a 'ia Sione.",
               "position": {
-                "start": 13113,
-                "end": 13149
+                "start": 13123,
+                "end": 13159
               },
               "children": []
             },
             {
               "text": "'Oku 'i ai ha ngaahi me'a lahi 'e hoko 'amui.",
               "position": {
-                "start": 13150,
-                "end": 13200
+                "start": 13160,
+                "end": 13210
               },
               "children": []
             },
             {
               "text": "Na'á ku lau 'a e tohí ki mu'a peá u toki foaki ia ma'a 'Ana.",
               "position": {
-                "start": 13201,
-                "end": 13266
+                "start": 13211,
+                "end": 13276
               },
               "children": []
             },
             {
               "text": "Te nau tōmu'a ō kinautolu. (or Te nau tōmu'a ō.)",
               "position": {
-                "start": 13267,
-                "end": 13322
+                "start": 13277,
+                "end": 13332
               },
               "children": []
             },
             {
               "text": "Na'e toki ha'u 'a Mele ki mui 'ia Sione. (or Na'e ha'u 'a Mele ki mui 'ia Sione.)",
               "position": {
-                "start": 13323,
-                "end": 13411
+                "start": 13333,
+                "end": 13421
               },
               "children": []
             },
             {
               "text": "Tau toki 'ilo 'amui.",
               "position": {
-                "start": 13412,
-                "end": 13437
+                "start": 13422,
+                "end": 13447
               },
               "children": []
             },
             {
               "text": "Mou teuteu ki mu'a.",
               "position": {
-                "start": 13438,
-                "end": 13462
+                "start": 13448,
+                "end": 13472
               },
               "children": []
             }
           ]
         }
       ],
-      "semanticBlockCount": 118,
+      "semanticBlockCount": 116,
       "rootComparison": {
         "state": "identical",
         "rootSource": "book/Chapter-42.md",
-        "rootSha256": "66a01a89107cb464eb64157e6a6745901ed9dcadca34ee0bbd6e89ec4dcc70aa",
-        "rootBytes": 13605
+        "rootSha256": "7cdcc8c2ad10208634c45cfc90d4fb47f4fd53fcac54813d97179162874ae46f",
+        "rootBytes": 13615
       },
       "quickPractice": [],
       "drillAnchors": [
@@ -88127,7 +88115,7 @@
           "number": 5,
           "title": "Spatial words as time expressions",
           "type": "translate_to_english",
-          "instructions": "**Translate into English:**",
+          "instructions": "Translate items 1 and 2 into English and items 3 to 9 into Tongan.",
           "items": [
             {
               "id": "ch42-ex5-1",
@@ -88136,7 +88124,7 @@
             },
             {
               "id": "ch42-ex5-2",
-              "prompt": "*Na'á ne tōmu'a 'alu ki he fakatahá.* **Translate into Tongan:**",
+              "prompt": "*Na'á ne tōmu'a 'alu ki he fakatahá.*",
               "answer": "He went first to the meeting."
             },
             {

@@ -6458,7 +6458,7 @@
       "number": 5,
       "title": "Choose the correct conjunction (*pea*, *'o*, *ka*, *kae*, *pe*)",
       "type": "mcq",
-      "instructions": "",
+      "instructions": "In 1 and 2, join the actions with the meaning “and”. You can treat them as one event or as two steps.",
       "items": [
         {
           "id": "ch24-ex5-1",
@@ -9754,7 +9754,7 @@
         },
         {
           "id": "ch36-ex5-5",
-          "prompt": "*Ko Mele* ______ *faiako.*",
+          "prompt": "*Ko Mele* ______ *faiako.* (Mele is a teacher.)",
           "answer": "*ko e*. the second *ko*, with the article *e*, introduces the description in an emphatic equational sentence",
           "accept": [
             "*ko e*"
@@ -11672,7 +11672,7 @@
       "number": 5,
       "title": "Spatial words as time expressions",
       "type": "translate_to_english",
-      "instructions": "**Translate into English:**",
+      "instructions": "Translate items 1 and 2 into English and items 3 to 9 into Tongan.",
       "items": [
         {
           "id": "ch42-ex5-1",
@@ -11681,7 +11681,7 @@
         },
         {
           "id": "ch42-ex5-2",
-          "prompt": "*Na'á ne tōmu'a 'alu ki he fakatahá.* **Translate into Tongan:**",
+          "prompt": "*Na'á ne tōmu'a 'alu ki he fakatahá.*",
           "answer": "He went first to the meeting."
         },
         {

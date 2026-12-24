@@ -4625,7 +4625,7 @@
       },
       {
         "id": "q2",
-        "prompt": "Which sentence correctly says \"I am a worker\"?",
+        "prompt": "Which sentence follows the usual pattern in this lesson for \"I am a worker\"?",
         "options": [
           {
             "label": "A",
@@ -4835,7 +4835,7 @@
       },
       {
         "id": "q9",
-        "prompt": "Which third-person pronoun fills the subject slot in an equational sentence?",
+        "prompt": "In the usual pattern taught here, which form fills the subject slot for \"he\" or \"she\" in an equational sentence?",
         "options": [
           {
             "label": "A",
@@ -5693,25 +5693,25 @@
       },
       {
         "id": "q7",
-        "prompt": "In a transitive sentence with a third-person-singular pronoun subject, what happens to *ne*?",
+        "prompt": "In a transitive sentence, the doer is \"he\" or \"she\" and there is no separate agent marked with *'e*. What happens to *ne*?",
         "options": [
           {
             "label": "A",
             "text": "It is required and cannot be dropped.",
             "correct": true,
-            "explanation": "The pronoun *ne* must appear in transitive constructions. Dropping it turns *na'á ne fai 'a e ngāué* into a passive reading, \"the work was done.\""
+            "explanation": "Without a separate agent marked with *'e*, this transitive sentence needs *ne* to say who did the work. Dropping it turns *na'á ne fai 'a e ngāué* into a passive reading, \"the work was done.\""
           },
           {
             "label": "B",
             "text": "It is optional and can be dropped for brevity.",
             "correct": false,
-            "explanation": "That is the intransitive pattern. In transitive constructions, *ne* is not optional."
+            "explanation": "You can often leave out *ne* with an intransitive verb. Here the verb takes an object and no separate *'e* phrase names the doer, so you need *ne*."
           },
           {
             "label": "C",
             "text": "It becomes *ia* when the object is definite.",
             "correct": false,
-            "explanation": "The pronoun *ia* is postposed and used for different slots, such as a pronoun object. It does not replace preposed *ne*."
+            "explanation": "A definite object does not change *ne* to *ia*. A doer expressed separately as *'e ia* follows the verb."
           },
           {
             "label": "D",
@@ -8927,7 +8927,7 @@
             "label": "C",
             "text": "*Té u fei'umu kapau té ke foki.*",
             "correct": false,
-            "explanation": "Bare *kapau* after the result clause does occur, but *'o kapau* is the usual form when the condition comes second, so B is the better answer."
+            "explanation": "Bare *kapau* after the result clause does occur, but *'o kapau* is the usual form when the condition comes second."
           },
           {
             "label": "D",
@@ -9095,7 +9095,7 @@
             "label": "A",
             "text": "*'Ilonga 'oku ou fie ha'u.*",
             "correct": false,
-            "explanation": "Nothing here says who is meant. When no noun or pronoun follows *'ilonga*, this lesson's pattern puts *ia* there, as in B."
+            "explanation": "Nothing here says who is meant. When no noun or pronoun follows *'ilonga*, this lesson's pattern puts *ia* there, giving *'ilonga ia*."
           },
           {
             "label": "B",
@@ -9341,7 +9341,7 @@
             "label": "A",
             "text": "*mango*",
             "correct": false,
-            "explanation": "The word *mango* means \"mango,\" not \"orange.\" Both are fruits in the lesson's vocabulary, but they are distinct."
+            "explanation": "The word *mango* means \"mango,\" not \"orange.\""
           },
           {
             "label": "B",
@@ -10571,7 +10571,7 @@
             "label": "B",
             "text": "*Na'á ku fakatau mai ha sote kulokulá.*",
             "correct": false,
-            "explanation": "The definitive accent appears on *kulokulá*, which marks the noun phrase as definite (\"the red shirt\"). An indefinite *ha* noun phrase does not normally take the definitive accent."
+            "explanation": "An indefinite *ha* noun phrase does not normally take the definitive accent."
           },
           {
             "label": "C",
@@ -13541,7 +13541,7 @@
             "label": "B",
             "text": "*'I he'ene lau 'a e tohí, na'á ku mālōlō.*",
             "correct": true,
-            "explanation": "The possessive *'ene* contracts with *'i he* to give *he'ene*, and the object *'a e tohí* stays unchanged after a preposed possessive subject."
+            "explanation": "After *'i*, write *he* and *'ene* as one word, *he'ene*. The object *'a e tohí* usually stays unchanged after a preposed possessive subject."
           },
           {
             "label": "C",

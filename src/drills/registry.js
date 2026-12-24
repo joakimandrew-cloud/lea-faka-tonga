@@ -292,7 +292,7 @@ export const drillRegistry = {
   },
   'verbal-noun-converter': {
     Core: VerbalNounConverterCore,
-    meta: { title: `Say "when / because he read it"`, blurb: `Turn "he read it" into a "when/because" clause; pick heʻene, heʻeku, he hoʻo…` },
+    meta: { title: `Say "when / because he read it"`, blurb: `Turn "he read it" into a "when/because" clause; pick heʻene, heʻeku, hoʻo…` },
   },
   'reciprocity-picker': {
     Core: ReciprocityPickerCore,

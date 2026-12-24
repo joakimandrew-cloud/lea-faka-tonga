@@ -65,9 +65,26 @@ export function SourceFeedback({ feedback }) {
   )
 }
 
+// The buttons and saved attempts use citation forms. Only a solved sentence
+// shows the stress of the chosen word in context, including on a later visit.
+function completedPrompt(item, picked) {
+  const { id, prompt } = item
+  if (!picked) return { text: prompt }
+  if (id.startsWith('ch2-ex3-') && (picked === '*ku*' || picked === '*u*')) {
+    const markers = { "Na'a": "Na'á", Te: 'Té', Kuo: 'Kuó' }
+    const text = prompt.replace(/^\*(Na'a|Te|Kuo) /, (_, word) => '*' + markers[word] + ' ')
+    return { text, fill: picked }
+  }
+  if (id.startsWith('ch11-ex5-') && picked === '*fē*') return { text: prompt, fill: item.answer }
+  if (id === 'ch24-ex5-2' && picked === '*pea*') return { text: prompt, fill: '*peá*' }
+  if (id === 'ch38-ex3-2') return { text: prompt, fill: picked.replace("na'a", "na'á") }
+  return { text: prompt, fill: picked }
+}
+
 export function McqPresentation({ item, n, tries = [], onPick = () => {}, feedback = null, announce = false }) {
   const picked = rightPick(item, tries)
   const solved = picked !== null
+  const completed = completedPrompt(item, picked)
   const showAnswer = solved && item.answer && plainInline(item.answer) !== plainInline(picked)
   const wrongDetail = feedback?.message || genericMcqHint(item)
   const verdictAnnouncement = solved
@@ -80,7 +97,7 @@ export function McqPresentation({ item, n, tries = [], onPick = () => {}, feedba
     <li className={`xi ${solved ? (tries.length === 1 ? 'is-right' : 'is-late') : ''}`}>
       <span className="xi-n">{n}</span>
       <div className="xi-main">
-        <p className="xi-prompt"><Prompt text={item.prompt} fill={picked} /></p>
+        <p className="xi-prompt"><Prompt {...completed} /></p>
         <div className="xi-opts">
           {item.options.map(o => {
             const wrong = tries.includes(o) && !isRightOption(item, o)

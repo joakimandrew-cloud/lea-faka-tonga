@@ -240,6 +240,8 @@ With first-person singular, the pronoun form *u* is used after *pea* (the same f
 
 #### Exercise 5: Choose the correct conjunction (*pea*, *'o*, *ka*, *kae*, *pe*)
 
+In 1 and 2, join the actions with the meaning “and”. You can treat them as one event or as two steps.
+
 1. *'Alu \_\_\_ hiva.*
 2. *Na'á ku 'alu ki kolo \_\_\_ u fakatau mai ha me'a.*
 3. *'Oku ou fie ako, \_\_\_ 'oku 'ikai té u fie ngāue.* (I want to study, but I don't want to work.)
