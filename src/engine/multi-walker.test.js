@@ -17,6 +17,7 @@ import {
   getRenderedSentence,
   getFinishedWalker,
   getWalkerCount,
+  fillContextHint,
   PHASE,
 } from './multi-walker'
 import { translateWalkerState } from './translate'
@@ -659,5 +660,43 @@ describe('multi-walker: createGuidedMultiWalker + pickEntryPointCategory', () =>
     expect(ep.category).toBe('Statements')
     // getFinishedEntryPoint and getEntryPointCategory agree.
     expect(ep.category).toBe(getEntryPointCategory(state))
+  })
+})
+
+describe('fillContextHint', () => {
+  const step = (nodeId, word) => ({ nodeId, word })
+  const he = step('pronoun', { tongan: 'ne', english: 'he/she', subject: 'he/she' })
+  const i = step('pronoun', { tongan: 'ku', english: 'I', subject: 'I' })
+  const they = step('pronoun', { tongan: 'nau', english: 'they', subject: 'they' })
+  const eat = step('verb', { tongan: 'kai', english: 'eat' })
+
+  it('fills the subject and the verb', () => {
+    expect(fillContextHint('Say when {subject} {verb_past}', [i, eat])).toBe('Say when I ate')
+    expect(fillContextHint('Say what to {verb_base}', [i, eat])).toBe('Say what to eat')
+  })
+
+  it('makes the verb agree with the subject', () => {
+    expect(fillContextHint('Say {subject} wants to do something', [he])).toBe('Say he/she wants to do something')
+    expect(fillContextHint('Say {subject} wants to do something', [i])).toBe('Say I want to do something')
+    expect(fillContextHint('Say {subject} is able to do something', [i])).toBe('Say I am able to do something')
+    expect(fillContextHint('Say who {subject} was with', [they])).toBe('Say who they were with')
+    const happy = step('verb', { tongan: 'fiefia', english: 'happy' })
+    expect(fillContextHint('Say when {subject} {verb_past}', [they, happy])).toBe('Say when they were happy')
+  })
+
+  it('drops the hint when a value is not known yet, and keeps plain hints', () => {
+    expect(fillContextHint('Say when {subject} {verb_past}', [i])).toBeNull()
+    expect(fillContextHint('Say when {subject} {verb_past}', [eat])).toBeNull()
+    expect(fillContextHint('Ask where, when, or how', [])).toBe('Ask where, when, or how')
+    expect(fillContextHint(null, [])).toBeNull()
+  })
+
+  it('no picker row shows a raw placeholder after Naʻa ku', () => {
+    let s = createMultiWalker(52)
+    s = pickFirstWord(s, getFirstWordOptions(s).groups.flatMap(g => g.words).find(w => w.word.tongan === 'Naʻa'))
+    s = pickWord(s, getCurrentOptions(s).words.find(w => w.tongan === 'ku'))
+    const hints = getPickerData(s).groups.flatMap(g => g.items.map(it => it.hint || ''))
+    expect(hints.some(h => h.startsWith('Say I want to do something'))).toBe(true)
+    expect(hints.filter(h => /[{}]/.test(h))).toEqual([])
   })
 })

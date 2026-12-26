@@ -25,6 +25,28 @@ export function useIsTouchPrimary() {
   return isTouch
 }
 
+// The builder's "what to pick next" line for a focused extension tab. Extension
+// labels come from the grammar graph and already begin with "Add", sometimes
+// with a hint in brackets: "Add verb or adjective", "Add time word (when)".
+// Labels that are not an "Add …" instruction return null, and the caller falls
+// back to its general line.
+const NO_ARTICLE = /^(a|another|emphasis|transport|please|fie|lava ʻo|leva|faʻa|ai pē|pē)(?=\s|$)/
+
+export function extensionPrompt(label) {
+  const what = /^add\s+(.+)$/i.exec(label.replace(/\s*\(.*\)$/, ''))?.[1]
+  if (!what || what === 'whose') return null
+  if (NO_ARTICLE.test(what)) return `Add ${what}, or finish`
+  return `Add ${/^[aeiou]/i.test(what) ? 'an' : 'a'} ${what}, or finish`
+}
+
+// The confirmation row under an extension tab. A label that is already an
+// instruction ("Add verb", "Say how many") is kept; anything else gets "add".
+function confirmText(label) {
+  return /^(add|ask|pick|say)\s/i.test(label)
+    ? label[0].toLowerCase() + label.slice(1)
+    : `add ${label.toLowerCase()}`
+}
+
 // ── Split an "Add more" group into per-POS tab pills ─────────────────────
 //
 // The engine's `extensions` / `mixed` phases bundle terminators (. ?) and
@@ -59,7 +81,7 @@ export function expandAddMoreGroup(groups) {
         items: [{
           type: 'extension',
           id: ext.id,
-          display: `add ${tabLabel.toLowerCase()}`,
+          display: confirmText(tabLabel),
           hint: ext.hint || '',
         }],
       })

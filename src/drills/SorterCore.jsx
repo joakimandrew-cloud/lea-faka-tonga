@@ -174,7 +174,7 @@ export default function SorterCore({
                 <em>{current.tongan}</em> is <strong>{answerCategory.label}</strong>. {current.why}
                 {rightForm && (
                   <span className="pcs-inline-form">
-                    {'\u2192'} {rightForm}{rightNote ? `${rightNote}` : ''}
+                    {'\u2192'} {rightForm}{rightNote ? `, ${rightNote}` : ''}
                   </span>
                 )}
               </span>
@@ -191,12 +191,12 @@ export default function SorterCore({
                 <strong>{guessCategory?.label}</strong>. {current.why}
                 {wrongForm && (
                   <span className="pcs-inline-form pcs-inline-form-wrong">
-                    {wrongForm}{wrongNote ? `${wrongNote}` : ''}
+                    {wrongForm}{wrongNote ? `, ${wrongNote}` : ''}
                   </span>
                 )}
                 {rightForm && (
                   <span className="pcs-inline-form">
-                    {'\u2192'} {rightForm}{rightNote ? `${rightNote}` : ''}
+                    {'\u2192'} {rightForm}{rightNote ? `, ${rightNote}` : ''}
                   </span>
                 )}
               </span>

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { expandAddMoreGroup } from './terminal-picker-utils'
+import { expandAddMoreGroup, extensionPrompt } from './terminal-picker-utils'
 
 describe('terminal-picker-utils: expandAddMoreGroup', () => {
   it('splits an "Add more" group into a Finish tab then one tab per extension, in input order', () => {
@@ -37,5 +37,43 @@ describe('terminal-picker-utils: expandAddMoreGroup', () => {
       { label: 'Done', items: [{ type: 'finish_frame', display: 'done with this part', hint: '' }] },
     ]
     expect(expandAddMoreGroup(groups)).toEqual(groups)
+  })
+
+  it('does not repeat "add" when the extension label already begins with it', () => {
+    const [tab] = expandAddMoreGroup([{
+      label: 'Add more',
+      items: [{ type: 'extension', id: 'subject', display: '+ Add subject (I, you, ʻa Mele...)', hint: '' }],
+    }])
+    expect(tab.items[0].display).toBe('add subject (I, you, ʻa Mele...)')
+  })
+
+  it('keeps "Say …" labels as they are and puts "add" before a bare label', () => {
+    const out = expandAddMoreGroup([{
+      label: 'Add more',
+      items: [
+        { type: 'extension', id: 'n', display: '+ Say how many (they are three...)', hint: '' },
+        { type: 'extension', id: 'v', display: '+ Verb', hint: '' },
+      ],
+    }])
+    expect(out.map(g => g.items[0].display)).toEqual(['say how many (they are three...)', 'add verb'])
+  })
+})
+
+describe('terminal-picker-utils: extensionPrompt', () => {
+  it.each([
+    ['Add verb or adjective', 'Add a verb or adjective, or finish'],
+    ['Add adjective (big, new, bad...)', 'Add an adjective, or finish'],
+    ['Add time word (when)', 'Add a time word, or finish'],
+    ['Add another modifier', 'Add another modifier, or finish'],
+    ['Add a count (ʻe ono = six...)', 'Add a count, or finish'],
+    ['Add fie (want to...)', 'Add fie, or finish'],
+    ['Add ai pē (as always)', 'Add ai pē, or finish'],
+  ])('%s', (label, expected) => {
+    expect(extensionPrompt(label)).toBe(expected)
+  })
+
+  it('returns null for labels that are not an "Add" instruction', () => {
+    expect(extensionPrompt('ʻikai (not)')).toBeNull()
+    expect(extensionPrompt('Pick noun')).toBeNull()
   })
 })

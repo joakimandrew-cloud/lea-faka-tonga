@@ -22,6 +22,8 @@ import {
   finishFrame,
   finishSentence,
   getRenderedPath,
+  getFlatSteps,
+  resolveContextHint,
   setStepDefiniteness as walkerSetDefiniteness,
   currentFrame,
 } from './graph-walker'
@@ -542,6 +544,28 @@ function walkerAcceptsTerminator(walker, terminatorId) {
   }
 }
 
+// Fill a hint's {subject} / {verb_base} / {verb_past} from the sentence so far,
+// so the builder never prints a raw placeholder. When a value is not known yet
+// (a noun subject, or no verb chosen) the hint is dropped rather than shown with
+// a hole in it. The templates are written for he/she, so the verb is made to
+// agree with the other subjects.
+export function fillContextHint(template, steps) {
+  if (!template) return null
+  for (const [name] of template.matchAll(/\{\w+\}/g)) {
+    if (!resolveContextHint(name, steps)) return null
+  }
+  const hint = resolveContextHint(template, steps)
+  if (!template.includes('{subject}')) return hint
+  const subject = resolveContextHint('{subject}', steps)
+  if (subject === 'he/she') return hint
+  const be = subject === 'I' ? 'am' : 'are'
+  const was = subject === 'I' ? 'was' : 'were'
+  return hint
+    .replace(`${subject} wants to`, `${subject} want to`)
+    .replace(`${subject} is able`, `${subject} ${be} able`)
+    .replace(`${subject} was `, `${subject} ${was} `)
+}
+
 function collectExtensionOptions(walkersInProgress) {
   const extMap = {}
   const termMap = {}
@@ -569,7 +593,7 @@ function collectExtensionOptions(walkersInProgress) {
       extMap[ext.node] = {
         id: ext.node,
         label: ext.label || (node ? node.label : ext.node),
-        contextHint: ext.context_hint || null,
+        contextHint: fillContextHint(ext.context_hint, getFlatSteps(w.walkerState)),
       }
     }
     for (const term of menu.terminators) {

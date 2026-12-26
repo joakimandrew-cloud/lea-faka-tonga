@@ -41,7 +41,7 @@ import { translateWalkerState } from '../engine/translate'
 import { getLivePreview } from '../engine/sentence-preview'
 import { getFlatSteps } from '../engine/graph-walker'
 import { InlinePicker, MobilePicker } from '../components/TerminalPicker'
-import { useIsTouchPrimary, expandAddMoreGroup } from '../lib/terminal-picker-utils'
+import { useIsTouchPrimary, expandAddMoreGroup, extensionPrompt } from '../lib/terminal-picker-utils'
 import { mapErrorToFriendly } from '../lib/error-messages'
 import ExplainPanel from '../components/ExplainPanel'
 
@@ -153,13 +153,16 @@ export default function SentenceBuilder({ entryMark = '→' }) {
       case PHASE.MIXED:
         if (focusedLabel === 'Finish') return 'Finish your sentence'
         if (focusedLabel === 'Done') return 'Finish this part'
+        if (currentItem?.type === 'extension') {
+          return extensionPrompt(focusedLabel) || 'Add to your sentence, or finish'
+        }
         return focusedLabel
           ? `Add ${withArticle(focusedLabel)}, or finish`
           : 'Add to your sentence, or finish'
       default:
         return ' '
     }
-  }, [mwState.phase, focusedLabel])
+  }, [mwState.phase, focusedLabel, currentItem?.type])
 
   // Header hint: lead with the guidance; append control mechanics only on the
   // very first word, where a new user needs to learn the picker.
