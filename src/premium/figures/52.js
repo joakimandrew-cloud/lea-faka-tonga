@@ -50,7 +50,7 @@ export const F52_2 = {
   after: { section: 'emotional-indefinite-possessive-pronouns', block: b => b.type === 'p' && b.text.startsWith('Both sentences use') },
   lanes: [
     { label: 'ho-class: *faingamālie*, something that comes to you', forms: ['siʻano'] },
-    { label: 'ʻe-class: *ʻamanaki*, something you hold', forms: ['siʻane'] },
+    { label: 'ʻe-class: *ʻamanaki*, you are the one who expects', forms: ['siʻane'] },
   ],
   scenes: [
     {
@@ -69,7 +69,7 @@ export const F52_2 = {
   ],
   alt: [
     '*siʻano* (ho-class) pairs with *faingamālie* (opportunity, something that comes to you): *Naʻe ʻikai siʻano faingamālie.* He never had a chance. (poor him)',
-    '*siʻane* (ʻe-class) pairs with *ʻamanaki* (expectation, something you hold): *Naʻe ʻikai siʻane ʻamanaki.* He had no expectation. (poor him)',
+    '*siʻane* (ʻe-class) pairs with *ʻamanaki* (expectation) because you are the one who expects. *Naʻe ʻikai siʻane ʻamanaki.* He had no expectation. (poor him)',
   ],
 }
 

@@ -72,7 +72,7 @@ export const F5_2 = {
         [['oua', 0], ['te', 0], ['pron', 0], ['verb', 1]],
       ],
       beats: [{ kind: 'add', tile: ['oua', 'te', 'pron'], roll: 'verb', to: 1 }],
-      alt: ['*Kai!* Eat! *ʻOua té ke kai!* Don\'t eat! A prohibition always includes the pronoun, because *ʻoua te* requires one.'],
+      alt: ['*Kai!* Eat! *ʻOua té ke kai!* Don\'t eat! A prohibition in this pattern always includes the pronoun, because *ʻoua te* requires one.'],
     },
     {
       key: 'mou-o',

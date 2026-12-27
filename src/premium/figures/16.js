@@ -91,7 +91,7 @@ function pronounScene(key, pred, noun, pron, sayA, enA, sayB, enB) {
     ],
     alt: [
       `*${sayA}* ${enA} becomes *${sayB}* ${enB}`,
-      'The focus marker *ʻa* is always dropped before postposed pronouns in equational sentences.',
+      'In these equational sentences the focus marker *ʻa* is normally left out before a postposed pronoun, and you should leave it out.',
     ],
   }
 }
@@ -101,7 +101,7 @@ export const F16_2 = {
   id: '16.2',
   kind: 'row',
   types: ['swap', 'add'],
-  title: 'In equational sentences, *ʻa* drops before a postposed pronoun',
+  title: 'In equational sentences, *ʻa* normally drops before a postposed pronoun',
   after: { section: 'pronoun-subjects-in-equational-sentences', block: b => b.type === 'table' },
   scenes: [
     pronounScene('mafi', 'tangata ngāue', 'Mafi', 'au', 'Ko e tangata ngāue ʻa Mafi.', 'Mafi is a worker.', 'Ko e tangata ngāue au.', 'I am a worker.'),

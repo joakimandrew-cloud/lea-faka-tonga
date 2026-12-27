@@ -27,7 +27,7 @@ function swapScene(key, tense, base, rest, ikai, tae, en) {
     beats: [{ kind: 'swap', tile: 'neg', to: 1 }],
     alt: [
       `*${ikai}* becomes *${tae}* ${en}`,
-      '*ʻIkai* is a separate word that fits between the tense marker and the verb, using *ke* or *te* as a link. *Taʻe-* attaches directly to the word it negates.',
+      '*ʻIkai* is a separate word that fits between the tense marker and the verb, usually with *ke* or *te* as a link. *Taʻe-* goes straight before the word it negates. Before a pronoun it takes *te*.',
     ],
   }
 }

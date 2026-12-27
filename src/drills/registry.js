@@ -88,7 +88,7 @@ export const drillRegistry = {
   // ── Six existing drills ─────────────────────────────────────
   'tense-swapper': {
     Core: TenseSwapperCore,
-    meta: { title: `How Tongan marks tense`, blurb: `Mark past, present, perfect, and future by changing one word in front of the verb.` },
+    meta: { title: `Change the tense`, blurb: `Change the tense marker and watch the verb stay the same. The form of “I” can change too.` },
   },
   'first-word-quiz': {
     Core: FirstWordQuizCore,
@@ -136,11 +136,11 @@ export const drillRegistry = {
   },
   'ka-or-kae-picker': {
     Core: KaOrKaePickerCore,
-    meta: { title: `"but": ka or kae`, blurb: `ka before a tense-marker/pronoun/preposition, kae before a verb or adjective.` },
+    meta: { title: `"but": ka or kae`, blurb: `Use ka before a tense marker, pronoun or preposition. Use kae before a verb, adjective or adverb, and when a prepositional phrase acts as the verb.` },
   },
   'plural-marker-picker': {
     Core: PluralMarkerPickerCore,
-    meta: { title: `Plural markers`, blurb: `ngaahi (general), kau (people), fanga (animals), ʻū (a few), ongo (exactly two).` },
+    meta: { title: `Plural markers`, blurb: `ngaahi (things), kau (people), fanga (animals), ʻū (a few), ongo (exactly two).` },
   },
   'conditional-picker': {
     Core: ConditionalPickerCore,
@@ -208,7 +208,7 @@ export const drillRegistry = {
   },
   'equational-subject-picker': {
     Core: EquationalSubjectPickerCore,
-    meta: { title: `ʻa before a name?`, blurb: `In "X is a Y," ʻa appears before a name but drops before a pronoun.` },
+    meta: { title: `ʻa before a name?`, blurb: `In "X is a Y," ʻa appears before a name and is normally left out before a pronoun.` },
   },
   'classifier-picker': {
     Core: ClassifierPickerCore,
@@ -268,7 +268,7 @@ export const drillRegistry = {
   },
   'subject-marker-picker': {
     Core: SubjectMarkerPickerCore,
-    meta: { title: `Who did it: ʻa, ʻe, or ʻe he?`, blurb: `Intransitive subjects take ʻa; transitive doers take ʻe (name) / ʻe he (common noun).` },
+    meta: { title: `Who did it: ʻa, ʻe, or ʻe he?`, blurb: `Intransitive subjects take ʻa. For transitive doers, use ʻe before a name and ʻe he before a definite common noun.` },
   },
   'pronoun-object-drop-picker': {
     Core: PronounObjectDropPickerCore,
@@ -360,7 +360,7 @@ export const drillRegistry = {
   },
   'since-after': {
     Core: SinceAfterCore,
-    meta: { title: `Since / after`, blurb: `talu (since) and hilí (after) for time clauses, including the ʻa-marking rule.` },
+    meta: { title: `Since / after`, blurb: `talu (since) and hili (after) for time clauses, including the ʻa-marking rule.` },
   },
   'negative-obligation': {
     Core: NegativeObligationCore,
@@ -400,7 +400,7 @@ export const drillRegistry = {
   },
   'spot-the-slip': {
     Core: SpotTheSlipCore,
-    meta: { title: `Spot the slip`, blurb: `One word is wrong. Find the error and fix it. Train the editor's eye.` },
+    meta: { title: `Spot the slip`, blurb: `Find the incorrect part of each sentence and fix it.` },
   },
   'daily-words': {
     Core: DailyWordsCore,

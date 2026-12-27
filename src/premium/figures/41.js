@@ -28,7 +28,7 @@ function weatherScene(key, word, gloss, tense, say, en) {
     ],
     alt: [
       `*${word}*, ${gloss}. *${say}* ${en}`,
-      'When a tense marker introduces them, they describe an event rather than a thing.',
+      'When a tense marker introduces them, they describe an event or a state.',
     ],
   }
 }

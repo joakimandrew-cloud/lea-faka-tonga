@@ -72,7 +72,7 @@
     },
     "registry": {
       "path": "lea-faka-tonga-app/src/drills/registry.js",
-      "sha256": "fdd12603da62a8fa516acd31698230359377e4d936d5e874f7627e0870e38115"
+      "sha256": "44c47e309909f4cf28ef94234bb697544ea2b69d5bab6e5cb5ad06e26cc1a0d1"
     },
     "vocabulary": {
       "path": "lea-faka-tonga-app/src/data/book-vocabulary.json",

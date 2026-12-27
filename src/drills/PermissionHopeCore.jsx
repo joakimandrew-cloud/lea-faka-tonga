@@ -19,13 +19,16 @@ const OPTIONS = [
   { id: 'fai',   label: 'fai mo ke',  detail: 'hurry up and' },
 ]
 
+// Lesson 38 marks the stress on ké before u. Keep the shared choice label.
+const BEFORE_U = OPTIONS.map(o => o.id === 'tuku' ? { ...o, fill: 'Tuku ké' } : o)
+
 const PROMPTS = [
   // tuku ke (allow), L12, L18, L20, L26, L28
   { tongan: '___ ʻalu ʻa e fefiné.',          english: 'Let the woman go.',                 answer: 'tuku', why: 'tuku ke = "let" in the sense of "allow / permit". Here the speaker is permitting the woman to go.' },
-  { tongan: '___ u fakamahino atu.',          english: 'Let me explain it to you.',         answer: 'tuku', why: 'tuku ke asks for or gives permission. With a following pronoun the ke contracts: Tuku ké u.' },
+  { tongan: '___ u fakamahino atu.',          english: 'Let me explain it to you.',         answer: 'tuku', options: BEFORE_U, why: 'tuku ke asks for or gives permission. In Tuku ké u, the accent marks the stress on ké before u.' },
   { tongan: '___ ʻalu ia.',                   english: 'Let him go.',                        answer: 'tuku', why: 'tuku ke = "allow him to go". Note this is "let" as permission, not "let us go".' },
   { tongan: '___ nau ō kinautolu.',           english: 'Let them go.',                       answer: 'tuku', why: 'tuku ke + pronoun + verb: the ke is followed by nau, then the verb ō.' },
-  { tongan: '___ u nofo heni.',               english: 'Let me stay here.',                 answer: 'tuku', why: 'tuku ke asks for or gives permission: Tuku ké u nofo heni. It does NOT cover "let" as a suggestion (for "let us sing", Tongan uses tau hiva instead).' },
+  { tongan: '___ u nofo heni.',               english: 'Let me stay here.',                 answer: 'tuku', options: BEFORE_U, why: 'tuku ke asks for or gives permission: Tuku ké u nofo heni. It does NOT cover "let" as a suggestion (for "let us sing", Tongan uses tau hiva instead).' },
 
   // ʻofa (pē) ke (hope / may), L42, L48, L50
   { tongan: '___ moʻui lelei ʻa e fānaú.',    english: 'May the children be well.',          answer: 'ofa',  why: 'ʻofa ke expresses a hope or wish, equivalent to English "may". The verb ʻofa ordinarily means "to love".' },
@@ -34,7 +37,7 @@ const PROMPTS = [
 
   // fai mo ke (hurry up and), L153, L155
   { tongan: '___ fakaʻosi ē ka tau ō!',       english: 'Hurry and finish that so we can go!', answer: 'fai',  why: 'fai mo ke = "hurry up and", it urges someone to act quickly. It is said to the person you are speaking to.' },
-  { tongan: '___ ngāue naʻa poʻulí!',         english: 'Get a move on and work before it gets dark.', answer: 'fai', why: 'fai mo ke = "get a move on and". The structure is fai mo ke + verb.' },
+  { tongan: '___ ngāue naʻa poʻuli!',         english: 'Get a move on and work before it gets dark.', answer: 'fai', why: 'fai mo ke = "get a move on and". The structure is fai mo ke + verb.' },
 ]
 
 export default function PermissionHopeCore() {

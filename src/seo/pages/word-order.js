@@ -205,7 +205,7 @@ export default {
       k: 'p',
       text:
         'Because *\'e* marks the doer, grammar books call it the agent marker. In front of a ' +
-        'name it stands alone, and in front of an ordinary noun it picks up the article *he*, ' +
+        'name it stands alone, and in front of a definite common noun it picks up the article *he*, ' +
         'the same way the prepositions *ki he*, *\'i he* and *mei he* do.',
     },
     {

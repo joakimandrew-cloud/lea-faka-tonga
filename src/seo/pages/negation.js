@@ -212,8 +212,8 @@ export default {
     {
       k: 'p',
       text:
-        'Tongan has no verb meaning "to have". Possession is said with *\'oku \'i ai* ("there ' +
-        'is") and a possessive, so the negative of "I have" is the negative of "there is".',
+        'The usual way to say "have" in Tongan combines *\'oku \'i ai* ("there is") with a ' +
+        'possessive pronoun. To say "I do not have", use the negative of "there is".',
     },
     {
       k: 'ex',
@@ -268,10 +268,10 @@ export default {
       k: 'p',
       text:
         '*\'Oku ta\'e tokanga \'a Sione* means "Sione is inattentive", and it negates the same ' +
-        'sentence that *\'oku \'ikai ke tokanga* negates. The difference is mechanical: ' +
-        '*\'ikai* is a separate word that sits between the tense marker and the verb with *ke* ' +
-        'or *te* linking it, while *ta\'e-* attaches directly to the word it negates, the way ' +
-        'English "un-" does.',
+        'sentence that *\'oku \'ikai ke tokanga* negates. ' +
+        '*\'Ikai* is a separate word between the tense marker and the verb, usually with *ke* ' +
+        'or *te* as a link. *Ta\'e-* goes straight before the word it negates. Before a ' +
+        'pronoun it takes *te*.',
     },
     {
       k: 'table',

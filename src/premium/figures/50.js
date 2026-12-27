@@ -37,7 +37,7 @@ export const F50_1 = {
       ],
       alt: [
         '*Naʻa nau tūli tūli ʻo aʻu ki he vaó.* They chased and chased all the way to the bush.',
-        'The original verb *tuli* (to chase) has its penultimate vowel *u* lengthened to *ū* when repeated: *tūli tūli*. This lengthening signals that the chasing went on for a long time, not just that it happened twice.',
+        'The original verb *tuli* (to chase) has its penultimate vowel *u* lengthened to *ū* when repeated: *tūli tūli*. The repetition signals that the chasing went on for a long time. The long vowel adds emphasis.',
       ],
     },
     {

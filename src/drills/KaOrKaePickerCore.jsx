@@ -2,16 +2,15 @@
  * KaOrKaePickerCore — Ch 24.
  *
  * Tongan splits "but" by the next word's class. Use ka before a tense
- * marker, pronoun, or preposition. Use kae before a verb, adjective, or
- * adverb. The drill is purely syntactic — once the rule clicks the
- * student's pause goes away.
+ * marker, pronoun, or preposition unless the phrase acts as the verb.
+ * Use kae before a verb, adjective, adverb or phrase acting as the verb.
  */
 
 import PickerCore from './PickerCore'
 
 const OPTIONS = [
-  { id: 'ka',  label: 'ka',  detail: 'before TM / pronoun / preposition' },
-  { id: 'kae', label: 'kae', detail: 'before verb / adjective / adverb' },
+  { id: 'ka',  label: 'ka',  detail: 'before a tense marker, pronoun or preposition unless the phrase acts as the verb' },
+  { id: 'kae', label: 'kae', detail: 'before a verb, adjective, adverb or phrase acting as the verb' },
 ]
 
 const PROMPTS = [

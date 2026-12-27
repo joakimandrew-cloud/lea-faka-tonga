@@ -111,8 +111,8 @@ export const F4_3 = {
     },
   ],
   alt: [
-    'Past time words begin with *ʻane-*: *ʻanepō*, *ʻanenai*, *ʻaneafi*. *Naʻá ne inu kava ʻanepō.* He drank kava last night. *Naʻa mau ako lea ʻanenai.* We studied language a little while ago.',
-    'Future time words begin with *ʻa-*: *ʻapō*, *ʻanai*, *ʻapongipongi*. *Te nau mohe ʻapō.* They will sleep tonight. *Te mau ngāue ʻanai.* We will work in a little while.',
+    'The past words here begin with *ʻane-*: *ʻanepō*, *ʻanenai*, *ʻaneafi*. *Naʻá ne inu kava ʻanepō.* He drank kava last night. *Naʻa mau ako lea ʻanenai.* We studied language a little while ago.',
+    'The future words here begin with *ʻa-*: *ʻapō*, *ʻanai*, *ʻapongipongi*. *Te nau mohe ʻapō.* They will sleep tonight. *Te mau ngāue ʻanai.* We will work in a little while.',
   ],
 }
 
@@ -147,7 +147,7 @@ export const F4_4 = {
       ],
       alt: [
         'The stress shifts forward: *ʻáho* alone, but *ʻahó ni*.',
-        'When *ʻaho ni* appears as a time expression inside a sentence, the article *he* comes before it: *he ʻahó ni* (today, literally "on this day").',
+        'When *ʻahó ni* appears as a time expression inside a sentence, the article *he* comes before it: *he ʻahó ni* (today, literally "on this day").',
       ],
     },
   ],

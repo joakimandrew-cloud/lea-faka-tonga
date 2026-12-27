@@ -7,8 +7,8 @@
  *      main clause following on pea.
  *   2. The focus-marker rule after hili: a definite common noun takes ʻa
  *      (hili ʻa e fakatahá), but a pronoun/possessive does not
- *      (hili ʻeku puké). talu never takes ʻa here — it links onto a
- *      possessive verbal noun.
+ *      (hili ʻeku puké). Here talu can precede a possessive
+ *      verbal noun directly or introduce a time phrase with mei.
  *
  * Every Tongan phrase is taken verbatim from book/Chapter-42.md
  * (talu L56-85; hili L87-99, the ʻa rule at L99).
@@ -17,7 +17,7 @@
 import PickerCore from './PickerCore'
 
 const OPTIONS = [
-  { id: 'talu',   label: 'talu (mei)', detail: 'since / ever since (action has continued)' },
+  { id: 'talu',   label: 'talu (mei)', fill: 'talu', detail: 'since / ever since (action has continued)' },
   { id: 'hili',   label: 'hili',       detail: 'after + pronoun/possessive (no ʻa)' },
   { id: 'hili_a', label: 'hili ʻa',    detail: 'after + definite common noun (takes ʻa)' },
 ]
@@ -42,7 +42,7 @@ const PROMPTS = [
     why: 'hili = "after," but the object is the possessive ʻeku puké (my sickness), so NO ʻa is used: hili ʻeku puké.',
   },
   {
-    tongan: '___ ʻa e pekia ʻa Mosesé.',
+    tongan: '___ e pekia ʻa Mosesé.',
     english: 'After the death of Moses.',
     answer: 'hili_a',
     why: 'pekia is a definite common noun here, so hili takes the focus marker ʻa: hili ʻa e pekia ʻa Mosesé.',
@@ -57,7 +57,7 @@ const PROMPTS = [
     tongan: '___ hoʻo ʻalú mo e tangi ʻa Seini.',
     english: 'Ever since you went, Seini has cried.',
     answer: 'talu',
-    why: 'talu = "ever since." When the talu clause comes first it is often followed by mo + a verbal noun naming the result (mo e tangi ʻa Seini). No ʻa after talu.',
+    why: 'talu = "ever since." When the talu clause comes first it is often followed by mo + a verbal noun naming the result (mo e tangi ʻa Seini). Here the possessive follows talu directly.',
   },
   {
     tongan: '___ ia, naʻe toki lea leva ʻa e faiakó.',

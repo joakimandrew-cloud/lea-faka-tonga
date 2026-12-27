@@ -3,19 +3,17 @@
  *
  * Every other drill only ever shows CORRECT Tongan, so a learner never trains
  * the editor's eye that catches their own mistakes. Here each sentence contains
- * exactly ONE wrong word, one of the high-frequency errors the markers exist to
- * prevent. The learner taps the wrong word, then taps its correct replacement.
+ * one incorrect part. The learner taps it and picks its replacement.
  *
  * NO fabricated Tongan: every CORRECT sentence is a real, taught book sentence;
- * the single wrong token is a real Tongan particle used in the wrong slot (the
- * documented learner error), and the fix options are all real particles. The
+ * each slip and its replacement use existing Tongan particles. The
  * errors targeted are the project's own flagged confusables:
  *   - ʻikai te (before a pronoun) vs ʻikai ke (before a bare verb)  [Negation-Paradigm; memory feedback_drill_negation_te_ke]
  *   - ʻe (transitive doer) vs ʻa (intransitive subject / object)    [book/Chapter-19.md]
  *   - Naʻa (with a pronoun) vs Naʻe (noun subject)                  [memory feedback_naa_nae_grammar]
  *   - Te (future, before a pronoun) vs ʻE (future, noun subject)    [book/Chapter-09.md / Ch15]
  *   - he (article after a preposition) vs ʻa e                       [book/Chapter-08.md]
- *   - ʻe he (common-noun doer) vs ʻe (name doer)                    [book/Chapter-19.md]
+ *   - ʻe he (definite common-noun doer) vs ʻe (name doer)                    [book/Chapter-19.md]
  *
  * Reuses the shared .pcs-* chrome for one consistent look.
  */
@@ -32,8 +30,8 @@ function shuffle(arr) {
   return out
 }
 
-// Each item: the words of the WRONG sentence (one token is the slip),
-// errorIndex = which token is wrong, fixes = the closed set of replacements
+// Each item splits a sentence into selectable parts (including ʻa e).
+// errorIndex = which part is wrong, fixes = the closed set of replacements
 // (one correct), fix = the right one, correct = the fully-correct sentence
 // (shown on reveal), english, why, source.
 const ITEMS = [
@@ -57,7 +55,7 @@ const ITEMS = [
     correct: 'Naʻe lele ʻa Sione.', english: 'Sione ran.',
     why: 'lele (run) has no object, so its subject is marked ʻa, not ʻe. ʻe is only for the doer of a verb that takes an object.',
     source: 'book/Chapter-19.md' },
-  { words: ['Naʻá', 'ku', 'nofo', 'ʻi', 'ʻa', 'e', 'fale.'], errorIndex: 4,
+  { words: ['Naʻá', 'ku', 'nofo', 'ʻi', 'ʻa e', 'fale.'], errorIndex: 4,
     fixes: ['he', 'ha', 'e'], fix: 'he',
     correct: 'Naʻá ku nofo ʻi he fale.', english: 'I stayed in the house.',
     why: 'After a preposition (ʻi / ki / mei), a definite noun takes he: ʻi he fale. The ʻa e form is not used after a preposition.',
@@ -70,7 +68,7 @@ const ITEMS = [
   { words: ['Naʻe', 'langa', 'ʻe', 'tangata', 'ʻa', 'e', 'fale.'], errorIndex: 2,
     fixes: ['ʻe he', 'ʻa', 'ʻa e'], fix: 'ʻe he',
     correct: 'Naʻe langa ʻe he tangata ʻa e fale.', english: 'The man built the house.',
-    why: 'A common-noun doer takes ʻe he (ʻe + the article he). Plain ʻe is only for a name (ʻe Sione).',
+    why: 'Here the doer is a definite common noun, so we use ʻe he (ʻe + the article he). Before a name, ʻe stands alone, as in ʻe Sione.',
     source: 'book/Chapter-19.md' },
 ]
 
@@ -107,7 +105,7 @@ export default function SpotTheSlipCore() {
     setFixGuess(opt)
     setPhase('answered')
     const right = opt === current.fix && !missedFind
-    setScore(s => ({ right: s.right + (opt === current.fix ? 1 : 0), total: s.total + 1 }))
+    setScore(s => ({ right: s.right + (right ? 1 : 0), total: s.total + 1 }))
   }
 
   function next() {
@@ -176,7 +174,7 @@ export default function SpotTheSlipCore() {
           </div>
 
           {phase === 'find' && (
-            <div className="pcs-question">One word is wrong. Tap the slip.{wrongWord !== null ? ' (not that one, look again)' : ''}</div>
+            <div className="pcs-question">Tap the part that needs fixing.{wrongWord !== null ? ' (not that one, look again)' : ''}</div>
           )}
 
           {phase === 'fix' && (
@@ -212,9 +210,9 @@ export default function SpotTheSlipCore() {
               </div>
               <div className="pcs-reveal">
                 <div className="pcs-verdict">
-                  {fixCorrect && !missedFind
-                    ? <><span className="pcs-right">Clean fix.</span> {current.correct}</>
-                    : <><span className="pcs-wrong">{fixGuess === current.fix ? 'Right fix.' : 'Not quite.'}</span> The sentence should read: <em>{current.correct}</em></>}
+                  {fixCorrect
+                    ? <><span className="pcs-right">{missedFind ? 'Right fix.' : 'Clean fix.'}</span> {current.correct}</>
+                    : <><span className="pcs-wrong">Not quite.</span> <em>{current.correct}</em></>}
                 </div>
                 <div className="pcs-why"><div className="pcs-why-text">{current.why}</div></div>
               </div>

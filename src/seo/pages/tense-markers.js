@@ -36,8 +36,7 @@ export default {
         'Tongan shows tense with one word in front of the verb. The verb itself does not change ' +
         'form to show tense: *kai* is "eat", "ate" and "eaten" all at once, and the word in ' +
         'front of it says which one you mean. There are four of these markers, and they all fill ' +
-        'the same slot, so swapping one for another moves the sentence through time and leaves ' +
-        'everything else standing.',
+        'the same slot. When the tense marker changes, the form of “I” can change too.',
     },
     {
       k: 'table',

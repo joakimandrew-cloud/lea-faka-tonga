@@ -263,9 +263,9 @@ export default {
     {
       k: 'p',
       text:
-        'Tongan has no verb meaning "to have". The job is done by *\'oku \'i ai* ("there is") ' +
-        'plus a possessive, and the possessive switches to an indefinite form when the thing is ' +
-        'not a specific one: *\'eku* becomes *ha\'aku*, *ho\'o* becomes *ha\'o*, *hoku* becomes ' +
+        'The usual way to say "have" in Tongan combines *\'oku \'i ai* ("there is") with a ' +
+        'possessive pronoun. The possessive switches to an indefinite form when the thing is ' +
+        'unspecified. *\'eku* becomes *ha\'aku*, *ho\'o* becomes *ha\'o*, *hoku* becomes ' +
         '*haku*, *ho* becomes *hao*.',
     },
     {

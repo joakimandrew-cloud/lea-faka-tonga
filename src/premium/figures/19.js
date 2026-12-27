@@ -69,7 +69,7 @@ function doerCase(lane, form, tense, verb, noun, object, say, en) {
   ])
 }
 
-/** Before a proper noun the agent marker stands alone; before a common noun it combines with he. */
+/** Before a proper noun the agent marker stands alone; before a definite common noun it combines with he. */
 export const F19_2 = {
   id: '19.2',
   kind: 'fork',
@@ -78,7 +78,7 @@ export const F19_2 = {
   after: { section: 'definite-common-noun-subjects-e-he', block: b => b.type === 'p' && b.text.includes('follows the same pattern') },
   lanes: [
     { label: 'A proper noun', forms: ['ʻe'] },
-    { label: 'A common noun', forms: ['ʻe he'] },
+    { label: 'A definite common noun', forms: ['ʻe he'] },
   ],
   scenes: [
     {
@@ -98,7 +98,7 @@ export const F19_2 = {
   ],
   alt: [
     'A proper noun: *ʻe* stands alone. *Naʻe ʻave ʻe Pita ʻa Mele.* Pita took Mele. *Naʻe lau ʻe Sione ʻa e tohí.* Sione read the book.',
-    'A common noun: *ʻe he*. *Kuo fai ʻe he faiakó ʻa e lesoní?* Has the teacher given the lesson? *Naʻe lau ʻe he tamasiʻí ʻa e tohí.* The boy read the book.',
+    'A definite common noun: *ʻe he*. *Kuo fai ʻe he faiakó ʻa e lesoní?* Has the teacher given the lesson? *Naʻe lau ʻe he tamasiʻí ʻa e tohí.* The boy read the book.',
   ],
 }
 

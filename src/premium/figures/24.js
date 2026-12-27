@@ -51,11 +51,11 @@ export const F24_2 = {
   id: '24.2',
   kind: 'fork',
   types: ['fork'],
-  title: '*ka* or *kae*? Look at the next word',
+  title: '*ka* or *kae*? Before a preposition, use *kae* if the phrase acts as the verb. Otherwise use *ka*.',
   after: { section: 'ka-and-kae-but', block: b => b.type === 'p' && b.text.startsWith('For the sentences in this lesson') },
   lanes: [
-    { label: 'Before a tense marker, a pronoun, or a preposition', forms: ['ka'] },
-    { label: 'Before a verb, an adjective, or an adverb', forms: ['kae'] },
+    { label: 'Before a tense marker or pronoun', forms: ['ka'] },
+    { label: 'Before a verb, adjective or adverb', forms: ['kae'] },
   ],
   scenes: [
     {
@@ -116,8 +116,8 @@ export const F24_2 = {
     },
   ],
   alt: [
-    "Before a tense marker, a pronoun, or a preposition: *ka*. *ʻOku ou saiʻia he hivá, ka ʻoku ʻikai té u saiʻia he ngāué.* I like singing, but I don't like working. The next word is the tense marker *ʻoku*. *ʻAlu koe, ka ke foki mai he faá.* Go, but come back at four. The next word is the pronoun *ke*.",
-    'Before a verb, an adjective, or an adverb: *kae*. *Naʻe ʻalu ʻa Sione kae nofo ʻa Mele.* Sione went but Mele stayed. The next word is the verb *nofo*. *Naʻe ʻalu ʻa Pita kae puke ʻa Tēvita.* Pita went but Tēvita was sick. The next word is the stative *puke*.',
+    "Use *ka* before a tense marker, pronoun or preposition. If a preposition begins a phrase acting as the verb, such as *ʻi ai*, use *kae*. *ʻOku ou saiʻia he hivá, ka ʻoku ʻikai té u saiʻia he ngāué.* I like singing, but I don't like working. The next word is the tense marker *ʻoku*. *ʻAlu koe, ka ke foki mai he faá.* Go, but come back at four. The next word is the pronoun *ke*.",
+    'Use *kae* before a verb, adjective or adverb. *Naʻe ʻalu ʻa Sione kae nofo ʻa Mele.* Sione went but Mele stayed. The next word is the verb *nofo*. *Naʻe ʻalu ʻa Pita kae puke ʻa Tēvita.* Pita went but Tēvita was sick. The next word is the stative *puke*.',
   ],
 }
 

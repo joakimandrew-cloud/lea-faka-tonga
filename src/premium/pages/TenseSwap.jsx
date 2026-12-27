@@ -13,7 +13,7 @@ const ROUNDS = 10
 
 function shuffle(a) { const o = [...a]; for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]] } return o }
 
-/* Explore: slide through the tenses, watch only the marker move. */
+/* Explore: slide through the tenses, watch the opening words change. */
 function Explore({ exIdx, setExIdx }) {
   const [t, setT] = useState(0)
   const [neg, setNeg] = useState(false)
@@ -164,7 +164,7 @@ function Test({ onExit }) {
 }
 
 export default function TenseSwap() {
-  useTitle('Drill: change the tense with one word')
+  useTitle('Drill: change the tense')
   const [mode, setMode] = useState('explore')
   const [exIdx, setExIdx] = useState(0)
   return (
@@ -174,7 +174,7 @@ export default function TenseSwap() {
         <header className={`dr-head ${mode === 'test' ? 'is-test' : ''}`}>
           <div>
             <p className="eyebrow">Drill · Tense and the verb</p>
-            <h1 className={`dr-h1 display ${mode === 'test' ? 'is-compact' : ''}`}>Change the tense with one word.</h1>
+            <h1 className={`dr-h1 display ${mode === 'test' ? 'is-compact' : ''}`}>Change the tense.</h1>
           </div>
           <div className="dr-mode" role="tablist" aria-label="Mode">
             {[['explore', 'Explore'], ['test', 'Test me']].map(([k, l]) => (

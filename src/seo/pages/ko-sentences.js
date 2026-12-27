@@ -59,7 +59,9 @@ export default {
       k: 'p',
       text:
         'The *e* after *ko* is the definite article you already know from *e tohi* (the book). ' +
-        'Together, *ko e* works as a unit meaning "it is a" or "this is a".',
+        'In these sentences, *ko e* + noun means "(it) is a …". Without the definitive accent, ' +
+        'the article can come across as "a" in English. The "this" or "that" comes from the ' +
+        'demonstrative at the end of the sentence.',
     },
     {
       k: 'ex',
@@ -148,7 +150,7 @@ export default {
     {
       k: 'p',
       text:
-        'Swap the name for a pronoun and the *\'a* goes away. The pronoun follows the thing being ' +
+        'When you swap the name for a pronoun, normally leave out *\'a*. The pronoun follows the thing being ' +
         'said about it.',
     },
     {

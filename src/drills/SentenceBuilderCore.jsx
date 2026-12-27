@@ -5,12 +5,11 @@
  * assemble the Tongan sentence from shuffled tiles. The pool carries
  * DISTRACTOR marker tiles (ʻa / ʻe / ʻa e / ʻe he / ha / e / he, plus
  * ho-class possessives and the other plural marker), so the learner must
- * choose the right marker AND the right order. Grading is PER SLOT: each
- * placed tile turns green if it matches the correct tile at that position,
- * red if not.
+ * choose the right marker AND the right order. The score and tile colours
+ * use the same complete order, including either noun-group order in Ch 19.
  *
  * Scope: ch19 ergative core (ʻa intransitive subject; ʻe name-doer / ʻe he
- * common-noun-doer; ʻa-name / ʻa e-definite objects; general-object
+ * definite common-noun doer; ʻa-name / ʻa e-definite objects; general-object
  * compounds stay intransitive), layered with possessive class (ʻeku vs
  * hoku), the people-plural kau vs ngaahi, and ʻikai te negation. All
  * sentences verified against book/Chapter-19.md (markers L12-114),
@@ -21,12 +20,13 @@
  * accent-placement-picker; this exercise grades markers and word order.
  *
  * Tile mechanic mirrors CleftBuilderCore: pool = parts + distractors,
- * slot count comes from `correct_order`. Content tiles carry an English
+ * slot count comes from the parts. Content tiles carry an English
  * gloss; marker tiles being tested carry a neutral gloss (or none) so the
  * label does not give the choice away.
  */
 
-import { useState, useEffect, useCallback } from 'react'
+import { useState } from 'react'
+import { gradeSentence } from './sentence-builder-grade'
 import DeckComplete from './DeckComplete'
 
 const PHRASES = [
@@ -64,7 +64,7 @@ const PHRASES = [
       { id: 'd-a',  tongan: 'ʻa', gloss: '' },
       { id: 'd-ha', tongan: 'ha', gloss: '' },
     ],
-    why: 'A common-noun doer takes ʻe he (not the bare ʻe used for names): ʻe he tangata. The definite object takes ʻa e ika.',
+    why: 'Here the doer is a definite common noun, so we use ʻe he tangata. The definite object takes ʻa e ika.',
   },
   {
     id: 'sione-went',
@@ -183,7 +183,7 @@ const PHRASES = [
       { id: 'd-ae', tongan: 'ʻa e', gloss: '' },
       { id: 'd-he', tongan: 'he',   gloss: '' },
     ],
-    why: 'The doer is a common noun, so ʻe he fefine. The object Pita is a name, so it takes bare ʻa (no article e): ʻa Pita.',
+    why: 'The doer is a definite common noun, so ʻe he fefine. The object Pita is a name, so it takes bare ʻa (no article e): ʻa Pita.',
   },
   {
     id: 'they-ate-food',
@@ -235,7 +235,7 @@ const PHRASES = [
       { id: 'd-a',  tongan: 'ʻa', gloss: '' },
       { id: 'd-ha', tongan: 'ha', gloss: '' },
     ],
-    why: 'The doer is a common noun, so ʻe he tamasiʻi. The definite object takes ʻa e tohi.',
+    why: 'The doer is a definite common noun, so ʻe he tamasiʻi. The definite object takes ʻa e tohi.',
   },
 ]
 
@@ -263,35 +263,18 @@ export default function SentenceBuilderCore() {
   const [finished, setFinished] = useState(false)
 
   const current = deck[idx]
-  const correctOrder = current.parts.map(p => p.id)
-  const slotCount = correctOrder.length
-
-  // A tile fits a slot if it IS the correct tile, or the correct part
-  // explicitly accepts it as an alternate (e.g. ō / ʻalu, both correct
-  // for a plural subject in speech).
-  const fitsSlot = useCallback(
-    (tileId, slotIdx) =>
-      tileId === current.parts[slotIdx].id || (current.parts[slotIdx].accepts || []).includes(tileId),
-    [current]
-  )
-
-  useEffect(() => {
-    if (answered !== null) return
-    if (selected.length !== slotCount) return
-    const ordered = selected.map(i => pool[i].id)
-    const isCorrect = ordered.every((id, i) => fitsSlot(id, i))
-    setAnswered(isCorrect ? 'correct' : 'wrong')
-    setScore(s => ({ right: s.right + (isCorrect ? 1 : 0), total: s.total + 1 }))
-    setStreak(s => isCorrect ? s + 1 : 0)
-  }, [selected, pool, slotCount, answered, fitsSlot])
+  const slotCount = current.parts.length
 
   const handleTileClick = (i) => {
     if (answered !== null) return
-    setSelected(prev => {
-      if (prev.includes(i)) return prev.filter(x => x !== i)
-      if (prev.length >= slotCount) return prev
-      return [...prev, i]
-    })
+    const next = selected.includes(i) ? selected.filter(x => x !== i) : [...selected, i]
+    setSelected(next)
+    if (next.length !== slotCount) return
+
+    const result = gradeSentence(current.parts, next.map(index => pool[index].id))
+    setAnswered(result)
+    setScore(s => ({ right: s.right + (result.correct ? 1 : 0), total: s.total + 1 }))
+    setStreak(s => result.correct ? s + 1 : 0)
   }
 
   const handleNext = () => {
@@ -334,7 +317,7 @@ export default function SentenceBuilderCore() {
   }
 
   const studentSentence = `${selected.map(i => pool[i].tongan).join(' ')}.`
-  const correctSentence = `${current.parts.map(p => p.tongan).join(' ')}.`
+  const correctSentence = answered?.order.map(p => p.tongan).join(' ')
 
   const perfect = score.total > 0 && score.right === score.total
   const pct = deck.length > 0 ? ((idx + (answered !== null ? 1 : 0)) / deck.length) * 100 : 0
@@ -401,7 +384,7 @@ export default function SentenceBuilderCore() {
           const isPicked = pickedPos !== -1
           let stateCls = ''
           if (answered !== null && isPicked) {
-            stateCls = fitsSlot(pool[i].id, pickedPos) ? 'is-right' : 'is-wrong'
+            stateCls = answered.matches[pickedPos] ? 'is-right' : 'is-wrong'
           } else if (isPicked) {
             stateCls = 'is-picked'
           }
@@ -423,14 +406,17 @@ export default function SentenceBuilderCore() {
       {answered !== null && (
         <div className="afl-reveal">
           <div className="afl-verdict">
-            {answered === 'correct'
+            {answered.correct
               ? <><span className="afl-right">Yes.</span> <em>{studentSentence}</em></>
-              : <><span className="afl-wrong">Not quite.</span> You built <em>{studentSentence}</em>. The correct sentence is <em>{correctSentence}</em>.</>
+              : <><span className="afl-wrong">Not quite.</span> You built <em>{studentSentence}</em> One correct order is <em>{correctSentence}.</em></>
             }
           </div>
           <div className="pcs-why">
             <div className="pcs-why-label">Why</div>
-            <div className="pcs-why-text">{current.why}</div>
+            <div className="pcs-why-text">
+              {current.why}
+              {answered.twoOrders && ' Either noun group can come first after the verb. Keep each marker with its noun.'}
+            </div>
           </div>
           <button onClick={handleNext} className="afl-next">
             Next sentence {'→'}

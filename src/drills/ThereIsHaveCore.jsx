@@ -1,7 +1,7 @@
 /**
  * ThereIsHaveCore — "there is / I have" and its negative.
  *
- * Tongan has no verb "to be" or "to have". Existence and possession both
+ * In this pattern, existence and possession both
  * use ʻi ai ("there is"): existence takes ʻi ai + an indefinite noun
  * (ha + noun), possession takes ʻi ai + an indefinite possessive (haʻaku,
  * hao …). The NEGATIVE is the SAME for both meanings: the full existential

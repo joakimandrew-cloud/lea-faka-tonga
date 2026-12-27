@@ -1,6 +1,6 @@
 // Lesson 27's figures, as data. Every Tongan and English string is copied from
 // book/Chapter-27.md at origin/main, as the site renders it (straight ' to U+02BB),
-// with its stress accents and macrons kept. Note ʻia before a name but ʻi he before a common noun.
+// with its stress accents and macrons kept. Use ʻia before a person’s name and ʻi he before a common noun with the definite article.
 // No figure for the modifiers, tatau, fai kehekehe, meimei, matuʻaki, huanoa, tautefito ki,
 // Words to Learn or Exercises: their tables and example lists already show the point.
 
@@ -58,7 +58,7 @@ export const F27_2 = {
   after: { section: 'the-than-phrase-with-i', block: b => b.type === 'p' && b.text.startsWith('The') },
   lanes: [
     { label: 'Before a person’s name', forms: ['ʻia'] },
-    { label: 'Before a common noun with an article', forms: ['ʻi he'] },
+    { label: 'Before a common noun with the definite article', forms: ['ʻi he'] },
   ],
   scenes: [
     {
@@ -77,7 +77,7 @@ export const F27_2 = {
   ],
   alt: [
     'Before a person’s name: *ʻia*. *ʻOku talavou ange ʻa Peni ʻia Tēvita.* Peni is better-looking than Tēvita.',
-    'Before a common noun with an article: *ʻi he*. *ʻOku vave ange ʻa e lolí ʻi he pasikalá.* The truck is faster than the bicycle.',
+    'Before a common noun with the definite article: *ʻi he*. *ʻOku vave ange ʻa e lolí ʻi he pasikalá.* The truck is faster than the bicycle.',
   ],
 }
 
@@ -109,7 +109,7 @@ export const F27_3 = {
   ],
   alt: [
     '*ange*, with a second thing: *ʻOku mālohi ange ʻa Tēvita ʻia Sēmisi.* Tēvita is stronger than Sēmisi.',
-    '*taha* does not use an *ʻi* phrase. It stands alone: *ʻOku mālohi taha ʻa Siaosi.* Siaosi is the strongest.',
+    'With *taha* there is no “than” phrase. An *ʻi* phrase may name the group. *ʻOku mālohi taha ʻa Siaosi.* Siaosi is the strongest.',
   ],
 }
 

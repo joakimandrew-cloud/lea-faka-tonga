@@ -26,7 +26,8 @@ export default function TenseSwapper() {
           <p>
             In English, &ldquo;is going / went / has gone / will go&rdquo; uses
             four different verb forms. In Tongan, the verb <em>ʻalu</em> stays
-            put across the tenses: only the particle in front of it changes.
+            put across the tenses. The tense marker changes, and the form of
+            &ldquo;I&rdquo; can change too.
             (A handful of common verbs do change form for a dual or plural
             subject, e.g. <em>ʻalu</em> &rarr; <em>ō</em>,{' '}
             <em>haʻu</em> &rarr; <em>ō mai</em>, <em>nofo</em> &rarr;{' '}

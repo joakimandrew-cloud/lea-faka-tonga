@@ -125,7 +125,7 @@ export const F14_3 = {
       alt: [
         'Without *ā*, the verb is a bare imperative: *ʻAlu!* Go.',
         'With *ā*, it becomes a polite farewell: *ʻAlu ā!* Go well, goodbye.',
-        'In speech, a vocative *ē* often appears at the end: *ʻAlu ā ē!* Goodbye.',
+        'In speech, a friendly *ē* often appears at the end of a farewell. *ʻAlu ā ē!* Goodbye.',
       ],
     },
   ],

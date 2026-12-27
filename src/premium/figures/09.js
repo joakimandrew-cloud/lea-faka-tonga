@@ -217,7 +217,7 @@ export const F9_5 = {
         [['tense', 0], ['neg', 0], ['pron', 0], ['teitei', 0], ['verb', 0]],
       ],
       beats: [{ kind: 'add', tile: 'teitei', to: 1 }, { kind: 'en' }],
-      alt: ['*ʻOku ʻikai té u teitei ngāue.* I absolutely do not work.', 'The pattern: negative + TM + pronoun + *teitei* + verb.'],
+      alt: ['*ʻOku ʻikai té u teitei ngāue.* I absolutely do not work.', 'TM + *ʻikai te* + pronoun + *teitei* + verb.'],
     },
     {
       key: 'alu',
@@ -229,7 +229,7 @@ export const F9_5 = {
         [['tense', 0], ['neg', 0], ['pron', 0], ['teitei', 0], ['verb', 0]],
       ],
       beats: [{ kind: 'add', tile: 'teitei', to: 1 }, { kind: 'en' }],
-      alt: ['*ʻE ʻikai té u teitei ʻalu.* I am certainly not going.', 'The pattern: negative + TM + pronoun + *teitei* + verb.'],
+      alt: ['*ʻE ʻikai té u teitei ʻalu.* I am certainly not going.', 'TM + *ʻikai te* + pronoun + *teitei* + verb.'],
     },
   ],
 }

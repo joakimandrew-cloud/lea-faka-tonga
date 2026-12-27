@@ -51,7 +51,7 @@ export const F47_1 = {
     },
   ],
   alt: [
-    'Noun subject: *ka* appears once, directly before the verb. *Ka haʻu ʻa Siale, peá ke tala ki ai.* When Siale comes, tell him. *Ka puke ʻa Mele, peá ke tala mai.* If Mele gets sick, tell me.',
+    'With a noun subject, *ka* appears once, before the verb. *Ka haʻu ʻa Siale, peá ke tala ki ai.* When Siale comes, tell him. *Ka puke ʻa Mele, peá ke tala mai.* If Mele gets sick, tell me.',
     'Pronoun subject: the pronoun sits between the conjunction *ka* and a second *ka*, the future tense marker. *Ka ke ka fakaʻosi hoʻo ngāué, té ke fiefia lahi.* Whenever you finish your work, you will be very happy. *Ka nau ka lea mai, té u tala kiate kinautolu.* If they speak to me, I will tell them.',
   ],
 }

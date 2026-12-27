@@ -82,7 +82,7 @@ export const F25_2 = {
   title: 'Choosing the right plural marker',
   after: { section: 'choosing-the-right-plural-marker', block: b => b.type === 'p' && b.text.startsWith('Choose by the noun') },
   lanes: [
-    { label: 'Anything (the default)', forms: ['ngaahi'] },
+    { label: 'Things', forms: ['ngaahi'] },
     { label: 'People', forms: ['kau'] },
     { label: 'Animals; *kiʻi* + noun', forms: ['fanga'] },
     { label: 'Things (smaller number)', forms: ['ʻū'] },
@@ -111,7 +111,7 @@ export const F25_2 = {
     },
   ],
   alt: [
-    '*ngaahi*, anything (the default): *ha ngaahi fale.* some houses.',
+    '*ngaahi* for things. *ha ngaahi fale.* some houses. Relatives and friends usually take *ngaahi* too.',
     '*kau*, people: *e kau faiakó.* the teachers.',
     '*fanga*, animals: *ha fanga moa.* some chickens. Also before *kiʻi*, regardless of what the noun refers to: *ha fanga kiʻi kato.* some little baskets. *ha fanga kiʻi meʻa.* some little things.',
     '*ʻū*, things (smaller number): *e ʻū tohí.* the books.',

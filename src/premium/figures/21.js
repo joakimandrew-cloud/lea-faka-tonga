@@ -191,7 +191,7 @@ export const F21_5 = {
     },
   ],
   alt: [
-    'Because *ʻi* before the definite article *he* drops, you will usually see *saiʻia he*. *ʻOkú ke saiʻia he meʻakaí?* Do you like the food? *ʻOku ou saiʻia he hivá.* I like the song.',
+    'Because *ʻi* often drops before the definite article *he*, you will usually see *saiʻia he*. *ʻOkú ke saiʻia he meʻakaí?* Do you like the food? *ʻOku ou saiʻia he hivá.* I like the song.',
     'With proper names, use *ʻia*, the personal form of *ʻi*. *ʻOkú ke saiʻia ʻia Seini?* Do you like Seini? *Naʻá ke saiʻia ʻia Lātu?* Did you like Lātu?',
   ],
 }
