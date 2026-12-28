@@ -31,7 +31,7 @@ const groupDescriptions = {
   'Ko Pattern': 'Identify things, ask what/who/where'
 }
 
-export default function FirstWordPicker({ onSelectWord, onSelectRoad }) {
+export default function FirstWordPicker({ onSelectRoad }) {
   const [expandedGroup, setExpandedGroup] = useState(null)
   const [expandedPurpose, setExpandedPurpose] = useState(null)
 

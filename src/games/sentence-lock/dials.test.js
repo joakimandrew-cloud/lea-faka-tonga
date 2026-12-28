@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import { describe, it, expect } from 'vitest'
+import process from 'node:process'
 import dialsFile from './dials.json'
 import possessivesFile from './possessives.json'
 import equivalentsFile from './equivalents.json'
@@ -495,7 +496,7 @@ describe('finding 6: "a" and "some" take either article when the noun carries no
 describe('finding 7: a direction word is a dial only where the English marks the direction', () => {
   it('every live direction dial has a direction cue in its English, and the cue test reads the cues', () => {
     let n = 0
-    for (const { s, d } of liveDials.filter(x => x.d.role === 'directional particle')) { n++; expect(directionCue(s.english), s.id).toBe(true) }
+    for (const { s } of liveDials.filter(x => x.d.role === 'directional particle')) { n++; expect(directionCue(s.english), s.id).toBe(true) }
     expect(n).toBeGreaterThan(3)
     expect(directionCue('When will they return?')).toBe(false)
     expect(directionCue('They have come.')).toBe(true)

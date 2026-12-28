@@ -1,9 +1,10 @@
 import bookExercises from '../data/book-exercises.json'
-import { renderPromptText, ExerciseItem, MatchingExercise } from './exercise-widgets'
+import { renderPromptText } from './exercise-widgets'
+import { ExerciseItem, MatchingExercise } from './ExerciseItems'
 
 // ---------------------------------------------------------------------------
 // Book Exercises — the end-of-chapter `### Exercises` set, rendered with the
-// shared tap-only widgets (see exercise-widgets.jsx; owner ruling 2026-06-16).
+// shared tap-only widgets (see ExerciseItems.jsx; owner ruling 2026-06-16).
 // The mid-chapter Quick Practice blocks use the same widgets via <QuickPractice>.
 //
 // No Tongan is authored here — every option / answer comes from

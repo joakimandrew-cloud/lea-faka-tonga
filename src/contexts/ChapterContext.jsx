@@ -1,25 +1,6 @@
-import { createContext, useContext, useState } from 'react'
+import { createContext, useContext } from 'react'
 
-const ChapterContext = createContext()
-
-export function ChapterProvider({ children }) {
-  const [chapter, setChapter] = useState(() => {
-    const saved = localStorage.getItem('currentChapter')
-    return saved ? parseInt(saved, 10) : 1
-  })
-
-  const updateChapter = (n) => {
-    const clamped = Math.max(1, Math.min(52, n))
-    setChapter(clamped)
-    localStorage.setItem('currentChapter', String(clamped))
-  }
-
-  return (
-    <ChapterContext.Provider value={{ chapter, setChapter: updateChapter }}>
-      {children}
-    </ChapterContext.Provider>
-  )
-}
+export const ChapterContext = createContext()
 
 export function useChapter() {
   const ctx = useContext(ChapterContext)

@@ -205,7 +205,6 @@ function translateInner(steps, isQuestion) {
 function buildLiteralTranslation(steps) {
   const parts = []
   for (const step of steps) {
-    const nodeId = step.nodeId
     const english = step.word.english
 
     // Skip connector/structural words that have no English meaning
@@ -307,7 +306,7 @@ function composeTranslation(steps, isQuestion = false) {
 
   // Ko sentences
   if (nodeIds.includes('ko_e_fixed') || nodeIds.includes('ko_neg_prefix') || nodeIds.includes('ko_e_ha_fixed') || nodeIds.includes('ko_hai_fixed') || nodeIds.includes('ko_fe_fixed')) {
-    return composeKoTranslation(steps, isQuestion)
+    return composeKoTranslation(steps)
   }
 
   // Suggestion
@@ -396,7 +395,7 @@ function composeTranslation(steps, isQuestion = false) {
   if (isAdj && modPhrases.length > 0) {
     verbPhrase = modPhrases.join(' ') + ' ' + verb.base
   } else {
-    verbPhrase = conjugate(verb, tenseFrame.tense, pronData, isQuestion)
+    verbPhrase = conjugate(verb, tenseFrame.tense, pronData)
   }
 
   // Phase 2F.4: comparative / superlative — override verbPhrase for adjective verbs
@@ -556,7 +555,7 @@ function makeComparativeSuperlative(base) {
   return { comparative: 'more ' + base, superlative: 'the most ' + base }
 }
 
-function conjugate(verb, tense, pronData, isQuestion) {
+function conjugate(verb, tense, pronData) {
   if (verb.type === 'adjective') {
     return verb.base // "happy", "tired", etc.
   }
@@ -865,7 +864,7 @@ function composeKoEquationalTranslation(steps, isQuestion) {
   return `${subject} ${verb} a ${nounPhrase}.`
 }
 
-function composeKoTranslation(steps, isQuestion) {
+function composeKoTranslation(steps) {
   const nodeIds = steps.map(s => s.nodeId)
 
   // Ko e hā — What is that?
@@ -1898,7 +1897,7 @@ function composeRelativeClause(steps) {
   if (!verb) return null
 
   const subject = pronData.subject
-  const verbPhrase = conjugate(verb, tenseFrame.tense, pronData, false)
+  const verbPhrase = conjugate(verb, tenseFrame.tense, pronData)
 
   // Determine trailing preposition from any preposition inside the rel clause
   const prepStep = relSteps.find(s => s.nodeId === 'preposition')

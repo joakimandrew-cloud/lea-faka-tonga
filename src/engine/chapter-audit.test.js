@@ -195,7 +195,6 @@ describe('Audit B — example round-trip', () => {
   const BASELINE_FAILURES = 0
   it(`example-token coverage (baseline ≤ ${BASELINE_FAILURES} gaps)`, () => {
     if (failures.length > 0) {
-      // eslint-disable-next-line no-console
       console.info(formatExampleFailures(failures))
     }
     expect(failures.length).toBeLessThanOrEqual(BASELINE_FAILURES)
@@ -254,7 +253,6 @@ describe('Audit C — cross-node min_chapter divergence', () => {
       })
       const preamble = `\n${divergent.length} words have min_chapter spread > ${DIVERGENCE_THRESHOLD} across nodes:\n`
       // Use console.info so the report is visible when tests pass too.
-      // eslint-disable-next-line no-console
       console.info(preamble + lines.join('\n'))
     }
     // Soft assertion: we only want to see the list, not fail on it.

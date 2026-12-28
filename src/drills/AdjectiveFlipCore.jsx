@@ -16,7 +16,7 @@
  * matches 0,1,2…. Page chrome lives in src/pages/AdjectiveFlip.jsx.
  */
 
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import DeckComplete from './DeckComplete'
 
 const PHRASES = [
@@ -83,23 +83,20 @@ export default function AdjectiveFlipCore() {
 
   const current = deck[idx]
 
-  useEffect(() => {
+  const handleTileClick = (i) => {
     if (answered !== null) return
-    if (selected.length !== tiles.length) return
-    const orderedPos = selected.map(i => tiles[i].order)
-    const isCorrect = orderedPos.every((pos, slot) => pos === slot)
+    if (selected.includes(i)) {
+      setSelected(selected.filter(x => x !== i))
+      return
+    }
+    const next = [...selected, i]
+    setSelected(next)
+    if (next.length !== tiles.length) return
+
+    const isCorrect = next.every((tile, slot) => tiles[tile].order === slot)
     setAnswered(isCorrect ? 'correct' : 'wrong')
     setScore(s => ({ right: s.right + (isCorrect ? 1 : 0), total: s.total + 1 }))
     setStreak(s => isCorrect ? s + 1 : 0)
-  }, [selected, tiles, answered])
-
-  const handleTileClick = (i) => {
-    if (answered !== null) return
-    setSelected(prev => {
-      if (prev.includes(i)) return prev.filter(x => x !== i)
-      if (prev.length >= tiles.length) return prev
-      return [...prev, i]
-    })
   }
 
   const handleNext = () => {

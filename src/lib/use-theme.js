@@ -10,7 +10,7 @@
 // it. The tiny store below is what lets the toggle in the layout header and the
 // one in the /lessons brand band read and write the same value without either
 // page owning it.
-import { useEffect, useState } from 'react'
+import { useEffect, useSyncExternalStore } from 'react'
 
 const KEY = 'theme'
 const listeners = new Set()
@@ -33,22 +33,21 @@ export function setDarkTheme(next) {
   } catch {
     // The choice still holds for this visit; it just will not be remembered.
   }
-  for (const notify of listeners) notify(next)
+  for (const notify of listeners) notify()
 }
 
-// Read the current theme and a setter. Any number of components can hold this
-// at once and they all stay in step.
+function subscribe(notify) {
+  listeners.add(notify)
+  return () => listeners.delete(notify)
+}
+
+const currentTheme = () => dark
+const serverTheme = () => false
+
+// React rechecks the snapshot when subscribing, including after a toggle
+// between a component's first render and its subscription.
 export function useTheme() {
-  const [value, setValue] = useState(dark)
-  useEffect(() => {
-    listeners.add(setValue)
-    // A toggle elsewhere may have moved it between render and effect.
-    setValue(dark)
-    return () => {
-      listeners.delete(setValue)
-    }
-  }, [])
-  return [value, setDarkTheme]
+  return [useSyncExternalStore(subscribe, currentTheme, serverTheme), setDarkTheme]
 }
 
 // Mounted once, above every route, so the saved theme reaches the pages that

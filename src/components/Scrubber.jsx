@@ -1,5 +1,6 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useMemo } from 'react'
 import { genericSeek } from '../lib/scrub-registry.jsx'
+import { useMediaQuery } from '../lib/use-media-query.js'
 import '../styles/hero-lab.css'
 
 /* =========================================================================
@@ -17,38 +18,40 @@ export default function Scrubber({ scene }) {
   const [vi, setVi] = useState(0)
   const [t, setT] = useState(0)
   const [playing, setPlaying] = useState(false)
-  const [portrait, setPortrait] = useState(false)
+  const portrait = useMediaQuery('(max-width: 600px)')
   const [edits, setEdits] = useState({})       // { [variantId]: { key: value } }
   const [showSave, setShowSave] = useState(false)
   const rootRef = useRef(null)
 
-  const env = { portrait }
+  const context = `${scene.id}:${vi}:${portrait}`
+  const [previousContext, setPreviousContext] = useState(context)
+  // Variant and viewport switches reset transport while keeping timing edits.
+  if (previousContext !== context) {
+    setPreviousContext(context)
+    setT(0)
+    setPlaying(false)
+  }
+
+  const env = useMemo(() => ({ portrait }), [portrait])
   const variant = scene.variants ? scene.variants[vi] : null
   const variantId = variant ? variant.id : '_'
-  const defs = scene.defaults(vi, env)
-  const vals = {}
-  for (const k in defs) vals[k] = edits[variantId]?.[k] ?? defs[k].value
-  const valsKey = JSON.stringify(vals)
+  const defs = useMemo(() => scene.defaults(vi, env), [scene, vi, env])
+  const values = {}
+  for (const k in defs) values[k] = edits[variantId]?.[k] ?? defs[k].value
+  const valsKey = JSON.stringify(values)
+  // Keep playback running when an edit leaves the active dial values unchanged.
+  const vals = useMemo(() => JSON.parse(valsKey), [valsKey])
   const total = scene.duration(vals, vi, env)
   const parts = scene.parts(vals, vi, env)
   const seek = scene.seek || genericSeek
   const partName = (() => { for (const p of parts) if (t < p.end) return p.name; return parts[parts.length - 1].name })()
   const detail = scene.readout ? scene.readout(vals, vi, env, t) : ''
 
-  useEffect(() => {
-    const m = window.matchMedia('(max-width: 600px)')
-    const on = () => setPortrait(m.matches); on()
-    m.addEventListener('change', on)
-    return () => m.removeEventListener('change', on)
-  }, [])
-
-  useEffect(() => { setT(0); setPlaying(false) }, [vi, portrait, scene.id])
-
-  // scrub: freeze + seek to t (re-runs on live edits via valsKey)
+  // scrub: freeze + seek to t (re-runs on live timing edits)
   useEffect(() => {
     if (playing || !rootRef.current) return
     seek(rootRef.current, t, { vals, variantIndex: vi, env, mode: 'scrub' })
-  }, [t, vi, portrait, playing, valsKey]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [t, vi, playing, vals, env, seek])
 
   // play: advance the playhead; the scene seeks each frame (video plays natively)
   useEffect(() => {
@@ -63,7 +66,7 @@ export default function Scrubber({ scene }) {
     }
     raf = requestAnimationFrame(stepFn)
     return () => cancelAnimationFrame(raf)
-  }, [playing, total, valsKey]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [playing, total, vals, vi, env, seek])
 
   const startPlay = () => { setT(0); setPlaying(true) }
   const bump = d => { setPlaying(false); setT(v => Math.max(0, Math.min(total, v + d))) }

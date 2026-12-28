@@ -28,9 +28,11 @@
  *   book/Chapter-08.md                            the e/he definite-article disambiguator
  *   source-materials/Possessive-Class-Master.md   the full noun class table + rules + paradigm
  *   source-materials/Negation-Paradigm.md         §A tables
+ *   source-materials/Aspect-Tense-Matrix.md        aspect markers and their slots
+ *   book/Chapter-22.md                            English -ing guidance
  *   DECISIONS.md                                  Linguistics section → house rules
  *   audits/Accent-Convention-Audit-Findings.md    the 2026-06-10 té accent canon
- *   Translation-Log.md                            verified EN→TO pairs (headings normalized AT HARVEST TIME)
+ *   Translation-Log.md                            approved pairs only (see scripts/translate-examples.mjs)
  *   source-materials/EALD-Dictionary.json         allow-set
  *   src/data/book-vocabulary.json                 allow-set
  *   src/data/grammar-graph.json                   allow-set + slot forms
@@ -38,12 +40,11 @@
  * The frame set is NOT re-implemented here — it is `harvestFrameTags()` from
  * check-citations.mjs, so every tag the pack names is a tag the lint accepts.
  *
- * Anti-drift: both artifacts embed, per source, the whole-file sha256 AND a
- * `harvest_sha256` over just the slice this script actually reads. check-style.mjs
- * re-verifies them; a changed harvest is a hard error (rebuild the pack), a
- * changed file with an unchanged harvest is a note (nothing the pack quotes moved).
- * Translation-Log.md is warn-only: the log grows every time /translate runs, and
- * a bigger corpus never makes the shipped pack wrong, only staler.
+ * Both files record a SHA-256 for each source and for each excerpt used.
+ * For Translation-Log.md both hashes and all counts describe only approved
+ * examples. Missing, altered or duplicated examples stop the build. Additional
+ * private entries leave both files unchanged. The verifier treats changes to
+ * quoted rules as errors and unquoted source edits as notices.
  *
  * Self-tests run before anything is written:
  *   1. Every Tongan token the pack itself quotes passes the allow-set (a
@@ -58,6 +59,7 @@ import crypto from 'node:crypto'
 import { fileURLToPath } from 'node:url'
 
 import { harvestFrameTags } from './check-citations.mjs'
+import { approvedExamples } from './translate-examples.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const APP_ROOT = path.resolve(__dirname, '..')
@@ -476,9 +478,9 @@ function harvestAspect(matrixSrc, ch22Src) {
     markers,
     disambiguator: {
       id: 'aspect-vs-bare-tm',
-      title: 'aspect — a bare tense marker is NOT the English progressive',
+      title: 'aspect — when to make an ongoing action explicit',
       rules: [
-        'A tense marker places the verb in time; on its own it does not mark an action as in progress. With an action verb it is normally read as the general or habitual case, so an English progressive ("is/are/am + -ing") needs an aspect marker rather than a bare tense marker.',
+        'A progressive or habitual reading can be understood without an explicit aspect word. For this quick check, prefer explicit evidence of the intended reading or escalate for review.',
         ing.trim(),
         `In progress right now: ${inProgress.join(', ')} before the verb. Often / habitually: ${habitual.join(', ')} before the verb. Always / continually: ${always.join(', ')} after the verb.`,
         preSlot.replace(/^- /, '').trim(),
@@ -660,7 +662,17 @@ function harvestNegation(src) {
   const lead = aBlk.lines.find((l) => /all-purpose verbal negator/.test(l))
   if (lead) tonganItalics(lead, 'negation:lead')
 
-  return { lead: lead ? lead.trim() : null, entries }
+  const exception = aBlk.lines.find(l => l.startsWith('**Exception') && l.includes("inside an *'o* clause."))
+  const limit = aBlk.lines.find(l => l.startsWith('In all three the word after'))
+  if (!exception || !limit) throw new Error('negation: missing clause exception or its scope')
+  const clauseException = [
+    exception.split('** ')[1]?.split(' Three source sentences')[0],
+    limit.match(/The sources cited here show [^.]+\./)?.[0],
+  ]
+  if (clauseException.some(line => !line)) throw new Error('negation: empty clause exception')
+  for (const rule of clauseException) tonganItalics(rule, 'negation:clause-exception')
+
+  return { lead: lead ? lead.trim() : null, entries, clauseException }
 }
 
 // ---------------------------------------------------------------------------
@@ -736,95 +748,19 @@ function harvestHouseRules(decisionsSrc, accentSrc) {
 }
 
 // ---------------------------------------------------------------------------
-// 6. Few-shot pairs — Translation-Log.md (headings normalized at harvest time)
+// 6. Few-shot pairs — approved examples from the private translation log
 // ---------------------------------------------------------------------------
 
-/**
- * Parse the log into verified pairs. Every entry keeps its own direction; a
- * TO→EN entry still yields a verified (English, Tongan) pair — the derivation
- * ran the other way, which is recorded, not hidden.
- *
- * "Lint-clean claims only" is enforced from the entry's own evidence: an entry
- * whose Step 4.5 citation self-check contains a ✗ (an unresolved citation) is
- * dropped. Heading drift in the historical log is a non-blocking lint warning
- * by design (check-citations LAX_KINDS), so it does not disqualify a pair —
- * and no heading text is carried into the pack anyway, since Tier 1 emits no
- * citations.
- */
 function harvestFewShot(src, legalFrames) {
-  const lines = src.split('\n')
-  const heads = []
-  for (let i = 0; i < lines.length; i++) {
-    const m = lines[i].match(/^## (\d{4}-\d{2}-\d{2})\s+—\s+(EN→TO|TO→EN)\s+—\s+(.+)$/)
-    if (m) heads.push({ date: m[1], direction: m[2], label: m[3].trim(), start: i })
-  }
-  if (heads.length === 0) throw new Error('log: zero entries parsed')
-
-  const pairs = []
-  const rejected = []
-  for (let h = 0; h < heads.length; h++) {
-    const start = heads[h].start
-    const end = h + 1 < heads.length ? heads[h + 1].start : lines.length
-    const body = lines.slice(start, end)
-    const blockText = body.join('\n')
-
-    const inputLine = body.find((l) => /^\*\*Input:\*\*/.test(l))
-    const asmLine = body.find((l) => /^\*\*Assembled:\*\*/.test(l))
-    if (!inputLine || !asmLine) { rejected.push({ ...heads[h], why: 'no Input/Assembled pair' }); continue }
-
-    const input = inputLine.replace(/^\*\*Input:\*\*\s*/, '').trim()
-    const assembled = asmLine.replace(/^\*\*Assembled:\*\*\s*/, '').trim()
-
-    // Step 4.5 self-check must not carry an unresolved citation. An entry that
-    // states "No ✗ rows" is declaring the opposite, so strip those phrases
-    // before testing for a real ✗ mark.
-    const selfCheck = blockText.replace(/\b[Nn]o ✗[^.;\n]*/g, '')
-    if (/✗/.test(selfCheck)) { rejected.push({ ...heads[h], why: 'Step 4.5 records an unresolved (✗) citation' }); continue }
-
-    // Normalize the label: strip the historical verification suffixes.
-    const label = heads[h].label
-      .replace(/^"/, '').replace(/"$/, '')
-      .replace(/"\s*\([^)]*verification[^)]*\)\s*$/i, '')
-      .replace(/\s*\(T\d[a-z]? verification[^)]*\)\s*$/i, '')
-      .trim()
-
-    // Frame: first backticked tag on the Frame bullet, validated against the
-    // lint's closed set. A prose-only Frame line yields an untagged pair.
-    const frameLine = body.find((l) => /^- \*\*Frame:\*\*/.test(l))
-    let frame = null
-    if (frameLine) {
-      for (const m of frameLine.matchAll(/`([^`]+)`/g)) {
-        if (legalFrames.has(m[1])) { frame = m[1]; break }
-      }
-    }
-
-    const english = heads[h].direction === 'EN→TO' ? input : assembled
-    const tonganText = heads[h].direction === 'EN→TO' ? assembled : input
-
-    // Strip markdown italics/quotes off the Tongan sentence.
-    // Markdown emphasis is display noise in a prompt; the Tongan is already
-    // identified by its position in the pair.
-    const tonganClean = tonganText.replace(/\*/g, '').replace(/^"+|"+$/g, '').trim()
-    const englishClean = english.replace(/\*/g, '').replace(/^"+|"+$/g, '').replace(/\s+/g, ' ').trim()
-    if (!tonganClean || !englishClean) {
-      // e.g. the shop-dialogue entry, whose Input is a multi-line exchange
-      // rather than one sentence — not a few-shot pair.
-      rejected.push({ ...heads[h], why: 'no single-sentence Input/Assembled pair on one line (multi-line entry)' })
-      continue
-    }
-
-    tongan(tonganClean, `few-shot:${heads[h].date}`)
-    pairs.push({
-      date: heads[h].date,
-      label,
-      english: englishClean,
-      tongan: tonganClean,
-      frame,
-      derived_from: heads[h].direction,
-    })
-  }
-  noteHarvest('log', pairs.map((p) => `${p.date}|${p.frame || '-'}|${p.english}|${p.tongan}`).join('\n'))
-  return { pairs, rejected, entryCount: heads.length }
+  const pairs = approvedExamples(src, legalFrames)
+  for (const p of pairs) tongan(p.tongan, `few-shot:${p.date}`)
+  // Hash and count only publishable data. A private addition must have no
+  // effect on either generated file, even in the provenance and diagnostics.
+  const projection = noteHarvest('log', pairs.map(p => JSON.stringify(p)).join('\n'))
+  SOURCES.log.sha256 = sha(projection)
+  SOURCES.log.bytes = Buffer.byteLength(projection, 'utf8')
+  SOURCES.log.lines = pairs.length
+  return pairs
 }
 
 /**
@@ -921,7 +857,7 @@ function buildAllowSet({ ealdSrc, bookVocabSrc, graphSrc, possessive, negation, 
   //    English — book titles, slash commands — cannot leak into the guard).
   for (const r of houseRules) for (const t of rulingTonganTerms(r)) add('decisions-quoted-terms', t)
 
-  // ── the verified log corpus: every Tongan sentence that survived the deep
+  // ── the approved log corpus: only reviewed pairs that survived the deep
   //    method's six steps + Step 4.5. Kept as its own bucket so the guard's
   //    composition stays visible (see the allow-set file's `note`).
   for (const p of fewShot) add('translation-log', p.tongan)
@@ -1061,6 +997,8 @@ ${posIdx.join('\n')}
     return parts.join('\n')
   })
 
+  negBlocks.push(d.negation.clauseException.join(' '))
+
   push('negation', 'Negation paradigm (§A — the basic negator *ʻikai*)',
     `${d.negation.lead || ''}\n\n${negBlocks.join('\n\n')}`)
 
@@ -1122,11 +1060,12 @@ const warn = (m) => { problems.push({ level: 'warn', m }); logWarn(`  ⚠ ${m}`)
 
 log('\n── build-translate-pack ──\n')
 
-// Read every source once, hash it, and keep the text.
+// Read each source once. harvestFewShot records only the approved part of the log.
 const src = {}
 for (const [key, meta] of Object.entries(SOURCES)) {
   const text = read(meta.rel)
   src[key] = text
+  if (key === 'log') continue
   meta.bytes = Buffer.byteLength(text, 'utf8')
   meta.lines = text.split('\n').length
   meta.sha256 = sha(text)
@@ -1168,7 +1107,7 @@ if (missingFromIndex.length) {
 const possessive = harvestPossessive(src.possessive)
 const negation = harvestNegation(src.negation)
 const houseRules = harvestHouseRules(src.decisions, src.accentAudit)
-const { pairs, rejected, entryCount } = harvestFewShot(src.log, legalFrames)
+const pairs = harvestFewShot(src.log, legalFrames)
 const fewShot = orderFewShot(pairs)
 
 log(`  method rules: ${methodRules.length}`)
@@ -1176,8 +1115,7 @@ log(`  frames: ${Object.keys(frameIndex.frames).length} · disambiguators: ${fra
 log(`  possessive: ${possessive.index.length} indexed nouns · ${possessive.rules.length} rules · ${possessive.exceptions.length} exceptions · ${possessive.shifters.length} shifters`)
 log(`  negation §A: ${negation.entries.length} entries`)
 log(`  house rules: ${houseRules.length}`)
-log(`  few-shot: ${pairs.length} verified pairs from ${entryCount} log entries (${fewShot.tagged.length} frame-tagged, ${fewShot.untagged.length} untagged)`)
-for (const r of rejected) log(`    · skipped ${r.date} "${r.label}" — ${r.why}`)
+log(`  few-shot: ${pairs.length} approved log pairs (${fewShot.tagged.length} frame-tagged, ${fewShot.untagged.length} untagged)`)
 
 // Allowed vs escalate frames (Q3b P5). Tier 1 may answer a frame that either
 // has ≥3 verified log examples or is buildable by the live engine graph; the
@@ -1291,7 +1229,7 @@ for (const [key, meta] of Object.entries(SOURCES)) {
   const slices = harvestSlices.get(key)
   sourceRecord[meta.rel] = {
     sha256: meta.sha256,
-    harvest_sha256: slices ? sha(slices.join('\n \n')) : null,
+    harvest_sha256: slices ? sha(slices.join('\n\0\n')) : null,
     bytes: meta.bytes,
     lines: meta.lines,
     drift: meta.drift,
@@ -1328,7 +1266,7 @@ const pack = {
     few_shot_total: pairs.length,
     few_shot_frame_tagged: fewShot.tagged.length,
     few_shot_untagged: fewShot.untagged.length,
-    log_entries_seen: entryCount,
+    log_entries_seen: pairs.length,
   },
   system_prompt: rendered.prompt,
   sections: rendered.sections,
@@ -1355,7 +1293,7 @@ const pack = {
     // D1 — the guard's P8 reads these markers rather than carrying its own copy,
     // so the pack stays the single source of the aspect inventory.
     aspect: { markers: aspect.markers, disambiguator: aspect.disambiguator },
-    few_shot: { tagged: fewShot.tagged, untagged: fewShot.untagged, rejected },
+    few_shot: { tagged: fewShot.tagged, untagged: fewShot.untagged, rejected: [] },
   },
 }
 
@@ -1384,18 +1322,21 @@ const allowset = {
     'grammar-graph': `src/data/grammar-graph.json — ${allow.stats.graphWords} node word forms (plus emotional/definitive-accent variants)`,
     'particles-and-paradigm': 'The closed particle inventory, harvested (never typed from memory) from Negation-Paradigm §A forms/examples/tables, the Frame-Index marker disambiguators, and Possessive-Class-Master §P.',
     'possessive-class-master': 'The §I noun index, §S shifters, §X exceptions and §A/§O rule samples. Included because P6 requires an output\'s possessed head noun to BE in this table, and many of these Churchward-sourced nouns are not EALD headwords.',
-    'translation-log': 'Every Tongan sentence in Translation-Log.md that survived the deep method including its Step 4.5 citation self-check. Kept as its own bucket so the composition of this guard stays visible: it whitelists what the project has already verified, not everything a model might produce.',
+    'translation-log': 'Only approved example sentences in Translation-Log.md that passed the citation check. Kept as its own bucket so the composition of this guard stays visible: it whitelists what the project has already verified, not everything a model might produce.',
   },
   tokens: allow.tokens,
 }
 
+// Remember exactly what was generated, including the original source records.
+// An advisory vocabulary update can legitimately change a later build. It
+// must not hide a manual edit to either existing file in the meantime.
+const checksum = record => sha(JSON.stringify({ ...record, content_sha256: undefined }))
+for (const record of [pack, allowset]) record.content_sha256 = checksum(record)
+
 // ── --verify: is the committed artifact what this builder produces today? ──
 //
-// Severity follows each source's `drift` flag. A rule source (the method spec,
-// the frame index, the possessive/negation sheets, DECISIONS, the accent canon,
-// grammar-spec, Ch 8) changing its harvested slice means the shipped pack now
-// contradicts the sources → hard error. Translation-Log and the vocabulary
-// files are additive: a bigger corpus leaves the pack stale, never wrong → warn.
+// Apply each source's drift policy to the text used. Example approval is
+// enforced during parsing before verification or writing either artifact.
 if (VERIFY) {
   const readJson = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')) } catch { return null } }
   const committedPack = readJson(OUT_PACK)
@@ -1408,10 +1349,21 @@ if (VERIFY) {
 
   const hard = []
   const soft = []
+  let additiveDrift = false
+  for (const record of [committedPack, committedAllow]) {
+    if (record.content_sha256 !== checksum(record)) {
+      hard.push('the committed artifacts differ from their generated checksums')
+      break
+    }
+  }
   const committedSources = committedPack.generated_from || {}
   for (const [rel, fresh] of Object.entries(sourceRecord)) {
     const old = committedSources[rel]
     if (!old) { hard.push(`${rel} is a new pack input, absent from the committed pack`); continue }
+    // Vocabulary files use their whole-file digest. An advisory update
+    // to a vocabulary source can change the allow-set. An unrelated
+    // edit outside a quoted rule must not mask a modified artifact.
+    if (fresh.drift === 'warn' && old.sha256 !== fresh.sha256) additiveDrift = true
     if (old.harvest_sha256 !== fresh.harvest_sha256) {
       const msg = `${rel} — the slice the pack quotes has changed since it was built`
       ;(fresh.drift === 'hard' ? hard : soft).push(msg)
@@ -1420,10 +1372,15 @@ if (VERIFY) {
     }
   }
 
-  const outputChanged =
-    sha(committedPack.system_prompt || '') !== sha(pack.system_prompt) ||
-    sha(JSON.stringify(committedAllow.tokens || [])) !== sha(JSON.stringify(allowset.tokens))
-  if (outputChanged && hard.length === 0 && soft.length === 0) {
+  // The guard also consumes structured fields, including allowed frames.
+  // Compare the complete payload apart from source metadata, whose drift
+  // policy is handled above. Both files must have the same provenance.
+  const payload = record => JSON.stringify({ ...record, generated_from: undefined, content_sha256: undefined })
+  if (JSON.stringify(committedAllow.generated_from) !== JSON.stringify(committedSources)) {
+    hard.push('pack and allow-set have different source records')
+  }
+  const outputChanged = payload(committedPack) !== payload(pack) || payload(committedAllow) !== payload(allowset)
+  if (outputChanged && hard.length === 0 && !additiveDrift) {
     hard.push('the committed artifacts differ from what the builder produces (builder changed, or a file was hand-edited)')
   }
 

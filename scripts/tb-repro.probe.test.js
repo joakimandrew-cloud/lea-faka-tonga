@@ -4,10 +4,11 @@
  * state, prefer an item whose label matches a wanted token; else stop.
  */
 import { describe, it, expect } from 'vitest'
+import process from 'node:process'
 import {
   createMultiWalker, pickFirstWord, pickWord, pickExtension, pickTerminator,
   finishCurrentFrame, getRenderedSentence, getPickerData, getWalkerCount,
-  getEntryPointCategory, getFirstWordOptions, PHASE,
+  getFirstWordOptions, PHASE,
 } from '../src/engine/multi-walker.js'
 
 function expand(groups) {

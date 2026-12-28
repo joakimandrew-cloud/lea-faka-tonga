@@ -1,4 +1,6 @@
-import { BASE, cells, messageMsFor, PREVIEW_RATE, PREVIEW_MS, MessageInner } from './hero-cells.jsx'
+import { cells, messageMsFor, PREVIEW_RATE, PREVIEW_MS } from './hero-data.jsx'
+import { HeroStage, ClipStage } from './scrub-stages.jsx'
+import { CLIPS } from './scrub-clip-data.js'
 import { FIGURE_SCENES } from '../premium/figure-engine/scrub-scenes.jsx'
 
 /* =========================================================================
@@ -35,26 +37,6 @@ export function genericSeek(root, t) {
 }
 
 /* ---- Scene 1: the homepage hero (5 features) -------------------------- */
-
-function HeroStage({ variantIndex, env }) {
-  const cell = cells[variantIndex]
-  const file = env.portrait && cell.fileMobile ? cell.fileMobile : cell.file
-  return (
-    <div className={`hl-stage${env.portrait ? ' is-portrait' : ''}`}>
-      <span className="hl-stage-stripe" aria-hidden="true" />
-      <div className="hl-cell hl-cx-grammardive hl-scrub">
-        <div className={`hl-cell-layer hl-cell-message${cell.messageTextOnly ? ' is-textonly' : ''}`}>
-          <MessageInner cell={cell} style="grammardive" running={true} />
-        </div>
-        <div className="hl-cell-layer hl-cell-preview">
-          <video key={file} className="hl-video" muted playsInline preload="auto" poster={`${BASE}${file}-poster.jpg`}>
-            <source src={`${BASE}${file}.mp4`} type="video/mp4" />
-          </video>
-        </div>
-      </div>
-    </div>
-  )
-}
 
 const HERO = {
   id: 'hero',
@@ -123,26 +105,6 @@ const HERO = {
 
 const BEAT_MS = 600 // video-remotion/src/theme/timing.ts BEAT (18f @ 30fps)
 const PART_COLORS = ['#d98a3a', '#b8470f', '#2e7d4f', '#7a5c9e', '#3a7ca5', '#c2452f']
-const CLIPS = [
-  { id: 'KaiIsAlwaysKai', label: 'L1 · Kai is always kai', beats: 16, phases: [['sting', 2], ['stage', 2], ['eat→ate', 2], ['glosses', 3], ['naʻá ke kai', 3], ['rule', 4]] },
-  { id: 'AdjectiveInVerbSlot', label: 'L3 · Adjective in the verb slot', beats: 18, phases: [['sting', 2], ['slot', 2], ['mālohi drops', 3], ['vaivai swap', 3], ['tense ladder', 5], ['rule', 3]] },
-  { id: 'CommandBySubtraction', label: 'L5 · Command by subtraction', beats: 16, phases: [['sting', 2], ['Té u nofo', 2], ['peel', 2], ['Nofo!', 3], ['Mou nofo!', 3], ['rule', 4]] },
-  { id: 'KiKiaKiate', label: 'L7 · ki → kia → kiate', beats: 18, phases: [['sting', 2], ['ki Tonga', 2], ['kia Sione', 3], ['kiate au', 3], ['3×3 grid', 3], ['payoff + rule', 5]] },
-  { id: 'QuestionWordSlot', label: 'L11 · Question in the answer slot', beats: 16, phases: [['sting', 2], ['the question', 3], ['the answer', 4], ['when pair', 4], ['rule', 3]] },
-  { id: 'VerblessKo', label: 'L12 · The verbless ko sentence', beats: 16, phases: [['sting', 2], ['scaffold', 2], ['drop + ko rises', 4], ['Ko e hele ʻeni', 3.5], ['fala swap', 2], ['rule', 2.5]] },
-]
-
-function ClipStage({ variantIndex }) {
-  const clip = CLIPS[variantIndex]
-  return (
-    <div className="hl-stage" style={{ background: '#000', display: 'grid', placeItems: 'center' }}>
-      <video key={clip.id} className="hl-video" muted playsInline preload="auto" style={{ width: '100%', height: '100%', objectFit: 'contain' }}>
-        <source src={`${BASE}clips/${clip.id}.mp4`} type="video/mp4" />
-      </video>
-    </div>
-  )
-}
-
 const BASICS_CLIPS = {
   id: 'basics-clips',
   label: 'Basics grammar clips',

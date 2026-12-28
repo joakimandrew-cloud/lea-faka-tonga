@@ -1,6 +1,10 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 
 export default function SentenceChallenge({ section }) {
+  return <ChallengeAttempt key={section.id} section={section} />
+}
+
+function ChallengeAttempt({ section }) {
   const { challenges, slots, pattern } = section
   const slotKeys = pattern.structure
 
@@ -11,16 +15,6 @@ export default function SentenceChallenge({ section }) {
   const [score, setScore] = useState(0)
   const [attempts, setAttempts] = useState({})
   const [finished, setFinished] = useState(false)
-
-  useEffect(() => {
-    setCurrentIndex(0)
-    setSelections({})
-    setResult(null)
-    setWrongSlots([])
-    setScore(0)
-    setAttempts({})
-    setFinished(false)
-  }, [section.id])
 
   const challenge = challenges[currentIndex]
   if (!challenge) return null

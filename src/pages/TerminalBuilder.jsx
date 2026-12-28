@@ -58,15 +58,8 @@ export default function TerminalBuilder() {
   // through untouched.
   const displayGroups = useMemo(() => expandAddMoreGroup(pickerData.groups), [pickerData.groups])
 
-  // Reset picker indices when options change
-  const prevGroupsLen = useRef(0)
-  useEffect(() => {
-    if (displayGroups.length !== prevGroupsLen.current) {
-      setGroupIdx(0)
-      setItemIdx(0)
-      prevGroupsLen.current = displayGroups.length
-    }
-  }, [displayGroups.length])
+  // Confirm, undo and reset each return the cursor to the first item in
+  // the same update that changes the available groups.
 
   const translation = useMemo(() => {
     if (!isFinished) return null
@@ -175,18 +168,12 @@ export default function TerminalBuilder() {
 
       if (e.key === 'ArrowLeft') {
         e.preventDefault()
-        setGroupIdx(prev => {
-          const next = (prev - 1 + displayGroups.length) % displayGroups.length
-          setItemIdx(0)
-          return next
-        })
+        setGroupIdx(prev => (prev - 1 + displayGroups.length) % displayGroups.length)
+        setItemIdx(0)
       } else if (e.key === 'ArrowRight') {
         e.preventDefault()
-        setGroupIdx(prev => {
-          const next = (prev + 1) % displayGroups.length
-          setItemIdx(0)
-          return next
-        })
+        setGroupIdx(prev => (prev + 1) % displayGroups.length)
+        setItemIdx(0)
       } else if (e.key === 'ArrowUp') {
         e.preventDefault()
         setItemIdx(prev => {

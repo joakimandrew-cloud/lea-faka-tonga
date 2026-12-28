@@ -16,6 +16,7 @@
  * "only limited parts of speech offered" complaint lives.
  */
 import { describe, it, expect } from 'vitest'
+import process from 'node:process'
 import fs from 'node:fs'
 import {
   createMultiWalker, pickFirstWord, pickWord, pickExtension, pickTerminator,

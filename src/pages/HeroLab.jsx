@@ -1,5 +1,7 @@
 import { useState, useEffect } from 'react'
-import { BASE, BOOK_PDF, BOOK_EPUB, MESSAGE_MS, PREVIEW_MS, lead, cells, StoryCell } from '../lib/hero-cells.jsx'
+import { BASE, BOOK_PDF, BOOK_EPUB, MESSAGE_MS, PREVIEW_MS, lead, cells } from '../lib/hero-data.jsx'
+import { StoryCell } from '../lib/hero-cells.jsx'
+import { useMediaQuery } from '../lib/use-media-query.js'
 
 /* =========================================================================
    HeroLab — the hidden /hero-lab tuning surface for the homepage hero. It
@@ -57,17 +59,8 @@ function initialStyle() {
 export default function HeroLab() {
   const [idx, setIdx] = useState(0)
   const [style, setStyle] = useState(initialStyle)
-  const [reduceMotion, setReduceMotion] = useState(false)
-  const [portrait, setPortrait] = useState(false)
-
-  useEffect(() => {
-    setReduceMotion(window.matchMedia('(prefers-reduced-motion: reduce)').matches)
-    const m = window.matchMedia('(max-width: 600px)')
-    const on = () => setPortrait(m.matches)
-    on()
-    m.addEventListener('change', on)
-    return () => m.removeEventListener('change', on)
-  }, [])
+  const reduceMotion = useMediaQuery('(prefers-reduced-motion: reduce)')
+  const portrait = useMediaQuery('(max-width: 600px)')
 
   // keep the style shareable in the URL (?s=…), like the old ?v= toggle.
   function chooseStyle(id) {

@@ -12,6 +12,8 @@ import {
   slotsToSteps,
 } from './slot-engine.js'
 import vocab from '../data/vocabulary-by-slot.json'
+import chapters from '../data/chapters.json'
+import graph from '../data/grammar-graph.json'
 import sentencePatterns from '../data/sentence-patterns.json'
 
 // ---------------------------------------------------------------------------
@@ -1828,7 +1830,6 @@ describe('Ch 31: s38 Existential Sentences', () => {
 
 describe('Ch 32: faka- prefix vocabulary', () => {
   it('faka_verbs_causative includes fakamohe and fakalelei', () => {
-    const opts = getOptionsForSlot('s01', 'verb', {}, 32)
     // faka- causative verbs expand the intransitive/transitive verb pools
     // Check that the vocabulary file loads them
     expect(vocab.faka_verbs_causative.some(v => v.tongan === 'fakamohe')).toBe(true)
@@ -2209,8 +2210,7 @@ describe('Ch 43: ta\'e- prefix words and negation idioms', () => {
 
 describe('Ch 44: definitive accent (phonological deepening)', () => {
   it('chapters.json has teaching content for Ch 44', () => {
-    const ch = require('../data/chapters.json')
-    const c46 = ch.find(c => c.chapter === 44)
+    const c46 = chapters.find(c => c.chapter === 44)
     expect(c46.teaching).toBeDefined()
     expect(c46.teaching.summary.length).toBeGreaterThan(0)
   })
@@ -2232,8 +2232,7 @@ describe('Ch 44: definitive accent (phonological deepening)', () => {
 
 describe('Ch 45: verbal noun expansion', () => {
   it('chapters.json has teaching content for Ch 45', () => {
-    const ch = require('../data/chapters.json')
-    const c47 = ch.find(c => c.chapter === 45)
+    const c47 = chapters.find(c => c.chapter === 45)
     expect(c47.teaching).toBeDefined()
     expect(c47.teaching.key_rules.length).toBeGreaterThanOrEqual(2)
   })
@@ -2265,8 +2264,7 @@ describe('Ch 46: noun classes and la\'i classifier', () => {
   })
 
   it('chapters.json has teaching content for Ch 46 with paradigm', () => {
-    const ch = require('../data/chapters.json')
-    const c48 = ch.find(c => c.chapter === 46)
+    const c48 = chapters.find(c => c.chapter === 46)
     expect(c48.teaching.paradigm).toBeDefined()
     expect(c48.teaching.paradigm.rows.length).toBeGreaterThanOrEqual(3)
   })
@@ -2427,8 +2425,7 @@ describe('Ch 50: expressive words', () => {
   })
 
   it('chapters.json has teaching content for Ch 52', () => {
-    const ch = require('../data/chapters.json')
-    const c52 = ch.find(c => c.chapter === 52)
+    const c52 = chapters.find(c => c.chapter === 52)
     expect(c52.teaching).toBeDefined()
     expect(c52.teaching.key_rules.length).toBeGreaterThanOrEqual(3)
   })
@@ -2447,73 +2444,61 @@ describe('Audit D regressions: words gated to match book introduction', () => {
     // Chapter-01.md:37,201 vocab tables. Graph had it at Ch 26 — students
     // learned the word in Ch 1 but couldn't pick it in the builder until 25
     // chapters later.
-    const graph = require('../data/grammar-graph.json')
     const entry = graph.nodes.verb.words.find(w => w.tongan === 'foki')
     expect(entry).toBeDefined()
     expect(entry.min_chapter).toBe(1)
-    const vocab = require('../data/vocabulary-by-slot.json')
     const vs = vocab.verbs_intransitive.find(v => v.tongan === 'foki')
     expect(vs.min_chapter).toBe(1)
   })
 
   it('moa is not an object option before Ch 8 (book vocab intro)', () => {
-    const graph = require('../data/grammar-graph.json')
     const entry = graph.nodes.object.words.find(w => w.tongan === 'moa')
     expect(entry).toBeDefined()
     expect(entry.min_chapter).toBe(8)
-    const vocab = require('../data/vocabulary-by-slot.json')
     const vs = vocab.objects.find(v => v.tongan === 'moa')
     expect(vs.min_chapter).toBe(8)
   })
 
   it('fiemaʻu is not a verb option before Ch 8 (book vocab intro — needs ha article)', () => {
-    const graph = require('../data/grammar-graph.json')
     const entry = graph.nodes.verb.words.find(w => w.tongan === 'fiemaʻu')
     expect(entry).toBeDefined()
     expect(entry.min_chapter).toBe(8)
-    const vocab = require('../data/vocabulary-by-slot.json')
     const vs = vocab.verbs_transitive.find(v => v.tongan === 'fiemaʻu')
     expect(vs.min_chapter).toBe(8)
   })
 
   it('puke is not a verb option before Ch 9 (book vocab intro)', () => {
-    const graph = require('../data/grammar-graph.json')
     const entry = graph.nodes.verb.words.find(w => w.tongan === 'puke')
     expect(entry).toBeDefined()
     expect(entry.min_chapter).toBe(9)
-    const vocab = require('../data/vocabulary-by-slot.json')
     const vs = vocab.verbs_stative.find(v => v.tongan === 'puke')
     expect(vs.min_chapter).toBe(9)
   })
 
   it('fakatau is not a verb option before Ch 21 (book vocab intro)', () => {
-    const graph = require('../data/grammar-graph.json')
     const entry = graph.nodes.verb.words.find(w => w.tongan === 'fakatau')
     expect(entry).toBeDefined()
     expect(entry.min_chapter).toBe(21)
     // vocabulary-by-slot mirror already had the correct Ch 21 — guard against drift.
-    const vocab = require('../data/vocabulary-by-slot.json')
     const vs = vocab.verbs_transitive.find(v => v.tongan === 'fakatau')
     expect(vs.min_chapter).toBe(21)
   })
 
   it('maʻu is not a verb option before Ch 43 (book intro)', () => {
-    const graph = require('../data/grammar-graph.json')
     const entry = graph.nodes.verb.words.find(w => w.tongan === 'maʻu')
     expect(entry).toBeDefined()
     expect(entry.min_chapter).toBe(43)
     expect(entry.english).toBe('get/have')
   })
 
-  it('pulu becomes an object option at Ch 25 with gloss "cow"', () => {
+  it('pulu enters the graph at Ch 25 as "cow" but stays out of the kai combinations', () => {
     const opts = getOptionsForSlot('s03', 'object', { verb: { tongan: 'kai', tags: ['action', 'transitive'] } }, 25)
-    const pulu = opts.find(o => o.tongan === 'pulu')
+    expect(opts.some(o => o.tongan === 'pulu')).toBe(false)
     // At Ch 25 pulu is available through verb-independent noun exposure; the
     // kai valid_combinations list no longer pairs with pulu, so the guard is
     // simply that pulu is NOT filtered out by chapter gating at this point.
     // If the combination gate removes it we still want the graph entry itself
     // to reflect the Ch 25 min_chapter — check the underlying data.
-    const graph = require('../data/grammar-graph.json')
     const entry = graph.nodes.object.words.find(w => w.tongan === 'pulu')
     expect(entry).toBeDefined()
     expect(entry.min_chapter).toBe(25)

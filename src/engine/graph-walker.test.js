@@ -31,7 +31,8 @@ import {
   getRenderedPath,
   renderTongan,
 } from './graph-walker.js'
-import { translate, translateWalkerState } from './translate.js'
+import { translateWalkerState } from './translate.js'
+import { CATEGORIES, FINISH_NODES, validateGrammarGraph } from './grammar-graph-schema.js'
 import grammarGraph from '../data/grammar-graph.json'
 
 describe('getFreeFirstWords', () => {
@@ -5098,15 +5099,18 @@ describe('2C.5a — §36 possessive system in full: indefinite forms (Ch 29)', (
       3: { singular: 'haʻane', plural: 'haʻanau' },
     }
     const w1sg = node.words.find(w => w.person === 1 && w.number === 'singular')
-    expect(w1sg.indefinite_forms.e_class).toBe('haʻaku')
+    expect(w1sg.indefinite_forms.e_class).toBe(expected[1].singular)
     const w2sg = node.words.find(w => w.person === 2 && w.number === 'singular')
-    expect(w2sg.indefinite_forms.e_class).toBe('haʻo')
+    expect(w2sg.indefinite_forms.e_class).toBe(expected[2].singular)
     const w3sg = node.words.find(w => w.person === 3 && w.number === 'singular')
-    expect(w3sg.indefinite_forms.e_class).toBe('haʻane')
+    expect(w3sg.indefinite_forms.e_class).toBe(expected[3].singular)
+    const firstPlural = node.words.filter(w => w.person === 1 && w.number === 'plural')
+    expect(firstPlural.map(w => w.indefinite_forms.e_class).sort())
+      .toEqual([expected[1].plural_incl, expected[1].plural_excl].sort())
     const w2pl = node.words.find(w => w.person === 2 && w.number === 'plural')
-    expect(w2pl.indefinite_forms.e_class).toBe('haʻamou')
+    expect(w2pl.indefinite_forms.e_class).toBe(expected[2].plural)
     const w3pl = node.words.find(w => w.person === 3 && w.number === 'plural')
-    expect(w3pl.indefinite_forms.e_class).toBe('haʻanau')
+    expect(w3pl.indefinite_forms.e_class).toBe(expected[3].plural)
   })
 
   it('ho-class indefinite forms match §36 table (ha- prefix pattern, no glottal stop)', () => {
@@ -5142,7 +5146,6 @@ describe('2C.5a — §36 possessive system in full: indefinite forms (Ch 29)', (
   })
 
   it('schema validates indefinite_forms field (same shape as possessive_forms)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const indef = errors.filter(e => e.includes('indefinite_forms'))
     expect(indef, 'schema should accept well-formed indefinite_forms').toEqual([])
@@ -5469,7 +5472,6 @@ describe('2C.5c — §37 postposed possessives (ʻaʻaku/ʻoʻoku paradigm, Ch 3
   })
 
   it('schema validates short_form field on postposed_possessive entries', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const shortFormErrors = errors.filter(e => e.includes('short_form'))
     expect(shortFormErrors, 'schema should accept well-formed short_form').toEqual([])
@@ -5690,7 +5692,6 @@ describe('2C.5d — §37 predicative possessive + whose-question (Ch 37)', () =>
   // --- Schema validation ---
 
   it('schema validates all new 2C.5d nodes', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const relevant = errors.filter(e =>
       e.includes('predicative_possessive') ||
@@ -5948,7 +5949,6 @@ describe('2C.5e — §37 pronominal adjective construction (Ch 37)', () => {
   // --- Schema validation ---
 
   it('schema validates pronominal_adjective node', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const relevant = errors.filter(e => e.includes('pronominal_adjective'))
     expect(relevant, 'schema should accept pronominal_adjective node').toEqual([])
@@ -6061,14 +6061,12 @@ describe('2C.5f — faka- prefix data + schema (Ch 32)', () => {
   // --- Schema validation ---
 
   it('schema validation passes with live data (faka_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const fakaErrors = errors.filter(e => e.includes('faka_form'))
     expect(fakaErrors, 'faka_form validation errors').toEqual([])
   })
 
   it('schema rejects faka_form missing required function field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].faka_form = {
       tongan: 'fakatest', english: 'test', min_chapter: 32,
@@ -6079,7 +6077,6 @@ describe('2C.5f — faka- prefix data + schema (Ch 32)', () => {
   })
 
   it('schema rejects faka_form with unknown function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].faka_form = {
       tongan: 'fakatest', english: 'test', function: 'invented_function', min_chapter: 32,
@@ -6089,7 +6086,6 @@ describe('2C.5f — faka- prefix data + schema (Ch 32)', () => {
   })
 
   it('schema rejects faka_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].faka_form = {
       tongan: 'fakatest', english: 'test', function: 'manner', min_chapter: 'thirty-two',
@@ -6099,7 +6095,6 @@ describe('2C.5f — faka- prefix data + schema (Ch 32)', () => {
   })
 
   it('schema rejects faka_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].faka_form = {
       tongan: 'fakatest', english: 'test', function: 'manner', min_chapter: 32,
@@ -6110,7 +6105,6 @@ describe('2C.5f — faka- prefix data + schema (Ch 32)', () => {
   })
 
   it('schema rejects faka_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].faka_form = 'fakamohe'
     const errors = validateGrammarGraph(d)
@@ -6209,14 +6203,12 @@ describe('2C.5g — taʻe- prefix data + schema (Ch 43)', () => {
   // --- Schema validation ---
 
   it('schema validation passes with live data (ta_e_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const taEErrors = errors.filter(e => e.includes('ta_e_form'))
     expect(taEErrors, 'ta_e_form validation errors').toEqual([])
   })
 
   it('schema rejects ta_e_form missing required function field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ta_e_form = {
       tongan: 'taʻe test', english: 'test', min_chapter: 43,
@@ -6227,7 +6219,6 @@ describe('2C.5g — taʻe- prefix data + schema (Ch 43)', () => {
   })
 
   it('schema rejects ta_e_form with unknown function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ta_e_form = {
       tongan: 'taʻe test', english: 'test', function: 'invented_function', min_chapter: 43,
@@ -6237,7 +6228,6 @@ describe('2C.5g — taʻe- prefix data + schema (Ch 43)', () => {
   })
 
   it('schema rejects ta_e_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ta_e_form = {
       tongan: 'taʻe test', english: 'test', function: 'negation', min_chapter: 'forty-three',
@@ -6247,7 +6237,6 @@ describe('2C.5g — taʻe- prefix data + schema (Ch 43)', () => {
   })
 
   it('schema rejects ta_e_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ta_e_form = {
       tongan: 'taʻe test', english: 'test', function: 'negation', min_chapter: 43,
@@ -6258,7 +6247,6 @@ describe('2C.5g — taʻe- prefix data + schema (Ch 43)', () => {
   })
 
   it('schema rejects ta_e_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ta_e_form = 'taʻe fiefia'
     const errors = validateGrammarGraph(d)
@@ -6334,14 +6322,12 @@ describe('2C.5h — reduplication data + schema (Ch 50)', () => {
   // --- Schema validation ---
 
   it('schema validation passes with live data (reduplication entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const redupErrors = errors.filter(e => e.includes('reduplication'))
     expect(redupErrors, 'reduplication validation errors').toEqual([])
   })
 
   it('schema rejects reduplication missing required type field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].reduplication = {
       tongan: 'test', english: 'test', effect: 'plurality', min_chapter: 50,
@@ -6352,7 +6338,6 @@ describe('2C.5h — reduplication data + schema (Ch 50)', () => {
   })
 
   it('schema rejects reduplication with unknown type value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].reduplication = {
       tongan: 'test', english: 'test', type: 'invented_type', effect: 'plurality', min_chapter: 50,
@@ -6362,7 +6347,6 @@ describe('2C.5h — reduplication data + schema (Ch 50)', () => {
   })
 
   it('schema rejects reduplication missing required effect field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].reduplication = {
       tongan: 'test', english: 'test', type: 'complete', min_chapter: 50,
@@ -6373,7 +6357,6 @@ describe('2C.5h — reduplication data + schema (Ch 50)', () => {
   })
 
   it('schema rejects reduplication with unknown effect value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].reduplication = {
       tongan: 'test', english: 'test', type: 'complete', effect: 'invented_effect', min_chapter: 50,
@@ -6383,7 +6366,6 @@ describe('2C.5h — reduplication data + schema (Ch 50)', () => {
   })
 
   it('schema rejects reduplication with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].reduplication = {
       tongan: 'test', english: 'test', type: 'complete', effect: 'plurality', min_chapter: 'fifty',
@@ -6393,7 +6375,6 @@ describe('2C.5h — reduplication data + schema (Ch 50)', () => {
   })
 
   it('schema rejects reduplication with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].reduplication = {
       tongan: 'test', english: 'test', type: 'complete', effect: 'plurality', min_chapter: 50,
@@ -6404,7 +6385,6 @@ describe('2C.5h — reduplication data + schema (Ch 50)', () => {
   })
 
   it('schema rejects reduplication that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].reduplication = 'siosio'
     const errors = validateGrammarGraph(d)
@@ -6412,7 +6392,7 @@ describe('2C.5h — reduplication data + schema (Ch 50)', () => {
   })
 })
 
-// ───────────────��────────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────────────────────
 // 2C.5i — Instrumental ʻaki + suffix -ʻi data + schema (Ch 33)
 // ────────────────────────────────────────────────────────────────────────────
 
@@ -6494,14 +6474,12 @@ describe('2C.5i — instrumental ʻaki + suffix -ʻi data + schema (Ch 33)', () 
   // --- Schema validation ---
 
   it('schema validation passes with live data (suffix entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const suffixErrors = errors.filter(e => e.includes('transitive_i_form') || e.includes('aki_suffix_form') || e.includes('executive_i_form'))
     expect(suffixErrors, 'suffix validation errors').toEqual([])
   })
 
   it('schema rejects transitive_i_form missing required function field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_i_form = {
       tongan: 'test', english: 'test', min_chapter: 33,
@@ -6512,7 +6490,6 @@ describe('2C.5i — instrumental ʻaki + suffix -ʻi data + schema (Ch 33)', () 
   })
 
   it('schema rejects transitive_i_form with unknown function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_i_form = {
       tongan: 'test', english: 'test', function: 'invented_fn', min_chapter: 33,
@@ -6522,7 +6499,6 @@ describe('2C.5i — instrumental ʻaki + suffix -ʻi data + schema (Ch 33)', () 
   })
 
   it('schema rejects transitive_i_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_i_form = {
       tongan: 'test', english: 'test', function: 'transitive', min_chapter: 'thirty-three',
@@ -6532,7 +6508,6 @@ describe('2C.5i — instrumental ʻaki + suffix -ʻi data + schema (Ch 33)', () 
   })
 
   it('schema rejects transitive_i_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_i_form = {
       tongan: 'test', english: 'test', function: 'transitive', min_chapter: 33,
@@ -6543,7 +6518,6 @@ describe('2C.5i — instrumental ʻaki + suffix -ʻi data + schema (Ch 33)', () 
   })
 
   it('schema rejects transitive_i_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_i_form = 'tokoniʻi'
     const errors = validateGrammarGraph(d)
@@ -6551,7 +6525,6 @@ describe('2C.5i — instrumental ʻaki + suffix -ʻi data + schema (Ch 33)', () 
   })
 
   it('schema rejects aki_suffix_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].aki_suffix_form = 'ngāueʻaki'
     const errors = validateGrammarGraph(d)
@@ -6559,7 +6532,6 @@ describe('2C.5i — instrumental ʻaki + suffix -ʻi data + schema (Ch 33)', () 
   })
 
   it('schema rejects aki_suffix_form with unknown function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].aki_suffix_form = {
       tongan: 'test', english: 'test', function: 'invented_fn', min_chapter: 33,
@@ -6569,7 +6541,6 @@ describe('2C.5i — instrumental ʻaki + suffix -ʻi data + schema (Ch 33)', () 
   })
 
   it('schema rejects executive_i_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].executive_i_form = 'tāpuniʻi'
     const errors = validateGrammarGraph(d)
@@ -6670,14 +6641,12 @@ describe('2C.5j — productive suffixes -ʻanga + -nga data + schema (Ch 48)', (
   // --- Schema validation ---
 
   it('schema validation passes with live data (anga_form + nga_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const suffixErrors = errors.filter(e => e.includes('anga_form') || e.includes('nga_form'))
     expect(suffixErrors, 'suffix validation errors').toEqual([])
   })
 
   it('schema rejects anga_form missing required function field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].anga_form = {
       tongan: 'test', english: 'test', min_chapter: 48,
@@ -6688,7 +6657,6 @@ describe('2C.5j — productive suffixes -ʻanga + -nga data + schema (Ch 48)', (
   })
 
   it('schema rejects anga_form with unknown function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].anga_form = {
       tongan: 'test', english: 'test', function: 'invented_fn', min_chapter: 48,
@@ -6698,7 +6666,6 @@ describe('2C.5j — productive suffixes -ʻanga + -nga data + schema (Ch 48)', (
   })
 
   it('schema rejects anga_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].anga_form = {
       tongan: 'test', english: 'test', function: 'place', min_chapter: 'forty-eight',
@@ -6708,7 +6675,6 @@ describe('2C.5j — productive suffixes -ʻanga + -nga data + schema (Ch 48)', (
   })
 
   it('schema rejects anga_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].anga_form = {
       tongan: 'test', english: 'test', function: 'place', min_chapter: 48,
@@ -6719,7 +6685,6 @@ describe('2C.5j — productive suffixes -ʻanga + -nga data + schema (Ch 48)', (
   })
 
   it('schema rejects anga_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].anga_form = 'nofoʻanga'
     const errors = validateGrammarGraph(d)
@@ -6727,7 +6692,6 @@ describe('2C.5j — productive suffixes -ʻanga + -nga data + schema (Ch 48)', (
   })
 
   it('schema rejects nga_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].nga_form = 'mohenga'
     const errors = validateGrammarGraph(d)
@@ -6735,7 +6699,6 @@ describe('2C.5j — productive suffixes -ʻanga + -nga data + schema (Ch 48)', (
   })
 
   it('schema rejects nga_form with unknown function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].nga_form = {
       tongan: 'test', english: 'test', function: 'invented_fn', min_chapter: 48,
@@ -6802,14 +6765,12 @@ describe('2C.5k — transitive durational -a suffix data + schema (Ch 48)', () =
   // --- Schema validation ---
 
   it('schema validation passes with live data (transitive_a_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const suffixErrors = errors.filter(e => e.includes('transitive_a_form'))
     expect(suffixErrors, 'suffix validation errors').toEqual([])
   })
 
   it('schema rejects transitive_a_form missing required tongan field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_a_form = {
       english: 'test', min_chapter: 48,
@@ -6819,7 +6780,6 @@ describe('2C.5k — transitive durational -a suffix data + schema (Ch 48)', () =
   })
 
   it('schema rejects transitive_a_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_a_form = {
       tongan: 'test', english: 'test', min_chapter: 'forty-eight',
@@ -6829,7 +6789,6 @@ describe('2C.5k — transitive durational -a suffix data + schema (Ch 48)', () =
   })
 
   it('schema rejects transitive_a_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_a_form = {
       tongan: 'test', english: 'test', min_chapter: 48,
@@ -6840,7 +6799,6 @@ describe('2C.5k — transitive durational -a suffix data + schema (Ch 48)', () =
   })
 
   it('schema rejects transitive_a_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].transitive_a_form = 'folaua'
     const errors = validateGrammarGraph(d)
@@ -6915,14 +6873,12 @@ describe('2C.5l — stative suffix forms (§47 Ch 48)', () => {
   // --- Schema validation ---
 
   it('schema validation passes with live data (stative_suffix_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const suffixErrors = errors.filter(e => e.includes('stative_suffix_form'))
     expect(suffixErrors, 'suffix validation errors').toEqual([])
   })
 
   it('schema rejects stative_suffix_form missing required tongan field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].stative_suffix_form = {
       english: 'test', min_chapter: 48,
@@ -6932,7 +6888,6 @@ describe('2C.5l — stative suffix forms (§47 Ch 48)', () => {
   })
 
   it('schema rejects stative_suffix_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].stative_suffix_form = {
       tongan: 'test', english: 'test', min_chapter: 'forty-eight',
@@ -6942,7 +6897,6 @@ describe('2C.5l — stative suffix forms (§47 Ch 48)', () => {
   })
 
   it('schema rejects stative_suffix_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].stative_suffix_form = {
       tongan: 'test', english: 'test', min_chapter: 48,
@@ -6953,7 +6907,6 @@ describe('2C.5l — stative suffix forms (§47 Ch 48)', () => {
   })
 
   it('schema rejects stative_suffix_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].stative_suffix_form = 'vaia'
     const errors = validateGrammarGraph(d)
@@ -6961,7 +6914,6 @@ describe('2C.5l — stative suffix forms (§47 Ch 48)', () => {
   })
 
   it('schema rejects stative_suffix_form with invalid suffix_type', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].stative_suffix_form = {
       tongan: 'test', english: 'test', min_chapter: 48,
@@ -7037,14 +6989,12 @@ describe('2C.5m — -ʻia suffix forms (§47 Ch 48)', () => {
   // --- Schema validation ---
 
   it('schema validation passes with live data (ia_suffix_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const suffixErrors = errors.filter(e => e.includes('ia_suffix_form'))
     expect(suffixErrors, 'suffix validation errors').toEqual([])
   })
 
   it('schema rejects ia_suffix_form missing required tongan field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.modifier.words[0].ia_suffix_form = {
       english: 'test', function: 'possessing', min_chapter: 48,
@@ -7054,7 +7004,6 @@ describe('2C.5m — -ʻia suffix forms (§47 Ch 48)', () => {
   })
 
   it('schema rejects ia_suffix_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.modifier.words[0].ia_suffix_form = {
       tongan: 'test', english: 'test', function: 'possessing', min_chapter: 'forty-eight',
@@ -7064,7 +7013,6 @@ describe('2C.5m — -ʻia suffix forms (§47 Ch 48)', () => {
   })
 
   it('schema rejects ia_suffix_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.modifier.words[0].ia_suffix_form = {
       tongan: 'test', english: 'test', function: 'possessing', min_chapter: 48,
@@ -7075,7 +7023,6 @@ describe('2C.5m — -ʻia suffix forms (§47 Ch 48)', () => {
   })
 
   it('schema rejects ia_suffix_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.modifier.words[0].ia_suffix_form = 'leleiʻia'
     const errors = validateGrammarGraph(d)
@@ -7083,7 +7030,6 @@ describe('2C.5m — -ʻia suffix forms (§47 Ch 48)', () => {
   })
 
   it('schema rejects ia_suffix_form with invalid function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.modifier.words[0].ia_suffix_form = {
       tongan: 'test', english: 'test', function: 'bogus', min_chapter: 48,
@@ -7175,21 +7121,18 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   // --- Schema validation ---
 
   it('schema validation passes with live data (ngata_a_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const suffixErrors = errors.filter(e => e.includes('ngata_a_form'))
     expect(suffixErrors, 'ngata_a_form validation errors').toEqual([])
   })
 
   it('schema validation passes with live data (ngofua_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const suffixErrors = errors.filter(e => e.includes('ngofua_form'))
     expect(suffixErrors, 'ngofua_form validation errors').toEqual([])
   })
 
   it('schema rejects ngata_a_form missing required tongan field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ngata_a_form = {
       english: 'test', min_chapter: 48,
@@ -7199,7 +7142,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects ngata_a_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ngata_a_form = {
       tongan: 'test', english: 'test', min_chapter: 'forty-eight',
@@ -7209,7 +7151,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects ngata_a_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ngata_a_form = {
       tongan: 'test', english: 'test', min_chapter: 48,
@@ -7220,7 +7161,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects ngata_a_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ngata_a_form = 'alungataʻa'
     const errors = validateGrammarGraph(d)
@@ -7228,7 +7168,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects ngofua_form missing required tongan field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ngofua_form = {
       english: 'test', min_chapter: 48,
@@ -7238,7 +7177,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects ngofua_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ngofua_form = {
       tongan: 'test', english: 'test', min_chapter: 'forty-eight',
@@ -7248,7 +7186,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects ngofua_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ngofua_form = {
       tongan: 'test', english: 'test', min_chapter: 48,
@@ -7259,7 +7196,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects ngofua_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ngofua_form = 'itangofua'
     const errors = validateGrammarGraph(d)
@@ -7269,14 +7205,12 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   // --- Schema validation: compound_i_form (2C.5o) ---
 
   it('schema validation passes with live data (compound_i_form entries accepted)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const suffixErrors = errors.filter(e => e.includes('compound_i_form'))
     expect(suffixErrors, 'compound_i_form validation errors').toEqual([])
   })
 
   it('schema accepts well-formed compound_i_form with all fields', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       first_noun: 'mata', second_noun: 'hele',
@@ -7289,7 +7223,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema accepts minimal compound_i_form (required fields only)', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       first_noun: 'mata', second_noun: 'hele',
@@ -7302,7 +7235,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects compound_i_form missing required first_noun field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       second_noun: 'hele', tongan: 'mataʻi hele', english: 'knife-blade', min_chapter: 48,
@@ -7312,7 +7244,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects compound_i_form missing required second_noun field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       first_noun: 'mata', tongan: 'mataʻi hele', english: 'knife-blade', min_chapter: 48,
@@ -7322,7 +7253,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects compound_i_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       first_noun: 'mata', second_noun: 'hele',
@@ -7333,7 +7263,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects compound_i_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       first_noun: 'mata', second_noun: 'hele',
@@ -7345,7 +7274,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects compound_i_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = 'mataʻi hele'
     const errors = validateGrammarGraph(d)
@@ -7353,7 +7281,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects compound_i_form with non-boolean idiomatic', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       first_noun: 'mata', second_noun: 'hele',
@@ -7365,7 +7292,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects compound_i_form with non-string first_noun', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       first_noun: 42, second_noun: 'hele',
@@ -7376,7 +7302,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects compound_i_form with non-string second_noun', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].compound_i_form = {
       first_noun: 'mata', second_noun: 99,
@@ -7448,7 +7373,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
 
   // Schema acceptance: well-formed fe_aki_form passes validation
   it('schema accepts well-formed fe_aki_form with all fields', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_aki_form = {
       tongan: 'feʻofaʻaki', english: 'love one another', function: 'reciprocal',
@@ -7460,7 +7384,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
 
   // Schema rejection tests
   it('schema rejects fe_aki_form missing required function field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_aki_form = {
       tongan: 'feʻofaʻaki', english: 'love one another', min_chapter: 49,
@@ -7470,7 +7393,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects fe_aki_form with bad function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_aki_form = {
       tongan: 'feʻofaʻaki', english: 'love one another', function: 'causative',
@@ -7481,7 +7403,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects fe_aki_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_aki_form = {
       tongan: 'feʻofaʻaki', english: 'love one another', function: 'reciprocal',
@@ -7492,7 +7413,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects fe_aki_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_aki_form = {
       tongan: 'feʻofaʻaki', english: 'love one another', function: 'reciprocal',
@@ -7503,7 +7423,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects fe_aki_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_aki_form = 'feʻofaʻaki'
     const errors = validateGrammarGraph(d)
@@ -7511,7 +7430,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects fe_aki_form with non-boolean requires_plural_or_dual_subject', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_aki_form = {
       tongan: 'feʻofaʻaki', english: 'love one another', function: 'reciprocal',
@@ -7522,7 +7440,6 @@ describe('2C.5n — ngata_a_form / ngofua_form (difficulty suffixes)', () => {
   })
 
   it('schema rejects fe_aki_form with non-string tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_aki_form = {
       tongan: 42, english: 'love one another', function: 'reciprocal',
@@ -7560,7 +7477,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
 
   // Schema acceptance: well-formed fe_form passes validation
   it('schema accepts well-formed fe_form with all fields', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = {
       tongan: 'felelei', english: 'run together (plural)', function: 'communal',
@@ -7572,7 +7488,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
 
   // Schema rejection tests
   it('schema rejects fe_form missing required function field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = {
       tongan: 'felelei', english: 'run together', min_chapter: 49,
@@ -7582,7 +7497,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
   })
 
   it('schema rejects fe_form with bad function value', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = {
       tongan: 'felelei', english: 'run together', function: 'causative',
@@ -7593,7 +7507,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
   })
 
   it('schema rejects fe_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = {
       tongan: 'felelei', english: 'run together', function: 'communal',
@@ -7604,7 +7517,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
   })
 
   it('schema rejects fe_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = {
       tongan: 'felelei', english: 'run together', function: 'communal',
@@ -7615,7 +7527,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
   })
 
   it('schema rejects fe_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = 'felelei'
     const errors = validateGrammarGraph(d)
@@ -7623,7 +7534,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
   })
 
   it('schema rejects fe_form with non-string suffix', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = {
       tongan: 'felelei', english: 'run together', function: 'communal',
@@ -7634,7 +7544,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
   })
 
   it('schema rejects fe_form with non-boolean requires_plural_subject', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = {
       tongan: 'felelei', english: 'run together', function: 'communal',
@@ -7645,7 +7554,6 @@ describe('2C.5q — fe_form communal/reciprocal fe- schema (Ch 49)', () => {
   })
 
   it('schema rejects fe_form with non-string tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].fe_form = {
       tongan: 42, english: 'run together', function: 'communal',
@@ -7684,7 +7592,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   // ---- schema acceptance ----
 
   it('schema accepts well-formed ma_potential_form', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_potential_form = {
       tongan: 'malele', english: 'able to run', min_chapter: 49, tags: ['rare'],
@@ -7696,7 +7603,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   // ---- schema rejection ----
 
   it('schema rejects ma_potential_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_potential_form = {
       tongan: 'malele', english: 'able to run', min_chapter: 49, bogus_field: true,
@@ -7706,7 +7612,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_potential_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_potential_form = 'mafai'
     const errors = validateGrammarGraph(d)
@@ -7714,7 +7619,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_potential_form with non-string tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_potential_form = {
       tongan: 42, english: 'able to run', min_chapter: 49,
@@ -7724,7 +7628,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_potential_form with non-string english', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_potential_form = {
       tongan: 'malele', english: 42, min_chapter: 49,
@@ -7734,7 +7637,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_potential_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_potential_form = {
       tongan: 'malele', english: 'able to run', min_chapter: 'late',
@@ -7744,7 +7646,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_potential_form with non-array tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_potential_form = {
       tongan: 'malele', english: 'able to run', min_chapter: 49, tags: 'rare',
@@ -7754,7 +7655,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_potential_form with non-string tag element', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_potential_form = {
       tongan: 'malele', english: 'able to run', min_chapter: 49, tags: [42],
@@ -7768,7 +7668,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   // ---------------------------------------------------------------------------
 
   it('schema accepts well-formed ma_resultative_form with plain ma- prefix', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 'mahae', english: 'to be torn', min_chapter: 49,
@@ -7778,7 +7677,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema accepts well-formed ma_resultative_form with variant_prefix and tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 'movete', english: 'to come to pieces', min_chapter: 49,
@@ -7789,7 +7687,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_resultative_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 'mahae', english: 'to be torn', min_chapter: 49, bogus_field: true,
@@ -7799,7 +7696,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_resultative_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = 'mahae'
     const errors = validateGrammarGraph(d)
@@ -7807,7 +7703,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_resultative_form with non-string tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 42, english: 'to be torn', min_chapter: 49,
@@ -7817,7 +7712,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_resultative_form with non-string english', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 'mahae', english: 42, min_chapter: 49,
@@ -7827,7 +7721,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_resultative_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 'mahae', english: 'to be torn', min_chapter: 'late',
@@ -7837,7 +7730,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_resultative_form with non-string variant_prefix', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 'movete', english: 'to come to pieces', min_chapter: 49,
@@ -7848,7 +7740,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_resultative_form with non-array tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 'mahae', english: 'to be torn', min_chapter: 49, tags: 'rare',
@@ -7858,7 +7749,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ma_resultative_form with non-string tag element', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ma_resultative_form = {
       tongan: 'mahae', english: 'to be torn', min_chapter: 49, tags: [42],
@@ -7904,7 +7794,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema acceptance tests
   it('schema accepts mo_u_form with required fields only', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = {
       tongan: 'moʻumohea', english: 'to oversleep', min_chapter: 49,
@@ -7914,7 +7803,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema accepts mo_u_form with tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = {
       tongan: 'moʻumohea', english: 'to oversleep', min_chapter: 49,
@@ -7926,7 +7814,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection tests
   it('schema rejects mo_u_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = {
       tongan: 'moʻumohea', english: 'to oversleep', min_chapter: 49, bogus_field: true,
@@ -7936,7 +7823,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects mo_u_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = 'moʻumohea'
     const errors = validateGrammarGraph(d)
@@ -7944,7 +7830,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects mo_u_form with non-string tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = {
       tongan: 42, english: 'to oversleep', min_chapter: 49,
@@ -7954,7 +7839,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects mo_u_form with non-string english', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = {
       tongan: 'moʻumohea', english: 42, min_chapter: 49,
@@ -7964,7 +7848,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects mo_u_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = {
       tongan: 'moʻumohea', english: 'to oversleep', min_chapter: 'late',
@@ -7974,7 +7857,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects mo_u_form with non-array tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = {
       tongan: 'moʻumohea', english: 'to oversleep', min_chapter: 49, tags: 'rare',
@@ -7984,7 +7866,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects mo_u_form with non-string tag element', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].mo_u_form = {
       tongan: 'moʻumohea', english: 'to oversleep', min_chapter: 49, tags: [42],
@@ -8026,7 +7907,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema accepts kaunga_form with required fields only', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = {
       tongan: 'kaungāngāue', english: 'to work together, fellow-worker(s)', min_chapter: 49,
@@ -8036,7 +7916,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema accepts kaunga_form with tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = {
       tongan: 'kaungāngāue', english: 'to work together, fellow-worker(s)', min_chapter: 49, tags: ['noun_use'],
@@ -8046,7 +7925,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects kaunga_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = {
       tongan: 'kaungāngāue', english: 'to work together, fellow-worker(s)', min_chapter: 49, bogus_field: true,
@@ -8056,7 +7934,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects kaunga_form that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = 'kaungāngāue'
     const errors = validateGrammarGraph(d)
@@ -8064,7 +7941,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects kaunga_form with non-string tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = {
       tongan: 42, english: 'to work together', min_chapter: 49,
@@ -8074,7 +7950,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects kaunga_form with non-string english', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = {
       tongan: 'kaungāngāue', english: 42, min_chapter: 49,
@@ -8084,7 +7959,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects kaunga_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = {
       tongan: 'kaungāngāue', english: 'to work together', min_chapter: 'late',
@@ -8094,7 +7968,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects kaunga_form with non-array tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = {
       tongan: 'kaungāngāue', english: 'to work together', min_chapter: 49, tags: 'rare',
@@ -8104,7 +7977,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects kaunga_form with non-string tag element', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].kaunga_form = {
       tongan: 'kaungāngāue', english: 'to work together', min_chapter: 49, tags: [42],
@@ -8128,7 +8000,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema accepts ke_ma_emphatic_pair with required fields only', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = {
       tongan: 'ako ke maako', english: 'to learn thoroughly', min_chapter: 49,
@@ -8138,7 +8009,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema accepts ke_ma_emphatic_pair with tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = {
       tongan: 'ako ke maako', english: 'to learn thoroughly', min_chapter: 49, tags: ['thoroughness'],
@@ -8148,7 +8018,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ke_ma_emphatic_pair with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = {
       tongan: 'ako ke maako', english: 'to learn thoroughly', min_chapter: 49, bogus_field: true,
@@ -8158,7 +8027,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ke_ma_emphatic_pair that is not an object', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = 'ako ke maako'
     const errors = validateGrammarGraph(d)
@@ -8166,7 +8034,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ke_ma_emphatic_pair with non-string tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = {
       tongan: 42, english: 'to learn thoroughly', min_chapter: 49,
@@ -8176,7 +8043,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ke_ma_emphatic_pair with non-string english', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = {
       tongan: 'ako ke maako', english: 42, min_chapter: 49,
@@ -8186,7 +8052,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ke_ma_emphatic_pair with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = {
       tongan: 'ako ke maako', english: 'to learn thoroughly', min_chapter: 'late',
@@ -8196,7 +8061,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ke_ma_emphatic_pair with non-array tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = {
       tongan: 'ako ke maako', english: 'to learn thoroughly', min_chapter: 49, tags: 'rare',
@@ -8206,7 +8070,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('schema rejects ke_ma_emphatic_pair with non-string tag element', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.verb.words[0].ke_ma_emphatic_pair = {
       tongan: 'ako ke maako', english: 'to learn thoroughly', min_chapter: 49, tags: [42],
@@ -8292,7 +8155,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema acceptance: emotional_form passes validation on live data
   it('2C.7b: schema accepts emotional_form on live grammar-graph data', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const emotionalErrors = errors.filter(e => e.includes('emotional_form'))
     expect(emotionalErrors).toEqual([])
@@ -8300,7 +8162,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema acceptance: well-formed emotional_form passes
   it('2C.7b: schema accepts well-formed emotional_form with tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: "si'a talo", english: 'some taro (with pity)', min_chapter: 52, tags: ['emotional'],
@@ -8312,7 +8173,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: missing required field tongan
   it('2C.7b: schema rejects emotional_form missing tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       english: 'some taro (with pity)', min_chapter: 52,
@@ -8323,7 +8183,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: missing required field english
   it('2C.7b: schema rejects emotional_form missing english', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: "si'a talo", min_chapter: 52,
@@ -8334,7 +8193,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: missing required field min_chapter
   it('2C.7b: schema rejects emotional_form missing min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: "si'a talo", english: 'some taro (with pity)',
@@ -8345,7 +8203,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: non-string tongan
   it('2C.7b: schema rejects emotional_form with non-string tongan', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: 42, english: 'some taro (with pity)', min_chapter: 52,
@@ -8356,7 +8213,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: non-string english
   it('2C.7b: schema rejects emotional_form with non-string english', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: "si'a talo", english: 42, min_chapter: 52,
@@ -8367,7 +8223,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: non-integer min_chapter
   it('2C.7b: schema rejects emotional_form with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: "si'a talo", english: 'some taro (with pity)', min_chapter: 'late',
@@ -8378,7 +8233,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: unknown field
   it('2C.7b: schema rejects emotional_form with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: "si'a talo", english: 'some taro (with pity)', min_chapter: 52, emotion: 'pity',
@@ -8389,7 +8243,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: non-array tags
   it('2C.7b: schema rejects emotional_form with non-array tags', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: "si'a talo", english: 'some taro (with pity)', min_chapter: 52, tags: 'emotional',
@@ -8400,7 +8253,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: non-string tag element
   it('2C.7b: schema rejects emotional_form with non-string tag element', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.object.words[0].emotional_form = {
       tongan: "si'a talo", english: 'some taro (with pity)', min_chapter: 52, tags: [42],
@@ -8509,7 +8361,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema acceptance: emotional_possessive_forms passes validation on live data
   it('2C.7c: schema accepts emotional_possessive_forms on live grammar-graph data', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const epfErrors = errors.filter(e => e.includes('emotional_possessive_forms'))
     expect(epfErrors).toEqual([])
@@ -8517,7 +8368,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema acceptance: emotional_indefinite_forms passes validation on live data
   it('2C.7c: schema accepts emotional_indefinite_forms on live grammar-graph data', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const eifErrors = errors.filter(e => e.includes('emotional_indefinite_forms'))
     expect(eifErrors).toEqual([])
@@ -8525,7 +8375,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_possessive_forms missing e_class
   it('2C.7c: schema rejects emotional_possessive_forms missing e_class', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_possessive_forms = {
       ho_class: "si'oku", min_chapter: 52,
@@ -8536,7 +8385,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_possessive_forms missing ho_class
   it('2C.7c: schema rejects emotional_possessive_forms missing ho_class', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_possessive_forms = {
       e_class: "si'eku", min_chapter: 52,
@@ -8547,7 +8395,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_possessive_forms missing min_chapter
   it('2C.7c: schema rejects emotional_possessive_forms missing min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_possessive_forms = {
       e_class: "si'eku", ho_class: "si'oku",
@@ -8558,7 +8405,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_possessive_forms non-string e_class
   it('2C.7c: schema rejects emotional_possessive_forms with non-string e_class', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_possessive_forms = {
       e_class: 42, ho_class: "si'oku", min_chapter: 52,
@@ -8569,7 +8415,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_possessive_forms non-string ho_class
   it('2C.7c: schema rejects emotional_possessive_forms with non-string ho_class', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_possessive_forms = {
       e_class: "si'eku", ho_class: 42, min_chapter: 52,
@@ -8580,7 +8425,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_possessive_forms non-integer min_chapter
   it('2C.7c: schema rejects emotional_possessive_forms with non-integer min_chapter', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_possessive_forms = {
       e_class: "si'eku", ho_class: "si'oku", min_chapter: 'late',
@@ -8591,7 +8435,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_possessive_forms unknown field
   it('2C.7c: schema rejects emotional_possessive_forms with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_possessive_forms = {
       e_class: "si'eku", ho_class: "si'oku", min_chapter: 52, tongan: "si'eku",
@@ -8602,7 +8445,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_indefinite_forms missing e_class
   it('2C.7c: schema rejects emotional_indefinite_forms missing e_class', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_indefinite_forms = {
       ho_class: "si'aku", min_chapter: 52,
@@ -8613,7 +8455,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_indefinite_forms non-string ho_class
   it('2C.7c: schema rejects emotional_indefinite_forms with non-string ho_class', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_indefinite_forms = {
       e_class: "si'aku", ho_class: 42, min_chapter: 52,
@@ -8624,7 +8465,6 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   // Schema rejection: emotional_indefinite_forms unknown field
   it('2C.7c: schema rejects emotional_indefinite_forms with unknown field', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const d = JSON.parse(JSON.stringify(grammarGraph))
     d.nodes.possessive_pronoun.words[0].emotional_indefinite_forms = {
       e_class: "si'aku", ho_class: "si'aku", min_chapter: 52, english: "my poor",
@@ -8699,17 +8539,14 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
   })
 
   it('2C.7d: FINISH_EXCLAMATION is recognized by schema validator', () => {
-    const { FINISH_NODES } = require('./grammar-graph-schema.js')
     expect(FINISH_NODES.has('FINISH_EXCLAMATION')).toBe(true)
   })
 
   it('2C.7d: Exclamatory category is recognized by schema validator', () => {
-    const { CATEGORIES } = require('./grammar-graph-schema.js')
     expect(CATEGORIES.has('Exclamatory')).toBe(true)
   })
 
   it('2C.7d: schema accepts exclamatory_ko_ka on live grammar-graph data', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const relevant = errors.filter(e => e.includes('exclamatory'))
     expect(relevant).toEqual([])
@@ -8785,12 +8622,10 @@ describe('2C.5r – ma_potential_form potential prefix schema (Ch 49)', () => {
 
   it('2C.7e: exclamatory_me_a reuses existing Exclamatory category', () => {
     const ep = grammarGraph.entry_points.find(e => e.id === 'exclamatory_me_a')
-    const { CATEGORIES } = require('./grammar-graph-schema.js')
     expect(CATEGORIES.has(ep.category)).toBe(true)
   })
 
   it('2C.7e: schema accepts exclamatory_me_a on live grammar-graph data', () => {
-    const { validateGrammarGraph } = require('./grammar-graph-schema.js')
     const errors = validateGrammarGraph(grammarGraph)
     const relevant = errors.filter(e => e.includes('exclamatory_me_a'))
     expect(relevant).toEqual([])

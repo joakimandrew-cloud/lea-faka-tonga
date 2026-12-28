@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 
 function normalize(s) {
   return s.toLowerCase().replace(/[\u02BB\u2018\u2019\u0060\u00B4]/g, "'")
@@ -41,6 +41,10 @@ function getValidVerbs(section, selectedPronoun) {
 }
 
 export default function DropdownBuilder({ section }) {
+  return <DropdownBuilderSection key={section.id} section={section} />
+}
+
+function DropdownBuilderSection({ section }) {
   const { pattern, slots, translations, pronoun_dependencies, grammar_note } = section
   const slotKeys = pattern.structure
 
@@ -52,15 +56,6 @@ export default function DropdownBuilder({ section }) {
     }
     return init
   })
-
-  useEffect(() => {
-    const init = {}
-    for (const key of slotKeys) {
-      const slot = slots[key]
-      init[key] = slot.fixed ? slot.options[0].tongan : ''
-    }
-    setSelections(init)
-  }, [section.id])
 
   const handleChange = (slotKey, value) => {
     setSelections(prev => {

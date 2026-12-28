@@ -43,27 +43,9 @@ function getPatternsForChapter(chapterNum) {
   )
 }
 
-export default function ChapterPractice() {
-  const { num } = useParams()
-  const chapterNum = parseInt(num, 10)
-  const location = useLocation()
-  // Did the visitor arrive by clicking a "Start Lesson 1" funnel link (homepage
-  // hero / the quiz's start-the-course CTAs)? Those Links pass {fromStart:true}
-  // in router state; normal lessons-menu navigation does not. The pop-up is the
-  // free-preview pitch, so it belongs to that funnel entry, not to every lesson view.
-  const fromStart = location.state?.fromStart === true
-  const { setChapter } = useChapter()
-  const [patternIndex, setPatternIndex] = useState(null)
-  const [showHint, setShowHint] = useState(false)
-  const [showFpp, setShowFpp] = useState(false)
-  const [fppVariant, setFppVariant] = useState('location')
-
-  // Keep global chapter context in sync. Must run in an effect, not the
-  // render body: setChapter updates ChapterProvider's state AND writes
-  // localStorage, neither of which may happen during render.
-  useEffect(() => {
-    setChapter(chapterNum)
-  }, [chapterNum, setChapter])
+function LessonPreview({ fromStart, preview }) {
+  const [open, setOpen] = useState(Boolean(preview))
+  const variant = preview === '1' ? 'plain' : preview === '2' ? 'reframe' : 'location'
 
   // Free-preview pop-up: the support pitch for the free-preview funnel. It shows
   // when the visitor arrived by clicking a "Start Lesson 1" link (fromStart) —
@@ -78,11 +60,7 @@ export default function ChapterPractice() {
   // `?fpp=1`/`2`/`3` force-opens a variant for preview (plain / reframe /
   // location), e.g. /lessons/1?fpp=3. Default 'location'.
   useEffect(() => {
-    const fppParam = new URLSearchParams(window.location.search).get('fpp')
-    if (fppParam) {
-      const byParam = { 1: 'plain', 2: 'reframe', 3: 'location' }
-      setFppVariant(byParam[fppParam] || 'location'); setShowFpp(true); return
-    }
+    if (preview) return
     const coldArrival = !fromStart
       && (window.history.state?.idx ?? 0) === 0
       && !localStorage.getItem('fpp-seen')
@@ -93,7 +71,7 @@ export default function ChapterPractice() {
       if (fired) return
       fired = true
       if (coldArrival) localStorage.setItem('fpp-seen', '1')
-      setShowFpp(true)
+      setOpen(true)
       cleanup()
     }
     const pastDepth = () => {
@@ -116,7 +94,31 @@ export default function ChapterPractice() {
     // ambush). Cold arrival → give them real reading time first.
     const fallback = setTimeout(fire, fromStart ? 8000 : 30000)
     return cleanup
-  }, [fromStart])
+  }, [fromStart, preview])
+
+  return <FreePreviewModal open={open} variant={variant} onClose={() => setOpen(false)} />
+}
+
+export default function ChapterPractice() {
+  const { num } = useParams()
+  const chapterNum = parseInt(num, 10)
+  const location = useLocation()
+  // Did the visitor arrive by clicking a "Start Lesson 1" funnel link (homepage
+  // hero / the quiz's start-the-course CTAs)? Those Links pass {fromStart:true}
+  // in router state; normal lessons-menu navigation does not. The pop-up is the
+  // free-preview pitch, so it belongs to that funnel entry, not to every lesson view.
+  const fromStart = location.state?.fromStart === true
+  const { setChapter } = useChapter()
+  const [patternIndex, setPatternIndex] = useState(null)
+  const [showHint, setShowHint] = useState(false)
+  const preview = new URLSearchParams(location.search).get('fpp')
+
+  // Keep global chapter context in sync. Must run in an effect, not the
+  // render body: setChapter updates ChapterProvider's state AND writes
+  // localStorage, neither of which may happen during render.
+  useEffect(() => {
+    setChapter(chapterNum)
+  }, [chapterNum, setChapter])
 
   // Hoisted above the early return so every hook runs unconditionally
   // (react-hooks/rules-of-hooks). Safe: getPatternsForChapter doesn't read
@@ -162,13 +164,11 @@ export default function ChapterPractice() {
     setShowHint(false)
   }
 
-  // Dismiss the pop-up. No persistence: it's tied to the "Start Lesson 1" funnel
-  // entry, so it shows again every time someone starts the course that way.
-  const closeFpp = () => setShowFpp(false)
-
   return (
     <div className="reading-page lesson-reader">
-      <FreePreviewModal open={showFpp} variant={fppVariant} onClose={closeFpp} />
+      {/* Keep an automatic preview's timer and dismissal across lesson links.
+          Only a change of forced preview should start a new instance. */}
+      <LessonPreview key={preview ? `forced-${preview}` : 'auto'} fromStart={fromStart} preview={preview} />
       {/* Chapter header */}
       <div className="mb-6">
         <div className="flex items-baseline gap-3 mb-2">

@@ -1787,31 +1787,10 @@ export function renderPrepPhrase(prepWord, complementWord) {
 // (prep_phrase common nouns are always single words) and will be extended
 // when 2C.4 lands attributive-adjective data.
 
-/**
- * Resolve the rendered Tongan surface form of a common noun given a
- * definiteness level. Returns:
- *
- *   - the noun's `definitive_accent_form` when level is `'definite'` and
- *     the field exists on the word;
- *   - the base `word.tongan` otherwise (semi-definite, indefinite, no level
- *     set, or the word lacks a `definitive_accent_form`).
- *
- * This helper is deliberately permissive — it silently falls back to the
- * base form rather than throwing — so callers can invoke it on every step
- * regardless of whether the word is a common noun. The caller-side guard
- * lives in `setStepDefiniteness`, which refuses to mark non-common nouns
- * definite in the first place.
- *
- * Does NOT mutate `word`.
- */
-export function renderNoun(word, _definiteness) {
-  // User preference: the builder renders sentences WITHOUT the definitive
-  // accent. Accents are a pronunciation aid, not a structural signal —
-  // keeping them out of the surface form keeps the focus on word order and
-  // morphology. The `definitive_accent_form` field remains on word entries
-  // as reference data (and for future opt-in tools) but no render path
-  // substitutes it. The `definiteness` argument is retained for API
-  // compatibility with callers that still pass it; it's ignored.
+// The builder shows the base word even when a step is definite. The
+// definitive accent stays in the data as a pronunciation aid. Older callers
+// may still pass the level as a second argument, which has no display effect.
+export function renderNoun(word) {
   if (!word) return ''
   return word.tongan
 }
@@ -1917,7 +1896,7 @@ export function getRenderedPath(state) {
   // unchanged. This runs before Rule 3 prep rendering and before the
   // lowercase-after-connector pass so later passes can operate on the
   // accent-adjusted form.
-  const out = flat.map(s => ({ ...s, renderedTongan: renderNoun(s.word, s.definiteness) }))
+  const out = flat.map(s => ({ ...s, renderedTongan: renderNoun(s.word) }))
   for (let i = 0; i < out.length - 1; i++) {
     if (out[i].nodeId === 'preposition' && out[i + 1].nodeId === 'prep_phrase') {
       out[i].renderedTongan = renderPrepPhrase(out[i].word, out[i + 1].word)

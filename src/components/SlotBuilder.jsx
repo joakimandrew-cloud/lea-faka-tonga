@@ -100,14 +100,10 @@ export default function SlotBuilder({
     }
   }, [activeSlot])
 
-  if (!pattern) {
-    return <div className="text-[var(--text-muted)]">Pattern not found: {patternId}</div>
-  }
-
   // All slots sorted by position
   const allSlots = useMemo(
-    () => [...pattern.slots].sort((a, b) => a.position - b.position),
-    [patternId]
+    () => pattern ? [...pattern.slots].sort((a, b) => a.position - b.position) : [],
+    [pattern]
   )
 
   // Available (unfilled, unlocked, condition-met) slots
@@ -115,7 +111,7 @@ export default function SlotBuilder({
   const availableIds = new Set(availableSlots.map(s => s.id))
 
   // Validation
-  const { valid, missing } = validateSentence(patternId, filledSlots)
+  const { valid } = validateSentence(patternId, filledSlots)
 
   // Assembly — once the user has chosen punctuation (finished phase) or the
   // caller forced a question, pass the explicit isQuestion so the English
@@ -125,6 +121,10 @@ export default function SlotBuilder({
     const override = (phase === 'finished' || forceQuestion) ? isQuestion : undefined
     return assembleSentence(patternId, filledSlots, override)
   }, [patternId, filledSlots, phase, isQuestion, forceQuestion])
+
+  if (!pattern) {
+    return <div className="text-[var(--text-muted)]">Pattern not found: {patternId}</div>
+  }
 
   // Grammar notes
   const notes = getMatchingNotes(patternId, filledSlots, maxChapter)
@@ -139,10 +139,7 @@ export default function SlotBuilder({
     : null
 
   // Option groups (verbs by tag, pronouns by number)
-  const optionGroups = useMemo(
-    () => getOptionGroups(options, activeSlotDef),
-    [options, activeSlotDef]
-  )
+  const optionGroups = getOptionGroups(options, activeSlotDef)
 
   // ── Handlers ────────────────────────────────────────────────────────────
 

@@ -1,5 +1,6 @@
 import quickPractice from '../data/quick-practice.json'
-import { renderPromptText, ExerciseItem, MatchingExercise } from './exercise-widgets'
+import { renderPromptText } from './exercise-widgets'
+import { ExerciseItem, MatchingExercise } from './ExerciseItems'
 
 // ---------------------------------------------------------------------------
 // QuickPractice — the in-flow, mid-chapter practice interlude. Mounted by
@@ -7,7 +8,7 @@ import { renderPromptText, ExerciseItem, MatchingExercise } from './exercise-wid
 // its place) and routed from BookChapterContent's components map.
 //
 // Renders with the SAME tap-only widgets as the end-of-chapter <BookExercises>
-// (see exercise-widgets.jsx): tap-to-reveal blurred answers, tap-an-option MCQ
+// (see ExerciseItems.jsx): tap-to-reveal blurred answers, tap-an-option MCQ
 // where the book supplies a closed option set, tap-to-match for the one
 // matching block. The parsed block (type + items + book-sourced options) comes
 // from src/data/quick-practice.json — no Tongan is authored here.

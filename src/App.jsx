@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate, useParams } from 'react-router-dom'
 import { useThemeEffect } from './lib/use-theme'
-import { ChapterProvider } from './contexts/ChapterContext'
+import { ChapterProvider } from './contexts/ChapterProvider'
 import Layout from './components/Layout'
 import Landing from './pages/Landing'
 import Offer from './pages/Offer'

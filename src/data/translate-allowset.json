@@ -6,31 +6,31 @@
   "schema_version": 1,
   "generated_from": {
     "spec/Translation-Walkthrough-Method.md": {
-      "sha256": "5c0df863c5ce8760e93ad061dd08d37c807f6e9f78b0d1cc877c26553f647ae7",
-      "harvest_sha256": "d0fdb4403cd91d589c994d4560916b97bc873c2ff3d9eb64af25bd7714dfd67f",
-      "bytes": 18484,
-      "lines": 261,
+      "sha256": "08da2b85a160bec54043df416abb8fc486aa03f8250b74fbcfaa0d4f9a0dccc9",
+      "harvest_sha256": "fd0b3a35424a109177c6a7a4939199e7dcee41c1b81827280b916aeb3c993717",
+      "bytes": 20354,
+      "lines": 201,
       "drift": "hard"
     },
     "spec/Frame-Index.md": {
-      "sha256": "dc8b199d011e539e4ffe3886534468d5c11590e2a5ec820e3214dbcab344b81b",
-      "harvest_sha256": "b39568881706232e7cc1807c845b7c53d83a34d4443c3ed87128b4c0e2da5ec3",
-      "bytes": 45838,
-      "lines": 634,
+      "sha256": "be71864a991ce7948f140e17c1f8ddc7803680a04acccfc9eb922225efa244e9",
+      "harvest_sha256": "890975b736518646eff3b3a6cb80ac962cf113157148d337c388309753ff27af",
+      "bytes": 46831,
+      "lines": 653,
       "drift": "hard"
     },
     "spec/grammar-spec.md": {
-      "sha256": "5644e4bf82e5455b8d700ba5ff0bb39fd7dddb2631e2b8dd13a5ef13c9842aa6",
+      "sha256": "76767b0e2ae93cd698e0ddd9bf03b157c72bc6f505a4c3f12fa8ab835e1e9cbe",
       "harvest_sha256": "be117a8d15aea3c6515eeee8527536e4e4974cf853efc18715185991a3cd2178",
-      "bytes": 535949,
-      "lines": 9615,
+      "bytes": 542925,
+      "lines": 9631,
       "drift": "hard"
     },
     "book/Chapter-08.md": {
-      "sha256": "f583dad85ee92e1e661cc6f2b9bc8eb99e04e272956058a41268e62bccd731cf",
-      "harvest_sha256": "5a0b14ff721122aedd56f09ac0e7637ebfb654d6294fbba3a4d7e67f8e492091",
-      "bytes": 10254,
-      "lines": 269,
+      "sha256": "c920f25870cca0054e53bf1b6fcfbbfd05fff14c9774444d47d6c929eb41101d",
+      "harvest_sha256": "4cef8fe948833f4326d54a1108f9932e379c80584f3cfc3b7d84a2047b955047",
+      "bytes": 11049,
+      "lines": 270,
       "drift": "hard"
     },
     "source-materials/Possessive-Class-Master.md": {
@@ -41,10 +41,10 @@
       "drift": "hard"
     },
     "source-materials/Negation-Paradigm.md": {
-      "sha256": "7a5312fe4b2dc9dee696a69e5543cc6d00aaf16819887f6aebd704718d7a7cf5",
-      "harvest_sha256": "bc8c6ceaca5bdd2746581f8413582f2e4dddb349df0a6515ddc52e46fca63d08",
-      "bytes": 54569,
-      "lines": 636,
+      "sha256": "19fa2424237e497eff75d4d6b03109e2a6f40cb76487e05b57a40ad6e6ee489b",
+      "harvest_sha256": "27cd874d52bf505f19f46fb6dbd23fa613523866e1f86e9a57f5ec28a480e4cb",
+      "bytes": 55594,
+      "lines": 644,
       "drift": "hard"
     },
     "source-materials/Aspect-Tense-Matrix.md": {
@@ -55,31 +55,31 @@
       "drift": "hard"
     },
     "book/Chapter-22.md": {
-      "sha256": "a7803cab0310a468fad4a70d94c7c709c91d9e39cd4634f24b7ebd1abd828e83",
-      "harvest_sha256": "db56692c27e073ebe1cd3ef1ee36e057296c2d9c9d6d8729363d1d52ed3343fb",
-      "bytes": 15353,
-      "lines": 482,
+      "sha256": "461172cc156eee10f37d49763388dd1e8caa10e513ea8cdac08cb8fb5e5c6a67",
+      "harvest_sha256": "85ecf7ed269de5c41cd5fa7ef3239458ab5d610d832b926245ffe7f6792d5aa5",
+      "bytes": 17286,
+      "lines": 486,
       "drift": "hard"
     },
     "DECISIONS.md": {
-      "sha256": "7a3e9ef681d11298b22f521257559a154712201af828b901e33c47c520819f1e",
+      "sha256": "a96b181a08eeca6860cfac93d950e108df204a7c1e72c557884fcff772e46cea",
       "harvest_sha256": "40c54f40a08c5bf5606f1d5cdf5ab2915a356c4d84f00ecde6b7e323c8b9a8b6",
-      "bytes": 82375,
-      "lines": 119,
+      "bytes": 465333,
+      "lines": 2007,
       "drift": "hard"
     },
     "audits/Accent-Convention-Audit-Findings.md": {
-      "sha256": "8be864fdcea27e10531028c3ad61cb1577497e95899d1b76a1ac1322d1c79161",
+      "sha256": "1d44eb555be4db80a6379622a23665e26d6cb6c2a8ca24dd908da9b1fc9f785f",
       "harvest_sha256": "80e004a4c6d5a40f2fd3886adee2bef6d38215eeddb747453572ab39a83a1638",
-      "bytes": 29031,
+      "bytes": 29058,
       "lines": 329,
       "drift": "hard"
     },
     "Translation-Log.md": {
-      "sha256": "0f4c37e7d27f9bed584374fd7b1e180553105e72fc08295e4e3b705ace1c6f6d",
-      "harvest_sha256": "86ac884b5642849578b019876717cee5b91c273cef91e57651582c308b800211",
-      "bytes": 172568,
-      "lines": 2206,
+      "sha256": "7bf4be1e80d22b50ab5da979c4eafeb51d063363e0e081279e2cd3da73b5820d",
+      "harvest_sha256": "7bf4be1e80d22b50ab5da979c4eafeb51d063363e0e081279e2cd3da73b5820d",
+      "bytes": 6230,
+      "lines": 29,
       "drift": "warn"
     },
     "source-materials/EALD-Dictionary.json": {
@@ -90,17 +90,17 @@
       "drift": "warn"
     },
     "lea-faka-tonga-app/src/data/book-vocabulary.json": {
-      "sha256": "d718b7e88625ae0c60d0a7672caed7e87ce566b9e690d5305928d66ac2f7bd54",
+      "sha256": "53d3e932796cfd75468398d43c38b858d3793c92e62d444ff40706d505f3e188",
       "harvest_sha256": null,
-      "bytes": 158670,
+      "bytes": 160187,
       "lines": 7791,
       "drift": "warn"
     },
     "lea-faka-tonga-app/src/data/grammar-graph.json": {
-      "sha256": "c3b9508c640ed445f21e2127e875f2d195cf48be87aa8cafadcbf3931702fa1d",
+      "sha256": "c6558ca90889920233d77781207a1efa5c818408a392894fc7211cacdbbe0ffc",
       "harvest_sha256": null,
-      "bytes": 259826,
-      "lines": 2438,
+      "bytes": 259771,
+      "lines": 2437,
       "drift": "warn"
     }
   },
@@ -116,11 +116,11 @@
     "known_limitation": "Because step 2 folds the macron, a fabricated token differing from a real word ONLY by a macron (e.g. *mama* vs *māmā*) would pass this guard. That is a deliberate trade: false rejections of correct output are the more likely and more damaging failure, and the definitive accent is applied productively so it cannot be checked literally."
   },
   "counts": {
-    "total": 2083,
+    "total": 2080,
     "by_source": {
       "eald": 1805,
-      "book-vocabulary": 584,
-      "grammar-graph": 303,
+      "book-vocabulary": 583,
+      "grammar-graph": 302,
       "particles-and-paradigm": 70,
       "possessive-class-master": 206,
       "decisions-quoted-terms": 35,
@@ -130,10 +130,10 @@
   "source_notes": {
     "eald": "source-materials/EALD-Dictionary.json — 3171 headword entries (multi-word headwords also contribute each component word)",
     "book-vocabulary": "src/data/book-vocabulary.json — 649 entries",
-    "grammar-graph": "src/data/grammar-graph.json — 736 node word forms (plus emotional/definitive-accent variants)",
+    "grammar-graph": "src/data/grammar-graph.json — 735 node word forms (plus emotional/definitive-accent variants)",
     "particles-and-paradigm": "The closed particle inventory, harvested (never typed from memory) from Negation-Paradigm §A forms/examples/tables, the Frame-Index marker disambiguators, and Possessive-Class-Master §P.",
     "possessive-class-master": "The §I noun index, §S shifters, §X exceptions and §A/§O rule samples. Included because P6 requires an output's possessed head noun to BE in this table, and many of these Churchward-sourced nouns are not EALD headwords.",
-    "translation-log": "Every Tongan sentence in Translation-Log.md that survived the deep method including its Step 4.5 citation self-check. Kept as its own bucket so the composition of this guard stays visible: it whitelists what the project has already verified, not everything a model might produce."
+    "translation-log": "Only approved example sentences in Translation-Log.md that passed the citation check. Kept as its own bucket so the composition of this guard stays visible: it whitelists what the project has already verified, not everything a model might produce."
   },
   "tokens": [
     "a",
@@ -339,6 +339,7 @@
     "fakamavahe",
     "fakamavaheʻi",
     "fakamaʻa",
+    "fakamaʻamaʻa",
     "fakamaʻopoʻopo",
     "fakamaʻu",
     "fakamaʻumaʻu",
@@ -461,7 +462,6 @@
     "falelotu",
     "falemahaki",
     "faliki",
-    "fama",
     "famili",
     "fana",
     "fanafana",
@@ -515,6 +515,7 @@
     "feinga",
     "feitama",
     "feituʻu",
+    "feiʻumu",
     "fekau",
     "fekauʻaki",
     "fekauʻakiʻanga",
@@ -781,7 +782,6 @@
     "kae",
     "kaekehe",
     "kaeʻoua",
-    "kaeʻumaʻa",
     "kafu",
     "kahaʻu",
     "kai",
@@ -973,7 +973,6 @@
     "laipeli",
     "laise",
     "laiseni",
-    "laisi",
     "laka",
     "lakanga",
     "laki",
@@ -1073,7 +1072,6 @@
     "lotu",
     "lotuʻi",
     "loungutu",
-    "louulu",
     "louʻulu",
     "lova",
     "loʻimata",
@@ -1095,6 +1093,7 @@
     "mafana",
     "mafatua",
     "mafu",
+    "mafua",
     "maha",
     "mahae",
     "mahaki",
@@ -1193,13 +1192,12 @@
     "maʻa",
     "maʻaku",
     "maʻala",
-    "maʻamau",
+    "maʻamautolu",
     "maʻamaʻa",
-    "maʻamou",
+    "maʻamoutolu",
     "maʻana",
-    "maʻanau",
+    "maʻanautolu",
     "maʻasi",
-    "maʻatau",
     "maʻatautolu",
     "maʻau",
     "maʻokupu",
@@ -1762,7 +1760,6 @@
     "taʻe",
     "taʻeaʻu",
     "taʻefakalao",
-    "taʻefiemalie",
     "taʻehoa",
     "taʻelata",
     "taʻeloto",
@@ -2137,7 +2134,6 @@
     "ʻeva",
     "ʻi",
     "ʻia",
-    "ʻiai",
     "ʻiate",
     "ʻikai",
     "ʻikale",
@@ -2208,6 +2204,7 @@
     "ʻuluʻi",
     "ʻuluʻitohi",
     "ʻuma",
+    "ʻumaʻa",
     "ʻumosi",
     "ʻunaloto",
     "ʻuniveesi",
@@ -2219,5 +2216,6 @@
     "ʻuta",
     "ʻuto",
     "ʻuʻulu"
-  ]
+  ],
+  "content_sha256": "d2b21ff9b27f252b8841bbcda582b622eb2a26c33b9a857d69e1884ca2734e9c"
 }

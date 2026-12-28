@@ -28,7 +28,7 @@ export function slugify(text) {
     // Treat slashes, dots, em-/en-dashes, colons, and similar punctuation as
     // word breaks so "E/He" → "e-he" not "ehe". Apostrophes are still stripped
     // (handled above) so "ʻalu" → "alu" not "-alu-".
-    .replace(/[\/.:,;\u2014\u2013]/g, ' ')
+    .replace(/[/.:,;\u2014\u2013]/g, ' ')
     .replace(/[^a-z0-9\s-]/g, '')
     .replace(/\s+/g, '-')
     .replace(/-+/g, '-')
@@ -57,7 +57,6 @@ export default function remarkDrillAnchors({ chapterNum } = {}) {
     for (const entry of entries) {
       const matchIdx = h3Indices.findIndex(h => h.slug === entry.after)
       if (matchIdx === -1) {
-        // eslint-disable-next-line no-console
         console.warn(
           `[remark-drill-anchors] chapter ${chapterNum}: no H3 matched anchor "${entry.after}" for drill "${entry.drillId}"`
         )

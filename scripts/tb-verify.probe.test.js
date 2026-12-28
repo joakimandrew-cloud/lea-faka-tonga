@@ -95,40 +95,6 @@ function reachable(firstTongan, needle, { depth = 11, max = 30000 } = {}) {
   return false
 }
 
-// Directed greedy build: pick, in order, an item that advances toward each
-// wanted token (matching a word or an extension display). Returns the rendered
-// string, or null if it got stuck. Tries extensions (to open a slot) then words.
-function build(firstTongan, wants) {
-  const fwi = firstWord(firstTongan)
-  if (!fwi) return null
-  let s; try { s = pickFirstWord(createMultiWalker(53), fwi) } catch { return null }
-  for (const want of wants) {
-    let moved = false
-    for (let hop = 0; hop < 6 && !moved; hop++) {
-      const groups = expand(getPickerData(s).groups)
-      const w = want.toLowerCase()
-      let pick = null
-      // 1) exact word match
-      for (const g of groups) for (const it of g.items)
-        if (it.type === 'word' && it.word.tongan.toLowerCase() === w) { pick = it; break }
-      // 2) extension whose tab/label hints at the want
-      if (!pick) for (const g of groups) for (const it of g.items)
-        if (it.type === 'extension' && (g.label.toLowerCase().includes(w) || it.display.toLowerCase().includes(w))) { pick = it; break }
-      // 3) advance: prefer an extension that opens a slot, else the first word
-      //    (lets us pass through required slots like the pronoun before kai)
-      if (!pick) for (const g of groups) for (const it of g.items)
-        if (it.type === 'extension') { pick = it; break }
-      if (!pick) for (const g of groups) for (const it of g.items)
-        if (it.type === 'word') { pick = it; break }
-      if (!pick) return rend(s)
-      let next; try { next = confirm(s, pick) } catch { return rend(s) }
-      s = next
-      if (rend(s).toLowerCase().includes(w)) moved = true
-    }
-  }
-  return rend(s)
-}
-
 describe('P0 fixes — nonsense blocklist is unreachable', () => {
   it('B1: no triple modifier on the negation path', () => {
     expect(reachable('Naʻe', 'lelei lelei lelei', { depth: 8, max: 6000 })).toBe(false)

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useEffectEvent } from 'react'
 import { useChapter } from '../contexts/ChapterContext'
 import {
   getNode,
@@ -25,6 +25,26 @@ function isTerminatorEdgeId(nodeId) {
   return nodeId === 'FINISH_STATEMENT' || nodeId === 'FINISH_QUESTION'
 }
 
+// Compute next state from the last step in a step array.
+function computeNextState(fromSteps, ep, chapter) {
+  if (!ep) return { nodeId: null, phase: 'resolving' }
+  if (fromSteps.length === 0) {
+    return { nodeId: ep.start_node || ep.startNodeId, phase: 'selecting' }
+  }
+  const lastStep = fromSteps[fromSteps.length - 1]
+  const edges = getAvailableEdges(lastStep.nodeId, chapter, fromSteps)
+  const nonFinishEdges = edges.filter(e => !isTerminatorEdgeId(e.node))
+  const requiredEdges = nonFinishEdges.filter(e => e.required)
+
+  if (requiredEdges.length === 1) {
+    return { nodeId: requiredEdges[0].node, phase: 'selecting' }
+  } else if (nonFinishEdges.length === 0 && edges.some(e => isTerminatorEdgeId(e.node))) {
+    return { nodeId: null, phase: 'punctuation' }
+  } else {
+    return { nodeId: null, phase: 'branching' }
+  }
+}
+
 export default function DynamicBuilder({
   entryPoint,
   freeMode = false,
@@ -43,48 +63,43 @@ export default function DynamicBuilder({
 
   // steps: [{nodeId, word: {tongan, english, tags, ...}}, ...]
   const [steps, setSteps] = useState(seedSteps.length > 0 ? [...seedSteps] : [])
-  const [currentNodeId, setCurrentNodeId] = useState(null)
+  const [initialRoute] = useState(() => unresolvedMode && initialCandidates
+    ? { nodeId: null, phase: 'resolving' }
+    : computeNextState(seedSteps, entryPoint, chapter))
+  const [currentNodeId, setCurrentNodeId] = useState(initialRoute.nodeId)
   // phases: 'resolving', 'selecting', 'branching', 'punctuation', 'finished'
-  const [phase, setPhase] = useState(unresolvedMode ? 'resolving' : 'selecting')
+  const [phase, setPhase] = useState(initialRoute.phase)
   const [isQuestion, setIsQuestion] = useState(false)
 
   // Deferred routing state
   const [candidates, setCandidates] = useState(initialCandidates || null)
   const [resolvedEntryPoint, setResolvedEntryPoint] = useState(entryPoint)
 
-  // Compute next state from the last step in a step array
-  const computeNextState = (fromSteps) => {
-    const ep = resolvedEntryPoint || entryPoint
-    if (!ep) return { nodeId: null, phase: 'resolving' }
-    if (fromSteps.length === 0) {
-      return { nodeId: ep.start_node || ep.startNodeId, phase: 'selecting' }
-    }
-    const lastStep = fromSteps[fromSteps.length - 1]
-    const edges = getAvailableEdges(lastStep.nodeId, chapter, fromSteps)
-    const nonFinishEdges = edges.filter(e => !isTerminatorEdgeId(e.node))
-    const requiredEdges = nonFinishEdges.filter(e => e.required)
-
-    if (requiredEdges.length === 1) {
-      return { nodeId: requiredEdges[0].node, phase: 'selecting' }
-    } else if (nonFinishEdges.length === 0 && edges.some(e => isTerminatorEdgeId(e.node))) {
-      return { nodeId: null, phase: 'punctuation' }
-    } else {
-      return { nodeId: null, phase: 'branching' }
-    }
-  }
-
-  // Initialize: figure out starting state from seed steps
-  useEffect(() => {
+  // Preserve the original routing-reset boundary without rendering stale routing
+  // and then correcting it in an effect. Existing sentence and punctuation state
+  // are retained; these inputs only reinitialize the route.
+  const [routeInputs, setRouteInputs] = useState(() => ({
+    entryPointId: entryPoint?.id,
+    initialWord: initialStep?.word?.tongan,
+    initialStepsLength: initialSteps?.length,
+  }))
+  if (routeInputs.entryPointId !== entryPoint?.id ||
+      routeInputs.initialWord !== initialStep?.word?.tongan ||
+      routeInputs.initialStepsLength !== initialSteps?.length) {
+    setRouteInputs({
+      entryPointId: entryPoint?.id,
+      initialWord: initialStep?.word?.tongan,
+      initialStepsLength: initialSteps?.length,
+    })
     if (unresolvedMode && initialCandidates) {
-      // Start in resolving phase — candidates drive the flow
       setPhase('resolving')
       setCandidates(initialCandidates)
-      return
+    } else {
+      const next = computeNextState(seedSteps, resolvedEntryPoint || entryPoint, chapter)
+      setCurrentNodeId(next.nodeId)
+      setPhase(next.phase)
     }
-    const { nodeId, phase: newPhase } = computeNextState(seedSteps)
-    setCurrentNodeId(nodeId)
-    setPhase(newPhase)
-  }, [entryPoint?.id, initialStep?.word?.tongan, initialSteps?.length])
+  }
 
   const currentNode = currentNodeId ? getNode(currentNodeId) : null
   const availableWords = currentNodeId
@@ -95,27 +110,6 @@ export default function DynamicBuilder({
   const unifiedData = (phase === 'resolving' && candidates)
     ? getUnifiedNextWords(candidates, chapter)
     : null
-
-  // Auto-advance through fixed nodes (nodes with exactly one available word)
-  useEffect(() => {
-    if (phase === 'selecting' && availableWords.length === 1) {
-      handleSelectWord(availableWords[0])
-    }
-  }, [currentNodeId, phase])
-
-  // Auto-advance in resolving phase when only one word available
-  useEffect(() => {
-    if (phase === 'resolving' && unifiedData && unifiedData.words.length === 1) {
-      handleResolvingSelect(unifiedData.words[0])
-    }
-  }, [phase, unifiedData?.words?.length])
-
-  // Auto-advance punctuation when forceQuestion is set
-  useEffect(() => {
-    if (phase === 'punctuation' && forceQuestion) {
-      handlePunctuation(true)
-    }
-  }, [phase, forceQuestion])
 
   const lastNodeId = steps.length > 0 ? steps[steps.length - 1].nodeId : null
   const branchingEdges = lastNodeId ? getBranchingOptions(lastNodeId, chapter, steps) : []
@@ -193,6 +187,35 @@ export default function DynamicBuilder({
     setPhase('finished')
   }
 
+  // Automatic selections read the latest sentence snapshot, but retain the
+  // existing transition triggers so unrelated renders cannot select twice.
+  const advanceFixedNode = useEffectEvent(() => {
+    if (phase === 'selecting' && availableWords.length === 1) {
+      handleSelectWord(availableWords[0])
+    }
+  })
+  useEffect(() => {
+    advanceFixedNode()
+  }, [currentNodeId, phase])
+
+  const advanceResolvedWord = useEffectEvent(() => {
+    if (phase === 'resolving' && unifiedData && unifiedData.words.length === 1) {
+      handleResolvingSelect(unifiedData.words[0])
+    }
+  })
+  useEffect(() => {
+    advanceResolvedWord()
+  }, [phase, unifiedData?.words?.length])
+
+  const finishForcedQuestion = useEffectEvent(() => {
+    if (phase === 'punctuation' && forceQuestion) {
+      handlePunctuation(true)
+    }
+  })
+  useEffect(() => {
+    finishForcedQuestion()
+  }, [phase, forceQuestion])
+
   const handleUndo = () => {
     if (steps.length === 0) return
 
@@ -224,7 +247,7 @@ export default function DynamicBuilder({
         setResolvedEntryPoint(null)
         setPhase('resolving')
       } else {
-        const { nodeId, phase: newPhase } = computeNextState(resetTo)
+        const { nodeId, phase: newPhase } = computeNextState(resetTo, resolvedEntryPoint || entryPoint, chapter)
         setCurrentNodeId(nodeId)
         setPhase(newPhase)
       }
@@ -246,7 +269,7 @@ export default function DynamicBuilder({
 
     if (seedSteps.length > 0) {
       setSteps([...seedSteps])
-      const { nodeId, phase: newPhase } = computeNextState(seedSteps)
+      const { nodeId, phase: newPhase } = computeNextState(seedSteps, resolvedEntryPoint || entryPoint, chapter)
       setCurrentNodeId(nodeId)
       setPhase(newPhase)
     } else {

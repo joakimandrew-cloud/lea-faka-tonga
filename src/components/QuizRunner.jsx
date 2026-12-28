@@ -45,19 +45,17 @@ function renderInline(text) {
 }
 
 export default function QuizRunner({ quiz, chapter }) {
+  // Give a new chapter its own attempt before the score effect can run.
+  return <QuizAttempt key={quiz.chapter} quiz={quiz} chapter={chapter} />
+}
+
+function QuizAttempt({ quiz, chapter }) {
   const { questions } = quiz
 
   const [currentIndex, setCurrentIndex] = useState(0)
   const [selections, setSelections] = useState({})
   const [score, setScore] = useState(0)
   const [finished, setFinished] = useState(false)
-
-  useEffect(() => {
-    setCurrentIndex(0)
-    setSelections({})
-    setScore(0)
-    setFinished(false)
-  }, [quiz.chapter])
 
   // UX-11: the finish screen is the moment the run is over, so that is where
   // the score is kept. Best only, so a worse second attempt never erases a

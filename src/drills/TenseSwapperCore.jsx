@@ -10,7 +10,7 @@
  * see the toggle since they haven't met negation yet.
  */
 
-import { useState, useMemo, useEffect } from 'react'
+import { useState, useMemo } from 'react'
 
 const TENSES = [
   { id: 'present', english_label: 'Present' },
@@ -144,15 +144,11 @@ export default function TenseSwapperCore({ chapterNum }) {
   const [tenseId, setTenseId] = useState('past')
   const [polarity, setPolarity] = useState('affirmative')
 
-  // Force affirmative if a chapter <9 user somehow lands on negative.
-  useEffect(() => {
-    if (!allowNegative && polarity !== 'affirmative') setPolarity('affirmative')
-  }, [allowNegative, polarity])
-
-  // Clamp exampleIdx if filter shrinks the list.
-  useEffect(() => {
-    if (exampleIdx >= examples.length) setExampleIdx(0)
-  }, [examples.length, exampleIdx])
+  // A lesson change may remove a choice. Keep the tense and any choices
+  // that still exist, and reset the others before showing the new lesson.
+  if (!examples.length) return null
+  if (!allowNegative && polarity !== 'affirmative') setPolarity('affirmative')
+  if (exampleIdx >= examples.length) setExampleIdx(0)
 
   const example = examples[exampleIdx] || examples[0]
   const particle = example.perTense[polarity][tenseId]
