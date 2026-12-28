@@ -93,7 +93,7 @@ export const F5_2 = {
         [['oua', 0], ['te', 0], ['pron', 1], ['verb', 0]],
       ],
       beats: [{ kind: 'add', tile: ['oua', 'te'], roll: 'pron', to: 1 }],
-      alt: ['*Mou ō!* Go! (group of three or more) *ʻOua te mou ō!* Don\'t go! (all) For a group, the pronoun is *mou*.'],
+      alt: ['*Mou ō!* Go! (group of three or more) *ʻOua te mou ō!* Don\'t go! (group of three or more) For a group, the pronoun is *mou*.'],
     },
   ],
 }

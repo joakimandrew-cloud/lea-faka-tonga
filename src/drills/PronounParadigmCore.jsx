@@ -31,15 +31,15 @@ const OPTIONS = [
 ]
 
 const PROMPTS = [
-  { tongan: 'Naʻa ___ kai.',  english: 'I ate (past).',                    answer: 'ku',  why: 'First person singular after the PAST marker naʻa is ku: Naʻá ku kai.' },
+  { tongan: 'Naʻá ___ kai.',  english: 'I ate (past).',                    answer: 'ku',  why: 'First person singular after the PAST marker naʻa is ku: Naʻá ku kai.' },
   { tongan: 'ʻOku ___ kai.',  english: 'I eat (present).',                 answer: 'ou',  why: 'First person singular after the PRESENT marker ʻoku is ou: ʻOku ou kai.' },
-  { tongan: 'Kuo ___ kai.',   english: 'I have eaten (perfect).',          answer: 'u',   why: 'First person singular after kuo (and after te) is the bare u: Kuó u kai.' },
-  { tongan: 'Naʻa ___ kai.',  english: 'You (one person) ate.',           answer: 'ke',  why: 'Second person singular is ke.' },
-  { tongan: 'Naʻa ___ kai.',  english: 'He / she ate.',                    answer: 'ne',  why: 'ne covers he, she and it: Tongan does not mark gender.' },
-  { tongan: 'Naʻa ___ kai.',  english: 'We two ate: including you.',      answer: 'ta',  why: 'Dual inclusive (you and I, just the two of us) is ta.' },
-  { tongan: 'Naʻa ___ kai.',  english: 'We two ate: not you.',            answer: 'ma',  why: 'Dual exclusive (someone and I, but not you) is ma.' },
-  { tongan: 'Naʻa ___ kai.',  english: 'You two ate.',                      answer: 'mo',  why: 'Dual "you two" is mo.' },
-  { tongan: 'Naʻa ___ kai.',  english: 'They two ate.',                     answer: 'na',  why: 'Dual "they two" is na.' },
+  { tongan: 'Kuó ___ kai.',   english: 'I have eaten (perfect).',          answer: 'u',   why: 'First person singular after kuo (and after te) is the bare u: Kuó u kai.' },
+  { tongan: 'Naʻá ___ kai.',  english: 'You (one person) ate.',           answer: 'ke',  why: 'Second person singular is ke.' },
+  { tongan: 'Naʻá ___ kai.',  english: 'He / she ate.',                    answer: 'ne',  why: 'ne covers he, she and it: Tongan does not mark gender.' },
+  { tongan: 'Naʻá ___ kai.',  english: 'We two ate: including you.',      answer: 'ta',  why: 'Dual inclusive (you and I, just the two of us) is ta.' },
+  { tongan: 'Naʻá ___ kai.',  english: 'We two ate: not you.',            answer: 'ma',  why: 'Dual exclusive (someone and I, but not you) is ma.' },
+  { tongan: 'Naʻá ___ kai.',  english: 'You two ate.',                      answer: 'mo',  why: 'Dual "you two" is mo.' },
+  { tongan: 'Naʻá ___ kai.',  english: 'They two ate.',                     answer: 'na',  why: 'Dual "they two" is na.' },
   { tongan: 'Naʻa ___ kai.',  english: 'We (3+) ate: including you.',     answer: 'tau', why: 'Plural inclusive (all of us, you included) is tau.' },
   { tongan: 'Naʻa ___ kai.',  english: 'We (3+) ate: not you.',           answer: 'mau', why: 'Plural exclusive (us, but not you) is mau.' },
   { tongan: 'Naʻa ___ kai.',  english: 'You all (3+) ate.',                answer: 'mou', why: 'Plural "you all" is mou.' },

@@ -206,7 +206,7 @@ export const F15_5 = {
   id: '15.5',
   kind: 'row',
   types: ['move'],
-  title: 'The question word slots in',
+  title: 'Where *fē* usually goes with a noun subject',
   after: { section: 'questions-with-noun-subjects', block: b => b.type === 'p' && b.text.startsWith('In statements, the noun subject usually follows') },
   scenes: [
     questionScene('ana', 'ʻOku', 'nofo', 'ʻa ʻAna', 'ʻi ʻapi', 'ʻi fē', 'ʻOku nofo ʻa ʻAna ʻi ʻapi.', 'ʻAna lives at home.', 'ʻOku nofo ʻi fē ʻa ʻAna?', 'Where does ʻAna live?'),
@@ -237,7 +237,7 @@ function questionScene(key, tense, verb, subj, place, ask, sayA, enA, sayB, enB)
     ],
     alt: [
       `*${sayA}* ${enA} becomes *${sayB}* ${enB}`,
-      'The question word slots in between the verb and the noun subject, pushing the subject to the end.',
+      'In these *fē* questions, the question word usually goes between the verb and the noun subject.',
     ],
   }
 }

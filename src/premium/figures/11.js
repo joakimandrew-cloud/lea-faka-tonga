@@ -7,12 +7,12 @@
 
 const face = (text, role, label) => ({ text, role, ...(label === undefined ? {} : { label }) })
 
-/** "The question sits where the answer goes": the book's question and answer, one slot apart. */
+/** A question and answer with pronoun subjects, as in Lesson 11. */
 export const F11_1 = {
   id: '11.1',
   kind: 'row',
   types: ['swap'],
-  title: 'The question sits where the answer goes',
+  title: 'With a pronoun subject, the question word sits where the answer goes',
   after: { section: 'location-questions-i-fe-ki-fe-mei-fe', block: b => b.type === 'table' },
   scenes: [
     {
@@ -36,7 +36,7 @@ export const F11_1 = {
       beats: [{ kind: 'swap', tile: ['pron', 'where'], to: 1 }],
       alt: [
         '*Naʻá ke haʻu mei fē?* Where did you come from?',
-        '*Naʻá ku haʻu mei Fisi.* I came from Fiji. The question sits where the answer goes: *mei fē* (where from) becomes *mei Fisi*.',
+        '*Naʻá ku haʻu mei Fisi.* I came from Fiji. Here the subjects are pronouns. The answer *mei Fisi* takes the place of *mei fē* (where from).',
       ],
     },
   ],

@@ -2,8 +2,8 @@
  * ModifierOrderCore — Ch 3 drill.
  *
  * Ch 3 introduces three positional moves: postposed modifiers (lelei /
- * lahi / mālohi after the verb), the intensifier ʻaupito (always last
- * among modifiers), the limiter pē (postposed), and the rare PRE-verb
+ * lahi / mālohi after the verb), the intensifier ʻaupito (after the
+ * other modifiers in this lesson), the limiter pē (postposed), and the rare PRE-verb
  * modifier faʻa (between pronoun and verb).
  *
  * The drill shows a sentence with the TM + pronoun fixed and the
@@ -15,7 +15,7 @@
  * Anchored at Ch 3 only. Vocab kept inside Ch 1-3.
  */
 
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import DeckComplete from './DeckComplete'
 import AnswerFeedback from '../components/AnswerFeedback.jsx'
 
@@ -54,7 +54,7 @@ const PHRASES = [
       { id: 'aupito',  tongan: 'ʻaupito', role: 'intensifier', gloss: 'very' },
     ],
     correct_order: ['helaia', 'aupito'],
-    why: 'helaʻia is an adjective in the verb slot; ʻaupito intensifies it. ʻaupito always sits last.',
+    why: 'Here ʻaupito follows helaʻia and makes its meaning stronger. A time word can still come after ʻaupito.',
   },
   {
     id: 'extremely-happy',
@@ -67,7 +67,7 @@ const PHRASES = [
       { id: 'aupito', tongan: 'ʻaupito', role: 'intensifier', gloss: 'very' },
     ],
     correct_order: ['fiefia', 'lahi', 'aupito'],
-    why: 'Three slots, in order: verb/adj + modifier + ʻaupito. ʻaupito always last; lahi ʻaupito together means "very much / extremely".',
+    why: 'Here ʻaupito comes after lahi. Together, lahi ʻaupito means “very much” or “extremely”. A time word can still follow.',
   },
   {
     id: 'often-sing',
@@ -142,23 +142,21 @@ export default function ModifierOrderCore() {
   const current = deck[idx]
   const slotCount = current.tiles.length
 
-  useEffect(() => {
+  const handleTileClick = (i) => {
     if (answered !== null) return
-    if (selected.length !== slotCount) return
-    const ordered = selected.map(i => pool[i].id)
-    const isCorrect = ordered.every((id, i) => id === current.correct_order[i])
+    if (selected.includes(i)) {
+      setSelected(selected.filter(x => x !== i))
+      return
+    }
+
+    const next = [...selected, i]
+    setSelected(next)
+    if (next.length !== slotCount) return
+
+    const isCorrect = next.every((tile, index) => pool[tile].id === current.correct_order[index])
     setAnswered(isCorrect ? 'correct' : 'wrong')
     setScore(s => ({ right: s.right + (isCorrect ? 1 : 0), total: s.total + 1 }))
     setStreak(s => isCorrect ? s + 1 : 0)
-  }, [selected, pool, slotCount, answered, current.correct_order])
-
-  const handleTileClick = (i) => {
-    if (answered !== null) return
-    setSelected(prev => {
-      if (prev.includes(i)) return prev.filter(x => x !== i)
-      if (prev.length >= slotCount) return prev
-      return [...prev, i]
-    })
   }
 
   const handleNext = () => {

@@ -1,8 +1,8 @@
 /**
  * QuestionAnswerMatchCore — Ch 11.
  *
- * Question words sit where the answer goes, so a natural answer echoes the
- * slot the question word filled: mei fē? → mei Tonga, 'anefē? → 'aneafi,
+ * In sentences with a pronoun, question words sit where the answer goes.
+ * For example, mei fē? → mei Tonga, 'anefē? → 'aneafi,
  * he fihá? → he fitú, 'i fē? → 'i fale mohe, ki fē? → ki kolo. The drill is
  * a click-to-pair matcher: click a question card, then its answer partner.
  * Right pair → both lock green. Wrong pair → quick terracotta flash, both
@@ -182,7 +182,7 @@ export default function QuestionAnswerMatchCore() {
       {allPaired && (
         <div className="pcs-reveal">
           <div className="pcs-verdict">
-            <span className="pcs-right">All paired.</span> A question word sits where the answer goes, so the answer echoes that slot.
+            <span className="pcs-right">All paired.</span> In sentences with a pronoun, the question word sits where the answer goes.
           </div>
           <div className="pcs-why">
             <div className="pcs-why-label">Why each pair fits</div>

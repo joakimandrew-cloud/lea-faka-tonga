@@ -41,7 +41,7 @@ export default {
         'person doing the action. English puts the subject first and the verb second, and in ' +
         'this pattern Tongan puts the verb before the noun that does it. Two other shapes sit ' +
         'alongside it, and both turn up further down: a pronoun subject moves in front of the ' +
-        'verb, and a *ko* sentence has no verb at all.'
+        'verb. When a *ko* sentence tells you what something is, it has no verb.'
     },
     {
       k: 'ex',
@@ -294,9 +294,9 @@ export default {
       k: 'p',
       text:
         'Compare *\'Oku nofo \'a \'Ana \'i \'api* (\'Ana lives at home) with *\'Oku nofo \'i fē ' +
-        '\'a \'Ana?* (Where does \'Ana live?). The question word has taken the slot the answer ' +
-        'would occupy, between the verb and the noun subject, which pushes the subject to the ' +
-        'end.',
+        '\'a \'Ana?* (Where does \'Ana live?). In the statement, *\'Ana* comes before the place. ' +
+        'In a *fē* question like this one, the question word usually goes between the verb ' +
+        'and the noun subject.',
     },
     {
       k: 'ex',
@@ -309,8 +309,8 @@ export default {
       k: 'p',
       text:
         'Tongan adds no helper verb to ask a question, and does not swap the subject and verb ' +
-        'the way English does with "does" and "did". The question word stands where the answer ' +
-        'would have stood.',
+        'the way English does with "does" and "did". With a pronoun subject, the question ' +
+        'word sits where the answer would go.',
     },
 
     { k: 'h2', text: 'Sentences with no subject, and sentences with no verb' },

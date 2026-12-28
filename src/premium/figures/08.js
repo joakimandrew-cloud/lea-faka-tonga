@@ -32,21 +32,21 @@ export const F8_1 = {
   after: { section: 'the-definite-article-e-and-he', block: b => b.type === 'p' && b.text.startsWith('The full rule') },
   lanes: [
     { label: 'After *ʻi*, *ki*, *mei*', forms: ['he'] },
-    { label: 'Elsewhere, except after *ʻe* (Lesson 19)', forms: ['e', 'ʻa e'] },
+    { label: 'Elsewhere, except after *ʻe* (Lesson 19)', forms: ['e'] },
   ],
   scenes: [
     {
       key: 'ki-kai',
       cases: [
         theCase(0, [tp('Té u'), verb('ʻalu')], prep('ki'), 'he', 'fale', 'Té u ʻalu ki he fale.', 'I will go to the house.'),
-        theCase(1, [tp('Naʻá ke')], verb('kai'), 'ʻa e', 'mā', 'Naʻá ke kai ʻa e mā?', 'Did you eat the bread?'),
+        theCase(1, [tp('Naʻá ke'), verb('kai')], face('ʻa', 'quiet', 'focus marker'), 'e', 'mā', 'Naʻá ke kai ʻa e mā?', 'Did you eat the bread?'),
       ],
     },
     {
       key: 'i-fiemau',
       cases: [
         theCase(0, [tp('Naʻá ku'), verb('nofo')], prep('ʻi'), 'he', 'fale kai', 'Naʻá ku nofo ʻi he fale kai.', 'I stayed in the cafeteria.'),
-        theCase(1, [tp('ʻOku ou')], verb('fiemaʻu'), 'ʻa e', 'talo', 'ʻOku ou fiemaʻu ʻa e talo.', 'I want the taro.'),
+        theCase(1, [tp('ʻOku ou'), verb('fiemaʻu')], face('ʻa', 'quiet', 'focus marker'), 'e', 'talo', 'ʻOku ou fiemaʻu ʻa e talo.', 'I want the taro.'),
       ],
     },
     {
@@ -59,11 +59,11 @@ export const F8_1 = {
   alt: [
     'The form depends on which word comes directly before the article.',
     'After *ʻi*, *ki*, *mei*, use *he*: *Té u ʻalu ki he fale.* I will go to the house. *Naʻá ku nofo ʻi he fale kai.* I stayed in the cafeteria. *Naʻa mau haʻu mei he kolo.* We came from the town.',
-    'Elsewhere, except after *ʻe* (Lesson 19), *ʻa e*: *Naʻá ke kai ʻa e mā?* Did you eat the bread? *ʻOku ou fiemaʻu ʻa e talo.* I want the taro.',
+    'Elsewhere, except after *ʻe* (Lesson 19), use *e*. In these examples the focus marker *ʻa* comes before the article *e*. *Naʻá ke kai ʻa e mā?* Did you eat the bread? *ʻOku ou fiemaʻu ʻa e talo.* I want the taro.',
   ],
 }
 
-/** The book's full contrast: verb and speaker hold still, ha arrives, then ʻa e takes its place; only the article changes (book line: 'Oku ou fiema'u 'a e talo). */
+/** The book's full contrast: verb and speaker hold still, ha arrives, then the focus marker ʻa and article e take its place (book line: 'Oku ou fiema'u 'a e talo). */
 export const F8_2 = {
   id: '8.2',
   kind: 'row',
@@ -73,7 +73,7 @@ export const F8_2 = {
   chips: [
     { state: 0, to: 'talo', en: 'Bare noun' },
     { state: 1, to: 'ha talo', en: 'Indefinite article' },
-    { state: 2, to: 'ʻa e talo', en: 'Definite article' },
+    { state: 2, to: 'ʻa e talo', en: 'focus marker ʻa + article e' },
   ],
   scenes: [
     {
@@ -104,7 +104,7 @@ export const F8_2 = {
       alt: [
         'Bare noun: *ʻOku ou fiemaʻu talo.* I want taro.',
         'Indefinite article: *ʻOku ou fiemaʻu ha talo.* I want some taro.',
-        'Definite article: *ʻOku ou fiemaʻu ʻa e talo.* I want the taro.',
+        'The focus marker *ʻa* and the definite article *e* give *ʻOku ou fiemaʻu ʻa e talo.* I want the taro.',
       ],
     },
   ],

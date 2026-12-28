@@ -25,7 +25,7 @@ const PROMPTS = [
   { tongan: 'Ko e fale lotu eni ʻoku mau lotu ___.',           english: 'This is the church we pray in.',                answer: 'ai',     why: 'Location ʻi → bare ai. "ʻoku mau lotu ʻi he fale lotú".' },
   { tongan: 'Ko e motu ia naʻá ku haʻu ___.',                  english: 'That is the island I came from.',                answer: 'mei-ai', why: 'Origin (mei) → mei ai.' },
   { tongan: 'Ko e meʻa ia naʻá ku fakakaukau ___.',            english: 'That is the thing I thought about.',             answer: 'ki-ai',  why: 'fakakaukau takes ki for its target → ki ai in the back-reference.' },
-  { options: OPTIONS, tongan: 'Ko e maketí eni ʻoku faʻa nofo ___ ʻa Mele.',     english: 'This is the market that Mele often stays at.',   answer: 'ai',     why: 'Location ʻi (faʻa nofo ʻi he maketí) → bare ai.' },
+  { options: OPTIONS, tongan: 'Ko e māketí eni ʻoku faʻa nofo ___ ʻa Mele.',     english: 'This is the market that Mele often stays at.',   answer: 'ai',     why: 'Location ʻi (faʻa nofo ʻi he māketí) → bare ai.' },
 ]
 
 export default function RelativeAiPickerCore() {

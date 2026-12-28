@@ -66,7 +66,7 @@ const PROMPTS = [
     why: 'hili ia = "after that." ia is a pronoun, not a definite common noun, so it takes no focus marker ʻa.',
   },
   {
-    tongan: '___ ʻenau folaú mo ʻene hakō.',
+    tongan: '___ ʻenau folaú mo ʻene hakó.',
     english: 'Ever since they sailed, it has been windy.',
     answer: 'talu',
     why: 'talu = "ever since," linking onto the possessive verbal noun ʻenau folaú, with the result introduced by mo. The wind has continued since the sailing.',

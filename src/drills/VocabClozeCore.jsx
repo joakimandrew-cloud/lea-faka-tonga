@@ -30,14 +30,14 @@ const OPTIONS = [
 ]
 
 const PROMPTS = [
-  { tongan: 'Naʻa ku ___ ʻa e mā.',          english: '(ate) the bread',           answer: 'kai',   why: 'kai = eat. Naʻa ku kai ʻa e mā = "I ate the bread".' },
-  { tongan: 'Naʻa ku ___ ʻa e vai.',         english: '(drank) the water',         answer: 'inu',   why: 'inu = drink. Naʻa ku inu ʻa e vai = "I drank the water".' },
-  { tongan: 'Naʻa ku ___ ki kolo.',          english: '(went) to town',            answer: 'alu',   why: 'ʻalu = go. Naʻa ku ʻalu ki kolo = "I went to town".' },
+  { tongan: 'Naʻá ku ___ ʻa e mā.',          english: '(ate) the bread',           answer: 'kai',   why: 'kai = eat. Naʻá ku kai ʻa e mā = "I ate the bread".' },
+  { tongan: 'Naʻá ku ___ ʻa e vai.',         english: '(drank) the water',         answer: 'inu',   why: 'inu = drink. Naʻá ku inu ʻa e vai = "I drank the water".' },
+  { tongan: 'Naʻá ku ___ ki kolo.',          english: '(went) to town',            answer: 'alu',   why: 'ʻalu = go. Naʻá ku ʻalu ki kolo = "I went to town".' },
   { tongan: 'ʻOkú ne ___ ʻa e tohi.',        english: '(reads) the book',          answer: 'lau',   why: 'lau = read. ʻOkú ne lau ʻa e tohi = "he reads the book".' },
   { tongan: 'Naʻa nau ___ ʻi he fale lotu.', english: '(sang) in the church',      answer: 'hiva',  why: 'hiva = sing (it also means "nine"; context decides). Naʻa nau hiva = "they sang".' },
   { tongan: 'ʻOku ou ___.',                  english: 'I am (sleeping)',           answer: 'mohe',  why: 'mohe = sleep. ʻOku ou mohe = "I am sleeping".' },
   { tongan: 'ʻOku mau ___ mālohi.',          english: 'we (work) hard',            answer: 'ngaue', why: 'ngāue = work. ʻOku mau ngāue mālohi = "we work hard".' },
-  { tongan: 'Naʻa ku ___ ki he tahi.',       english: '(looked) at the sea',       answer: 'sio',   why: 'sio = look/see. Naʻa ku sio ki he tahi = "I looked at the sea".' },
+  { tongan: 'Naʻá ku ___ ki he tahi.',       english: '(looked) at the sea',       answer: 'sio',   why: 'sio = look/see. Naʻá ku sio ki he tahi = "I looked at the sea".' },
 ]
 
 export default function VocabClozeCore() {

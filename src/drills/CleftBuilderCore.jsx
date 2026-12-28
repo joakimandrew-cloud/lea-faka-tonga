@@ -28,7 +28,7 @@
  * omit `standard` (it would already contain "naʻá ku" and give the game away).
  */
 
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import DeckComplete from './DeckComplete'
 
 const KO = { id: 'ko', tongan: 'Ko', gloss: 'focus opener', role: 'cleft marker' }
@@ -69,19 +69,19 @@ const PHRASES = [
   },
   {
     id: 'ana-mat',
-    standard: 'Naʻe ʻave ʻe Ana ʻa e falá.',
-    english: 'It was Ana who carried the mat.',
+    standard: 'Naʻe ʻave ʻe ʻAna ʻa e falá.',
+    english: 'It was ʻAna who carried the mat.',
     fixed_suffix: 'ʻave ʻa e falá',
     tiles: [
       KO,
-      { id: 'subj', tongan: 'Ana',  gloss: 'the doer', role: 'subject' },
+      { id: 'subj', tongan: 'ʻAna',  gloss: 'the doer', role: 'subject' },
       { id: 'tm',   tongan: 'naʻá', gloss: 'past tense', role: 'tense marker' },
       { id: 'pron', tongan: 'ne',   gloss: 'he / she',   role: 'resumptive' },
       { id: 'tm-bad',   tongan: 'naʻe', gloss: 'past tense' },
       { id: 'pron-bad', tongan: 'ke',   gloss: 'you' },
     ],
     correct_order: ['ko', 'subj', 'tm', 'pron'],
-    why: 'The resumptive matches Ana (she) → ne, not ke (you). The marker takes the accent before ne: naʻá ne.',
+    why: 'The resumptive matches ʻAna (she) → ne, not ke (you). The marker takes the accent before ne: naʻá ne.',
   },
   {
     id: 'tevita-letter',
@@ -254,23 +254,21 @@ export default function CleftBuilderCore() {
   const current = deck[idx]
   const slotCount = current.correct_order.length
 
-  useEffect(() => {
+  const handleTileClick = (i) => {
     if (answered !== null) return
-    if (selected.length !== slotCount) return
-    const ordered = selected.map(i => pool[i].id)
-    const isCorrect = ordered.every((id, i) => id === current.correct_order[i])
+    if (selected.includes(i)) {
+      setSelected(selected.filter(x => x !== i))
+      return
+    }
+
+    const next = [...selected, i]
+    setSelected(next)
+    if (next.length !== slotCount) return
+
+    const isCorrect = next.every((tile, index) => pool[tile].id === current.correct_order[index])
     setAnswered(isCorrect ? 'correct' : 'wrong')
     setScore(s => ({ right: s.right + (isCorrect ? 1 : 0), total: s.total + 1 }))
     setStreak(s => isCorrect ? s + 1 : 0)
-  }, [selected, pool, slotCount, answered, current.correct_order])
-
-  const handleTileClick = (i) => {
-    if (answered !== null) return
-    setSelected(prev => {
-      if (prev.includes(i)) return prev.filter(x => x !== i)
-      if (prev.length >= slotCount) return prev
-      return [...prev, i]
-    })
   }
 
   const handleNext = () => {

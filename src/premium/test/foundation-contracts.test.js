@@ -24,7 +24,13 @@ test('catalog search, level filters and empty results use the menu contract', as
   assert.equal(count(filterDrillGroups(GROUPS, '', 'beginner')), 9)
   assert.equal(count(filterDrillGroups(GROUPS, '', 'intermediate')), 6)
   assert.equal(count(filterDrillGroups(GROUPS, '', 'advanced')), 3)
-  assert.equal(count(filterDrillGroups(GROUPS, 'pronoun')), 3)
+  const results = query => filterDrillGroups(GROUPS, query).flatMap(group => group.visible.map(drill => drill.id))
+  assert.deepEqual(results('pronoun'), [
+    'pronoun-paradigm', 'tm-by-context-picker', 'preposition-selector', 'question-word-picker',
+  ])
+  for (const query of ['where', 'when', 'how', 'how many']) {
+    assert.ok(results(query).includes('question-word-picker'))
+  }
   assert.equal(count(filterDrillGroups(GROUPS, 'lesson 19')), 6)
   assert.equal(count(filterDrillGroups(GROUPS, 'no-such-drill-name')), 0)
   assert.ok(matchesDrill(GROUPS[0].drills[1], 'CHANGE THE TENSE'))

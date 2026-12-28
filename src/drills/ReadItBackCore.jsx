@@ -137,10 +137,10 @@ const PROMPTS = [
     why: 'ʻe he faiakó is the common-noun doer (the agent ʻe + article he); ʻa e lesoní is the object. Kuo is the perfect ("has … done"), and the ? makes it a question, not a statement.',
   },
   {
-    // Chapter-19.md L51: "Naʻe tohi ʻe he tamasiʻí ʻa e tohí.
-    //                     The boy wrote the book."
+    // Chapter-19.md L51: "Naʻe lau ʻe he tamasiʻí ʻa e tohí.
+    //                     The boy read the book."
     source: 'Ch 19 L51',
-    tongan: 'Naʻe tohi ʻe he tamasiʻí ʻa e tohí.',
+    tongan: 'Naʻe lau ʻe he tamasiʻí ʻa e tohí.',
     english: '',
     options: [
       { id: 'a', label: 'The boy wrote the book.' },
@@ -148,8 +148,8 @@ const PROMPTS = [
       { id: 'c', label: 'The boy read the book.' },
       { id: 'd', label: 'The boy will write the book.' },
     ],
-    answer: 'a',
-    why: 'ʻe he tamasiʻí marks the boy as the writer (doer); ʻa e tohí is what gets written. The verb is tohi (write), not lau (read), and Naʻe is past.',
+    answer: 'c',
+    why: 'Naʻe marks the past. The verb lau means “read”. The boy (ʻe he tamasiʻí) did the reading, and the book (ʻa e tohí) is what he read.',
   },
 ]
 

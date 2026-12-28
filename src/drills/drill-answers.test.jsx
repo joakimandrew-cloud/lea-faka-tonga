@@ -1,6 +1,15 @@
 import { describe, expect, it } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { gradeSentence } from './sentence-builder-grade'
+import { F8_1, F8_2 } from '../premium/figures/08'
+import ArticlePickerCore from './ArticlePickerCore'
+import BeforeAfterPickerCore from './BeforeAfterPickerCore'
+import KaOrKaePickerCore from './KaOrKaePickerCore'
+import PronounParadigmCore from './PronounParadigmCore'
+import ReadItBackCore from './ReadItBackCore'
+import TeOrKePickerCore from './TeOrKePickerCore'
+import TmByContextPickerCore from './TmByContextPickerCore'
+import VocabClozeCore from './VocabClozeCore'
 import PermissionHopeCore from './PermissionHopeCore'
 import PluralMarkerPickerCore from './PluralMarkerPickerCore'
 import QuestionAnswerMatchCore from './QuestionAnswerMatchCore'
@@ -78,6 +87,77 @@ describe('the sentence shown after a correct choice', () => {
     const card = prompts.find(p => p.tongan.includes('Sēmisi'))
     expect(card.english).toBe('Sēmisi is certain to be tired.')
     expect(card.answer).toBe('pau')
+  })
+
+  it('keeps ʻAna in both languages on the Lesson 24 and 42 cards', () => {
+    const conjunctions = KaOrKaePickerCore()
+    const time = BeforeAfterPickerCore()
+    const pairs = drill => completions(drill).map((sentence, index) =>
+      [sentence, drill.props.prompts[index].english])
+    expect(pairs(conjunctions)).toContainEqual([
+      'Naʻe hiva ʻa Sēmisi kae fanongo ʻa ʻAna.', 'Sēmisi sang while ʻAna listened.',
+    ])
+    expect(pairs(time)).toContainEqual([
+      'Naʻe toki haʻu ʻa Siale ki mui ʻia ʻAna.', 'Siale came after ʻAna.',
+    ])
+  })
+
+  it('grades the new Lesson 19 reading and keeps the older meaning as a distractor', () => {
+    const card = ReadItBackCore().props.prompts.find(p => p.source === 'Ch 19 L51')
+    expect(card.tongan).toBe('Naʻe lau ʻe he tamasiʻí ʻa e tohí.')
+    expect(card.options.find(o => o.id === card.answer).label).toBe('The boy read the book.')
+    expect(card.options.filter(o => o.label === 'The boy read the book.')).toHaveLength(1)
+    expect(card.why).toContain('lau')
+  })
+
+  it('keeps stress on the marker for a short pronoun and off it for a longer one', () => {
+    const cards = PronounParadigmCore()
+    const answers = completions(cards)
+    const past = Object.fromEntries(cards.props.prompts.flatMap((card, index) =>
+      card.tongan.startsWith('Naʻ') ? [[card.answer, answers[index].split(' ')[0]]] : []))
+    expect(past).toEqual({
+      ku: 'Naʻá', ke: 'Naʻá', ne: 'Naʻá', ta: 'Naʻá', ma: 'Naʻá', mo: 'Naʻá', na: 'Naʻá',
+      tau: 'Naʻa', mau: 'Naʻa', mou: 'Naʻa', nau: 'Naʻa',
+    })
+    expect(answers).toContain('Kuó u kai.')
+    expect(completions(VocabClozeCore()).filter(s => s.startsWith('Naʻá ku '))).toHaveLength(4)
+    const context = completions(TmByContextPickerCore())
+    expect(context).toContain('Naʻá ku ʻalu.')
+    expect(context).toContain('Té u ʻalu.')
+    expect(context).toContain('Naʻá ne haʻu.')
+  })
+
+  it('uses the same stressed connectors in the menu drill and the lesson embed', () => {
+    const embedded = completions(TeOrKePickerCore())
+    const menu = completions(TmByContextPickerCore())
+    expect(embedded).toHaveLength(8)
+    expect(menu).toEqual(expect.arrayContaining(embedded))
+    expect(embedded.filter(s => s.includes('ʻikai té '))).toHaveLength(3)
+    expect(embedded).toContain('Naʻe ʻikai te nau fiefia.')
+  })
+
+  it('leaves the focus marker outside the article slot but inside a two-word drill answer', () => {
+    expect(F8_1.lanes.map(lane => lane.forms)).toEqual([['he'], ['e']])
+    expect(F8_2.chips[2]).toMatchObject({ to: 'ʻa e talo', en: 'focus marker ʻa + article e' })
+    const examples = F8_1.scenes.flatMap(scene => scene.cases)
+    expect(examples).toHaveLength(5)
+    for (const { lane, row, say } of examples) {
+      const slot = row.findIndex(tile => tile.slot)
+      expect(row[slot].form.text).toBe(F8_1.lanes[lane].forms[0])
+      if (lane === 1) expect(row[slot - 1]).toMatchObject({ text: 'ʻa', ring: true })
+      const sentence = row.map(tile => (tile.form ?? tile).text).join(' ')
+      expect(sentence + (say.endsWith('?') ? '?' : '.')).toBe(say)
+    }
+    const filled = completions(ArticlePickerCore())
+    expect(filled).toContain('Naʻá ke kai ʻa e mā?')
+    expect(filled).toContain('Té u ʻalu ki he fale.')
+  })
+
+  it('keeps the market and weather spellings in the completed sentences', () => {
+    const market = RelativeAiPickerCore()
+    expect(completions(market)).toContain('Ko e māketí eni ʻoku faʻa nofo ai ʻa Mele.')
+    expect(market.props.prompts.find(p => p.tongan.includes('māketí')).why).toContain('māketí')
+    expect(completions(SinceAfterCore())).toContain('talu ʻenau folaú mo ʻene hakó.')
   })
 })
 

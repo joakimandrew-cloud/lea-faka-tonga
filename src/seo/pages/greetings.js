@@ -229,7 +229,7 @@ export default {
       text:
         'Tongan commands change shape for two people and for three or more, and the farewells ' +
         'follow suit: the bare verb for one, *mo* plus the verb for two, *mou* plus the verb ' +
-        'for three or more. The plural of "go" is *ō*, not *\'alu*.',
+        'for three or more. For two or more people, *ō* is the usual form of "go". You can also use *\'alu*.',
     },
     {
       k: 'table',

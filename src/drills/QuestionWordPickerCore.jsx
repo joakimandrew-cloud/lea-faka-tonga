@@ -1,7 +1,7 @@
 /**
  * QuestionWordPickerCore — Ch 11.
  *
- * The Tongan rule: the question word sits where the answer would go.
+ * In sentences with a pronoun, the question word sits where the answer would go.
  * The drill shows a sentence with a blank that maps to a particular kind
  * of answer (place, past time, future time, manner, etc.) and asks the
  * student to pick the right interrogative.

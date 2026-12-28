@@ -81,12 +81,12 @@ export const F3_2 = {
   ],
 }
 
-/** ʻAupito always comes last, after any other modifier. Lahi arrives, then ʻaupito lands behind it. */
+/** ʻAupito follows the other modifiers in this lesson. Lahi arrives, then ʻaupito lands behind it. */
 export const F3_3 = {
   id: '3.3',
   kind: 'row',
   types: ['add'],
-  title: '*ʻAupito* comes last, after any other modifier',
+  title: '*ʻAupito* follows the other modifiers in this lesson',
   after: { section: 'modifiers', block: b => b.type === 'p' && b.text.startsWith('In the second sentence') },
   scenes: [
     {
@@ -106,7 +106,7 @@ export const F3_3 = {
         [['tense', 0], ['pron', 0], ['verb', 0], ['mod', 0], ['very', 0]],
       ],
       beats: [{ kind: 'add', tile: 'mod', to: 1 }, { kind: 'add', tile: 'very', to: 2 }, { kind: 'en' }],
-      alt: ['*ʻOku ou fiefia lahi ʻaupito.* I am extremely happy. *ʻAupito* comes last, after any other modifier.'],
+      alt: ['*ʻOku ou fiefia lahi ʻaupito.* I am extremely happy. *ʻAupito* follows *lahi* here. A time word can still follow *ʻaupito*.'],
     },
   ],
 }

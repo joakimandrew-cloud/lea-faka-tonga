@@ -214,7 +214,7 @@ export const F10_5 = {
     'For exactly two people, *mo* before the verb: *Mo hopo!* Jump! (you two) *Mo ō!* Go! (2 people)',
     'For a group of three or more, *mou* before the verb: *Mou ō!* Go! (3 or more people) *Mou hopo!*',
     'The same for *Mo nofo!* *Mou nofo!* and *Mo kai!* *Mou kai!*',
-    '*ʻAlu!* becomes *ō* with two or more people: *Mo ō!* *Mou ō!*',
+    'For two or more people, *ō* is the usual form of *ʻalu*. *Mo ō!* *Mou ō!* You can also use *ʻalu*.',
   ],
 }
 

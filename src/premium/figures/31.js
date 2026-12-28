@@ -110,7 +110,7 @@ export const F31_4 = {
   limit: {
     row: [face('ʻoku ʻikai ke ʻi ai', 'quiet')],
     en: 'there is not',
-    caption: 'This book always teaches and drills the full form.',
+    caption: 'This book teaches and drills the full form.',
   },
   scenes: [
     {
@@ -135,7 +135,7 @@ export const F31_4 = {
       beats: [{ kind: 'drop', tile: 'core', to: 1 }, { kind: 'limit' }],
       alt: [
         '*ʻOku ʻikai ke ʻi ai ha meʻakai ʻi fale.* There is no food in the house.',
-        'In everyday speech, the *ke ʻi ai* is often dropped: *ʻOku ʻikai ha meʻakai ʻi fale*, for "there is no food in the house." This book always teaches and drills the full *ʻoku ʻikai ke ʻi ai*.',
+        'In everyday speech, the *ke ʻi ai* is often dropped: *ʻOku ʻikai ha meʻakai ʻi fale*, for "there is no food in the house." This book teaches and drills the full *ʻoku ʻikai ke ʻi ai*.',
       ],
     },
   ],

@@ -25,25 +25,33 @@ const OPTIONS = [
   { id: 'ke-conn', label: 'ke',   detail: 'after ʻikai, before a verb (no pronoun)' },
 ]
 
+// Keep the choices the same. Only the completed sentence shows the stress (Lesson 2).
+const STRESSED = OPTIONS.map(option => {
+  if (option.id === 'naa') return { ...option, fill: 'Naʻá' }
+  if (option.id === 'te') return { ...option, fill: 'Té' }
+  if (option.id === 'te-conn') return { ...option, fill: 'té' }
+  return option
+})
+
 const PROMPTS = [
   // ── Tense-marker form by what follows (Ch 15) ──
-  { tongan: '___ ku ʻalu.',                   english: 'I went.',                                  answer: 'naa', why: 'Past + pronoun (ku follows immediately) → Naʻa.' },
+  { tongan: '___ ku ʻalu.',                   english: 'I went.',                                  answer: 'naa', options: STRESSED, why: 'The past marker takes the stress before ku, so the book writes Naʻá ku.' },
   { tongan: '___ ʻalu ʻa Sione.',             english: 'Sione went. (noun subject)',               answer: 'nae', why: 'Past + verb-first with noun subject (no pronoun) → Naʻe. The pronoun-form Naʻa is only used when a pronoun follows directly.' },
-  { tongan: '___ u ʻalu.',                    english: 'I will go.',                               answer: 'te',  why: 'Future + pronoun (u) → Te.' },
+  { tongan: '___ u ʻalu.',                    english: 'I will go.',                               answer: 'te',  options: STRESSED, why: 'The future marker takes the stress before u, so the book writes Té u.' },
   { tongan: '___ ʻalu ʻa Mele.',              english: 'Mele will go. (noun subject)',             answer: 'e',   why: 'Future + verb-first with noun subject → ʻE. The pronoun-form Te is only used when a pronoun follows directly.' },
   { tongan: '___ ʻikai té u kai.',            english: 'I did not eat.',                           answer: 'nae', why: 'Past + ʻikai (negation, not a pronoun) → Naʻe. The pronoun-form Naʻa only fits when a pronoun follows directly; here ʻikai sits between.' },
   { tongan: '___ hiva ʻa Tēvita.',            english: 'Tēvita will sing.',                        answer: 'e',   why: 'Future + noun subject → ʻE. Pair with the post-verb "ʻa Tēvita" subject construction.' },
-  { tongan: '___ ne haʻu.',                   english: 'He came.',                                 answer: 'naa', why: 'Past + pronoun (ne, accent shifts to Naʻá) → Naʻa.' },
+  { tongan: '___ ne haʻu.',                   english: 'He came.',                                 answer: 'naa', options: STRESSED, why: 'The past marker takes the stress before ne, so the book writes Naʻá ne.' },
   { tongan: '___ kai ʻa Pita.',               english: 'Pita ate.',                                answer: 'nae', why: 'Past + noun-subject construction → Naʻe.' },
 
   // ── The same rule after ʻikai: te / ke connector (Ch 9, merged in) ──
-  { tongan: 'ʻOku ʻikai ___ u fiefia.',       english: 'I am not happy.',                          answer: 'te-conn', why: 'After ʻikai, the pronoun u (I) follows → te. ʻikai té u + verb is the standard pronoun-subject negation.' },
+  { tongan: 'ʻOku ʻikai ___ u fiefia.',       english: 'I am not happy.',                          answer: 'te-conn', options: STRESSED, why: 'After ʻikai, use te before the pronoun u. The accent in ʻikai té u shows the stress.' },
   { tongan: 'Naʻe ʻikai ___ matangi.',        english: 'It was not windy.',                        answer: 'ke-conn', why: 'matangi (windy) is a weather verb with no pronoun subject → ke after ʻikai.' },
-  { tongan: 'ʻE ʻikai ___ ke ʻalu ki Tonga.', english: 'You will not go to Tonga.',                answer: 'te-conn', why: 'After ʻikai, the pronoun ke (you) follows → te. (The second ke here is the pronoun; the blank needs the connector te.)' },
+  { tongan: 'ʻE ʻikai ___ ke ʻalu ki Tonga.', english: 'You will not go to Tonga.',                answer: 'te-conn', options: STRESSED, why: 'Here ke is the pronoun “you”. The connector te carries the stress before it, giving ʻikai té ke.' },
   { tongan: 'ʻOku ʻikai ___ momoko.',         english: 'It is not cold.',                          answer: 'ke-conn', why: 'momoko (cold) is a weather verb with no pronoun subject → ke after ʻikai.' },
   { tongan: 'Naʻe ʻikai ___ nau fiefia.',     english: 'They were not happy.',                     answer: 'te-conn', why: 'After ʻikai, the pronoun nau (they) follows → te.' },
   { tongan: 'ʻE ʻikai ___ ʻuha ʻapō.',        english: 'It will not rain tonight.',                answer: 'ke-conn', why: 'ʻuha (to rain): no pronoun subject → ke after ʻikai.' },
-  { tongan: 'ʻOku ʻikai ___ ne hela.',        english: 'He is not tired.',                         answer: 'te-conn', why: 'After ʻikai, the pronoun ne (he/she) follows → te.' },
+  { tongan: 'ʻOku ʻikai ___ ne hela.',        english: 'He is not tired.',                         answer: 'te-conn', options: STRESSED, why: 'The pronoun ne follows the connector. The accent in ʻikai té ne shows the stress.' },
   { tongan: 'Naʻe ʻikai ___ ʻafua ʻaneafi.',  english: 'It was not fine yesterday.',               answer: 'ke-conn', why: 'ʻafua (fine weather): no pronoun subject → ke after ʻikai.' },
 ]
 

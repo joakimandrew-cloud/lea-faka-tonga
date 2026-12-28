@@ -128,11 +128,11 @@ export const drillRegistry = {
   },
   'article-picker': {
     Core: ArticlePickerCore,
-    meta: { title: `a, the, or the-after-a-preposition?`, blurb: `Choose ha, ʻa e, or he by definiteness and whether a preposition comes first.` },
+    meta: { title: `Fill the gap with ha, ʻa e or he`, blurb: `Decide whether the noun is definite and look at the word before the gap. In ʻa e, ʻa marks focus and e is the article.` },
   },
   'question-word-picker': {
     Core: QuestionWordPickerCore,
-    meta: { title: `Which question word?`, blurb: `where / when / how / how-many: the question word sits where the answer would go.` },
+    meta: { title: `Which question word?`, blurb: `Where, when, how, how many? In sentences with a pronoun, each question word sits where the answer would go.` },
   },
   'ka-or-kae-picker': {
     Core: KaOrKaePickerCore,
@@ -386,7 +386,7 @@ export const drillRegistry = {
   },
   'qa-match': {
     Core: QuestionAnswerMatchCore,
-    meta: { title: `Match question to answer`, blurb: `Pair each question with its natural answer; the answer echoes the question word's slot.` },
+    meta: { title: `Match question to answer`, blurb: `Pair each question with its answer. In sentences with a pronoun, the answer takes the place of the question word.` },
   },
   'introduce-yourself': {
     Core: IntroduceYourselfCore,
