@@ -1,4 +1,5 @@
 import js from '@eslint/js'
+import * as espree from 'espree'
 import globals from 'globals'
 import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
@@ -24,6 +25,16 @@ export default defineConfig([
     },
     rules: {
       'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+    },
+  },
+  {
+    files: ['plans/*-workflow.js'],
+    languageOptions: {
+      // The workflow host reads the metadata export and runs the body as an async function.
+      // ESLint's built-in module parser turns off globalReturn, so pass it to Espree directly.
+      parser: { meta: { name: 'workflow-espree', version: espree.version }, parse: espree.parse },
+      parserOptions: { ecmaFeatures: { globalReturn: true } },
+      globals: { agent: 'readonly', log: 'readonly', parallel: 'readonly', pipeline: 'readonly' },
     },
   },
 ])
