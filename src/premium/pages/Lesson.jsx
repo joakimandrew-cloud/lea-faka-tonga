@@ -38,6 +38,7 @@ import { useLessonPath } from '../components/lesson/LessonPath.jsx'
 import CourseStrip from '../components/lesson/CourseStrip.jsx'
 import PromiseCheck from '../components/lesson/PromiseCheck.jsx'
 import Contents from '../components/lesson/Contents.jsx'
+import { LessonAudio } from '../components/lesson/Say.jsx'
 import LoadFailure from '../components/LoadFailure.jsx'
 import { SteppedExercises, SteppedQuick } from '../components/lesson/SteppedExercises.jsx'
 import Figure, { StaticTile } from '../figure-engine/Figure.jsx'
@@ -510,7 +511,9 @@ export default function Lesson() {
         )}
         <div className="pl-col ls-body pl-body">
           {!currentLesson && <div className="ls-skel" aria-busy="true">{[...Array(6)].map((_, i) => <i key={i} />)}</div>}
-          <LessonSections sections={sections} n={n} figures={figures} exercises={exercises} onProgress={onProgress} stored={stored} look={look} />
+          <LessonAudio.Provider value={n}>
+            <LessonSections sections={sections} n={n} figures={figures} exercises={exercises} onProgress={onProgress} stored={stored} look={look} />
+          </LessonAudio.Provider>
         </div>
         {currentLesson && learn && <Finish n={n} meta={meta} next={next} exStats={exStats} vocabCount={vocabCount} firstUnfinishedHref={firstUnfinishedHref} learn={learn} path={path} />}
       </article>

@@ -11,6 +11,8 @@ import '../../styles/example-formatting.css'
 import '../../styles/cards.css'
 import PracticeCard from '../practice/PracticeCard.jsx'
 import { Md } from './InlineMarkdown.jsx'
+import Say from './Say.jsx'
+import { isExampleLine, splitPhrase } from '../../lib/lesson-audio.js'
 export { Md } from './InlineMarkdown.jsx'
 
 
@@ -31,7 +33,7 @@ function Pair({ p, big }) {
   if (p.line) {
     return (
       <div className={`pair pair-source-line ${big ? 'is-big' : ''}`}>
-        <span className="pair-source"><Md text={p.line} /></span>
+        <span className="pair-source"><Md text={p.line} say={Say} /><Say text={splitPhrase(p.line)} /></span>
       </div>
     )
   }
@@ -40,7 +42,7 @@ function Pair({ p, big }) {
   const english = okinafy(arrow ? p.english.slice(arrow[0].length) : p.english)
   return (
     <div className={`pair ${big ? 'is-big' : ''}`}>
-      <T className="pair-to">{p.tongan}</T>
+      <span className="pair-say"><T className="pair-to">{p.tongan}</T><Say text={p.tongan} /></span>
       <span className="pair-en">
         {arrow && <span className={`pair-tone ${arrow[1] === '↗' ? 'up' : 'down'}`} aria-label={arrow[1] === '↗' ? 'rising voice' : 'falling voice'}>{arrow[1]}</span>}
         <Md text={english} />
@@ -69,7 +71,7 @@ export function Pairs({ pairs }) {
 
 function Cell({ text, header }) {
   const Tag = header ? 'th' : 'td'
-  return <Tag><Md text={text} /></Tag>
+  return <Tag><Md text={text} say={header ? undefined : Say} /></Tag>
 }
 
 export function Table({ head, body }) {
@@ -80,7 +82,7 @@ export function Table({ head, body }) {
       <div className="tbl-scroll" tabIndex={wide ? 0 : undefined} role={wide ? 'region' : undefined} aria-label={wide ? 'Scrollable table' : undefined}>
         <table className="tbl">
           <thead><tr>{head.map((h, i) => <Cell key={i} text={h} header />)}</tr></thead>
-          <tbody>{body.map((r, i) => <tr key={i}>{r.map((c, j) => j === 0 && wide ? <th key={j} scope="row"><Md text={c} /></th> : <Cell key={j} text={c} />)}</tr>)}</tbody>
+          <tbody>{body.map((r, i) => <tr key={i}>{r.map((c, j) => j === 0 && wide ? <th key={j} scope="row"><Md text={c} say={Say} /></th> : <Cell key={j} text={c} />)}</tr>)}</tbody>
         </table>
       </div>
     </Motion.div>
@@ -124,6 +126,8 @@ export function Linked({ text }) {
 
 export function Para({ text }) {
   const motion = useReveal()
+  // A line that is itself an example, not prose, gets listen buttons.
+  if (isExampleLine(text)) return <Motion.p className="para" {...motion}><Md text={text} say={Say} /><Say text={splitPhrase(text)} /></Motion.p>
   return <Motion.p className="para" {...motion}><Linked text={text} /></Motion.p>
 }
 
@@ -170,7 +174,7 @@ export function WordCards({ groups, lesson }) {
                   <tr className="words-group-cols">{group.table.head.map((heading, index) => <th key={index} scope="col"><Md text={heading} /></th>)}</tr>
                   {group.table.body.map((row, rowIndex) => (
                     <tr className="words-row" key={`${groupIndex}-${rowIndex}`}>
-                      {row.map((cell, cellIndex) => <td key={cellIndex}>{cellIndex === 0 ? <T>{plainInline(cell)}</T> : <Md text={cell} />}</td>)}
+                      {row.map((cell, cellIndex) => <td key={cellIndex}>{cellIndex === 0 ? <><T>{plainInline(cell)}</T><Say text={plainInline(cell)} /></> : <Md text={cell} />}</td>)}
                     </tr>
                   ))}
                 </tbody>

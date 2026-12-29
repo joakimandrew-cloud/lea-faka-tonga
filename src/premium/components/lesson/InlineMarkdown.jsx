@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { okinafy, looksTongan } from '@app/lib/okinafy.js'
 import { tokenizeInline } from '../../lib/book.js'
 import T from '../T.jsx'
@@ -6,18 +7,19 @@ import T from '../T.jsx'
 // inside table cells (105 cells across 13 lessons).
 const HTML_BITS = /<br\s*\/?>|<span class="translation">([\s\S]*?)<\/span>/g
 
-export function Md({ text, renderSlot }) {
+// say (optional): the listen button, placed after each Tongan phrase that has a clip.
+export function Md({ text, renderSlot, say: Say }) {
   text = String(text ?? '')
   if (text.includes('<')) {
     const out = []
     let last = 0
     for (const m of text.matchAll(HTML_BITS)) {
-      if (m.index > last) out.push(<Md key={out.length} text={text.slice(last, m.index)} renderSlot={renderSlot} />)
-      out.push(m[0].startsWith('<br') ? <br key={out.length} /> : <span key={out.length} className="md-tr"><Md text={okinafy(m[1])} renderSlot={renderSlot} /></span>)
+      if (m.index > last) out.push(<Md key={out.length} text={text.slice(last, m.index)} renderSlot={renderSlot} say={Say} />)
+      out.push(m[0].startsWith('<br') ? <br key={out.length} /> : <span key={out.length} className="md-tr"><Md text={okinafy(m[1])} renderSlot={renderSlot} say={Say} /></span>)
       last = m.index + m[0].length
     }
     if (out.length) {
-      if (last < text.length) out.push(<Md key={out.length} text={text.slice(last)} renderSlot={renderSlot} />)
+      if (last < text.length) out.push(<Md key={out.length} text={text.slice(last)} renderSlot={renderSlot} say={Say} />)
       return out
     }
   }
@@ -38,6 +40,7 @@ export function Md({ text, renderSlot }) {
     const isTongan = tok.t === 'em' && looksTongan(tokenText(tok).replace(/[()]/g, ''))
     const children = tok.children?.map((child, index) => render(child, index, tongan || isTongan))
     if (tok.t === 'bold') return <strong key={i} className="md-b">{children}</strong>
+    if (tok.t === 'em' && isTongan && Say) return <Fragment key={i}><T>{children}</T><Say text={tokenText(tok)} /></Fragment>
     if (tok.t === 'em') return isTongan ? <T key={i}>{children}</T> : <em key={i}>{children}</em>
     if (tok.t === 'link') return <a key={i} href={tok.href} className="xref">{children}</a>
     if (tok.t === 'del') return <del key={i}>{children}</del>

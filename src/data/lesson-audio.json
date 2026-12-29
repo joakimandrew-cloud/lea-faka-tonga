@@ -1,0 +1,1686 @@
+{
+ "1": {
+  "na'a": "lesson01-01",
+  "ku": "lesson01-02",
+  "ke": "lesson01-03",
+  "'io": "lesson01-04",
+  "'ikai": "lesson01-05",
+  "kai": "lesson01-06",
+  "inu": "lesson01-07",
+  "'alu": "lesson01-08",
+  "ha'u": "lesson01-09",
+  "mohe": "lesson01-10",
+  "lea": "lesson01-11",
+  "hiva": "lesson01-12",
+  "nofo": "lesson01-13",
+  "lele": "lesson01-14",
+  "ako": "lesson01-15",
+  "foki": "lesson01-16",
+  "tangi": "lesson01-17",
+  "na'a ku kai": "lesson01-18",
+  "na'a ku inu": "lesson01-19",
+  "na'a ku 'alu": "lesson01-20",
+  "na'a ku ha'u": "lesson01-21",
+  "na'a ku mohe": "lesson01-22",
+  "na'a ku lea": "lesson01-23",
+  "na'a ku hiva": "lesson01-24",
+  "na'a ku nofo": "lesson01-25",
+  "na'a ku lele": "lesson01-26",
+  "na'a ku ako": "lesson01-27",
+  "na'a ku foki": "lesson01-28",
+  "na'a ku tangi": "lesson01-29",
+  "na'a ke kai": "lesson01-30",
+  "na'a ke inu": "lesson01-31",
+  "na'a ke 'alu": "lesson01-32",
+  "na'a ke ha'u": "lesson01-33",
+  "na'a ke mohe": "lesson01-34",
+  "na'a ke lea": "lesson01-35",
+  "na'a ke hiva": "lesson01-36",
+  "na'a ke nofo": "lesson01-37",
+  "na'a ke lele": "lesson01-38",
+  "na'a ke ako": "lesson01-39",
+  "na'a ke foki": "lesson01-40",
+  "na'a ke tangi": "lesson01-41",
+  "na'a ke kai ?": "lesson01-42",
+  "na'a ke inu ?": "lesson01-43",
+  "na'a ke lele ?": "lesson01-44",
+  "na'a ke tangi ?": "lesson01-45",
+  "'io na'a ku kai": "lesson01-46",
+  "'ikai na'a ku mohe": "lesson01-47"
+ },
+ "2": {
+  "te ke kai": "lesson02-001",
+  "'oku ke kai": "lesson02-002",
+  "'oku ke mohe": "lesson02-003",
+  "'oku ou kai": "lesson02-004",
+  "te ke 'alu": "lesson02-005",
+  "kuo ke kai": "lesson02-006",
+  "kuo ke mohe": "lesson02-007",
+  "na'a ku ha'u": "lesson02-011",
+  "kuo u ha'u": "lesson02-012",
+  "na'a ke kai": "lesson02-014",
+  "na'a ku kai": "lesson02-019",
+  "kuo u kai": "lesson02-022",
+  "te u kai": "lesson02-023",
+  "na'a ne kai": "lesson02-024",
+  "'oku ne lea": "lesson02-025",
+  "te ne 'alu": "lesson02-026",
+  "na'a nau kai": "lesson02-027",
+  "'oku nau mohe": "lesson02-028",
+  "na'a mou kai ?": "lesson02-029",
+  "'oku tau hiva": "lesson02-031",
+  "tau hiva ?": "lesson02-032",
+  "tau kai": "lesson02-033",
+  "tau nofo": "lesson02-034",
+  "tau ō ?": "lesson02-035",
+  "te mou hiva": "lesson02-036",
+  "na'a ma kai": "lesson02-047",
+  "'oku mo lea": "lesson02-048",
+  "te na mohe": "lesson02-049",
+  "'oku nau lea": "lesson02-054",
+  "kuo ne kai": "lesson02-055",
+  "kuo nau kai": "lesson02-056",
+  "na'a mou mohe": "lesson02-057",
+  "te mou kai": "lesson02-058",
+  "'oku": "lesson02-015",
+  "kuo": "lesson02-016",
+  "te": "lesson02-017",
+  "ou": "lesson02-020",
+  "u": "lesson02-021",
+  "ma": "lesson02-037",
+  "mau": "lesson02-038",
+  "ta": "lesson02-039",
+  "tau": "lesson02-040",
+  "mo": "lesson02-042",
+  "mou": "lesson02-043",
+  "ne": "lesson02-044",
+  "na": "lesson02-045",
+  "nau": "lesson02-046",
+  "ō": "lesson02-051",
+  "na'a ke mohe": "lesson02-008",
+  "na'a nau mohe": "lesson02-009",
+  "kuo nau mohe": "lesson02-010",
+  "na'a mau kai": "lesson02-030",
+  "ta hiva ?": "lesson02-050",
+  "'oku na lea": "lesson02-053"
+ },
+ "3": {
+  "'oku ou hela'ia 'aupito": "lesson03-001",
+  "'oku ou mālohi": "lesson03-002",
+  "'oku ou vaivai": "lesson03-003",
+  "'oku ou fiekaia": "lesson03-004",
+  "na'a ku fiekaia": "lesson03-005",
+  "kuo u fiekaia": "lesson03-006",
+  "te u fiekaia": "lesson03-007",
+  "'oku ne 'ita": "lesson03-016",
+  "na'a mau vaivai": "lesson03-017",
+  "kuo ke mālohi": "lesson03-018",
+  "na'a ku ngāue mālohi": "lesson03-019",
+  "'oku ou hiva lelei": "lesson03-022",
+  "na'a mau kai lahi": "lesson03-023",
+  "'oku ne 'ita lahi": "lesson03-024",
+  "'oku ou fiefia lahi 'aupito": "lesson03-025",
+  "na'a ku ngāue mālohi 'aupito": "lesson03-026",
+  "na'a ne kai mā pē": "lesson03-028",
+  "na'a ku kai ika pē": "lesson03-036",
+  "na'a nau kai ika lahi": "lesson03-037",
+  "na'a tau kai mā lahi 'aupito": "lesson03-038",
+  "'oku ke fa'a tokoni ?": "lesson03-040",
+  "'oku ne fa'a kai lahi": "lesson03-042",
+  "'oku ou fa'a kai mā lahi 'aupito": "lesson03-043",
+  "fiefia": "lesson03-008",
+  "hela'ia": "lesson03-009",
+  "fiekaia": "lesson03-010",
+  "fieinua": "lesson03-011",
+  "'ita": "lesson03-012",
+  "vaivai": "lesson03-013",
+  "masiva": "lesson03-014",
+  "mālohi": "lesson03-015",
+  "lelei": "lesson03-020",
+  "lahi": "lesson03-021",
+  "fa'a": "lesson03-044",
+  "'aupito": "lesson03-045",
+  "pē": "lesson03-046",
+  "ngāue": "lesson03-047",
+  "tokoni": "lesson03-048",
+  "mā": "lesson03-049",
+  "ika": "lesson03-050",
+  "talo": "lesson03-051",
+  "vai": "lesson03-052",
+  "kava": "lesson03-053",
+  "tī": "lesson03-054",
+  "na'a mau mohe pē": "lesson03-027",
+  "na'a ke inu kava ?": "lesson03-029",
+  "'oku ou fa'a hiva": "lesson03-039",
+  "'oku mau fa'a ngāue mālohi": "lesson03-041"
+ },
+ "4": {
+  "na'a ku mohe 'aneafi": "lesson04-001",
+  "na'a mou kai talo 'anepō ?": "lesson04-002",
+  "na'a mau ako lea 'anenai": "lesson04-006",
+  "na'a ku ngāue mālohi 'aneafi": "lesson04-007",
+  "na'a nau kai ika lahi 'anepō": "lesson04-008",
+  "te u 'alu 'apongipongi": "lesson04-009",
+  "te nau mohe 'apō": "lesson04-013",
+  "te mau ngāue 'anai": "lesson04-014",
+  "te ke hiva 'apongipongi ?": "lesson04-015",
+  "'oku ou fiefia he 'aho ni": "lesson04-016",
+  "'oku ou fiekaia he 'aho ni": "lesson04-017",
+  "'oku momoko he 'aho ni": "lesson04-020",
+  "te ta 'alu 'apō": "lesson04-021",
+  "te ta 'alu he poo ni": "lesson04-022",
+  "na'a ku kai mā lahi 'aupito 'aneafi": "lesson04-030",
+  "'aneafi": "lesson04-003",
+  "'anepō": "lesson04-004",
+  "'anenai": "lesson04-005",
+  "'apongipongi": "lesson04-010",
+  "'apō": "lesson04-011",
+  "'anai": "lesson04-012",
+  "mōnite": "lesson04-023",
+  "tūsite": "lesson04-024",
+  "pulelulu": "lesson04-025",
+  "tu'apulelulu": "lesson04-026",
+  "falaite": "lesson04-027",
+  "tokonaki": "lesson04-028",
+  "sāpate": "lesson04-029",
+  "ni": "lesson04-033",
+  "he": "lesson04-034",
+  "'aho": "lesson04-035",
+  "pō": "lesson04-036",
+  "la'ā": "lesson04-041",
+  "momoko": "lesson04-038",
+  "te u ngāue mālohi he 'aho ni": "lesson04-018",
+  "'oku la'ā he 'aho ni": "lesson04-039",
+  "na'a ne inu kava 'anepō": "lesson04-031",
+  "na'a mau fa'a inu vai lahi 'aupito": "lesson04-040"
+ },
+ "5": {
+  "mou ō kimoutolu": "lesson05-001",
+  "nofo": "lesson05-002",
+  "mohe": "lesson05-003",
+  "kai": "lesson05-004",
+  "lea": "lesson05-005",
+  "hiva": "lesson05-006",
+  "inu": "lesson05-007",
+  "mou nofo": "lesson05-008",
+  "mou kai": "lesson05-009",
+  "mou hiva": "lesson05-010",
+  "'alu": "lesson05-011",
+  "mou ō": "lesson05-012",
+  "ha'u": "lesson05-013",
+  "'oua te ke lea": "lesson05-015",
+  "'oua te ke mohe": "lesson05-016",
+  "'oua te ke kai": "lesson05-019",
+  "ha'u mu'a": "lesson05-023",
+  "nofo mu'a": "lesson05-024",
+  "mou ō mu'a": "lesson05-025",
+  "te u nofo au": "lesson05-048",
+  "te u nofo": "lesson05-049",
+  "na'a ku lea au": "lesson05-050",
+  "'oku ou fiefia au": "lesson05-051",
+  "na'a mau kai kimautolu": "lesson05-052",
+  "te ke mohe koe": "lesson05-053",
+  "tau hiva kitautolu": "lesson05-054",
+  "te mau lele kimautolu": "lesson05-055",
+  "'alu koe": "lesson05-056",
+  "ha'u koe": "lesson05-057",
+  "nofo koe": "lesson05-058",
+  "mou kai kimoutolu": "lesson05-060",
+  "au": "lesson05-027",
+  "koe": "lesson05-029",
+  "ia": "lesson05-031",
+  "kitaua": "lesson05-033",
+  "kimaua": "lesson05-035",
+  "kimoua": "lesson05-037",
+  "kinaua": "lesson05-039",
+  "kitautolu": "lesson05-041",
+  "kimautolu": "lesson05-043",
+  "kimoutolu": "lesson05-045",
+  "kinautolu": "lesson05-047",
+  "'oua": "lesson05-061",
+  "mu'a": "lesson05-062",
+  "ō mai": "lesson05-063",
+  "fie": "lesson05-064",
+  "mou ō mai": "lesson05-014",
+  "'oua te mou nofo": "lesson05-017",
+  "'oua te ke nofo": "lesson05-018",
+  "'oua te mou ō": "lesson05-020",
+  "'oua te ke hiva": "lesson05-021",
+  "'oua te ke fie lahi": "lesson05-068",
+  "'oua mu'a te ke kai": "lesson05-069",
+  "kai koe": "lesson05-059"
+ },
+ "6": {
+  "'oku ou nofo 'i 'api": "lesson06-001",
+  "na'a ku mohe 'i fale": "lesson06-002",
+  "na'a mau ngāue 'i kolo": "lesson06-012",
+  "te u nofo 'i tonga": "lesson06-013",
+  "na'a ku nofo 'i tahi": "lesson06-015",
+  "'oku ke ngāue 'i ngoue ?": "lesson06-016",
+  "na'a ku lele 'i hala": "lesson06-018",
+  "na'a ku mohe 'i fale mohe": "lesson06-020",
+  "tau kai 'i fale kai": "lesson06-021",
+  "na'a ke mohe 'i fē ?": "lesson06-022",
+  "'oku mou ngāue 'i fē ?": "lesson06-023",
+  "'oku mau ngāue 'i kolo": "lesson06-024",
+  "tau nofo pē heni": "lesson06-025",
+  "te u tangutu pē hē": "lesson06-029",
+  "tau nofo 'i heni": "lesson06-030",
+  "tau nofo heni": "lesson06-031",
+  "nofo 'i hē": "lesson06-032",
+  "mohe 'i heni": "lesson06-033",
+  "na'a ke 'i fē ?": "lesson06-034",
+  "na'a ku 'i kolo": "lesson06-035",
+  "'oku ou 'i 'api": "lesson06-036",
+  "te u 'i heni 'apō": "lesson06-037",
+  "na'a ku fiefia": "lesson06-038",
+  "heni": "lesson06-026",
+  "hena": "lesson06-027",
+  "hē": "lesson06-028",
+  "fale": "lesson06-045",
+  "'i": "lesson06-040",
+  "fē": "lesson06-041",
+  "na": "lesson06-042",
+  "'api": "lesson06-043",
+  "kolo": "lesson06-044",
+  "tangutu": "lesson06-046",
+  "siasi": "lesson06-047",
+  "tahi": "lesson06-048",
+  "ngoue": "lesson06-049",
+  "mala'e": "lesson06-050",
+  "hala": "lesson06-051",
+  "na'a nau 'alu ki mala'e": "lesson06-017"
+ },
+ "7": {
+  "na'a ku ha'u mei fisi ki tonga": "lesson07-001",
+  "'oku ou nofo 'i tonga": "lesson07-003",
+  "te u 'alu ki tonga": "lesson07-005",
+  "na'a mau 'alu mei 'api ki kolo 'aneafi": "lesson07-032",
+  "na'a ne sio kia lupe": "lesson07-037",
+  "te u tokoni kia 'ofa": "lesson07-040",
+  "'oku ou fanongo kia sēmisi": "lesson07-043",
+  "na'a ku tokoni kiate ia": "lesson07-044",
+  "'oku ne nofo 'iate au": "lesson07-045",
+  "na'a ne ha'u meiate kimautolu": "lesson07-046",
+  "'oku ou 'ofa lahi 'iate koe": "lesson07-077",
+  "'oku mahino kiate au": "lesson07-078",
+  "'oku mahino kiate koe ?": "lesson07-079",
+  "'oku mahino kia siale": "lesson07-080",
+  "'oku mahino kiate kimautolu": "lesson07-081",
+  "kuo ngalo 'ia 'ana": "lesson07-126",
+  "kuo ngalo 'iate koe": "lesson07-083",
+  "na'e ngalo 'iate kimautolu": "lesson07-084",
+  "te ke 'alu ki vava'u ?": "lesson07-085",
+  "'io te u 'alu ki ai": "lesson07-086",
+  "te ke lea kia sione ?": "lesson07-090",
+  "'io te u lea ki ai": "lesson07-091",
+  "na'a ke tokoni kia seini ?": "lesson07-092",
+  "'io na'a ku tokoni ki ai": "lesson07-093",
+  "'oku ne 'i tonga ?": "lesson07-094",
+  "'io 'oku ne 'i ai": "lesson07-095",
+  "'oku ou 'i ai": "lesson07-096",
+  "na'a ke ha'u mei fisi ?": "lesson07-097",
+  "'io na'a ku ha'u mei ai": "lesson07-098",
+  "na'a mau 'alu mei ai 'aneafi": "lesson07-099",
+  "na'a ke 'alu ki fē ?": "lesson07-100",
+  "te ke 'alu ki fē 'apongipongi ?": "lesson07-101",
+  "'alu ki fē ?": "lesson07-102",
+  "'alu pē ki hē": "lesson07-103",
+  "na'a ku ha'u vakapuna": "lesson07-104",
+  "na'a ne 'alu loli ki kolo": "lesson07-111",
+  "na'a ke ha'u hā mei fisi ?": "lesson07-113",
+  "ki": "lesson07-004",
+  "mei": "lesson07-006",
+  "sio": "lesson07-041",
+  "fanongo": "lesson07-042",
+  "'ia": "lesson07-047",
+  "'iate": "lesson07-048",
+  "kia": "lesson07-049",
+  "kiate": "lesson07-050",
+  "meia": "lesson07-051",
+  "meiate": "lesson07-052",
+  "ai": "lesson07-114",
+  "hā": "lesson07-115",
+  "'ofa": "lesson07-116",
+  "mahino": "lesson07-117",
+  "ngalo": "lesson07-118",
+  "folau": "lesson07-119",
+  "vaka": "lesson07-120",
+  "vakapuna": "lesson07-121",
+  "loli": "lesson07-122",
+  "pasi": "lesson07-130",
+  "pasikala": "lesson07-124",
+  "fale mohe": "lesson07-125",
+  "na'a ku ha'u mei tonga": "lesson07-007",
+  "na'a ku lea kia tēvita": "lesson07-033",
+  "na'e ngalo 'iate au": "lesson07-082",
+  "na'a ku ha'u pasi": "lesson07-127",
+  "na'a mau ha'u pasi mei nuku'alofa": "lesson07-129"
+ },
+ "shared": {
+  "na'a": [
+   1,
+   "lesson01-01"
+  ],
+  "ku": [
+   1,
+   "lesson01-02"
+  ],
+  "ke": [
+   1,
+   "lesson01-03"
+  ],
+  "'io": [
+   1,
+   "lesson01-04"
+  ],
+  "'ikai": [
+   1,
+   "lesson01-05"
+  ],
+  "kai": [
+   1,
+   "lesson01-06"
+  ],
+  "inu": [
+   1,
+   "lesson01-07"
+  ],
+  "'alu": [
+   1,
+   "lesson01-08"
+  ],
+  "ha'u": [
+   1,
+   "lesson01-09"
+  ],
+  "mohe": [
+   1,
+   "lesson01-10"
+  ],
+  "lea": [
+   1,
+   "lesson01-11"
+  ],
+  "hiva": [
+   1,
+   "lesson01-12"
+  ],
+  "nofo": [
+   1,
+   "lesson01-13"
+  ],
+  "lele": [
+   1,
+   "lesson01-14"
+  ],
+  "ako": [
+   1,
+   "lesson01-15"
+  ],
+  "foki": [
+   1,
+   "lesson01-16"
+  ],
+  "tangi": [
+   1,
+   "lesson01-17"
+  ],
+  "na'á ku kai": [
+   1,
+   "lesson01-18"
+  ],
+  "na'á ku inu": [
+   1,
+   "lesson01-19"
+  ],
+  "na'á ku 'alu": [
+   1,
+   "lesson01-20"
+  ],
+  "na'á ku ha'u": [
+   1,
+   "lesson01-21"
+  ],
+  "na'á ku mohe": [
+   1,
+   "lesson01-22"
+  ],
+  "na'á ku lea": [
+   1,
+   "lesson01-23"
+  ],
+  "na'á ku hiva": [
+   1,
+   "lesson01-24"
+  ],
+  "na'á ku nofo": [
+   1,
+   "lesson01-25"
+  ],
+  "na'á ku lele": [
+   1,
+   "lesson01-26"
+  ],
+  "na'á ku ako": [
+   1,
+   "lesson01-27"
+  ],
+  "na'á ku foki": [
+   1,
+   "lesson01-28"
+  ],
+  "na'á ku tangi": [
+   1,
+   "lesson01-29"
+  ],
+  "na'á ke kai": [
+   1,
+   "lesson01-30"
+  ],
+  "na'á ke inu": [
+   1,
+   "lesson01-31"
+  ],
+  "na'á ke 'alu": [
+   1,
+   "lesson01-32"
+  ],
+  "na'á ke ha'u": [
+   1,
+   "lesson01-33"
+  ],
+  "na'á ke mohe": [
+   1,
+   "lesson01-34"
+  ],
+  "na'á ke lea": [
+   1,
+   "lesson01-35"
+  ],
+  "na'á ke hiva": [
+   1,
+   "lesson01-36"
+  ],
+  "na'á ke nofo": [
+   1,
+   "lesson01-37"
+  ],
+  "na'á ke lele": [
+   1,
+   "lesson01-38"
+  ],
+  "na'á ke ako": [
+   1,
+   "lesson01-39"
+  ],
+  "na'á ke foki": [
+   1,
+   "lesson01-40"
+  ],
+  "na'á ke tangi": [
+   1,
+   "lesson01-41"
+  ],
+  "na'á ke kai ?": [
+   1,
+   "lesson01-42"
+  ],
+  "na'á ke inu ?": [
+   1,
+   "lesson01-43"
+  ],
+  "na'á ke lele ?": [
+   1,
+   "lesson01-44"
+  ],
+  "na'á ke tangi ?": [
+   1,
+   "lesson01-45"
+  ],
+  "'io na'á ku kai": [
+   1,
+   "lesson01-46"
+  ],
+  "'ikai na'á ku mohe": [
+   1,
+   "lesson01-47"
+  ],
+  "té ke kai": [
+   2,
+   "lesson02-001"
+  ],
+  "'okú ke kai": [
+   2,
+   "lesson02-002"
+  ],
+  "'okú ke mohe": [
+   2,
+   "lesson02-003"
+  ],
+  "'oku ou kai": [
+   2,
+   "lesson02-004"
+  ],
+  "té ke 'alu": [
+   2,
+   "lesson02-005"
+  ],
+  "kuó ke kai": [
+   2,
+   "lesson02-006"
+  ],
+  "kuó ke mohe": [
+   2,
+   "lesson02-007"
+  ],
+  "kuó u ha'u": [
+   2,
+   "lesson02-012"
+  ],
+  "kuó u kai": [
+   2,
+   "lesson02-022"
+  ],
+  "té u kai": [
+   2,
+   "lesson02-023"
+  ],
+  "na'á ne kai": [
+   2,
+   "lesson02-024"
+  ],
+  "'okú ne lea": [
+   2,
+   "lesson02-025"
+  ],
+  "té ne 'alu": [
+   2,
+   "lesson02-026"
+  ],
+  "na'a nau kai": [
+   2,
+   "lesson02-027"
+  ],
+  "'oku nau mohe": [
+   2,
+   "lesson02-028"
+  ],
+  "na'a mou kai ?": [
+   2,
+   "lesson02-029"
+  ],
+  "'oku tau hiva": [
+   2,
+   "lesson02-031"
+  ],
+  "tau hiva ?": [
+   2,
+   "lesson02-032"
+  ],
+  "tau kai": [
+   2,
+   "lesson02-033"
+  ],
+  "tau nofo": [
+   2,
+   "lesson02-034"
+  ],
+  "tau ō ?": [
+   2,
+   "lesson02-035"
+  ],
+  "te mou hiva": [
+   2,
+   "lesson02-036"
+  ],
+  "na'á ma kai": [
+   2,
+   "lesson02-047"
+  ],
+  "'okú mo lea": [
+   2,
+   "lesson02-048"
+  ],
+  "té na mohe": [
+   2,
+   "lesson02-049"
+  ],
+  "'oku nau lea": [
+   2,
+   "lesson02-054"
+  ],
+  "kuó ne kai": [
+   2,
+   "lesson02-055"
+  ],
+  "kuo nau kai": [
+   2,
+   "lesson02-056"
+  ],
+  "na'a mou mohe": [
+   2,
+   "lesson02-057"
+  ],
+  "te mou kai": [
+   2,
+   "lesson02-058"
+  ],
+  "'oku": [
+   2,
+   "lesson02-015"
+  ],
+  "kuo": [
+   2,
+   "lesson02-016"
+  ],
+  "te": [
+   2,
+   "lesson02-017"
+  ],
+  "ou": [
+   2,
+   "lesson02-020"
+  ],
+  "u": [
+   2,
+   "lesson02-021"
+  ],
+  "ma": [
+   2,
+   "lesson02-037"
+  ],
+  "mau": [
+   2,
+   "lesson02-038"
+  ],
+  "ta": [
+   2,
+   "lesson02-039"
+  ],
+  "tau": [
+   2,
+   "lesson02-040"
+  ],
+  "mo": [
+   2,
+   "lesson02-042"
+  ],
+  "mou": [
+   2,
+   "lesson02-043"
+  ],
+  "ne": [
+   2,
+   "lesson02-044"
+  ],
+  "na": [
+   2,
+   "lesson02-045"
+  ],
+  "nau": [
+   2,
+   "lesson02-046"
+  ],
+  "ō": [
+   2,
+   "lesson02-051"
+  ],
+  "na'a nau mohe": [
+   2,
+   "lesson02-009"
+  ],
+  "kuo nau mohe": [
+   2,
+   "lesson02-010"
+  ],
+  "na'a mau kai": [
+   2,
+   "lesson02-030"
+  ],
+  "ta hiva ?": [
+   2,
+   "lesson02-050"
+  ],
+  "'okú na lea": [
+   2,
+   "lesson02-053"
+  ],
+  "'oku ou hela'ia 'aupito": [
+   3,
+   "lesson03-001"
+  ],
+  "'oku ou mālohi": [
+   3,
+   "lesson03-002"
+  ],
+  "'oku ou vaivai": [
+   3,
+   "lesson03-003"
+  ],
+  "'oku ou fiekaia": [
+   3,
+   "lesson03-004"
+  ],
+  "na'á ku fiekaia": [
+   3,
+   "lesson03-005"
+  ],
+  "kuó u fiekaia": [
+   3,
+   "lesson03-006"
+  ],
+  "té u fiekaia": [
+   3,
+   "lesson03-007"
+  ],
+  "'okú ne 'ita": [
+   3,
+   "lesson03-016"
+  ],
+  "na'a mau vaivai": [
+   3,
+   "lesson03-017"
+  ],
+  "kuó ke mālohi": [
+   3,
+   "lesson03-018"
+  ],
+  "na'á ku ngāue mālohi": [
+   3,
+   "lesson03-019"
+  ],
+  "'oku ou hiva lelei": [
+   3,
+   "lesson03-022"
+  ],
+  "na'a mau kai lahi": [
+   3,
+   "lesson03-023"
+  ],
+  "'okú ne 'ita lahi": [
+   3,
+   "lesson03-024"
+  ],
+  "'oku ou fiefia lahi 'aupito": [
+   3,
+   "lesson03-025"
+  ],
+  "na'á ku ngāue mālohi 'aupito": [
+   3,
+   "lesson03-026"
+  ],
+  "na'á ne kai mā pē": [
+   3,
+   "lesson03-028"
+  ],
+  "na'á ku kai ika pē": [
+   3,
+   "lesson03-036"
+  ],
+  "na'a nau kai ika lahi": [
+   3,
+   "lesson03-037"
+  ],
+  "na'a tau kai mā lahi 'aupito": [
+   3,
+   "lesson03-038"
+  ],
+  "'okú ke fa'a tokoni ?": [
+   3,
+   "lesson03-040"
+  ],
+  "'okú ne fa'a kai lahi": [
+   3,
+   "lesson03-042"
+  ],
+  "'oku ou fa'a kai mā lahi 'aupito": [
+   3,
+   "lesson03-043"
+  ],
+  "fiefia": [
+   3,
+   "lesson03-008"
+  ],
+  "hela'ia": [
+   3,
+   "lesson03-009"
+  ],
+  "fiekaia": [
+   3,
+   "lesson03-010"
+  ],
+  "fieinua": [
+   3,
+   "lesson03-011"
+  ],
+  "'ita": [
+   3,
+   "lesson03-012"
+  ],
+  "vaivai": [
+   3,
+   "lesson03-013"
+  ],
+  "masiva": [
+   3,
+   "lesson03-014"
+  ],
+  "mālohi": [
+   3,
+   "lesson03-015"
+  ],
+  "lelei": [
+   3,
+   "lesson03-020"
+  ],
+  "lahi": [
+   3,
+   "lesson03-021"
+  ],
+  "fa'a": [
+   3,
+   "lesson03-044"
+  ],
+  "'aupito": [
+   3,
+   "lesson03-045"
+  ],
+  "pē": [
+   3,
+   "lesson03-046"
+  ],
+  "ngāue": [
+   3,
+   "lesson03-047"
+  ],
+  "tokoni": [
+   3,
+   "lesson03-048"
+  ],
+  "mā": [
+   3,
+   "lesson03-049"
+  ],
+  "ika": [
+   3,
+   "lesson03-050"
+  ],
+  "talo": [
+   3,
+   "lesson03-051"
+  ],
+  "vai": [
+   3,
+   "lesson03-052"
+  ],
+  "kava": [
+   3,
+   "lesson03-053"
+  ],
+  "tī": [
+   3,
+   "lesson03-054"
+  ],
+  "na'a mau mohe pē": [
+   3,
+   "lesson03-027"
+  ],
+  "na'á ke inu kava ?": [
+   3,
+   "lesson03-029"
+  ],
+  "'oku ou fa'a hiva": [
+   3,
+   "lesson03-039"
+  ],
+  "'oku mau fa'a ngāue mālohi": [
+   3,
+   "lesson03-041"
+  ],
+  "na'á ku mohe 'aneafi": [
+   4,
+   "lesson04-001"
+  ],
+  "na'a mou kai talo 'anepō ?": [
+   4,
+   "lesson04-002"
+  ],
+  "na'a mau ako lea 'anenai": [
+   4,
+   "lesson04-006"
+  ],
+  "na'á ku ngāue mālohi 'aneafi": [
+   4,
+   "lesson04-007"
+  ],
+  "na'a nau kai ika lahi 'anepō": [
+   4,
+   "lesson04-008"
+  ],
+  "té u 'alu 'apongipongi": [
+   4,
+   "lesson04-009"
+  ],
+  "te nau mohe 'apō": [
+   4,
+   "lesson04-013"
+  ],
+  "te mau ngāue 'anai": [
+   4,
+   "lesson04-014"
+  ],
+  "té ke hiva 'apongipongi ?": [
+   4,
+   "lesson04-015"
+  ],
+  "'oku ou fiefia he 'ahó ni": [
+   4,
+   "lesson04-016"
+  ],
+  "'oku ou fiekaia he 'ahó ni": [
+   4,
+   "lesson04-017"
+  ],
+  "'oku momoko he 'ahó ni": [
+   4,
+   "lesson04-020"
+  ],
+  "té ta 'alu 'apō": [
+   4,
+   "lesson04-021"
+  ],
+  "té ta 'alu he poó ni": [
+   4,
+   "lesson04-022"
+  ],
+  "na'á ku kai mā lahi 'aupito 'aneafi": [
+   4,
+   "lesson04-030"
+  ],
+  "'aneafi": [
+   4,
+   "lesson04-003"
+  ],
+  "'anepō": [
+   4,
+   "lesson04-004"
+  ],
+  "'anenai": [
+   4,
+   "lesson04-005"
+  ],
+  "'apongipongi": [
+   4,
+   "lesson04-010"
+  ],
+  "'apō": [
+   4,
+   "lesson04-011"
+  ],
+  "'anai": [
+   4,
+   "lesson04-012"
+  ],
+  "mōnite": [
+   4,
+   "lesson04-023"
+  ],
+  "tūsite": [
+   4,
+   "lesson04-024"
+  ],
+  "pulelulu": [
+   4,
+   "lesson04-025"
+  ],
+  "tu'apulelulu": [
+   4,
+   "lesson04-026"
+  ],
+  "falaite": [
+   4,
+   "lesson04-027"
+  ],
+  "tokonaki": [
+   4,
+   "lesson04-028"
+  ],
+  "sāpate": [
+   4,
+   "lesson04-029"
+  ],
+  "ni": [
+   4,
+   "lesson04-033"
+  ],
+  "he": [
+   4,
+   "lesson04-034"
+  ],
+  "'aho": [
+   4,
+   "lesson04-035"
+  ],
+  "pō": [
+   4,
+   "lesson04-036"
+  ],
+  "la'ā": [
+   4,
+   "lesson04-041"
+  ],
+  "momoko": [
+   4,
+   "lesson04-038"
+  ],
+  "té u ngāue mālohi he 'ahó ni": [
+   4,
+   "lesson04-018"
+  ],
+  "'oku la'ā he 'ahó ni": [
+   4,
+   "lesson04-039"
+  ],
+  "na'á ne inu kava 'anepō": [
+   4,
+   "lesson04-031"
+  ],
+  "na'a mau fa'a inu vai lahi 'aupito": [
+   4,
+   "lesson04-040"
+  ],
+  "mou ō kimoutolu": [
+   5,
+   "lesson05-001"
+  ],
+  "mou nofo": [
+   5,
+   "lesson05-008"
+  ],
+  "mou kai": [
+   5,
+   "lesson05-009"
+  ],
+  "mou hiva": [
+   5,
+   "lesson05-010"
+  ],
+  "mou ō": [
+   5,
+   "lesson05-012"
+  ],
+  "'oua té ke lea": [
+   5,
+   "lesson05-015"
+  ],
+  "'oua té ke mohe": [
+   5,
+   "lesson05-016"
+  ],
+  "'oua té ke kai": [
+   5,
+   "lesson05-019"
+  ],
+  "ha'u mu'a": [
+   5,
+   "lesson05-023"
+  ],
+  "nofo mu'a": [
+   5,
+   "lesson05-024"
+  ],
+  "mou ō mu'a": [
+   5,
+   "lesson05-025"
+  ],
+  "té u nofo au": [
+   5,
+   "lesson05-048"
+  ],
+  "té u nofo": [
+   5,
+   "lesson05-049"
+  ],
+  "na'á ku lea au": [
+   5,
+   "lesson05-050"
+  ],
+  "'oku ou fiefia au": [
+   5,
+   "lesson05-051"
+  ],
+  "na'a mau kai kimautolu": [
+   5,
+   "lesson05-052"
+  ],
+  "té ke mohe koe": [
+   5,
+   "lesson05-053"
+  ],
+  "tau hiva kitautolu": [
+   5,
+   "lesson05-054"
+  ],
+  "te mau lele kimautolu": [
+   5,
+   "lesson05-055"
+  ],
+  "'alu koe": [
+   5,
+   "lesson05-056"
+  ],
+  "ha'u koe": [
+   5,
+   "lesson05-057"
+  ],
+  "nofo koe": [
+   5,
+   "lesson05-058"
+  ],
+  "mou kai kimoutolu": [
+   5,
+   "lesson05-060"
+  ],
+  "au": [
+   5,
+   "lesson05-027"
+  ],
+  "koe": [
+   5,
+   "lesson05-029"
+  ],
+  "ia": [
+   5,
+   "lesson05-031"
+  ],
+  "kitaua": [
+   5,
+   "lesson05-033"
+  ],
+  "kimaua": [
+   5,
+   "lesson05-035"
+  ],
+  "kimoua": [
+   5,
+   "lesson05-037"
+  ],
+  "kinaua": [
+   5,
+   "lesson05-039"
+  ],
+  "kitautolu": [
+   5,
+   "lesson05-041"
+  ],
+  "kimautolu": [
+   5,
+   "lesson05-043"
+  ],
+  "kimoutolu": [
+   5,
+   "lesson05-045"
+  ],
+  "kinautolu": [
+   5,
+   "lesson05-047"
+  ],
+  "'oua": [
+   5,
+   "lesson05-061"
+  ],
+  "mu'a": [
+   5,
+   "lesson05-062"
+  ],
+  "ō mai": [
+   5,
+   "lesson05-063"
+  ],
+  "fie": [
+   5,
+   "lesson05-064"
+  ],
+  "mou ō mai": [
+   5,
+   "lesson05-014"
+  ],
+  "'oua te mou nofo": [
+   5,
+   "lesson05-017"
+  ],
+  "'oua té ke nofo": [
+   5,
+   "lesson05-018"
+  ],
+  "'oua te mou ō": [
+   5,
+   "lesson05-020"
+  ],
+  "'oua té ke hiva": [
+   5,
+   "lesson05-021"
+  ],
+  "'oua té ke fie lahi": [
+   5,
+   "lesson05-068"
+  ],
+  "'oua mu'a té ke kai": [
+   5,
+   "lesson05-069"
+  ],
+  "kai koe": [
+   5,
+   "lesson05-059"
+  ],
+  "'oku ou nofo 'i 'api": [
+   6,
+   "lesson06-001"
+  ],
+  "na'á ku mohe 'i fale": [
+   6,
+   "lesson06-002"
+  ],
+  "na'a mau ngāue 'i kolo": [
+   6,
+   "lesson06-012"
+  ],
+  "té u nofo 'i tonga": [
+   6,
+   "lesson06-013"
+  ],
+  "na'á ku nofo 'i tahi": [
+   6,
+   "lesson06-015"
+  ],
+  "'okú ke ngāue 'i ngoue ?": [
+   6,
+   "lesson06-016"
+  ],
+  "na'á ku lele 'i hala": [
+   6,
+   "lesson06-018"
+  ],
+  "na'á ku mohe 'i fale mohe": [
+   6,
+   "lesson06-020"
+  ],
+  "tau kai 'i fale kai": [
+   6,
+   "lesson06-021"
+  ],
+  "na'á ke mohe 'i fē ?": [
+   6,
+   "lesson06-022"
+  ],
+  "'oku mou ngāue 'i fē ?": [
+   6,
+   "lesson06-023"
+  ],
+  "'oku mau ngāue 'i kolo": [
+   6,
+   "lesson06-024"
+  ],
+  "tau nofo pē heni": [
+   6,
+   "lesson06-025"
+  ],
+  "té u tangutu pē hē": [
+   6,
+   "lesson06-029"
+  ],
+  "tau nofo 'i heni": [
+   6,
+   "lesson06-030"
+  ],
+  "tau nofo heni": [
+   6,
+   "lesson06-031"
+  ],
+  "nofo 'i hē": [
+   6,
+   "lesson06-032"
+  ],
+  "mohe 'i heni": [
+   6,
+   "lesson06-033"
+  ],
+  "na'á ke 'i fē ?": [
+   6,
+   "lesson06-034"
+  ],
+  "na'á ku 'i kolo": [
+   6,
+   "lesson06-035"
+  ],
+  "'oku ou 'i 'api": [
+   6,
+   "lesson06-036"
+  ],
+  "té u 'i heni 'apō": [
+   6,
+   "lesson06-037"
+  ],
+  "na'á ku fiefia": [
+   6,
+   "lesson06-038"
+  ],
+  "heni": [
+   6,
+   "lesson06-026"
+  ],
+  "hena": [
+   6,
+   "lesson06-027"
+  ],
+  "hē": [
+   6,
+   "lesson06-028"
+  ],
+  "fale": [
+   6,
+   "lesson06-045"
+  ],
+  "'i": [
+   6,
+   "lesson06-040"
+  ],
+  "fē": [
+   6,
+   "lesson06-041"
+  ],
+  "'api": [
+   6,
+   "lesson06-043"
+  ],
+  "kolo": [
+   6,
+   "lesson06-044"
+  ],
+  "tangutu": [
+   6,
+   "lesson06-046"
+  ],
+  "siasi": [
+   6,
+   "lesson06-047"
+  ],
+  "tahi": [
+   6,
+   "lesson06-048"
+  ],
+  "ngoue": [
+   6,
+   "lesson06-049"
+  ],
+  "mala'e": [
+   6,
+   "lesson06-050"
+  ],
+  "hala": [
+   6,
+   "lesson06-051"
+  ],
+  "na'a nau 'alu ki mala'e": [
+   6,
+   "lesson06-017"
+  ],
+  "na'á ku ha'u mei fisi ki tonga": [
+   7,
+   "lesson07-001"
+  ],
+  "'oku ou nofo 'i tonga": [
+   7,
+   "lesson07-003"
+  ],
+  "té u 'alu ki tonga": [
+   7,
+   "lesson07-005"
+  ],
+  "na'a mau 'alu mei 'api ki kolo 'aneafi": [
+   7,
+   "lesson07-032"
+  ],
+  "na'á ne sio kia lupe": [
+   7,
+   "lesson07-037"
+  ],
+  "té u tokoni kia 'ofa": [
+   7,
+   "lesson07-040"
+  ],
+  "'oku ou fanongo kia sēmisi": [
+   7,
+   "lesson07-043"
+  ],
+  "na'á ku tokoni kiate ia": [
+   7,
+   "lesson07-044"
+  ],
+  "'okú ne nofo 'iate au": [
+   7,
+   "lesson07-045"
+  ],
+  "na'á ne ha'u meiate kimautolu": [
+   7,
+   "lesson07-046"
+  ],
+  "'oku ou 'ofa lahi 'iate koe": [
+   7,
+   "lesson07-077"
+  ],
+  "'oku mahino kiate au": [
+   7,
+   "lesson07-078"
+  ],
+  "'oku mahino kiate koe ?": [
+   7,
+   "lesson07-079"
+  ],
+  "'oku mahino kia siale": [
+   7,
+   "lesson07-080"
+  ],
+  "'oku mahino kiate kimautolu": [
+   7,
+   "lesson07-081"
+  ],
+  "kuo ngalo 'ia 'ana": [
+   7,
+   "lesson07-126"
+  ],
+  "kuo ngalo 'iate koe": [
+   7,
+   "lesson07-083"
+  ],
+  "na'e ngalo 'iate kimautolu": [
+   7,
+   "lesson07-084"
+  ],
+  "té ke 'alu ki vava'u ?": [
+   7,
+   "lesson07-085"
+  ],
+  "'io té u 'alu ki ai": [
+   7,
+   "lesson07-086"
+  ],
+  "té ke lea kia sione ?": [
+   7,
+   "lesson07-090"
+  ],
+  "'io té u lea ki ai": [
+   7,
+   "lesson07-091"
+  ],
+  "na'á ke tokoni kia seini ?": [
+   7,
+   "lesson07-092"
+  ],
+  "'io na'á ku tokoni ki ai": [
+   7,
+   "lesson07-093"
+  ],
+  "'okú ne 'i tonga ?": [
+   7,
+   "lesson07-094"
+  ],
+  "'io 'okú ne 'i ai": [
+   7,
+   "lesson07-095"
+  ],
+  "'oku ou 'i ai": [
+   7,
+   "lesson07-096"
+  ],
+  "na'á ke ha'u mei fisi ?": [
+   7,
+   "lesson07-097"
+  ],
+  "'io na'á ku ha'u mei ai": [
+   7,
+   "lesson07-098"
+  ],
+  "na'a mau 'alu mei ai 'aneafi": [
+   7,
+   "lesson07-099"
+  ],
+  "na'á ke 'alu ki fē ?": [
+   7,
+   "lesson07-100"
+  ],
+  "té ke 'alu ki fē 'apongipongi ?": [
+   7,
+   "lesson07-101"
+  ],
+  "'alu ki fē ?": [
+   7,
+   "lesson07-102"
+  ],
+  "'alu pē ki hē": [
+   7,
+   "lesson07-103"
+  ],
+  "na'á ku ha'u vakapuna": [
+   7,
+   "lesson07-104"
+  ],
+  "na'á ne 'alu loli ki kolo": [
+   7,
+   "lesson07-111"
+  ],
+  "na'á ke ha'u hā mei fisi ?": [
+   7,
+   "lesson07-113"
+  ],
+  "ki": [
+   7,
+   "lesson07-004"
+  ],
+  "mei": [
+   7,
+   "lesson07-006"
+  ],
+  "sio": [
+   7,
+   "lesson07-041"
+  ],
+  "fanongo": [
+   7,
+   "lesson07-042"
+  ],
+  "'ia": [
+   7,
+   "lesson07-047"
+  ],
+  "'iate": [
+   7,
+   "lesson07-048"
+  ],
+  "kia": [
+   7,
+   "lesson07-049"
+  ],
+  "kiate": [
+   7,
+   "lesson07-050"
+  ],
+  "meia": [
+   7,
+   "lesson07-051"
+  ],
+  "meiate": [
+   7,
+   "lesson07-052"
+  ],
+  "ai": [
+   7,
+   "lesson07-114"
+  ],
+  "hā": [
+   7,
+   "lesson07-115"
+  ],
+  "'ofa": [
+   7,
+   "lesson07-116"
+  ],
+  "mahino": [
+   7,
+   "lesson07-117"
+  ],
+  "ngalo": [
+   7,
+   "lesson07-118"
+  ],
+  "folau": [
+   7,
+   "lesson07-119"
+  ],
+  "vaka": [
+   7,
+   "lesson07-120"
+  ],
+  "vakapuna": [
+   7,
+   "lesson07-121"
+  ],
+  "loli": [
+   7,
+   "lesson07-122"
+  ],
+  "pasi": [
+   7,
+   "lesson07-130"
+  ],
+  "pasikala": [
+   7,
+   "lesson07-124"
+  ],
+  "fale mohe": [
+   7,
+   "lesson07-125"
+  ],
+  "na'á ku ha'u mei tonga": [
+   7,
+   "lesson07-007"
+  ],
+  "na'á ku lea kia tēvita": [
+   7,
+   "lesson07-033"
+  ],
+  "na'e ngalo 'iate au": [
+   7,
+   "lesson07-082"
+  ],
+  "na'á ku ha'u pasi": [
+   7,
+   "lesson07-127"
+  ],
+  "na'a mau ha'u pasi mei nuku'alofa": [
+   7,
+   "lesson07-129"
+  ]
+ }
+}

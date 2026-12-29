@@ -1,0 +1,14 @@
+/* The listen button beside a Tongan phrase. The circle is 32px so it sits in a
+   line of text; ::after widens the touch area to 44px. */
+.say { position: relative; display: inline-grid; place-items: center; width: 32px; height: 32px; margin-inline: 10px 4px; padding: 0; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--paper); color: var(--red); vertical-align: middle; cursor: pointer; transition: background-color .15s, color .15s, border-color .15s; }
+.say::after { content: ''; position: absolute; inset: -6px; }
+.say:hover, .say[data-state='playing'] { background: var(--red); border-color: var(--red); color: #fff; }
+.say:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.say[data-state='failed'] { color: var(--muted); border-style: dashed; background: var(--paper); }
+.say[data-state='playing'] .say-far { animation: say-far .7s ease-in-out infinite alternate; }
+@keyframes say-far { from { opacity: .25; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .say[data-state='playing'] .say-far { animation: none; } }
+
+/* Keep the button on the line of the last word. */
+.pair-say { display: block; }
+.words-row .say, .tbl td .say, .tbl th .say { margin-inline: 8px 4px; margin-block: -5px; }
