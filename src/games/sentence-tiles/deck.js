@@ -19,7 +19,8 @@
  *     ../shared/deck.js), matched whole after the deck's own normalising;
  *   - it is listed in stale-items.json and its prompt and answer still read
  *     exactly as listed (the data is older than the book; a re-sync that
- *     changes the text lets the item back in).
+ *     changes the text lets the item back in);
+ *   - its id is in HELD: Andrew is still ruling on the wording.
  * A sentence whose answer text an earlier lesson already has is not played twice.
  *
  * Tiles are the answer split at spaces. A comma stays on its word, as the book
@@ -45,6 +46,9 @@ import { LEFT_OUT_OF_GAME, tonganKey } from '../shared/deck.js'
 
 export const MIN_WORDS = 3
 export const MAX_WORDS = 8
+
+// 'E before a name (Lesson 14): held on 2026-12-30 while Andrew rules on it.
+export const HELD = new Set(['ch14-ex3-3'])
 
 const END = /[.?!]+$/
 
@@ -130,6 +134,7 @@ export function whyLeftOut(item) {
   if (/(^|\s)>\s/.test(String(item.prompt ?? ''))) return 'prompt note'
   if (holdsLeftOut(words)) return 'left-out word'
   if (isStale(item)) return 'stale'
+  if (HELD.has(item.id)) return 'held'
   return null
 }
 

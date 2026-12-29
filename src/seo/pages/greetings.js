@@ -261,15 +261,8 @@ export default {
     {
       k: 'p',
       text:
-        'When you address a person by name, *\'e* goes in front of the name. It marks direct ' +
+        'When you address a person by name, *\'e* goes in front of the name: *\'E Sione*. It marks direct ' +
         'address, the job English does with a pause and a comma.',
-    },
-    {
-      k: 'ex',
-      items: [
-        { ton: '\'E Sione, ha\'u!', en: 'Sione, come.' },
-        { ton: '\'E Mele, nofo ā!', en: 'Mele, goodbye.' },
-      ],
     },
     {
       k: 'p',

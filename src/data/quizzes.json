@@ -4073,13 +4073,13 @@
       },
       {
         "id": "q4",
-        "prompt": "What role does the word *'e* play in *'E Sione, ha'u!*?",
+        "prompt": "What role does the word *'e* play in *'E Sione*?",
         "options": [
           {
             "label": "A",
             "text": "It is the future tense marker meaning \"will.\"",
             "correct": false,
-            "explanation": "The future tense marker *'e* sits before a verb, as in *'E 'alu 'a Sione*. In this sentence *'e* sits before a name, which is a different slot."
+            "explanation": "The future tense marker *'e* sits before a verb, as in *'E 'alu 'a Sione*. Here *'e* sits before a name, which is a different slot."
           },
           {
             "label": "B",

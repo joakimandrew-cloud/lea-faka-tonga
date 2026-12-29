@@ -21,7 +21,7 @@ describe('Sentence Tiles deck', () => {
       const w = whyLeftOut(item)
       if (w) why[w] = (why[w] ?? 0) + 1
     }
-    expect(why).toEqual({ length: 48, 'not one Tongan span': 67, 'prompt note': 1 })
+    expect(why).toEqual({ length: 48, held: 1, 'not one Tongan span': 66, 'prompt note': 1 })
   })
 
   it('has no stale item since the 2026-12-24 corrections, and still leaves a listed one out until its text changes', () => {

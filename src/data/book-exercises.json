@@ -3880,11 +3880,7 @@
         {
           "id": "ch14-ex3-3",
           "prompt": "Sione, come here.",
-          "answer": "*'E Sione, ha'u ki heni!* (or *'E Sione, ha'u!*)",
-          "accept": [
-            "*'E Sione, ha'u ki heni!*",
-            "*'E Sione, ha'u!*"
-          ]
+          "answer": "*'E Sione, ha'u ki heni!*"
         },
         {
           "id": "ch14-ex3-4",

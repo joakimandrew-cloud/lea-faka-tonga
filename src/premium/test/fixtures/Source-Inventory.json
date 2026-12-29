@@ -7,13 +7,13 @@
     "rootIdentical": 52,
     "rootDifferent": 0,
     "rootDifferentChapters": [],
-    "semanticBlocks": 5631,
+    "semanticBlocks": 5629,
     "semanticBlockTypes": {
-      "examples": 704,
+      "examples": 703,
       "heading": 1232,
       "list": 559,
       "note": 122,
-      "paragraph": 2174,
+      "paragraph": 2173,
       "rule": 529,
       "table": 311
     },
@@ -56,7 +56,7 @@
   "sources": {
     "bookExercises": {
       "path": "lea-faka-tonga-app/src/data/book-exercises.json",
-      "sha256": "59513d1541246942953d6914449a4c74173bbba89f06b2e2dfeaab6ddf2d519a"
+      "sha256": "0d63da82a70a8f840d458ee8c41d0883ce5bdb47eeaa967a9981a6f7f9e83b64"
     },
     "quickPractice": {
       "path": "lea-faka-tonga-app/src/data/quick-practice.json",
@@ -64,7 +64,7 @@
     },
     "quizzes": {
       "path": "lea-faka-tonga-app/src/data/quizzes.json",
-      "sha256": "8e79763cff6de852a78eb71c0139e9a5e1c3b1f9a898c99a3750a78f46f53fbb"
+      "sha256": "2d1d9fbd7722f016f5cfc6a257bd7ccba974c384198657e91ad0c34edc233df1"
     },
     "drillMap": {
       "path": "lea-faka-tonga-app/src/data/drill-map.json",
@@ -27082,20 +27082,20 @@
     {
       "chapter": 14,
       "source": "lea-faka-tonga-app/book/Chapter-14.md",
-      "sha256": "b99c726815910f612ba8ce2c8eba8bc5aec44b47d32fcf1be2a57add7c5dc178",
-      "bytes": 13791,
+      "sha256": "2176a093b58cce5aa7525f11b8671a8384c15987bcea958a548b0fdce111a70d",
+      "bytes": 13652,
       "contentRegions": {
         "reading": {
           "start": 0,
-          "end": 11431
+          "end": 11316
         },
         "exercises": {
-          "start": 11431,
-          "end": 12934
+          "start": 11316,
+          "end": 12819
         },
         "answers": {
-          "start": 12934,
-          "end": 13638
+          "start": 12819,
+          "end": 13500
         }
       },
       "semanticBlocks": [
@@ -27807,307 +27807,288 @@
         {
           "order": 67,
           "kind": "paragraph",
-          "text": "When you address someone by name, Tongan uses the particle 'e before the name. This signals that you are speaking directly to that person.",
+          "text": "When you address someone by name, Tongan uses the particle 'e before the name: 'E Sione. This signals that you are speaking directly to that person.",
           "position": {
             "start": 6686,
-            "end": 6826
+            "end": 6838
           }
         },
         {
           "order": 68,
-          "kind": "examples",
-          "text": "::: {.examples}\n'E Sione, ha'u! Sione, come.",
+          "kind": "paragraph",
+          "text": "This 'e marks the vocative: it signals direct address. It is often left out.",
           "position": {
-            "start": 6828,
-            "end": 6874
-          },
-          "directive": "examples"
+            "start": 6840,
+            "end": 6918
+          }
         },
         {
           "order": 69,
-          "kind": "paragraph",
-          "text": "'E Mele, nofo ā! Mele, goodbye.\n:::",
+          "kind": "note",
+          "text": "Note: This vocative 'e is a completely different word from the future tense marker 'e and the definite article e. The vocative and the future marker are spelled alike; the article is spelled e, without the glottal stop. All three serve different purposes in different positions.",
           "position": {
-            "start": 6876,
-            "end": 6913
+            "start": 6920,
+            "end": 7210
           }
         },
         {
           "order": 70,
-          "kind": "paragraph",
-          "text": "This 'e marks the vocative: it signals direct address. It is often left out, but this book keeps it in the examples.",
+          "kind": "rule",
+          "text": "",
           "position": {
-            "start": 6915,
-            "end": 7033
+            "start": 7212,
+            "end": 7215
           }
         },
         {
           "order": 71,
-          "kind": "note",
-          "text": "Note: This vocative 'e is a completely different word from the future tense marker 'e and the definite article e. The vocative and the future marker are spelled alike; the article is spelled e, without the glottal stop. All three serve different purposes in different positions.",
-          "position": {
-            "start": 7035,
-            "end": 7325
-          }
-        },
-        {
-          "order": 72,
-          "kind": "rule",
-          "text": "",
-          "position": {
-            "start": 7327,
-            "end": 7330
-          }
-        },
-        {
-          "order": 73,
           "kind": "heading",
           "text": "Quick Practice B: Farewells, polite words, and the vocative 'e",
           "position": {
-            "start": 7332,
-            "end": 7400
+            "start": 7217,
+            "end": 7285
           },
           "depth": 3,
           "slug": "quick-practice-b-farewells-polite-words-and-the-vocative-e"
         },
         {
-          "order": 74,
+          "order": 72,
           "kind": "paragraph",
           "text": "Write the appropriate Tongan response or formula for each situation.",
           "position": {
-            "start": 7402,
-            "end": 7470
+            "start": 7287,
+            "end": 7355
           }
         },
         {
-          "order": 75,
+          "order": 73,
           "kind": "list",
           "text": "You are leaving the room. Say goodbye to someone who is staying.Two friends are walking out the door together. Say goodbye to them both.Call Sēmisi by name and tell him to come here.You accidentally step on someone's foot. What single word do you say?Politely ask somebody to sit here.",
           "position": {
-            "start": 7472,
-            "end": 7776
+            "start": 7357,
+            "end": 7661
           },
           "ordered": true,
           "items": [
             {
               "text": "You are leaving the room. Say goodbye to someone who is staying.",
               "position": {
-                "start": 7472,
-                "end": 7539
+                "start": 7357,
+                "end": 7424
               },
               "children": []
             },
             {
               "text": "Two friends are walking out the door together. Say goodbye to them both.",
               "position": {
-                "start": 7540,
-                "end": 7615
+                "start": 7425,
+                "end": 7500
               },
               "children": []
             },
             {
               "text": "Call Sēmisi by name and tell him to come here.",
               "position": {
-                "start": 7616,
-                "end": 7665
+                "start": 7501,
+                "end": 7550
               },
               "children": []
             },
             {
               "text": "You accidentally step on someone's foot. What single word do you say?",
               "position": {
-                "start": 7666,
-                "end": 7738
+                "start": 7551,
+                "end": 7623
               },
               "children": []
             },
             {
               "text": "Politely ask somebody to sit here.",
               "position": {
-                "start": 7739,
-                "end": 7776
+                "start": 7624,
+                "end": 7661
               },
               "children": []
             }
           ]
         },
         {
-          "order": 76,
+          "order": 74,
           "kind": "paragraph",
           "text": "Answers: 1. Nofo ā! 2. Mo ō ā! 3. 'E Sēmisi, ha'u ki heni! ('E may be left out) 4. Kātaki! 5. Kātaki 'o nofo heni. (or fakamolemole in place of kātaki, tangutu in place of nofo)",
           "position": {
-            "start": 7778,
-            "end": 7979
+            "start": 7663,
+            "end": 7864
           }
         },
         {
-          "order": 77,
+          "order": 75,
           "kind": "rule",
           "text": "",
           "position": {
-            "start": 7981,
-            "end": 7984
+            "start": 7866,
+            "end": 7869
           }
         },
         {
-          "order": 78,
+          "order": 76,
           "kind": "heading",
           "text": "Asking Someone's Name",
           "position": {
-            "start": 7986,
-            "end": 8011
+            "start": 7871,
+            "end": 7896
           },
           "depth": 3,
           "slug": "asking-someones-name"
         },
         {
-          "order": 79,
+          "order": 77,
           "kind": "paragraph",
           "text": "To ask someone's name:",
           "position": {
-            "start": 8013,
-            "end": 8035
+            "start": 7898,
+            "end": 7920
+          }
+        },
+        {
+          "order": 78,
+          "kind": "examples",
+          "text": "::: {.examples}\nKo hai ho hingoā? What is your name? (Lit. \"Who is your name?\")\n:::",
+          "position": {
+            "start": 7922,
+            "end": 8007
+          },
+          "directive": "examples"
+        },
+        {
+          "order": 79,
+          "kind": "paragraph",
+          "text": "You already know ko hai (who) from the previous lesson. The word hingoa means \"name.\"",
+          "position": {
+            "start": 8009,
+            "end": 8098
           }
         },
         {
           "order": 80,
-          "kind": "examples",
-          "text": "::: {.examples}\nKo hai ho hingoā? What is your name? (Lit. \"Who is your name?\")\n:::",
+          "kind": "note",
+          "text": "Preview: The word ho before hingoa is a possessive pronoun meaning \"your.\" Possessive pronouns are formally taught in Lesson 17: Possessives. Treat Ko hai ho hingoā? as a set phrase.",
           "position": {
-            "start": 8037,
-            "end": 8122
-          },
-          "directive": "examples"
+            "start": 8100,
+            "end": 8294
+          }
         },
         {
           "order": 81,
           "kind": "paragraph",
-          "text": "You already know ko hai (who) from the previous lesson. The word hingoa means \"name.\"",
+          "text": "The answer uses the ko identification pattern:",
           "position": {
-            "start": 8124,
-            "end": 8213
+            "start": 8296,
+            "end": 8344
           }
         },
         {
           "order": 82,
-          "kind": "note",
-          "text": "Preview: The word ho before hingoa is a possessive pronoun meaning \"your.\" Possessive pronouns are formally taught in Lesson 17: Possessives. Treat Ko hai ho hingoā? as a set phrase.",
-          "position": {
-            "start": 8215,
-            "end": 8409
-          }
-        },
-        {
-          "order": 83,
-          "kind": "paragraph",
-          "text": "The answer uses the ko identification pattern:",
-          "position": {
-            "start": 8411,
-            "end": 8459
-          }
-        },
-        {
-          "order": 84,
           "kind": "examples",
           "text": "::: {.examples}\nKo Sione au. I am Sione. (Lit. \"It-is Sione I.\")\n:::",
           "position": {
-            "start": 8461,
-            "end": 8531
+            "start": 8346,
+            "end": 8416
           },
           "directive": "examples"
         },
         {
-          "order": 85,
+          "order": 83,
           "kind": "paragraph",
           "text": "The postposed pronoun au (I) was introduced in Lesson 5: Commands and Emphasis. The sentence follows the same ko + noun pattern you already know, with au identifying who is being named.",
           "position": {
-            "start": 8533,
-            "end": 8724
+            "start": 8418,
+            "end": 8609
           }
         },
         {
-          "order": 86,
+          "order": 84,
           "kind": "rule",
           "text": "",
           "position": {
-            "start": 8726,
-            "end": 8729
+            "start": 8611,
+            "end": 8614
           }
         },
         {
-          "order": 87,
+          "order": 85,
           "kind": "heading",
           "text": "Asking Someone's Age",
           "position": {
-            "start": 8731,
-            "end": 8755
+            "start": 8616,
+            "end": 8640
           },
           "depth": 3,
           "slug": "asking-someones-age"
         },
         {
-          "order": 88,
+          "order": 86,
           "kind": "paragraph",
           "text": "Another common question when meeting someone:",
           "position": {
-            "start": 8757,
-            "end": 8802
+            "start": 8642,
+            "end": 8687
+          }
+        },
+        {
+          "order": 87,
+          "kind": "examples",
+          "text": "::: {.examples}\nKo ho ta'u fiha eni? How old are you? (Lit. \"Is your year how-many this?\")\n:::",
+          "position": {
+            "start": 8689,
+            "end": 8785
+          },
+          "directive": "examples"
+        },
+        {
+          "order": 88,
+          "kind": "paragraph",
+          "text": "The word ta'u means \"year\" or \"age.\" The word fiha means \"how many,\" and eni here means \"this.\" Combined with the ko identification pattern and the possessive ho (your), this asks \"What is your year-count?\"",
+          "position": {
+            "start": 8787,
+            "end": 9003
           }
         },
         {
           "order": 89,
-          "kind": "examples",
-          "text": "::: {.examples}\nKo ho ta'u fiha eni? How old are you? (Lit. \"Is your year how-many this?\")\n:::",
+          "kind": "paragraph",
+          "text": "The answer follows the same pattern:",
           "position": {
-            "start": 8804,
-            "end": 8900
+            "start": 9005,
+            "end": 9041
+          }
+        },
+        {
+          "order": 90,
+          "kind": "examples",
+          "text": "::: {.examples}\nKo hoku ta'u uofulu eni. I am twenty years old. (Lit. \"Is my year twenty this.\")\n:::",
+          "position": {
+            "start": 9043,
+            "end": 9145
           },
           "directive": "examples"
         },
         {
-          "order": 90,
-          "kind": "paragraph",
-          "text": "The word ta'u means \"year\" or \"age.\" The word fiha means \"how many,\" and eni here means \"this.\" Combined with the ko identification pattern and the possessive ho (your), this asks \"What is your year-count?\"",
-          "position": {
-            "start": 8902,
-            "end": 9118
-          }
-        },
-        {
           "order": 91,
-          "kind": "paragraph",
-          "text": "The answer follows the same pattern:",
+          "kind": "note",
+          "text": "Preview: The words hoku (my) and ho (your) are possessive pronouns, formally taught in Lesson 17: Possessives. The number uofulu (twenty) comes from the number system taught in Lesson 20: Numbers and Time. For now, treat Ko ho ta'u fiha eni? and Ko hoku ta'u [number] eni as set phrases to memorize.",
           "position": {
-            "start": 9120,
-            "end": 9156
+            "start": 9147,
+            "end": 9464
           }
         },
         {
           "order": 92,
-          "kind": "examples",
-          "text": "::: {.examples}\nKo hoku ta'u uofulu eni. I am twenty years old. (Lit. \"Is my year twenty this.\")\n:::",
-          "position": {
-            "start": 9158,
-            "end": 9260
-          },
-          "directive": "examples"
-        },
-        {
-          "order": 93,
-          "kind": "note",
-          "text": "Preview: The words hoku (my) and ho (your) are possessive pronouns, formally taught in Lesson 17: Possessives. The number uofulu (twenty) comes from the number system taught in Lesson 20: Numbers and Time. For now, treat Ko ho ta'u fiha eni? and Ko hoku ta'u [number] eni as set phrases to memorize.",
-          "position": {
-            "start": 9262,
-            "end": 9579
-          }
-        },
-        {
-          "order": 94,
           "kind": "table",
           "text": "QuestionAnswerKo hai ho hingoā?<br><span class=\"translation\">What is your name?</span>Ko Sione au.<br><span class=\"translation\">I am Sione.</span>Ko ho ta'u fiha eni?<br><span class=\"translation\">How old are you?</span>Ko hoku ta'u uofulu eni.<br><span class=\"translation\">I am twenty.</span>",
           "position": {
-            "start": 9581,
-            "end": 9914
+            "start": 9466,
+            "end": 9799
           },
           "rows": [
             [
@@ -28125,170 +28106,170 @@
           ]
         },
         {
-          "order": 95,
+          "order": 93,
           "kind": "rule",
           "text": "",
           "position": {
-            "start": 9916,
-            "end": 9919
+            "start": 9801,
+            "end": 9804
           }
         },
         {
-          "order": 96,
+          "order": 94,
           "kind": "heading",
           "text": "Putting It All Together",
           "position": {
-            "start": 9921,
-            "end": 9948
+            "start": 9806,
+            "end": 9833
           },
           "depth": 3,
           "slug": "putting-it-all-together"
         },
         {
-          "order": 97,
+          "order": 95,
           "kind": "paragraph",
           "text": "A typical greeting exchange combines several formulas:",
           "position": {
-            "start": 9950,
-            "end": 10004
+            "start": 9835,
+            "end": 9889
           }
         },
         {
-          "order": 98,
+          "order": 96,
           "kind": "examples",
           "text": "::: {.examples}\nMālō e lelei! Hello.",
           "position": {
-            "start": 10006,
-            "end": 10044
+            "start": 9891,
+            "end": 9929
           },
           "directive": "examples"
         },
         {
-          "order": 99,
+          "order": 97,
           "kind": "paragraph",
           "text": "'Io, mālō e lelei! Hello.",
           "position": {
-            "start": 10046,
-            "end": 10073
+            "start": 9931,
+            "end": 9958
+          }
+        },
+        {
+          "order": 98,
+          "kind": "paragraph",
+          "text": "Fēfē hake? How are you?",
+          "position": {
+            "start": 9960,
+            "end": 9985
+          }
+        },
+        {
+          "order": 99,
+          "kind": "paragraph",
+          "text": "Sai pē! Just fine.",
+          "position": {
+            "start": 9987,
+            "end": 10007
           }
         },
         {
           "order": 100,
           "kind": "paragraph",
-          "text": "Fēfē hake? How are you?",
+          "text": "Ko hai ho hingoā? What is your name?",
           "position": {
-            "start": 10075,
-            "end": 10100
+            "start": 10009,
+            "end": 10047
           }
         },
         {
           "order": 101,
           "kind": "paragraph",
-          "text": "Sai pē! Just fine.",
+          "text": "Ko Mele au. I am Mele.",
           "position": {
-            "start": 10102,
-            "end": 10122
+            "start": 10049,
+            "end": 10073
           }
         },
         {
           "order": 102,
           "kind": "paragraph",
-          "text": "Ko hai ho hingoā? What is your name?",
+          "text": "Ko ho ta'u fiha eni? How old are you?",
           "position": {
-            "start": 10124,
-            "end": 10162
+            "start": 10075,
+            "end": 10114
           }
         },
         {
           "order": 103,
           "kind": "paragraph",
-          "text": "Ko Mele au. I am Mele.",
+          "text": "Ko hoku ta'u uofulu eni. I am twenty.",
           "position": {
-            "start": 10164,
-            "end": 10188
+            "start": 10116,
+            "end": 10155
           }
         },
         {
           "order": 104,
           "kind": "paragraph",
-          "text": "Ko ho ta'u fiha eni? How old are you?",
+          "text": "'Alu ā ē! Goodbye.",
           "position": {
-            "start": 10190,
-            "end": 10229
+            "start": 10157,
+            "end": 10177
           }
         },
         {
           "order": 105,
           "kind": "paragraph",
-          "text": "Ko hoku ta'u uofulu eni. I am twenty.",
+          "text": "Nofo ā ē! Goodbye.\n:::",
           "position": {
-            "start": 10231,
-            "end": 10270
+            "start": 10179,
+            "end": 10203
           }
         },
         {
           "order": 106,
           "kind": "paragraph",
-          "text": "'Alu ā ē! Goodbye.",
+          "text": "Each line in this exchange uses grammar you can now identify: ko identification, the 'io acknowledgement, familiar question words, postposed pronouns, imperative verb forms, and the set-phrase personal questions just introduced.",
           "position": {
-            "start": 10272,
-            "end": 10292
+            "start": 10205,
+            "end": 10437
           }
         },
         {
           "order": 107,
-          "kind": "paragraph",
-          "text": "Nofo ā ē! Goodbye.\n:::",
+          "kind": "rule",
+          "text": "",
           "position": {
-            "start": 10294,
-            "end": 10318
+            "start": 10439,
+            "end": 10442
           }
         },
         {
           "order": 108,
-          "kind": "paragraph",
-          "text": "Each line in this exchange uses grammar you can now identify: ko identification, the 'io acknowledgement, familiar question words, postposed pronouns, imperative verb forms, and the set-phrase personal questions just introduced.",
-          "position": {
-            "start": 10320,
-            "end": 10552
-          }
-        },
-        {
-          "order": 109,
-          "kind": "rule",
-          "text": "",
-          "position": {
-            "start": 10554,
-            "end": 10557
-          }
-        },
-        {
-          "order": 110,
           "kind": "heading",
           "text": "Words to Learn",
           "position": {
-            "start": 10559,
-            "end": 10577
+            "start": 10444,
+            "end": 10462
           },
           "depth": 3,
           "slug": "words-to-learn"
         },
         {
-          "order": 111,
+          "order": 109,
           "kind": "paragraph",
           "text": "New grammar words (memorize how these work):",
           "position": {
-            "start": 10579,
-            "end": 10627
+            "start": 10464,
+            "end": 10512
           }
         },
         {
-          "order": 112,
+          "order": 110,
           "kind": "table",
           "text": "TonganFunctionEnglishātonal adverbmakes a command more polite or more emphatic, by tone'evocative particlemarks direct address before names (also the future-tense marker, Lesson 9)'etaupossessive pronoun (preview)our (inclusive)hopossessive pronoun (preview)your",
           "position": {
-            "start": 10629,
-            "end": 10985
+            "start": 10514,
+            "end": 10870
           },
           "rows": [
             [
@@ -28319,21 +28300,21 @@
           ]
         },
         {
-          "order": 113,
+          "order": 111,
           "kind": "paragraph",
           "text": "New vocabulary (memorize these meanings):",
           "position": {
-            "start": 10987,
-            "end": 11032
+            "start": 10872,
+            "end": 10917
           }
         },
         {
-          "order": 114,
+          "order": 112,
           "kind": "table",
           "text": "TonganTypeEnglishmālōgreeting wordcongratulations, worthy of praise; thank yousaiadjectivegood, well, finelavaverbarrive (at a goal), succeed, managefakamolemolepolite wordpardon, excuse mekātakipolite wordplease; sorryhingoanounnameefiafinounafternoon, evening",
           "position": {
-            "start": 11034,
-            "end": 11424
+            "start": 10919,
+            "end": 11309
           },
           "rows": [
             [
@@ -28379,75 +28360,170 @@
           ]
         },
         {
-          "order": 115,
+          "order": 113,
           "kind": "rule",
           "text": "",
           "position": {
-            "start": 11426,
-            "end": 11429
+            "start": 11311,
+            "end": 11314
           }
         },
         {
-          "order": 116,
+          "order": 114,
           "kind": "heading",
           "text": "Exercises",
           "position": {
-            "start": 11431,
-            "end": 11444
+            "start": 11316,
+            "end": 11329
           },
           "depth": 3,
           "slug": "exercises"
         },
         {
-          "order": 117,
+          "order": 115,
           "kind": "heading",
           "text": "Exercise 1: Translate into English",
           "position": {
-            "start": 11446,
-            "end": 11485
+            "start": 11331,
+            "end": 11370
           },
           "depth": 4,
           "slug": "exercise-1-translate-into-english"
         },
         {
-          "order": 118,
+          "order": 116,
           "kind": "list",
           "text": "Sai pē!'Alu ā!Mohe ā!Ko ho ta'u fiha eni?",
           "position": {
-            "start": 11487,
-            "end": 11551
+            "start": 11372,
+            "end": 11436
           },
           "ordered": true,
           "items": [
             {
               "text": "Sai pē!",
               "position": {
-                "start": 11487,
-                "end": 11499
+                "start": 11372,
+                "end": 11384
               },
               "children": []
             },
             {
               "text": "'Alu ā!",
               "position": {
-                "start": 11500,
-                "end": 11512
+                "start": 11385,
+                "end": 11397
               },
               "children": []
             },
             {
               "text": "Mohe ā!",
               "position": {
-                "start": 11513,
-                "end": 11525
+                "start": 11398,
+                "end": 11410
               },
               "children": []
             },
             {
               "text": "Ko ho ta'u fiha eni?",
               "position": {
-                "start": 11526,
-                "end": 11551
+                "start": 11411,
+                "end": 11436
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "order": 117,
+          "kind": "heading",
+          "text": "Exercise 2: Translate into Tongan",
+          "position": {
+            "start": 11438,
+            "end": 11476
+          },
+          "depth": 4,
+          "slug": "exercise-2-translate-into-tongan"
+        },
+        {
+          "order": 118,
+          "kind": "list",
+          "text": "Hello. (greeting someone you meet)Hello. (responding to Mālō e lelei!)Just fine. (answering Fēfē hake?)Goodbye. (you are staying, the other person is leaving)Goodbye. (you are leaving, the other person is staying)Goodnight. (to someone going to bed)Thank you for your kindness.Excuse me, come here.How old are you?",
+          "position": {
+            "start": 11478,
+            "end": 11831
+          },
+          "ordered": true,
+          "items": [
+            {
+              "text": "Hello. (greeting someone you meet)",
+              "position": {
+                "start": 11478,
+                "end": 11515
+              },
+              "children": []
+            },
+            {
+              "text": "Hello. (responding to Mālō e lelei!)",
+              "position": {
+                "start": 11516,
+                "end": 11557
+              },
+              "children": []
+            },
+            {
+              "text": "Just fine. (answering Fēfē hake?)",
+              "position": {
+                "start": 11558,
+                "end": 11596
+              },
+              "children": []
+            },
+            {
+              "text": "Goodbye. (you are staying, the other person is leaving)",
+              "position": {
+                "start": 11597,
+                "end": 11655
+              },
+              "children": []
+            },
+            {
+              "text": "Goodbye. (you are leaving, the other person is staying)",
+              "position": {
+                "start": 11656,
+                "end": 11714
+              },
+              "children": []
+            },
+            {
+              "text": "Goodnight. (to someone going to bed)",
+              "position": {
+                "start": 11715,
+                "end": 11754
+              },
+              "children": []
+            },
+            {
+              "text": "Thank you for your kindness.",
+              "position": {
+                "start": 11755,
+                "end": 11786
+              },
+              "children": []
+            },
+            {
+              "text": "Excuse me, come here.",
+              "position": {
+                "start": 11787,
+                "end": 11811
+              },
+              "children": []
+            },
+            {
+              "text": "How old are you?",
+              "position": {
+                "start": 11812,
+                "end": 11831
               },
               "children": []
             }
@@ -28456,93 +28532,61 @@
         {
           "order": 119,
           "kind": "heading",
-          "text": "Exercise 2: Translate into Tongan",
+          "text": "Exercise 3: Translate into Tongan",
           "position": {
-            "start": 11553,
-            "end": 11591
+            "start": 11833,
+            "end": 11871
           },
           "depth": 4,
-          "slug": "exercise-2-translate-into-tongan"
+          "slug": "exercise-3-translate-into-tongan"
         },
         {
           "order": 120,
           "kind": "list",
-          "text": "Hello. (greeting someone you meet)Hello. (responding to Mālō e lelei!)Just fine. (answering Fēfē hake?)Goodbye. (you are staying, the other person is leaving)Goodbye. (you are leaving, the other person is staying)Goodnight. (to someone going to bed)Thank you for your kindness.Excuse me, come here.How old are you?",
+          "text": "What is your name?I am Tēvita.Sione, come here.Mele, goodbye. (You are staying, Mele is leaving.)Please, sit here.",
           "position": {
-            "start": 11593,
-            "end": 11946
+            "start": 11873,
+            "end": 12006
           },
           "ordered": true,
           "items": [
             {
-              "text": "Hello. (greeting someone you meet)",
+              "text": "What is your name?",
               "position": {
-                "start": 11593,
-                "end": 11630
+                "start": 11873,
+                "end": 11894
               },
               "children": []
             },
             {
-              "text": "Hello. (responding to Mālō e lelei!)",
+              "text": "I am Tēvita.",
               "position": {
-                "start": 11631,
-                "end": 11672
+                "start": 11895,
+                "end": 11910
               },
               "children": []
             },
             {
-              "text": "Just fine. (answering Fēfē hake?)",
+              "text": "Sione, come here.",
               "position": {
-                "start": 11673,
-                "end": 11711
+                "start": 11911,
+                "end": 11931
               },
               "children": []
             },
             {
-              "text": "Goodbye. (you are staying, the other person is leaving)",
+              "text": "Mele, goodbye. (You are staying, Mele is leaving.)",
               "position": {
-                "start": 11712,
-                "end": 11770
+                "start": 11932,
+                "end": 11985
               },
               "children": []
             },
             {
-              "text": "Goodbye. (you are leaving, the other person is staying)",
+              "text": "Please, sit here.",
               "position": {
-                "start": 11771,
-                "end": 11829
-              },
-              "children": []
-            },
-            {
-              "text": "Goodnight. (to someone going to bed)",
-              "position": {
-                "start": 11830,
-                "end": 11869
-              },
-              "children": []
-            },
-            {
-              "text": "Thank you for your kindness.",
-              "position": {
-                "start": 11870,
-                "end": 11901
-              },
-              "children": []
-            },
-            {
-              "text": "Excuse me, come here.",
-              "position": {
-                "start": 11902,
-                "end": 11926
-              },
-              "children": []
-            },
-            {
-              "text": "How old are you?",
-              "position": {
-                "start": 11927,
-                "end": 11946
+                "start": 11986,
+                "end": 12006
               },
               "children": []
             }
@@ -28551,61 +28595,61 @@
         {
           "order": 121,
           "kind": "heading",
-          "text": "Exercise 3: Translate into Tongan",
+          "text": "Exercise 4: Fill in the blank with the correct farewell",
           "position": {
-            "start": 11948,
-            "end": 11986
+            "start": 12008,
+            "end": 12068
           },
           "depth": 4,
-          "slug": "exercise-3-translate-into-tongan"
+          "slug": "exercise-4-fill-in-the-blank-with-the-correct-farewell"
         },
         {
           "order": 122,
           "kind": "list",
-          "text": "What is your name?I am Tēvita.Sione, come here.Mele, goodbye. (You are staying, Mele is leaving.)Please, sit here.",
+          "text": "Your friend is leaving for the day. You say: _______ (goodbye to the one going)You are leaving your friend's house. You say: _______ (goodbye to the one staying)Your child is going to bed. You say: _______ (goodnight)Two friends are leaving. You say: _______ (goodbye to two people going)You are saying goodbye to several people who are staying. You say: _______ (goodbye to three or more staying)",
           "position": {
-            "start": 11988,
-            "end": 12121
+            "start": 12070,
+            "end": 12486
           },
           "ordered": true,
           "items": [
             {
-              "text": "What is your name?",
+              "text": "Your friend is leaving for the day. You say: _______ (goodbye to the one going)",
               "position": {
-                "start": 11988,
-                "end": 12009
+                "start": 12070,
+                "end": 12152
               },
               "children": []
             },
             {
-              "text": "I am Tēvita.",
+              "text": "You are leaving your friend's house. You say: _______ (goodbye to the one staying)",
               "position": {
-                "start": 12010,
-                "end": 12025
+                "start": 12153,
+                "end": 12238
               },
               "children": []
             },
             {
-              "text": "Sione, come here.",
+              "text": "Your child is going to bed. You say: _______ (goodnight)",
               "position": {
-                "start": 12026,
-                "end": 12046
+                "start": 12239,
+                "end": 12298
               },
               "children": []
             },
             {
-              "text": "Mele, goodbye. (You are staying, Mele is leaving.)",
+              "text": "Two friends are leaving. You say: _______ (goodbye to two people going)",
               "position": {
-                "start": 12047,
-                "end": 12100
+                "start": 12299,
+                "end": 12373
               },
               "children": []
             },
             {
-              "text": "Please, sit here.",
+              "text": "You are saying goodbye to several people who are staying. You say: _______ (goodbye to three or more staying)",
               "position": {
-                "start": 12101,
-                "end": 12121
+                "start": 12374,
+                "end": 12486
               },
               "children": []
             }
@@ -28614,200 +28658,232 @@
         {
           "order": 123,
           "kind": "heading",
-          "text": "Exercise 4: Fill in the blank with the correct farewell",
-          "position": {
-            "start": 12123,
-            "end": 12183
-          },
-          "depth": 4,
-          "slug": "exercise-4-fill-in-the-blank-with-the-correct-farewell"
-        },
-        {
-          "order": 124,
-          "kind": "list",
-          "text": "Your friend is leaving for the day. You say: _______ (goodbye to the one going)You are leaving your friend's house. You say: _______ (goodbye to the one staying)Your child is going to bed. You say: _______ (goodnight)Two friends are leaving. You say: _______ (goodbye to two people going)You are saying goodbye to several people who are staying. You say: _______ (goodbye to three or more staying)",
-          "position": {
-            "start": 12185,
-            "end": 12601
-          },
-          "ordered": true,
-          "items": [
-            {
-              "text": "Your friend is leaving for the day. You say: _______ (goodbye to the one going)",
-              "position": {
-                "start": 12185,
-                "end": 12267
-              },
-              "children": []
-            },
-            {
-              "text": "You are leaving your friend's house. You say: _______ (goodbye to the one staying)",
-              "position": {
-                "start": 12268,
-                "end": 12353
-              },
-              "children": []
-            },
-            {
-              "text": "Your child is going to bed. You say: _______ (goodnight)",
-              "position": {
-                "start": 12354,
-                "end": 12413
-              },
-              "children": []
-            },
-            {
-              "text": "Two friends are leaving. You say: _______ (goodbye to two people going)",
-              "position": {
-                "start": 12414,
-                "end": 12488
-              },
-              "children": []
-            },
-            {
-              "text": "You are saying goodbye to several people who are staying. You say: _______ (goodbye to three or more staying)",
-              "position": {
-                "start": 12489,
-                "end": 12601
-              },
-              "children": []
-            }
-          ]
-        },
-        {
-          "order": 125,
-          "kind": "heading",
           "text": "Exercise 5: Match each Tongan expression (a--d) to its English meaning (1--4)",
           "position": {
-            "start": 12603,
-            "end": 12685
+            "start": 12488,
+            "end": 12570
           },
           "depth": 4,
           "slug": "exercise-5-match-each-tongan-expression-a-d-to-its-english-meaning-1-4"
         },
         {
-          "order": 126,
+          "order": 124,
           "kind": "paragraph",
           "text": "a. Fakamolemole 'o ha'u ki heni.\nb. Ko Siale au.\nc. 'E Tēvita, nofo ā!\nd. Ko hoku ta'u uofulu eni.",
           "position": {
-            "start": 12687,
-            "end": 12793
+            "start": 12572,
+            "end": 12678
           }
         },
         {
-          "order": 127,
+          "order": 125,
           "kind": "list",
           "text": "Goodbye, said by name to someone who is staying.Telling someone your name.Excuse me, come here.I am twenty years old.",
           "position": {
-            "start": 12795,
-            "end": 12927
+            "start": 12680,
+            "end": 12812
           },
           "ordered": true,
           "items": [
             {
               "text": "Goodbye, said by name to someone who is staying.",
               "position": {
-                "start": 12795,
-                "end": 12846
+                "start": 12680,
+                "end": 12731
               },
               "children": []
             },
             {
               "text": "Telling someone your name.",
               "position": {
-                "start": 12847,
-                "end": 12876
+                "start": 12732,
+                "end": 12761
               },
               "children": []
             },
             {
               "text": "Excuse me, come here.",
               "position": {
-                "start": 12877,
-                "end": 12901
+                "start": 12762,
+                "end": 12786
               },
               "children": []
             },
             {
               "text": "I am twenty years old.",
               "position": {
-                "start": 12902,
-                "end": 12927
+                "start": 12787,
+                "end": 12812
               },
               "children": []
             }
           ]
         },
         {
-          "order": 128,
+          "order": 126,
           "kind": "rule",
           "text": "",
           "position": {
-            "start": 12929,
-            "end": 12932
+            "start": 12814,
+            "end": 12817
           }
         },
         {
-          "order": 129,
+          "order": 127,
           "kind": "heading",
           "text": "Answers",
           "position": {
-            "start": 12934,
-            "end": 12945
+            "start": 12819,
+            "end": 12830
           },
           "depth": 3,
           "slug": "answers"
         },
         {
-          "order": 130,
+          "order": 128,
           "kind": "heading",
           "text": "Exercise 1",
           "position": {
-            "start": 12947,
-            "end": 12962
+            "start": 12832,
+            "end": 12847
           },
           "depth": 4,
           "slug": "exercise-1"
         },
         {
-          "order": 131,
+          "order": 129,
           "kind": "list",
           "text": "Just fine.Goodbye. (to the person leaving)Goodnight.How old are you?",
           "position": {
-            "start": 12964,
-            "end": 13047
+            "start": 12849,
+            "end": 12932
           },
           "ordered": true,
           "items": [
             {
               "text": "Just fine.",
               "position": {
-                "start": 12964,
-                "end": 12977
+                "start": 12849,
+                "end": 12862
               },
               "children": []
             },
             {
               "text": "Goodbye. (to the person leaving)",
               "position": {
-                "start": 12978,
-                "end": 13013
+                "start": 12863,
+                "end": 12898
               },
               "children": []
             },
             {
               "text": "Goodnight.",
               "position": {
-                "start": 13014,
-                "end": 13027
+                "start": 12899,
+                "end": 12912
               },
               "children": []
             },
             {
               "text": "How old are you?",
               "position": {
-                "start": 13028,
-                "end": 13047
+                "start": 12913,
+                "end": 12932
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "order": 130,
+          "kind": "heading",
+          "text": "Exercise 2",
+          "position": {
+            "start": 12934,
+            "end": 12949
+          },
+          "depth": 4,
+          "slug": "exercise-2"
+        },
+        {
+          "order": 131,
+          "kind": "list",
+          "text": "Mālō e lelei!'Io, mālō e lelei!Sai pē!'Alu ā!Nofo ā!Mohe ā!Mālō e 'ofa!Fakamolemole 'o ha'u ki heni. (or Kātaki 'o ha'u ki heni.)Ko ho ta'u fiha eni?",
+          "position": {
+            "start": 12951,
+            "end": 13155
+          },
+          "ordered": true,
+          "items": [
+            {
+              "text": "Mālō e lelei!",
+              "position": {
+                "start": 12951,
+                "end": 12969
+              },
+              "children": []
+            },
+            {
+              "text": "'Io, mālō e lelei!",
+              "position": {
+                "start": 12970,
+                "end": 12993
+              },
+              "children": []
+            },
+            {
+              "text": "Sai pē!",
+              "position": {
+                "start": 12994,
+                "end": 13006
+              },
+              "children": []
+            },
+            {
+              "text": "'Alu ā!",
+              "position": {
+                "start": 13007,
+                "end": 13019
+              },
+              "children": []
+            },
+            {
+              "text": "Nofo ā!",
+              "position": {
+                "start": 13020,
+                "end": 13032
+              },
+              "children": []
+            },
+            {
+              "text": "Mohe ā!",
+              "position": {
+                "start": 13033,
+                "end": 13045
+              },
+              "children": []
+            },
+            {
+              "text": "Mālō e 'ofa!",
+              "position": {
+                "start": 13046,
+                "end": 13063
+              },
+              "children": []
+            },
+            {
+              "text": "Fakamolemole 'o ha'u ki heni. (or Kātaki 'o ha'u ki heni.)",
+              "position": {
+                "start": 13064,
+                "end": 13129
+              },
+              "children": []
+            },
+            {
+              "text": "Ko ho ta'u fiha eni?",
+              "position": {
+                "start": 13130,
+                "end": 13155
               },
               "children": []
             }
@@ -28816,93 +28892,61 @@
         {
           "order": 132,
           "kind": "heading",
-          "text": "Exercise 2",
+          "text": "Exercise 3",
           "position": {
-            "start": 13049,
-            "end": 13064
+            "start": 13157,
+            "end": 13172
           },
           "depth": 4,
-          "slug": "exercise-2"
+          "slug": "exercise-3"
         },
         {
           "order": 133,
           "kind": "list",
-          "text": "Mālō e lelei!'Io, mālō e lelei!Sai pē!'Alu ā!Nofo ā!Mohe ā!Mālō e 'ofa!Fakamolemole 'o ha'u ki heni. (or Kātaki 'o ha'u ki heni.)Ko ho ta'u fiha eni?",
+          "text": "Ko hai ho hingoā?Ko Tēvita au.'E Sione, ha'u ki heni!'E Mele, 'alu ā!Kātaki 'o nofo heni. (or Fakamolemole 'o nofo heni. You can also use tangutu in place of nofo.)",
           "position": {
-            "start": 13066,
-            "end": 13270
+            "start": 13174,
+            "end": 13373
           },
           "ordered": true,
           "items": [
             {
-              "text": "Mālō e lelei!",
+              "text": "Ko hai ho hingoā?",
               "position": {
-                "start": 13066,
-                "end": 13084
+                "start": 13174,
+                "end": 13196
               },
               "children": []
             },
             {
-              "text": "'Io, mālō e lelei!",
+              "text": "Ko Tēvita au.",
               "position": {
-                "start": 13085,
-                "end": 13108
+                "start": 13197,
+                "end": 13215
               },
               "children": []
             },
             {
-              "text": "Sai pē!",
+              "text": "'E Sione, ha'u ki heni!",
               "position": {
-                "start": 13109,
-                "end": 13121
+                "start": 13216,
+                "end": 13245
               },
               "children": []
             },
             {
-              "text": "'Alu ā!",
-              "position": {
-                "start": 13122,
-                "end": 13134
-              },
-              "children": []
-            },
-            {
-              "text": "Nofo ā!",
-              "position": {
-                "start": 13135,
-                "end": 13147
-              },
-              "children": []
-            },
-            {
-              "text": "Mohe ā!",
-              "position": {
-                "start": 13148,
-                "end": 13160
-              },
-              "children": []
-            },
-            {
-              "text": "Mālō e 'ofa!",
-              "position": {
-                "start": 13161,
-                "end": 13178
-              },
-              "children": []
-            },
-            {
-              "text": "Fakamolemole 'o ha'u ki heni. (or Kātaki 'o ha'u ki heni.)",
-              "position": {
-                "start": 13179,
-                "end": 13244
-              },
-              "children": []
-            },
-            {
-              "text": "Ko ho ta'u fiha eni?",
+              "text": "'E Mele, 'alu ā!",
               "position": {
                 "start": 13245,
-                "end": 13270
+                "end": 13266
+              },
+              "children": []
+            },
+            {
+              "text": "Kātaki 'o nofo heni. (or Fakamolemole 'o nofo heni. You can also use tangutu in place of nofo.)",
+              "position": {
+                "start": 13267,
+                "end": 13373
               },
               "children": []
             }
@@ -28911,61 +28955,61 @@
         {
           "order": 134,
           "kind": "heading",
-          "text": "Exercise 3",
+          "text": "Exercise 4",
           "position": {
-            "start": 13272,
-            "end": 13287
+            "start": 13375,
+            "end": 13390
           },
           "depth": 4,
-          "slug": "exercise-3"
+          "slug": "exercise-4"
         },
         {
           "order": 135,
           "kind": "list",
-          "text": "Ko hai ho hingoā?Ko Tēvita au.'E Sione, ha'u ki heni! (or 'E Sione, ha'u!)'E Mele, 'alu ā!Kātaki 'o nofo heni. (or Fakamolemole 'o nofo heni. You can also use tangutu in place of nofo.)",
+          "text": "'Alu ā!Nofo ā!Mohe ā!Mo ō ā!Mou nofo ā!",
           "position": {
-            "start": 13289,
-            "end": 13511
+            "start": 13392,
+            "end": 13460
           },
           "ordered": true,
           "items": [
             {
-              "text": "Ko hai ho hingoā?",
+              "text": "'Alu ā!",
               "position": {
-                "start": 13289,
-                "end": 13311
-              },
-              "children": []
-            },
-            {
-              "text": "Ko Tēvita au.",
-              "position": {
-                "start": 13312,
-                "end": 13330
-              },
-              "children": []
-            },
-            {
-              "text": "'E Sione, ha'u ki heni! (or 'E Sione, ha'u!)",
-              "position": {
-                "start": 13331,
-                "end": 13382
-              },
-              "children": []
-            },
-            {
-              "text": "'E Mele, 'alu ā!",
-              "position": {
-                "start": 13383,
+                "start": 13392,
                 "end": 13404
               },
               "children": []
             },
             {
-              "text": "Kātaki 'o nofo heni. (or Fakamolemole 'o nofo heni. You can also use tangutu in place of nofo.)",
+              "text": "Nofo ā!",
               "position": {
                 "start": 13405,
-                "end": 13511
+                "end": 13417
+              },
+              "children": []
+            },
+            {
+              "text": "Mohe ā!",
+              "position": {
+                "start": 13418,
+                "end": 13430
+              },
+              "children": []
+            },
+            {
+              "text": "Mo ō ā!",
+              "position": {
+                "start": 13431,
+                "end": 13443
+              },
+              "children": []
+            },
+            {
+              "text": "Mou nofo ā!",
+              "position": {
+                "start": 13444,
+                "end": 13460
               },
               "children": []
             }
@@ -28974,93 +29018,30 @@
         {
           "order": 136,
           "kind": "heading",
-          "text": "Exercise 4",
-          "position": {
-            "start": 13513,
-            "end": 13528
-          },
-          "depth": 4,
-          "slug": "exercise-4"
-        },
-        {
-          "order": 137,
-          "kind": "list",
-          "text": "'Alu ā!Nofo ā!Mohe ā!Mo ō ā!Mou nofo ā!",
-          "position": {
-            "start": 13530,
-            "end": 13598
-          },
-          "ordered": true,
-          "items": [
-            {
-              "text": "'Alu ā!",
-              "position": {
-                "start": 13530,
-                "end": 13542
-              },
-              "children": []
-            },
-            {
-              "text": "Nofo ā!",
-              "position": {
-                "start": 13543,
-                "end": 13555
-              },
-              "children": []
-            },
-            {
-              "text": "Mohe ā!",
-              "position": {
-                "start": 13556,
-                "end": 13568
-              },
-              "children": []
-            },
-            {
-              "text": "Mo ō ā!",
-              "position": {
-                "start": 13569,
-                "end": 13581
-              },
-              "children": []
-            },
-            {
-              "text": "Mou nofo ā!",
-              "position": {
-                "start": 13582,
-                "end": 13598
-              },
-              "children": []
-            }
-          ]
-        },
-        {
-          "order": 138,
-          "kind": "heading",
           "text": "Exercise 5",
           "position": {
-            "start": 13600,
-            "end": 13615
+            "start": 13462,
+            "end": 13477
           },
           "depth": 4,
           "slug": "exercise-5"
         },
         {
-          "order": 139,
+          "order": 137,
           "kind": "paragraph",
           "text": "a. 3\nb. 2\nc. 1\nd. 4",
           "position": {
-            "start": 13617,
-            "end": 13636
+            "start": 13479,
+            "end": 13498
           }
         }
       ],
-      "semanticBlockCount": 140,
+      "semanticBlockCount": 138,
       "rootComparison": {
         "state": "identical",
         "rootSource": "book/Chapter-14.md",
-        "rootSha256": "b99c726815910f612ba8ce2c8eba8bc5aec44b47d32fcf1be2a57add7c5dc178",
-        "rootBytes": 13791
+        "rootSha256": "2176a093b58cce5aa7525f11b8671a8384c15987bcea958a548b0fdce111a70d",
+        "rootBytes": 13652
       },
       "quickPractice": [
         {
@@ -29118,8 +29099,8 @@
           "ordinal": 1,
           "title": "Quick Practice B: Farewells, polite words, and the vocative 'e",
           "sourceRange": {
-            "start": 7332,
-            "end": 7984
+            "start": 7217,
+            "end": 7869
           },
           "sourceSha256": "71cfde12bc97bc3feb66a91441ec14d8cfc3932adf28c25f5ab4c4af06ef37cd",
           "generated": {
@@ -29287,11 +29268,7 @@
             {
               "id": "ch14-ex3-3",
               "prompt": "Sione, come here.",
-              "answer": "*'E Sione, ha'u ki heni!* (or *'E Sione, ha'u!*)",
-              "accept": [
-                "*'E Sione, ha'u ki heni!*",
-                "*'E Sione, ha'u!*"
-              ]
+              "answer": "*'E Sione, ha'u ki heni!*"
             },
             {
               "id": "ch14-ex3-4",

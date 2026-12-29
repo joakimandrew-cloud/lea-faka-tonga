@@ -162,15 +162,9 @@ You may also hear both words together in one request. Like the *mu'a* you learne
 
 ### The Vocative Particle *'e*
 
-When you address someone by name, Tongan uses the particle *'e* before the name. This signals that you are speaking directly to that person.
+When you address someone by name, Tongan uses the particle *'e* before the name: *'E Sione*. This signals that you are speaking directly to that person.
 
-::: {.examples}
-*'E Sione, ha'u!* Sione, come.
-
-*'E Mele, nofo ā!* Mele, goodbye.
-:::
-
-This *'e* marks the vocative: it signals direct address. It is often left out, but this book keeps it in the examples.
+This *'e* marks the vocative: it signals direct address. It is often left out.
 
 > *Note:* This vocative *'e* is a completely different word from the future tense marker *'e* and the definite article *e*. The vocative and the future marker are spelled alike; the article is spelled *e*, without the glottal stop. All three serve different purposes in different positions.
 
@@ -368,7 +362,7 @@ d. *Ko hoku ta'u uofulu eni.*
 
 1. *Ko hai ho hingoā?*
 2. *Ko Tēvita au.*
-3. *'E Sione, ha'u ki heni!* (or *'E Sione, ha'u!*)
+3. *'E Sione, ha'u ki heni!*
 4. *'E Mele, 'alu ā!*
 5. *Kātaki 'o nofo heni.* (or *Fakamolemole 'o nofo heni.* You can also use *tangutu* in place of *nofo*.)
 

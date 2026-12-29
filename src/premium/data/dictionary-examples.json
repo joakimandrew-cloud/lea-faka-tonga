@@ -5313,7 +5313,7 @@
    {
     "tongan": "Ko hai ho hingoā?",
     "english": "What is your name? (Lit. \"Who is your name?\")",
-    "line": 198,
+    "line": 192,
     "kind": "sentence",
     "at": [
      7,
@@ -5323,7 +5323,7 @@
    {
     "tongan": "Ko ho ta'u fiha eni?",
     "english": "How old are you? (Lit. \"Is your year how-many this?\")",
-    "line": 220,
+    "line": 214,
     "kind": "sentence",
     "at": [
      3,
@@ -5335,7 +5335,7 @@
    {
     "tongan": "Ko hoku ta'u uofulu eni.",
     "english": "I am twenty years old. (Lit. \"Is my year twenty this.\")",
-    "line": 228,
+    "line": 222,
     "kind": "sentence",
     "at": [
      3,

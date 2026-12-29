@@ -21,6 +21,8 @@ const inventory = JSON.parse(fs.readFileSync(path.join(app, 'src/premium/test/fi
 // 2026-12-24 (audits/course-audit-2026-12/). The fixture was made afresh that day
 // from the corrected lessons by its own independent reader, source-inventory.mjs,
 // so the amendments that once stood here for Lessons 4, 14 and 44 are inside it.
+// On 2026-12-30 Andrew had two example sentences taken out of Lesson 14; that
+// lesson's entries were amended to match, and no others.
 
 const quickPractice = JSON.parse(fs.readFileSync(path.join(app, 'src/data/quick-practice.json')))
 const drillMap = JSON.parse(fs.readFileSync(path.join(app, 'src/data/drill-map.json')))
@@ -207,7 +209,7 @@ test('all 52 lessons preserve production paragraph and example-pair structure', 
   assert.ok(lesson17.blocks.some(block => block.type === 'examples' && block.pairs.some(pair => pair.tongan?.includes("Ko ho'o huo?")) && block.pairs.some(pair => pair.tongan?.includes("Ko ho'o ako?"))), 'Lesson 17 adjacent examples stay distinct')
   assert.ok(lesson46.blocks.some(block => block.type === 'examples' && block.pairs.some(pair => !pair.english && pair.line?.includes('ki tahi') && pair.line.includes('ki he tahí'))), 'Lesson 46 lowercase annotation remains a Tongan-only line')
   assert.equal(fallbackLines, 155, 'all 155 fallback example lines retain source Markdown')
-  assert.deepEqual(totals, { paragraphs: 1517, pairBlocks: 1, exampleBlocks: 704, translatedLines: 1088, tonganOnlyLines: 155 })
+  assert.deepEqual(totals, { paragraphs: 1517, pairBlocks: 1, exampleBlocks: 703, translatedLines: 1086, tonganOnlyLines: 155 })
 })
 
 test('all 52 lessons retain the ordered reading text and structural data from the frozen oracle', () => {
