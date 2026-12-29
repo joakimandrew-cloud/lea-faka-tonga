@@ -13,6 +13,7 @@ import { STATIC_META } from '../../seo/meta.js'
 import { FREE_PREVIEW_AUDIO_NOTICE, previewNoticeMode } from '../lib/membership-offer.js'
 import { loadDictionaryIndex } from '../../../scripts/lib/dictionary-data.mjs'
 
+const partners = JSON.parse(fs.readFileSync(path.join(cwd(), 'src/data/partners.json'), 'utf8'))
 const root = cwd()
 const documentDescriptor = Object.getOwnPropertyDescriptor(globalThis, 'document')
 const localStorageDescriptor = Object.getOwnPropertyDescriptor(globalThis, 'localStorage')
@@ -35,6 +36,7 @@ const premiumPatterns = new Set([
   '/hero-lab',
   '/scrub',
   '/hero-scrub',
+  ...Object.keys(partners).map(slug => `/${slug}`),
 ])
 
 function patternRegex(pattern) {
@@ -62,7 +64,8 @@ const dictionaryPaths = new Set([...dictionary.pages, ...dictionary.english].map
 // 2026-11-26: 219 = 217 plus the /drill/ pages for sentence-lab and pointing-scene, which the catalogue now names.
 // 2026-12-12: 220 = 219 plus /dictionary/english, the English A to Z (plan 2026-12-12-english-answer-pages).
 // 2026-12-22: 223 = 220 plus /contact, /privacy and /terms (plan 2026-12-21-site-trust).
-const NON_DICTIONARY_ROUTES = 223
+// 2026-12-30: 225 = 223 plus the partner link in both forms, /kulisi and /r/kulisi.
+const NON_DICTIONARY_ROUTES = 225
 // The render test below renders every non-dictionary route and a fixed sample
 // of the dictionary's pages: every 15th word page and every 30th English page,
 // in index order (about 46 and 28), so the sample is the same on every run.
@@ -131,7 +134,7 @@ test('premium routes mechanically cover every clean production route and prerend
   assert.equal(
     generated.length,
     NON_DICTIONARY_ROUTES + dictionary.pages.length + dictionary.english.length,
-    `current production build generated the ${NON_DICTIONARY_ROUTES} site routes (213 plus /games, the three game pages, the sentence-lab and pointing-scene drill pages, the English A to Z, and the contact, privacy and terms pages) plus ${dictionary.pages.length} dictionary word pages and ${dictionary.english.length} English pages`,
+    `current production build generated the ${NON_DICTIONARY_ROUTES} site routes (213 plus /games, the three game pages, the sentence-lab and pointing-scene drill pages, the English A to Z, the contact, privacy and terms pages, and the partner link in both forms) plus ${dictionary.pages.length} dictionary word pages and ${dictionary.english.length} English pages`,
   )
   assert.equal(generated.filter(pathname => dictionaryPaths.has(pathname)).length, dictionaryPaths.size, 'every dictionary page in the index was generated')
   assert.ok(dictionary.pages.length > 0 && dictionary.english.length > 0, 'the dictionary index is not empty')
@@ -149,6 +152,17 @@ test('premium routes mechanically cover every clean production route and prerend
   assert.equal(Object.hasOwn(STATIC_META, '/changelog'), false)
   assert.equal(generated.includes('/community'), false)
   assert.equal(generated.includes('/changelog'), false)
+})
+
+test('a partner link has a real page with its own share address, and stays out of search', () => {
+  const sitemap = source('dist/sitemap.xml')
+  for (const pathname of Object.keys(partners).flatMap(slug => [`/${slug}`, `/r/${slug}`])) {
+    const html = source(`dist${pathname}/index.html`)
+    assert.ok(html.includes(`<meta property="og:url" content="https://leafakatonga.org${pathname}" />`), pathname)
+    assert.ok(html.includes('content="noindex, follow"'), pathname)
+    assert.ok(html.includes('property="og:image"'), pathname)
+    assert.ok(!sitemap.includes(`https://leafakatonga.org${pathname}<`), pathname)
+  }
 })
 
 test('the actual premium App renders every generated route without the NotBuilt fallback', async () => {

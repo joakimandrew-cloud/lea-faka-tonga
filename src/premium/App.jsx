@@ -9,6 +9,7 @@ import LoadFailure from './components/LoadFailure.jsx'
 import { BESPOKE } from '@app/lib/drill-routes.js'
 import { previewNoticeMode } from './lib/membership-offer.js'
 import { currentSection } from './lib/renamed-sections.js'
+import partners from '@app/data/partners.json'
 
 // Each inner page loads with its own data, so the homepage stays light.
 const Lessons = lazy(() => import('./pages/Lessons.jsx'))
@@ -159,6 +160,8 @@ export default function App() {
           <Route path="/keepers" element={<Page><Keepers /></Page>} />
           <Route path="/quiz" element={<Page><GrandmotherQuiz /></Page>} />
           <Route path="/r/:slug" element={<Page><PartnerRedirect /></Page>} />
+          {/* The short form of each partner's link, for example /kulisi. */}
+          {Object.keys(partners).map(slug => <Route key={slug} path={`/${slug}`} element={<Page><PartnerRedirect partnerSlug={slug} /></Page>} />)}
           <Route path="/reciprocity" element={<LegacyRedirect to="/drill/reciprocity-picker" />} />
           <Route path="/emotional-article" element={<LegacyRedirect to="/drill/emotional-article-matrix" />} />
           <Route path="/definiteness-flip" element={<LegacyRedirect to="/drill/definiteness-flip" />} />

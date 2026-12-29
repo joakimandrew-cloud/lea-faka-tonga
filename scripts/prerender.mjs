@@ -23,6 +23,7 @@
  * Also emits dist/sitemap.xml. robots.txt is static in public/.
  */
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
@@ -225,7 +226,11 @@ function graph(nodes) {
 // course decides whether to join. It is reached from the site's own links, so
 // it keeps a real page and social card but stays out of search results and the
 // sitemap, as it did when it was a redirect.
-const NO_INDEX = new Set(['/support'])
+// The partner links are redirects with the homepage's card, so a post that shares one shows a proper
+// preview. Each keeps its own address in og:url: pointing it at the homepage would drop the partner.
+const partners = JSON.parse(readFileSync(new URL('../src/data/partners.json', import.meta.url), 'utf8'))
+const PARTNER_PATHS = Object.keys(partners).flatMap(slug => [`/${slug}`, `/r/${slug}`])
+const NO_INDEX = new Set(['/support', ...PARTNER_PATHS])
 
 function headFor({ title, description, urlPath, ogType, jsonLd, canonicalPath }) {
   const card = socialCards.get(urlPath) || socialCards.get('/' + urlPath.split('/')[1])
@@ -1101,6 +1106,13 @@ async function main() {
     // previews and readers without JavaScript see the offer; it keeps its title
     // and card and stays out of the sitemap and the index (NO_INDEX).
     if (!NO_INDEX.has(urlPath)) sitemapPaths.push(urlPath)
+    pages += 1
+  }
+
+  /* Partner links. */
+  for (const urlPath of PARTNER_PATHS) {
+    const rootHtml = `<main style="${BLOCK_STYLE}"><p style="${P_STYLE}">${link('/', 'Continue to Lea Faka-Tonga')}</p></main>`
+    await writeRoute(urlPath, renderPage(template, { ...STATIC_META['/'], urlPath, canonicalPath: '/', rootHtml }))
     pages += 1
   }
 

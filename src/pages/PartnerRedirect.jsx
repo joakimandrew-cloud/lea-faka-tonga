@@ -25,6 +25,10 @@ import { rememberPartner } from '../lib/partner-link'
 // Unknown slug: same landing, and nothing stored. A mistyped link in a
 // partner's post must not dead-end, and nobody gets credited for it.
 //
+// The same page answers at the short address, leafakatonga.org/<his-slug>, which
+// is easier to say in a video (2026-12-30). The router makes one such address
+// per partner in the data file and passes the slug in.
+//
 // Ships unlinked: no nav entry, no footer entry.
 // ─────────────────────────────────────────────────────────────────────────
 
@@ -40,8 +44,9 @@ const POLL_MS = 40
 const BEACON_GRACE_MS = 200 // let count.js fire its request before we leave
 const PIXEL_TIMEOUT_MS = 500 // hard cap on the fallback pixel
 
-export default function PartnerRedirect() {
-  const { slug } = useParams()
+export default function PartnerRedirect({ partnerSlug }) {
+  const params = useParams()
+  const slug = partnerSlug || params.slug
   const navigate = useNavigate()
   // One click, one count. React StrictMode runs the effect twice in dev; this
   // keeps the second pass from double-counting while still letting it redirect.
