@@ -5,8 +5,8 @@ import { metaForPath } from '../../seo/meta.js'
 const chapters = { 20: { title: 'Numbers and Time' }, 21: { title: 'Some Title' } }
 
 test('/greetings and /alphabet carry the search titles', () => {
-  assert.equal(metaForPath('/greetings', { chapters }).title, 'Hello in Tongan: Mālō e lelei, Its Meaning and the Reply | Learn Tongan')
-  assert.equal(metaForPath('/alphabet', { chapters }).title, 'Tongan Alphabet: The 17 Letters and How Each One Sounds | Learn Tongan Free')
+  assert.equal(metaForPath('/greetings', { chapters }).title, 'Mālō e lelei in Tongan | Meaning and How to Reply')
+  assert.equal(metaForPath('/alphabet', { chapters }).title, 'Tongan Alphabet | How to Pronounce All 17 Letters')
 })
 
 test('Lesson 20 has its override title, other lessons keep the pattern', () => {

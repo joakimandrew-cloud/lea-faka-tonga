@@ -75,8 +75,9 @@ export const STATIC_META = {
     description: 'Turn each dial to the right Tongan word and lock it in, like a bike lock. A free game over sentences from the course, played in your browser.',
   },
   '/dictionary': {
-    title: `Tongan Dictionary, Browse and Search | ${SITE_NAME}`,
-    description: 'Browse course and everyday words by letter, including vowels beginning with fakauʻa, or search in Tongan and English.',
+    title: `Tongan Dictionary | Search in Tongan or English`,
+    description:
+      'Look up a Tongan word to find its English meaning, or start with an English word to find its Tongan equivalent. You can also browse by letter.',
   },
   // The English A to Z (plan 2026-12-12-english-answer-pages, option A).
   '/dictionary/english': {
@@ -115,14 +116,14 @@ export const STATIC_META = {
   // Standalone topic pages. Content lives in src/seo/pages/<name>.js and is
   // rendered both by the React route and by the prerenderer.
   '/alphabet': {
-    title: `Tongan Alphabet: The 17 Letters and How Each One Sounds | Learn Tongan Free`,
+    title: `Tongan Alphabet | How to Pronounce All 17 Letters`,
     description:
-      'Tongan has 17 letters: five vowels, eleven consonants, and the fakauʻa. How each one sounds, why a macron or a glottal stop changes the word, and where the stress falls.',
+      'Learn the sounds of all 17 Tongan letters, including the fakauʻa. See how a macron changes a vowel and where to put the stress in a word.',
   },
   '/greetings': {
-    title: `Hello in Tongan: Mālō e lelei, Its Meaning and the Reply | Learn Tongan`,
+    title: `Mālō e lelei in Tongan | Meaning and How to Reply`,
     description:
-      'Mālō e lelei is the everyday Tongan hello. What it means word for word, the reply to give, how to ask how someone is, thank you, please and sorry, and both goodbyes, with the whole exchange to practise at the end.',
+      'Learn how to say hello in Tongan, what Mālō e lelei means word for word and how to reply. Practise a conversation from hello to goodbye.',
   },
   '/grammar/tense-markers': {
     title: `Tongan Tense Markers Explained: naʻa, ʻoku, kuo, te | Learn Tongan`,
@@ -154,9 +155,9 @@ export const STATIC_META = {
   // pages: it is linked from /topics and the homepage pathway instead of
   // sitting in src/lib/topic-pages.js.
   '/questions': {
-    title: `Learning Tongan: Questions Answered | Learn Tongan`,
+    title: `Is Tongan Hard to Learn? | Where to Start for Free`,
     description:
-      'Is Tongan a hard language to learn, where can you learn to speak it, and is there a free way to learn it online? Short answers from the 52-lesson Lea Faka-Tonga course, with the way into Lesson 1.',
+      'Find out what makes Tongan challenging for beginners, where to practise speaking and how to start the free 52-lesson course.',
   },
   '/quiz': {
     title: `How Much Tongan Do You Already Know? | ${SITE_NAME}`,
@@ -355,11 +356,35 @@ export function dictionaryWordDescription(page) {
   return clamp(`Tongan words typed “${page.typed}”, ${page.entries.length} entries. ${list}.`, 220)
 }
 
+// English lookups only. The Tongan word title experiment is independent.
+const englishSnippets = new Map([
+  ['hi', {
+    title: 'How to Say Hi in Tongan and Reply to a Greeting',
+    description: 'Learn the everyday Tongan greeting Mālō e lelei! and see how to answer when someone greets you first.',
+  }],
+  ['hello', {
+    title: 'How to Say Hello in Tongan | Everyday and Formal Greetings',
+    description: 'Compare the everyday Tongan hello with greetings for a visitor, someone at work and more formal occasions.',
+  }],
+  ['bye', {
+    title: 'How to Say Bye in Tongan | Who Is Leaving and Who Is Staying?',
+    description: 'Which Tongan goodbye should you use? See what to say to the person leaving and what to say to the person staying.',
+  }],
+  ['family', {
+    title: 'Family in Tongan | fāmili',
+    description: 'The Tongan word for family is fāmili. See the spelling with its long vowel and open the dictionary entry for the noun.',
+  }],
+])
+
 export function dictionaryEnglishTitle(page) {
+  const snippet = englishSnippets.get(page.slug)
+  if (snippet) return snippet.title
   return `How to say ${page.headword} in Tongan | ${SITE_NAME}`
 }
 
 export function dictionaryEnglishDescription(page) {
+  const snippet = englishSnippets.get(page.slug)
+  if (snippet) return snippet.description
   // A page with an answer block (plan 2026-12-12-english-answer-pages) gives
   // the phrases themselves, each with its English.
   if (page.answer) {

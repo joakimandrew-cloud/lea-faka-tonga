@@ -373,6 +373,12 @@ test('English headwords come only from the meanings in the data, and the TSV lis
 })
 
 test('titles and descriptions come from one function, hold the word, and are unique', () => {
+  const lookupTitles = new Map([
+    ['hi', 'How to Say Hi in Tongan and Reply to a Greeting'],
+    ['hello', 'How to Say Hello in Tongan | Everyday and Formal Greetings'],
+    ['bye', 'How to Say Bye in Tongan | Who Is Leaving and Who Is Staying?'],
+    ['family', 'Family in Tongan | fāmili'],
+  ])
   const titles = new Map()
   for (const page of [...index.pages, ...index.english]) {
     const meta = dictionaryPageMeta(page)
@@ -383,7 +389,7 @@ test('titles and descriptions come from one function, hold the word, and are uni
     assert.ok(meta.description.length <= 222, `${page.path} description is short`)
     assert.deepEqual(metaForPath(page.path, { dictionary: at => dictionaryPageForPath(index, at) }), meta, 'the prerender gets the same strings')
     if (page.kind === 'english') {
-      assert.equal(meta.title, `How to say ${page.headword} in Tongan | Lea Faka-Tonga`)
+      assert.equal(meta.title, lookupTitles.get(page.slug) ?? `How to say ${page.headword} in Tongan | Lea Faka-Tonga`)
     } else {
       for (const word of page.words) assert.ok(meta.title.includes(word), `${page.path} title holds the word with its marks`)
       assert.match(meta.title, / meaning(?:: .+)? \| Tongan Dictionary$/)
@@ -642,7 +648,7 @@ test('English search words are tied to rows the dictionary already has, each wit
   assert.equal(englishPageLead(index.englishBySlug.get('hi')), 'One word in the dictionary is given for “hi”. Its meaning is shown in full.')
   assert.equal(englishPageLead(index.englishBySlug.get('bye')), '2 words in the dictionary are given for “bye”. Each meaning is shown in full, so you can pick the word that fits.')
   assert.equal(englishPageLead(index.englishBySlug.get('hello')), 'One word in the dictionary has “hello” in its meaning.')
-  assert.equal(dictionaryPageMeta(index.englishBySlug.get('hi')).title, 'How to say hi in Tongan | Lea Faka-Tonga')
+  assert.equal(dictionaryPageMeta(index.englishBySlug.get('hi')).title, 'How to Say Hi in Tongan and Reply to a Greeting')
   // These headwords require their explicit lookup keys.
   // The written answers lean on them too, so they are left out as well.
   const { englishKeys: unused, answers: unusedAnswers, ...rest } = readDictionarySources()
