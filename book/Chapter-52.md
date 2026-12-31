@@ -195,7 +195,7 @@ This is an evaluative idiom, not a literal statement about a "thing." It is one 
 |--------|------|---------|
 | *faka'ofo'ofa* | adjective | beautiful, lovely |
 | *afā* | noun | hurricane, very severe storm |
-| *faka'ofa* | adjective | pitiful, pitiable |
+| *faka'ofa* | adjective | miserable, wretched |
 | *faingamālie* | noun | chance, opportunity |
 | *pango* | noun/adjective | a pity; regrettable, unfortunate (of things) |
 | *foha* | noun | a man's son |

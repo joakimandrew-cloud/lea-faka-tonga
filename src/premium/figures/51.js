@@ -1,5 +1,5 @@
 // Lesson 51's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-51.md in the local course, as the site renders it (straight ' to U+02BB),
+// book/Chapter-51.md at origin/main, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. The impersonal te and kita, kau, the
 // relative pronouns and te and ʻe without future meaning are definitions with examples,
 // so they get no figure. The rhetorical dual gets none either: the book prints only the
@@ -10,11 +10,11 @@ const face = (text, role, label) => ({ text, role, ...(label ? { label } : {}) }
 function possCase(lane, lead, form, noun, say, en) {
   return {
     lane, say, en,
-    row: [...(lead ? [face(lead, 'quiet')] : []), { slot: true, form: face(form, 'pronoun'), label: true }, face(noun, 'quiet')],
+    row: [face(lead, 'quiet'), { slot: true, form: face(form, 'pronoun'), label: true }, face(noun, 'quiet')],
   }
 }
 
-/** The two-class choice for the impersonal possessive, from the book's work and family examples. */
+/** The two-class choice for the impersonal possessive, from the book's two sentences. */
 export const F51_1 = {
   id: '51.1',
   kind: 'fork',
@@ -29,13 +29,13 @@ export const F51_1 = {
     {
       key: 'ete-hoto',
       cases: [
-        possCase(0, null, 'ʻete', 'ngāué', 'ʻete ngāué', "one's work"),
+        possCase(0, 'ʻOku totonu ke te tauhi', 'ʻete', 'ngāué', 'ʻOku totonu ke te tauhi ʻete ngāué.', "One should take care of one's work."),
         possCase(1, 'ʻOku totonu ke tokanga ki', 'hoto', 'fāmilí', 'ʻOku totonu ke tokanga ki hoto fāmilí.', "One should care for one's family."),
       ],
     },
   ],
   alt: [
-    "*ʻete*, ʻe-class, for things you act upon or control: *ʻete ngāué*, one's work.",
+    '*ʻete*, ʻe-class, for things you act upon or control: *ʻOku totonu ke te tauhi ʻete ngāué.* One should take care of one\'s work.',
     '*hoto*, ho-class, for things that belong to you by nature or shelter you: *ʻOku totonu ke tokanga ki hoto fāmilí.* One should care for one\'s family.',
   ],
 }
@@ -136,7 +136,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'ʻOku ʻikai totonu ke te tokanga pē kiate kita.', en: 'One should not attend only to oneself.' },
   { to: 'Kau ʻalu muʻa?', en: 'May I go, please?' },
-  { to: 'Tokaange ha fuʻu ngāue ʻoku tuku mai ke ta fai.', en: 'Undoubtedly there is some great work that will be given to us two to do.' },
+  { to: 'Ke ta feinga ke fai ʻa e ngāué.', en: 'That we strive to do the work.' },
 ]
 
 export const FIGURES = [F51_1, F51_2, F51_3]

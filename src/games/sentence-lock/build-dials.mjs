@@ -47,7 +47,7 @@ export const DROPPED_OPTIONS = {
   'ch42-ex2-6#3': [{ sentence: 'ch6-ex2-7', word: 4 }],
   // Step 8, item 4 of the merged fix list (Lessons 2-14 finding 3): the present marker of ch7-ex5-5 is a second right
   // answer on "I am certainly not going to town." (teitei); the book allows it for "am going" (Ch 15:347, 26:67).
-  'ch9-ex6-2#0': [{ sentence: 'ch7-ex5-5', word: 0 }],
+  'ch9-ex6-1#0': [{ sentence: 'ch7-ex5-5', word: 0 }],
 }
 
 /** The rules as they stand in dials.json. */

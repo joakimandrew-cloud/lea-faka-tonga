@@ -11,27 +11,17 @@ In the previous lesson, *'a* appeared as the marker before noun subjects in verb
 ::: {.examples}
 *Ko e tangata ngāue 'a Mafi?* Is Mafi a worker? (Lit. "Identity-marker a worker focus Mafi") (*tangata* = man; *tangata ngāue* = a working man, a worker)
 
-*Ko e faiako poto 'a Samiu.* Samiu is an intelligent teacher.
-
-*Ko e tangata ngāue 'a Vaia?* Is Vaia a worker?
+*Ko e ta'ahine mālohi 'a Seini.* Seini is a strong girl. The word *mālohi* *(strong)* describes the noun.
 :::
 
-In *faiako poto*, the word *poto* (intelligent) describes the teacher. You can also use a descriptive word as a verb, as you learned in Lesson 3.
-
-::: {.examples}
-*'Oku fiefia 'a Lātu.* Lātu is happy.
-
-*'Oku mālohi 'a 'Ofa.* 'Ofa is strong.
-:::
-
-Now compare each verbal sentence with an equational sentence about the same person. Here *anga lelei* means “nice” or “good-natured.”
+Compare the parallel between verbal and equational constructions:
 
 | Verbal sentence | Equational sentence |
 |---|---|
-| *'Oku anga lelei 'a Tupou.* | *Ko e tamasi'i anga lelei 'a Tupou.* |
-| Tupou is nice. | Tupou is a nice boy. |
-| *'Oku poto 'a Samiu.* | *Ko e faiako poto 'a Samiu.* |
-| Samiu is intelligent. | Samiu is an intelligent teacher. |
+| *'Oku fiefia 'a Lātu.* | *Ko e tamasi'i fiefia 'a Lātu.* |
+| Lātu is happy. | Lātu is a happy boy. |
+| *'Oku mālohi 'a 'Ofa.* | *Ko e ta'ahine mālohi 'a 'Ofa.* |
+| 'Ofa is strong. | 'Ofa is a strong girl. |
 
 The noun *tamasi'i* *(boy)* is new. The left column uses *'oku* + adjective + *'a* + name. The right column uses *ko e* + noun phrase + *'a* + name. In both cases, *'a* marks the subject. The difference is the sentence type: one is verbal (using a tense marker), the other is equational (using *ko*).
 
@@ -63,8 +53,8 @@ The noun *tōketā* *(doctor)* is new. In these equational sentences the focus m
 |---|---|
 | *Ko e tangata ngāue 'a Mafi.* | *Ko e tangata ngāue au.* |
 | Mafi is a worker. | I am a worker. |
-| *Ko e faiako poto 'a Samiu.* | *Ko e faiako poto ia.* |
-| Samiu is an intelligent teacher. | He is an intelligent teacher. |
+| *Ko e ta'ahine mālohi 'a Seini.* | *Ko e ta'ahine mālohi ia.* |
+| Seini is a strong girl. | She is a strong girl. |
 
 The postposed pronouns are the same forms you learned earlier: *au* (I), *koe* (you), *ia* (he/she). The pronoun *ia* appears here as a subject in equational sentences. In the verbal sentences you have met so far, the third-person singular subject is usually the preposed pronoun *ne* (*'okú ne kai*, he eats). In equational sentences, the third-person singular subject is the postposed form *ia*, which can be left out when it is clear who is meant.
 
@@ -92,12 +82,12 @@ Compare the two:
 
 | Normal order (predicate emphasis) | Subject-first order (subject emphasis) |
 |---|---|
-| *Ko e tangata lelei 'a Sālesi.* | *Ko Sālesi ko e tangata lelei.* |
-| Sālesi is a good man. | Sālesi is a good man. |
-| *Ko e fale lelei 'a e falé ni.* | *Ko e falé ni ko e fale lelei.* |
-| This house is a good house. | This house is a good house. |
+| *Ko e tangata mālohi 'a Peau.* | *Ko Peau ko e tangata mālohi.* |
+| Peau is a strong man. | Peau is a strong man. |
+| *Ko e fale motu'a 'a e falé ni.* | *Ko e falé ni ko e fale motu'a.* |
+| This house is an old house. | This house is an old house. |
 
-*Lelei* *(good)* describes the house. The subject can also be a thing: here *'a* stands before *e falé ni* *(this house)*. The English translations look the same, but the Tongan sentences carry different emphasis. In speech, the difference is clear from context and stress: the subject-first order spotlights the subject.
+*Motu'a* *(old)* describes the house. The subject can also be a thing: here *'a* stands before *e falé ni* *(this house)*. The English translations look the same, but the Tongan sentences carry different emphasis. In speech, the difference is clear from context and stress: the subject-first order spotlights the subject.
 
 The pattern:
 
@@ -181,9 +171,9 @@ Compare the contrast in equational sentences:
 Some equational sentences use *pea* to connect two statements:
 
 ::: {.examples}
-*Ko e tamasi'i anga lelei 'a Tuialo?* Is Tuialo a good-natured boy?
+*Ko e tangata ngāue 'a Vaia?* Is Vaia a worker?
 
-*'Io, pea ko e tamasi'i poto.* Yes, and he’s a smart boy.
+*'Io, pea ko e tangata mālohi.* Yes, and he is a strong man.
 :::
 
 *Pea* appears naturally in equational exchanges like this one.
@@ -229,7 +219,7 @@ Some equational sentences use *pea* to connect two statements:
 
 1. I am a farmer. (*tangata faama* = farmer)
 2. Is Siale a teacher?
-3. Tupou is a nice boy.
+3. Lātu is a happy boy.
 4. It is a small basket.
 5. Where is Mele?
 6. Sione is not a doctor.
@@ -239,9 +229,9 @@ Some equational sentences use *pea* to connect two statements:
 #### Exercise 3: Transform the sentence from normal word order to subject-first emphasis
 
 1. *Ko e faiako 'a Mele.*
-2. *Ko e tangata lelei 'a Sālesi.*
+2. *Ko e tangata mālohi 'a Peau.*
 3. *Ko e ta'ahine fiefia 'a Siale.*
-4. *Ko e fale lelei 'a e falé ni.*
+4. *Ko e fale motu'a 'a e falé ni.*
 
 #### Exercise 4: Fill in the blank with *'a*, a postposed pronoun, or *ki'i*/*si'isi'i*
 
@@ -271,7 +261,7 @@ Some equational sentences use *pea* to connect two statements:
 
 1. *Ko e tangata faama au.*
 2. *Ko e faiako 'a Siale?*
-3. *Ko e tamasi'i anga lelei 'a Tupou.*
+3. *Ko e tamasi'i fiefia 'a Lātu.*
 4. *Ko e ki'i kato.* (or, after the noun, *si'isi'i* or *si'i*: *Ko e kato si'isi'i.*)
 5. *Ko fē 'a Mele?*
 6. *'Oku 'ikai ko e tōketā 'a Sione.*
@@ -281,9 +271,9 @@ Some equational sentences use *pea* to connect two statements:
 #### Exercise 3
 
 1. *Ko Mele ko e faiako.*
-2. *Ko Sālesi ko e tangata lelei.*
+2. *Ko Peau ko e tangata mālohi.*
 3. *Ko Siale ko e ta'ahine fiefia.*
-4. *Ko e falé ni ko e fale lelei.*
+4. *Ko e falé ni ko e fale motu'a.*
 
 #### Exercise 4
 

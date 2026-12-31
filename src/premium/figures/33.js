@@ -21,18 +21,18 @@ export const F33_1 = {
   after: { section: 'expressing-with-and-by-means-of', block: b => b.type === 'p' && b.text.startsWith('Both orders are correct') },
   scenes: [
     {
-      key: 'fo',
+      key: 'fufulu',
       tiles: {
-        verb: [face('Fō', 'verb')],
+        verb: [face('Fufulu', 'verb')],
         aki: [face('ʻaki', 'quiet', 'preposition')],
-        object: [face('ho ʻū kofú', 'quiet', 'object')],
-        means: [face('ha vai māfana mo ha koa', 'quiet', 'instrument')],
+        object: [face('ho falá', 'quiet', 'object')],
+        means: [face('e vai māfaná', 'quiet', 'instrument')],
       },
       before: null,
       after: null,
       lines: [
-        { say: 'Fō ho ʻū kofú ʻaki ha vai māfana mo ha koa.', en: 'Wash your clothes with warm water and soap.' },
-        { say: 'Fō ʻaki ho ʻū kofú ha vai māfana mo ha koa.', en: 'Wash your clothes with warm water and soap.' },
+        { say: 'Fufulu ho falá ʻaki e vai māfaná.', en: 'Wash your mat with warm water.' },
+        { say: 'Fufulu ʻaki ho falá e vai māfaná.', en: 'Wash your mat with warm water.' },
       ],
       states: [
         [['verb', 0], ['object', 0], ['aki', 0], ['means', 0]],
@@ -40,8 +40,8 @@ export const F33_1 = {
       ],
       beats: [{ kind: 'move', tile: 'aki', arc: 'origin', to: 1 }],
       alt: [
-        '*Fō ho ʻū kofú ʻaki ha vai māfana mo ha koa.* Wash your clothes with warm water and soap. *ʻaki* comes after the object.',
-        '*Fō ʻaki ho ʻū kofú ha vai māfana mo ha koa.* Wash your clothes with warm water and soap. *ʻaki* sits right after the verb, the more common word order.',
+        '*Fufulu ho falá ʻaki e vai māfaná.* Wash your mat with warm water. *ʻaki* comes after the object.',
+        '*Fufulu ʻaki ho falá e vai māfaná.* Wash your mat with warm water. *ʻaki* sits right after the verb, the more common word order.',
       ],
     },
   ],
@@ -137,7 +137,7 @@ function completionScene(key, tense, pron, verbA, verbB, rest, sayA, enA, sayB, 
       [['tense', 0], ['pron', 0], ['verb', 1], ['rest', 0]],
     ],
     beats: [{ kind: 'swap', tile: 'verb', to: 1 }],
-    alt: [`*${sayA}* ${enA}`, `*${sayB}* ${enB} The verb is already transitive, so *-ʻi* can add emphasis and nothing else in the row changes.`],
+    alt: [`*${sayA}* ${enA}`, `*${sayB}* ${enB} The verb is already transitive, so *-ʻi* adds emphasis and nothing else in the row changes.`],
   }
 }
 
@@ -146,13 +146,13 @@ export const F33_4 = {
   id: '33.4',
   kind: 'row',
   types: ['swap'],
-  title: 'Already transitive: *-ʻi* can add emphasis',
+  title: 'Already transitive: *-ʻi* adds emphasis',
   after: { section: 'executive-i-emphasis-on-completion', block: b => b.type === 'p' && b.text.startsWith('With *t') },
   scenes: [
-    completionScene('tapuni', 'Naʻá', 'ku', 'tāpuni', 'tāpuniʻi', 'ʻa e kató',
-      'Naʻá ku tāpuni ʻa e kató.', 'I closed the basket.', 'Naʻá ku tāpuniʻi ʻa e kató.', 'I closed the basket (with emphasis).'),
+    completionScene('tapuni', 'Naʻá', 'ku', 'tāpuni', 'tāpuniʻi', 'ʻa e katō',
+      'Naʻá ku tāpuni ʻa e katō.', 'I closed the basket.', 'Naʻá ku tāpuniʻi ʻa e katō.', 'I closed the basket (with emphasis).'),
     completionScene('vahe', 'Naʻá', 'ne', 'vahe', 'vaheʻi', 'ʻa e iká',
-      'Naʻá ne vahe ʻa e iká.', 'She divided the fish.', 'Naʻá ne vaheʻi ʻa e iká.', 'She divided up the fish.'),
+      'Naʻá ne vahe ʻa e iká.', 'She divided the fish.', 'Naʻá ne vaheʻi ʻa e iká.', 'She divided up the fish. (into portions, completely)'),
   ],
 }
 

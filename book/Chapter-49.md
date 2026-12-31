@@ -95,6 +95,8 @@ Another *fe-* verb is *fetu'utaki*, meaning "to communicate" or "to be in contac
 The prefix *ma-* attached to a verb can mean "to be able to do" what the verb describes. The ability is discovered by trying: you attempt the action and find out whether you can do it. Very many verbs, but not all, can take *ma-* in this sense.
 
 ::: {.examples}
+*Na'á ke mahiki 'a e puha ko iá?* Were you able to lift that box?
+
 *Té ne mafua 'a e puhá?* Will he be able to carry the box? (*mafua* = be able to carry; *fua* = carry)
 :::
 
@@ -111,7 +113,7 @@ The prefix *ma-* attached to a verb can mean "to be able to do" what the verb de
 The same prefix *ma-* (along with its variants *mo-* and *mā-*) has a second, different use. Attached to certain verbs, it forms intransitive verbs describing a state that results from an action. The action may have happened accidentally, spontaneously, or by an unknown agent.
 
 ::: {.examples}
-*Na'e mahae 'a e kofu 'o Sialé.* Siale's garment was torn.
+*Na'e mahae 'a e kofu 'o Sialé.* Siale's garment was torn. (Something tore it, or it tore on its own.)
 :::
 
 Compare this with the active transitive: *Na'e hae 'e ia 'a e kofú.* (He tore the garment.) The *ma-* form describes the result without naming who or what caused it.
@@ -218,7 +220,7 @@ The prefix *kaungā-* adds the meaning "together" or "fellow" to many verbs and 
 
 *Na'a mau kaungā ako fakataha.* We were fellow students together. (*fakataha* = together)
 
-*Mou omi ke tau kaungā ngāue heni!* Come so we can be fellow workers here. (*omi* = come, the same as *ō mai*)
+*Mou omi ke tau kaungā ngāue hení.* Come so we can be fellow workers here. (*omi* = come, the same as *ō mai*)
 :::
 
 > *Note:* Nouns formed with *kaungā-* can take the plural marker *ngaahi*, but they often carry a collective sense without it. *Hoku kaungāngāue* can mean "my fellow-worker" or "my fellow-workers" depending on context.
@@ -308,9 +310,9 @@ Give the *fe-...-'aki* form and its meaning.
 
 For each sentence, state whether *ma-* expresses potential (ability) or resultative (resulting state), then translate.
 
-1. *Kuó na māvae.*
+1. *Na'á ke mahiki 'a e puha ko iá?*
 2. *Na'e mahae 'a e kofú.*
-3. *Na'e movete 'a e kató.*
+3. *Na'e movete 'a e katō.*
 4. *Té ne mafua 'a e puhá?*
 
 #### Exercise 5: Fill in the whole word, and name the prefix in the brackets
@@ -356,7 +358,7 @@ Choose from: *fe-...-'aki*, *fe-*, *ma-*, *mo'u-*, *kaungā-*
 
 #### Exercise 4
 
-1. Resultative: They two have parted.
+1. Potential: Were you able to lift that box?
 2. Resultative: The garment was torn.
 3. Resultative: The basket came to pieces.
 4. Potential: Will he be able to carry the box?

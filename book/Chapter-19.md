@@ -357,6 +357,6 @@ Rewrite each sentence to add emphasis on who did it, using *'e* + the postposed 
 3. *Na'e tunu 'a e iká.* The fish was grilled.
 
 #### Exercise 7
-1. *Na'á ku fai 'e au 'a e ngāué.* I did the work myself.
-2. *Na'á ke lau 'e koe 'a e tohí.* You read the book yourself.
+1. *Na'á ku fai 'a e ngāué 'e au* (or *Na'á ku fai 'e au 'a e ngāué*). I did the work myself.
+2. *Na'á ke lau 'a e tohí 'e koe* (or *Na'á ke lau 'e koe 'a e tohí*). You read the book yourself.
 3. *Na'á ne tunu 'e ia 'a e iká.* He grilled the fish himself.

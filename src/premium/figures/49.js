@@ -33,7 +33,7 @@ export const F49_1 = {
           row: [face('Naʻe', 'tense'), { slot: true, form: face('hae', 'verb'), label: true }, face('ʻe ia', 'pronoun'), face('ʻa e kofú', 'quiet')],
         },
         {
-          lane: 1, say: 'Naʻe mahae ʻa e kofu ʻo Sialé.', en: "Siale's garment was torn.",
+          lane: 1, say: 'Naʻe mahae ʻa e kofu ʻo Sialé.', en: "Siale's garment was torn. (Something tore it, or it tore on its own.)",
           row: [face('Naʻe', 'tense'), { slot: true, form: face('mahae', 'verb'), label: true }, face('ʻa e kofu ʻo Sialé', 'quiet')],
         },
       ],
@@ -41,7 +41,7 @@ export const F49_1 = {
   ],
   alt: [
     'The active transitive: *Naʻe hae ʻe ia ʻa e kofú.* He tore the garment.',
-    "The *ma-* form: *Naʻe mahae ʻa e kofu ʻo Sialé.* Siale's garment was torn. The *ma-* form describes the result without naming who or what caused it.",
+    "The *ma-* form: *Naʻe mahae ʻa e kofu ʻo Sialé.* Siale's garment was torn. (Something tore it, or it tore on its own.) The *ma-* form describes the result without naming who or what caused it.",
   ],
 }
 

@@ -887,16 +887,16 @@ export const HOME_SENTENCE_FAMILIES = [
         "note": "The tense stays present; the stress mark moves to té."
       },
       {
-        "id": "negative-help-sione",
+        "id": "negative-work-hard-he",
         "phase": "action",
         "cue": "New example",
-        "english": "I did not help Sione.",
+        "english": "He does not work hard.",
         "punctuation": ".",
         "parts": [
           {
             "id": "tense",
             "label": "WHEN",
-            "text": "Na'e"
+            "text": "'Oku"
           },
           {
             "id": "negative",
@@ -906,30 +906,28 @@ export const HOME_SENTENCE_FAMILIES = [
           {
             "id": "person",
             "label": "WHO",
-            "text": "u"
+            "text": "ne"
           },
           {
             "id": "predicate",
             "label": "ACTION",
-            "text": "tokoni"
+            "text": "ngāue"
           },
           {
             "id": "detail",
             "label": "DETAIL",
-            "text": "kia Sione"
+            "text": "mālohi"
           }
         ],
         "source": {
           "lesson": 9,
-          "line": 74,
-          "quote": "*Na'e 'ikai té u tokoni kia Sione.* I did not help Sione.",
-          "appLine": 74
+          "line": 80,
+          "quote": "*'Oku 'ikai té ne ngāue mālohi.* He does not work hard.",
+          "appLine": 80
         },
         "change": {
           "kind": "reset",
           "parts": [
-            "tense",
-            "person",
             "predicate",
             "detail"
           ],

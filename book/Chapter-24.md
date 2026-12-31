@@ -25,9 +25,7 @@ This sentence joins two clauses: *Na'á ku lotu* (I prayed) + *peá u mohe* (and
 | Tongan | English |
 |---|---|
 | *Na'á ku ako peá u foki ki 'api.* | I studied and then went home. |
-| *Na'á ku a'u mai 'i he 'aho Tusité, peá u kamata 'eku ngāué 'i he 'aho Pulelulú.* | I arrived here on Tuesday, and I began my work on Wednesday. |
-
-Here *'a'u mai* means “arrive here.” The two days show which action happened first.
+| *Na'á ku ha'u peá u kamata 'eku ngāué.* | I came and then began my work. |
 
 ---
 

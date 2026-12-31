@@ -796,15 +796,7 @@ export function pickTerminator(state, terminatorId) {
  */
 export function getRenderedSentence(state) {
   if (state.walkers.length === 0) return []
-  const path = getRenderedPath(state.walkers[0].walkerState)
-  return path.map((step, i) => {
-    const next = path[i + 1]
-    if (!['tense_marker', 'tense_marker_loc', 'relative_clause_tense'].includes(step.nodeId) ||
-        !['pronoun', 'pronoun_loc'].includes(next?.nodeId) ||
-        !['u', 'ku', 'ke', 'ne', 'na', 'ma', 'ta', 'mo'].includes(next.word.tongan)) return step
-    const mark = { 'naʻa': 'á', 'ʻoku': 'ú', kuo: 'ó', te: 'é' }[step.renderedTongan.toLowerCase()]
-    return mark ? { ...step, renderedTongan: step.renderedTongan.slice(0, -1) + mark } : step
-  })
+  return getRenderedPath(state.walkers[0].walkerState)
 }
 
 /**

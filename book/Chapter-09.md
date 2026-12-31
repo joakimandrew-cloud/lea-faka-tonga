@@ -77,10 +77,10 @@ More examples across tenses:
 
 *Na'e 'ikai te mau kai ika 'anepō.* We did not eat fish last night.
 
-*'Ikai, 'oku 'ikai té u poto lelei.* No, I am not really good at it.
+*'Oku 'ikai té ne ngāue mālohi.* He does not work hard.
 :::
 
-In the last reply, the first *'ikai* answers “no.” The second one makes the sentence negative. Here *poto* means “to be skilled” and *lelei* means “well.”
+The verb *ngāue* *(to work)* is used here without an object.
 
 > *Note:* You may hear *he 'ikai te* in place of *'e 'ikai te* in future negatives. Both forms mean the same thing. Shumway suggests *he* may give the negative greater emphasis; Churchward says it is apparently used for ease of pronunciation.
 
@@ -138,7 +138,7 @@ On its own, *'Ikai* is a complete negative response, the counterpart of *'Io* (y
 
 ### Strengthening a Negative: *Teitei*
 
-Inside a negative, *teitei* strengthens the meaning to “at all” or “certainly not.”
+Combined with a negative, *teitei* means "at all" or "certainly not."
 
 ::: {.examples}
 *'E 'ikai té u teitei 'alu.* I am certainly not going.
@@ -205,7 +205,7 @@ The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / cert
 4. *Té ke kai mā 'apongipongi.*
 5. *Na'á ku kai ika 'anepō.*
 6. *Na'a mau hiva mo Sione 'anepō.*
-7. *'Okú ne 'ita.*
+7. *'Okú ne ngāue mālohi.*
 
 #### Exercise 4: Fill in each blank with *te* or *ke*
 
@@ -224,12 +224,10 @@ The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / cert
 4. *Na'e 'ikai ke matangi lahi 'anepō.*
 5. *'E 'ikai té ne ha'u mei Fisi* *(Fiji)* *'apongipongi.*
 
-#### Exercise 6: Translate into Tongan. Use *teitei* for the two emphatic negatives
+#### Exercise 6: Translate into Tongan using *teitei*
 
-1. I am not happy.
-2. I am certainly not going to town. (*teitei*)
-3. It is not raining.
-4. He absolutely did not help. (*teitei*)
+1. I am certainly not going to town. (*teitei*)
+2. He absolutely did not help. (*teitei*)
 
 ---
 
@@ -261,7 +259,7 @@ The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / cert
 4. *'E 'ikai té ke kai mā 'apongipongi.*
 5. *Na'e 'ikai té u kai ika 'anepō.*
 6. *Na'e 'ikai te mau hiva mo Sione 'anepō.*
-7. *'Oku 'ikai té ne 'ita.*
+7. *'Oku 'ikai té ne ngāue mālohi.*
 
 #### Exercise 4
 
@@ -282,7 +280,5 @@ The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / cert
 
 #### Exercise 6
 
-1. *'Oku 'ikai té u fiefia.*
-2. *'E 'ikai té u teitei 'alu ki kolo.*
-3. *'Oku 'ikai ke 'uha.*
-4. *Na'e 'ikai té ne teitei tokoni.*
+1. *'E 'ikai té u teitei 'alu ki kolo.*
+2. *Na'e 'ikai té ne teitei tokoni.*

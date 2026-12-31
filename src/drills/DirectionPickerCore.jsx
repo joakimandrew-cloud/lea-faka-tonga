@@ -20,11 +20,11 @@ const OPTIONS = [
 ]
 
 const PROMPTS = [
-  { tongan: 'Naʻa mau ō ___.', english: 'We came.', answer: 'mai', why: 'Here mai shows movement towards the speaker.' },
-  { tongan: 'ʻAlu ___!',                            english: 'Go over there! (away from me, to check on the boat)',                                               answer: 'atu',  why: 'atu pushes action away from the speaker, toward the listener.' },
+  { tongan: 'ʻOku ʻalu ___ ʻa Siale.',              english: 'Siale is coming here.',                                  answer: 'mai',  why: 'mai pulls action toward the speaker.' },
+  { tongan: 'ʻAlu ___!',                            english: 'Go away!',                                               answer: 'atu',  why: 'atu pushes action away from the speaker, toward the listener.' },
   { tongan: 'Tala ___ ke haʻu!',                    english: 'Tell him to come!',                                      answer: 'ange', why: 'ange directs action toward a third person: neither speaker nor listener.' },
   { tongan: 'Naʻe tō ___ ʻa e kató mei he lolí.',   english: 'The basket fell down from the truck.',                   answer: 'hifo', why: 'hifo marks downward movement.' },
-  { tongan: 'Sio ___ ki he langí!',                  english: 'Look up at the sky!',                                    answer: 'hake', why: 'hake marks upward movement / direction.' },
+  { tongan: 'Sio ___ ki he laní!',                  english: 'Look up at the sky!',                                    answer: 'hake', why: 'hake marks upward movement / direction.' },
   { tongan: 'Naʻa mau ō ___ ʻo mamata.',            english: 'We went around and looked.',                              answer: 'holo', why: 'holo marks movement around / in various directions, no fixed destination.' },
   { tongan: 'Foki ___!',                            english: 'Come back!',                                             answer: 'mai',  why: 'foki + mai = come back here. mai because the destination is the speaker.' },
   { tongan: 'Té u tala ___.',                       english: 'I will tell you.',                                       answer: 'atu',  why: 'atu when the action is directed at the listener (the "you" in the sentence).' },

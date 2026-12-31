@@ -117,13 +117,13 @@ function ReadSpec({ run }) {
 
 // Grammar (Quiz): DESCRIBE the quiz instead of acting one out (the real quiz
 // clip plays a second later, so simulating one here just doubled up). Three
-// facts about what you get: a quiz per lesson, 10 questions, an explanation
+// facts about what you get: a quiz per lesson, 519 questions, an explanation
 // after every answer. Counts verified against quizzes/ and src/data/quizzes.json
-// (52 lesson quizzes x 10 questions). The tiles rise in on a stagger.
+// (52 lesson quizzes). The tiles rise in on a stagger.
 function QuizSpec({ run }) {
   const stats = [
     { n: '52', lab: 'lesson quizzes' },
-    { n: '10', lab: 'questions each' },
+    { n: '519', lab: 'questions in total' },
     { n: '✓', lab: 'every answer explained', check: true },
   ]
   return (

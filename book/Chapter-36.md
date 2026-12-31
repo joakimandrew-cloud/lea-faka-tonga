@@ -112,12 +112,12 @@ When *ko e me'a ia* points to a specific thing rather than expressing "that's wh
 
 ### Emphatic equational sentences
 
-You learned equational sentences with *ko* in Lesson 16: Equational Sentences. The standard order places the description first. A noun subject such as a name follows after *'a*: *Ko e tangata lelei 'a Sālesi* (Sālesi is a good man); a pronoun subject normally follows with no *'a*, as in the second row of the table below. To emphasize the subject instead, reverse the order and introduce the description with a second *ko*:
+You learned equational sentences with *ko* in Lesson 16: Equational Sentences. The standard order places the description first. A noun subject such as a name follows after *'a*: *Ko e tangata mālohi 'a Pita* (Pita is a strong man); a pronoun subject normally follows with no *'a*, as in the second row of the table below. To emphasize the subject instead, reverse the order and introduce the description with a second *ko*:
 
 | Description first (standard) | Subject first (emphatic) |
 |---|---|
-| *Ko e tangata lelei 'a Sālesi.* | *Ko Sālesi ko e tangata lelei.* |
-| Sālesi is a good man. | Sālesi (and no one else) is a good man. |
+| *Ko e tangata mālohi 'a Pita.* | *Ko Pita ko e tangata mālohi.* |
+| Pita is a strong man. | Pita (and no one else) is a strong man. |
 | *Ko e faiako au.* | *Ko au ko e faiako.* |
 | I am a teacher. | I (specifically) am a teacher. |
 

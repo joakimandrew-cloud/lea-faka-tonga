@@ -1,5 +1,5 @@
 // Lesson 16's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-16.md, as the site renders it (straight ' to U+02BB),
+// book/Chapter-16.md at origin/main, as the site renders it (straight ' to U+02BB),
 // with its macrons and stress accents kept. Labels are the book's own words.
 // Left without a figure: the demonstratives review and the pea preview (examples only),
 // and the negation review, whose add is already Lesson 12's figure 12.4.
@@ -13,21 +13,21 @@ export const F16_1 = {
   types: ['swap'],
   title: 'In both, *ʻa* marks the subject',
   after: { section: 'noun-subjects-in-equational-sentences-the-focus-marker-a', block: b => b.type === 'p' && b.text.includes('In both cases') },
-  // Two scenes: the book's two rows, with Tupou and with Samiu.
+  // Two scenes: the book's two rows, with Lātu and with ʻOfa.
   scenes: [
     {
-      key: 'tupou',
+      key: 'latu',
       tiles: {
         front: [face('ʻOku', 'tense'), face('Ko e', 'quiet')],
-        pred: [face('anga lelei', 'verb', 'adjective'), face('tamasiʻi anga lelei', 'quiet', 'noun phrase')],
+        pred: [face('fiefia', 'verb', 'adjective'), face('tamasiʻi fiefia', 'quiet', 'noun phrase')],
         focus: [face('ʻa', 'focus')],
-        noun: [face('Tupou', 'noun')],
+        noun: [face('Lātu', 'noun')],
       },
       before: null,
       after: null,
       lines: [
-        { say: 'ʻOku anga lelei ʻa Tupou.', en: 'Tupou is nice.' },
-        { say: 'Ko e tamasiʻi anga lelei ʻa Tupou.', en: 'Tupou is a nice boy.' },
+        { say: 'ʻOku fiefia ʻa Lātu.', en: 'Lātu is happy.' },
+        { say: 'Ko e tamasiʻi fiefia ʻa Lātu.', en: 'Lātu is a happy boy.' },
       ],
       states: [
         [['front', 0], ['pred', 0], ['focus', 0], ['noun', 0]],
@@ -35,24 +35,24 @@ export const F16_1 = {
       ],
       beats: [{ kind: 'swap', tile: ['front', 'pred'], to: 1 }],
       alt: [
-        '*ʻOku anga lelei ʻa Tupou.* Tupou is nice.',
-        '*Ko e tamasiʻi anga lelei ʻa Tupou.* Tupou is a nice boy.',
+        '*ʻOku fiefia ʻa Lātu.* Lātu is happy.',
+        '*Ko e tamasiʻi fiefia ʻa Lātu.* Lātu is a happy boy.',
         'In both cases, *ʻa* marks the subject. The difference is the sentence type: one is verbal (using a tense marker), the other is equational (using *ko*).',
       ],
     },
     {
-      key: 'samiu',
+      key: 'ofa',
       tiles: {
         front: [face('ʻOku', 'tense'), face('Ko e', 'quiet')],
-        pred: [face('poto', 'verb', 'adjective'), face('faiako poto', 'quiet', 'noun phrase')],
+        pred: [face('mālohi', 'verb', 'adjective'), face('taʻahine mālohi', 'quiet', 'noun phrase')],
         focus: [face('ʻa', 'focus')],
-        noun: [face('Samiu', 'noun')],
+        noun: [face('ʻOfa', 'noun')],
       },
       before: null,
       after: null,
       lines: [
-        { say: 'ʻOku poto ʻa Samiu.', en: 'Samiu is intelligent.' },
-        { say: 'Ko e faiako poto ʻa Samiu.', en: 'Samiu is an intelligent teacher.' },
+        { say: 'ʻOku mālohi ʻa ʻOfa.', en: 'ʻOfa is strong.' },
+        { say: 'Ko e taʻahine mālohi ʻa ʻOfa.', en: 'ʻOfa is a strong girl.' },
       ],
       states: [
         [['front', 0], ['pred', 0], ['focus', 0], ['noun', 0]],
@@ -60,8 +60,8 @@ export const F16_1 = {
       ],
       beats: [{ kind: 'swap', tile: ['front', 'pred'], to: 1 }],
       alt: [
-        '*ʻOku poto ʻa Samiu.* Samiu is intelligent.',
-        '*Ko e faiako poto ʻa Samiu.* Samiu is an intelligent teacher.',
+        '*ʻOku mālohi ʻa ʻOfa.* ʻOfa is strong.',
+        '*Ko e taʻahine mālohi ʻa ʻOfa.* ʻOfa is a strong girl.',
         'In both cases, *ʻa* marks the subject. The difference is the sentence type: one is verbal (using a tense marker), the other is equational (using *ko*).',
       ],
     },
@@ -105,7 +105,7 @@ export const F16_2 = {
   after: { section: 'pronoun-subjects-in-equational-sentences', block: b => b.type === 'table' },
   scenes: [
     pronounScene('mafi', 'tangata ngāue', 'Mafi', 'au', 'Ko e tangata ngāue ʻa Mafi.', 'Mafi is a worker.', 'Ko e tangata ngāue au.', 'I am a worker.'),
-    pronounScene('samiu', 'faiako poto', 'Samiu', 'ia', 'Ko e faiako poto ʻa Samiu.', 'Samiu is an intelligent teacher.', 'Ko e faiako poto ia.', 'He is an intelligent teacher.'),
+    pronounScene('seini', 'taʻahine mālohi', 'Seini', 'ia', 'Ko e taʻahine mālohi ʻa Seini.', 'Seini is a strong girl.', 'Ko e taʻahine mālohi ia.', 'She is a strong girl.'),
   ],
 }
 
@@ -148,7 +148,7 @@ export const F16_3 = {
   after: { section: 'subject-first-word-order-for-emphasis', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('Lisiate ko e faiako')) },
   scenes: [
     subjectFirstScene('lisiate', 'faiako', 'Lisiate', 'Ko e faiako ʻa Lisiate.', 'Lisiate is a teacher.', 'Ko Lisiate ko e faiako.', 'Lisiate is a teacher. (emphasis: Lisiate, and no one else)'),
-    subjectFirstScene('salesi', 'tangata lelei', 'Sālesi', 'Ko e tangata lelei ʻa Sālesi.', 'Sālesi is a good man.', 'Ko Sālesi ko e tangata lelei.', 'Sālesi is a good man.'),
+    subjectFirstScene('peau', 'tangata mālohi', 'Peau', 'Ko e tangata mālohi ʻa Peau.', 'Peau is a strong man.', 'Ko Peau ko e tangata mālohi.', 'Peau is a strong man.'),
   ],
 }
 

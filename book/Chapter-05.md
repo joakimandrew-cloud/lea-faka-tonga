@@ -119,7 +119,7 @@ Here, the pronoun *ke* still comes before *fie lahi*. Lesson 21: Auxiliary Verbs
 *Ha'u mu'a!* Please come!
 :::
 
-The word *mu'a* can soften a request. In these short commands it follows the verb. Learn the whole request together. Adding *mu'a* to the end of every command can sound unnatural.
+The word *mu'a* softens a command into a polite request. In a command, it comes after the verb.
 
 Churchward describes it as a word that adds "a touch of courtesy to a command, a request, or some other expression of the will of the speaker" (Churchward Ch. 27, §27).
 
@@ -391,7 +391,7 @@ Add the postposed pronoun to make each command emphatic.
 
 #### Exercise 5
 
-1. Eat bread! (to a group of three or more)
+1. Eat bread! (the "you" refers to three or more people)
 2. Don't sleep tomorrow!
 3. I will speak. (emphatic)
 4. We sang last night. (emphatic)

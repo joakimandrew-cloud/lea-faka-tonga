@@ -27,10 +27,8 @@ When *faka-* is attached to a place name, or to another word written with a capi
 | *Tonga* | *faka-Tonga* | Tongan, in the Tongan way |
 | *Pālangi* (European) | *faka-Pālangi* | in the European way |
 
-A word describing how an action is done can follow the verb. Compare the *faka-* forms above with *mālie* (“superbly”) after *tau'olunga* (“dance”) below.
-
 ::: {.examples}
-*'Oku tau'olunga mālie 'a Fifita.* Fifita dances superbly.
+*'Okú ne haka fakatangata.* He dances in a human manner.
 :::
 
 ---
@@ -86,7 +84,7 @@ The idea behind *fakataha* is "to cause oneself to become one," to come together
 *mama'o* *(far, distant)* → *fakamama'o* (to depart, to move oneself away)
 
 ::: {.examples}
-*Na'á ne fakamama'o mei he koló.* He departed from the village.
+*Na'á ne fakamama'o mei he kolō.* He departed from the village.
 :::
 
 Among the verbs in this lesson, *fakamohe* and *fakalelei* are transitive: the subject causes the action on someone or something else. *Fakataha* is reflexive: a group causes itself to come together. *Fakamama'o* works both ways: reflexive "to depart" (as above) and transitive "to put at a distance". How a *faka-* verb behaves is a property of the individual word and is best learned verb by verb.
@@ -104,7 +102,7 @@ When *faka-* is attached to *'aho*, *uike*, *māhina* or *ta'u*, it creates an a
 | *ta'u* (year) | *fakata'u* | yearly |
 
 ::: {.examples}
-*Na'e lotu faka'aho 'a e tamasi'í.* The boy prayed daily.
+*'Oku ou lotu faka'aho.* I pray daily.
 
 *Na'e 'alu fakauike.* He went weekly.
 :::
@@ -200,7 +198,7 @@ The compound prefix *faka-e-* usually means "pertaining to" or "as", like *faka-
 #### Exercise 3: Translate into Tongan
 
 1. I put my child to sleep. (past)
-2. The boy prayed daily.
+2. I pray daily.
 3. They (three or more) have assembled in the school.
 4. Are you good at Tongan dance?
 5. He has straightened the mat.
@@ -210,7 +208,7 @@ The compound prefix *faka-e-* usually means "pertaining to" or "as", like *faka-
 
 1. *'Oku ou hiva \_\_\_.* (in the Tongan way)
 2. *Na'á ne \_\_\_ 'ene tamasi'í.* (put to sleep)
-3. *Na'e lotu \_\_\_ 'a e tamasi'í.* (daily)
+3. *'Oku ou lotu \_\_\_.* (daily)
 4. *Na'á ku \_\_\_ 'a e falá.* (straightened)
 5. *Kuo nau \_\_\_ 'i heni.* (assembled)
 
@@ -251,7 +249,7 @@ The compound prefix *faka-e-* usually means "pertaining to" or "as", like *faka-
 #### Exercise 3
 
 1. *Na'á ku fakamohe 'eku tamasi'í.*
-2. *Na'e lotu faka'aho 'a e tamasi'í.*
+2. *'Oku ou lotu faka'aho.*
 3. *Kuo nau fakataha 'i he fale akó.*
 4. *'Okú ke poto he haka faka-Tongá?*
 5. *Kuó ne fakatotonu 'a e falá.*

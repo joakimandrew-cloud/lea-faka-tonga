@@ -225,13 +225,13 @@ Before a noun, *fu'u* means "big, great" (the counterpart of *ki'i* "small"), a 
 When *hangē* introduces a definite noun or a name directly (not a clause), *ko* goes before the noun. Before an indefinite *ha* noun the *ko* may be left out, as in the first example above and the table below:
 
 ::: {.examples}
-*Na'e talanoa 'o hangē ko e tōketā.* He conversed as though he were a doctor. (*talanoa* = converse, *tōketā* = doctor)
+*Na'e hiva 'a Neomai 'o hangē ko e ta'ahine.* Neomai sang like a young woman.
 :::
 
 | Pattern | Structure | Example |
 |---|---|---|
 | Like + noun | *'o hangē* + *ko* + noun | *'o hangē ko e faiako* = like a teacher |
-| Like + noun (indefinite) | *'o hangē* + *ha* + noun | *'o hangē ha fu'u laione* = like a great lion |
+| Like + noun (indefinite) | *'o hangē* + *ha* + noun | *'o hangē ha fu'u laioné* = like a great lion |
 | As though + clause | *'o hangē* + clause | *'o hangē kuo 'ita* = as though angry |
 
 ---
@@ -253,10 +253,10 @@ The word *hangē* was introduced earlier as "like" or "as if" in comparisons. Wh
 ::: {.examples}
 *Na'á ne lea 'o hangē ko e faiakó.* He spoke as though he were the teacher.
 
-*Na'e fuhu 'a Sione 'o hangē ha fu'u laione.* John fought like a lion. (*fuhu* = fight)
+*Na'á ne ngāue 'o hangē ha fu'u laioné.* He worked like a lion.
 :::
 
-The *'o* links *hangē* to the preceding verb. In the second example, *'o hangē ha fu'u laione* describes how John fought.
+The *'o* links *hangē* to the preceding verb, creating a comparison within the action: not just "he worked" but "he worked *in the manner of* a lion."
 
 ---
 
@@ -276,7 +276,7 @@ Translate each Tongan sentence to English.
 ### *'Ange'ange* (to be surpassed by)
 
 ::: {.examples}
-*'Oku 'ange'ange 'a e vela 'a Hawaií he vela 'a Ha'amoá.* The heat of Hawaii is surpassed by that of Samoa. (Samoa is hotter.)
+*'Oku 'ange'ange 'a e momoko 'i hení he momoko 'i Ha'amoá* *(Samoa)*. The cold here is surpassed by the cold in Samoa. (Samoa is colder.)
 :::
 
 The verb *'ange'ange* *(to be surpassed by)* expresses that one thing exceeds another. It is followed by an *'i*-phrase or *he*-phrase naming the thing that does the surpassing.
@@ -289,7 +289,9 @@ The verb *'ange'ange* *(to be surpassed by)* expresses that one thing exceeds an
 
 The word order may feel inverted compared to English. The thing named first is the one being surpassed, not the one doing the surpassing. In the example above, "your skill" is surpassed by "my skill."
 
-Look back at the first comparison. Which place is hotter? The sentence names Hawaii first, so Samoa is hotter.
+::: {.examples}
+*'Oku 'ange'ange 'a e vela 'i hení he vela 'i 'Ameliká* *(America)*. The heat here is surpassed by the heat in America. (America is hotter.)
+:::
 
 ---
 
@@ -306,7 +308,7 @@ The word *huanoa* *(how much more)* introduces a comparison that amplifies the f
 ::: {.examples}
 *Kapau na'e lava ia 'e Mele, huanoa 'a Sione.* If Mele was able to do it, how much more Sione.
 
-*Kapau 'oku momoko eni, huanoa 'a Kanata.* If this is cold, how much colder is Canada?
+*Kapau 'oku momoko 'a e 'ahó ni, huanoa 'a Kanata.* If today is cold, how much more so is Canada.
 :::
 
 *Huanoa* does not always require *kapau*. It can appear after a standalone statement for rhetorical emphasis:
@@ -326,7 +328,7 @@ The expression *lahi pē* means "mostly" or "mainly." The literal force is "much
 ::: {.examples}
 *'Oku 'i heni hono 'apí, ka 'oku lahi pē 'ene nofó ki Vava'u.* His home is here, but he lives mostly in Vava'u.
 
-*'I he taimi na'á ku 'i Vava'u aí, na'á ku lahi ngāue pē.* When I was in Vavaʻu, I was mostly working.
+*'I he taimi na'á ku 'i Vava'u ai, na'á ku lahi ngāue pē.* When I was in Vava'u, I was mostly working.
 :::
 
 > *Note:* Do not confuse *lahi pē* (mostly) with *lahi* as a postposed intensifier. *Na'á ku puke lahi* means "I was very sick." *Na'á ku lahi puke pē* means "I was sick most of the time."

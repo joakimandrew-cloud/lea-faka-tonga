@@ -30,7 +30,7 @@ const PAIRS = [
     why: 'ʻanefē = "when (past)". It sits after the verb, so a past time word fills the slot: ʻaneafi (yesterday). The verb foki marks this as the partner.' },
   { q: { id: 'fiha_kamata', tongan: 'Té ke kamata he fihá?' },
     a: { id: 'hefitu', tongan: 'He fitú.' },
-    why: 'he fihá = "at what time". He fitú means “at seven”. A short time can answer either clock question. Here the other pair repeats tau kamata.' },
+    why: 'he fihá = "at what time". He fitú means “at seven”.' },
   { q: { id: 'ife_mohe', tongan: 'Naʻá ke mohe ʻi fē?' },
     a: { id: 'ifalemohe', tongan: 'ʻI fale mohe.' },
     why: 'ʻi fē = "where at". The answer fills the slot with ʻi + a place: ʻi fale mohe (in the dormitory).' },
@@ -124,7 +124,7 @@ export default function QuestionAnswerMatchCore() {
       </div>
 
       <div className="pcs-noun-frame">
-        <div className="pcs-question">Use each answer once. For the two clock questions, match the pair that repeats tau kamata first.</div>
+        <div className="pcs-question">Pair each question with its natural answer.</div>
       </div>
 
       <div className="pcs-pair-cols" style={{ display: 'flex', gap: '1.5rem', justifyContent: 'space-between' }}>

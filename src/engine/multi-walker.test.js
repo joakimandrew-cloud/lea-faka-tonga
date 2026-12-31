@@ -147,19 +147,6 @@ describe('multi-walker: pickFirstWord', () => {
 })
 
 describe('multi-walker: full sentence build', () => {
-  it.each([['Naʻa', 'ku', 'Naʻá'], ['Naʻa', 'mau', 'Naʻa'], ['ʻOku', 'ne', 'ʻOkú'],
-    ['ʻOku', 'ou', 'ʻOku'], ['Kuo', 'u', 'Kuó'], ['Te', 'ke', 'Té']])(
-    'shows the Lesson 2 stress for %s + %s without changing the choices', (marker, subject, expected) => {
-      const state = createMultiWalker(52)
-      const hit = getFirstWordOptions(state).groups.flatMap(g => g.words).find(i => i.word.tongan === marker)
-      const picked = findAndPickWord(pickFirstWord(state, hit), subject)
-      const before = JSON.stringify(picked)
-      const rendered = getRenderedSentence(picked)
-      expect(rendered[0].word.tongan).toBe(marker)
-      expect(rendered.map(s => s.renderedTongan)).toEqual([expected, subject])
-      expect(JSON.stringify(picked)).toBe(before)
-    })
-
   it("builds 'Oku ou alu. and translates", () => {
     const state = createMultiWalker(52)
     const { groups } = getFirstWordOptions(state)

@@ -99,7 +99,7 @@ export const F35_3 = {
   kind: 'fork',
   types: ['fork'],
   title: 'What comes after *fuʻu*?',
-  after: { section: 'fuu-as-intensifier-and-tree-classifier', block: b => b.type === 'examples' && JSON.stringify(b).includes('niú') },
+  after: { section: 'fuu-as-intensifier-and-tree-classifier', block: b => b.type === 'examples' && JSON.stringify(b).includes('mango') },
   lanes: [
     { label: 'An adjective or adverb: size intensifier', forms: ['lahi', 'lelei'] },
     { label: 'A plant name: tree classifier', forms: ['mango', 'niu', 'mei'] },

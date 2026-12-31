@@ -1,7 +1,7 @@
 import { useState, useMemo, useRef, useEffect } from 'react'
 import {
   getAvailableSlots,
-  getOptionsForSlot, lockedSlotValue,
+  getOptionsForSlot,
   assembleSentence,
   validateSentence,
   getMatchingNotes,
@@ -206,7 +206,7 @@ export default function SlotBuilder({
   const previewParts = allSlots.map(slot => {
     const state = getSlotState(slot)
     if (state === 'hidden') return null
-    if (state === 'locked') return { text: lockedSlotValue(patternId, slot, filledSlots).tongan, type: 'locked' }
+    if (state === 'locked') return { text: slot.locked_value.tongan, type: 'locked' }
     if (state === 'filled') return { text: filledSlots[slot.id].tongan, type: 'filled' }
     if (state === 'empty-required') return { text: '...', type: 'missing' }
     return null // empty-optional slots don't appear in the sentence string
@@ -337,7 +337,7 @@ export default function SlotBuilder({
                   key={slot.id}
                   className="px-3 py-2 bg-[var(--bg-tone)] border border-[var(--border)] font-tongan text-lg"
                 >
-                  {lockedSlotValue(patternId, slot, filledSlots).tongan}
+                  {slot.locked_value.tongan}
                 </div>
               )
             }

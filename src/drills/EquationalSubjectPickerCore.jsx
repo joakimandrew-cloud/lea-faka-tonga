@@ -9,8 +9,8 @@
 import PickerCore from './PickerCore'
 
 const OPTIONS = [
-  { id: 'with-a', fill: 'ʻa', label: 'with ʻa' },
-  { id: 'no-a', fill: '',   label: '(no marker)' },
+  { id: 'with-a', label: 'with ʻa' },
+  { id: 'no-a',   label: '(no marker)' },
 ]
 
 const PROMPTS = [

@@ -28,9 +28,9 @@
       "drift": "hard"
     },
     "book/Chapter-08.md": {
-      "sha256": "145fe8338152a285e07158d36a48c197a4bab74b3c6ebdf909d787de0eb7c57e",
+      "sha256": "ba9f9cf45ce79711ab3ca6bd2a6b6269f6ff814c180266342153ddfd997f0efc",
       "harvest_sha256": "46a7c85fc7ffca9bc07aac3bf1ec8f0086d5e3d7157bd8c997ddd9b1adfea4a1",
-      "bytes": 11146,
+      "bytes": 11054,
       "lines": 270,
       "drift": "hard"
     },
@@ -56,9 +56,9 @@
       "drift": "hard"
     },
     "book/Chapter-22.md": {
-      "sha256": "7485f35fa943d897f3503a31d3592571e8830be23c4dedf4886f615262351a63",
+      "sha256": "461172cc156eee10f37d49763388dd1e8caa10e513ea8cdac08cb8fb5e5c6a67",
       "harvest_sha256": "85ecf7ed269de5c41cd5fa7ef3239458ab5d610d832b926245ffe7f6792d5aa5",
-      "bytes": 17455,
+      "bytes": 17286,
       "lines": 486,
       "drift": "hard"
     },
@@ -91,16 +91,16 @@
       "drift": "warn"
     },
     "lea-faka-tonga-app/src/data/book-vocabulary.json": {
-      "sha256": "96b9527cfafeaeb8b931d3dd7c253c917cecf15bb4057b2bc108244e14fc784b",
+      "sha256": "53d3e932796cfd75468398d43c38b858d3793c92e62d444ff40706d505f3e188",
       "harvest_sha256": null,
       "bytes": 160187,
       "lines": 7791,
       "drift": "warn"
     },
     "lea-faka-tonga-app/src/data/grammar-graph.json": {
-      "sha256": "4668c13a646250c2e224138c2c77b004ed1678d4d3e2047d38b3abc164e98f68",
+      "sha256": "c6558ca90889920233d77781207a1efa5c818408a392894fc7211cacdbbe0ffc",
       "harvest_sha256": null,
-      "bytes": 259769,
+      "bytes": 259771,
       "lines": 2437,
       "drift": "warn"
     }
@@ -2837,5 +2837,5 @@
       "rejected": []
     }
   },
-  "content_sha256": "2e1b8f12080165123372c2a81cc3f8a55c53482ea6a79e6a5b0a1019ec38a69c"
+  "content_sha256": "105ccebdb83eec6704e7d0a002ed14ed22d98e40de68be29b710247657a5139a"
 }

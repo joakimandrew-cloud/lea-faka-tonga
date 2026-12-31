@@ -835,7 +835,7 @@
       ]
     },
     {
-      "tongan": "ʻa e iká",
+      "tongan": "ʻa e ika",
       "english": "the fish",
       "min_chapter": 8,
       "tags": [
@@ -1026,7 +1026,7 @@
       "min_chapter": 28
     },
     {
-      "tongan": "langi",
+      "tongan": "lani",
       "english": "sky",
       "min_chapter": 28
     }
@@ -1081,7 +1081,7 @@
       ]
     },
     {
-      "tongan": "he ʻahó ni",
+      "tongan": "ʻaho ni",
       "english": "today",
       "min_chapter": 4,
       "tags": [
@@ -2584,7 +2584,7 @@
       "min_chapter": 20
     },
     {
-      "tongan": "soté",
+      "tongan": "sotē",
       "english": "shirt",
       "min_chapter": 20
     }
@@ -4196,7 +4196,7 @@
     },
     {
       "tongan": "loto lahi",
-      "english": "brave/bold",
+      "english": "brave/eager",
       "min_chapter": 35,
       "tags": [
         "loto",
@@ -6033,7 +6033,7 @@
     { "tongan": "loto lelei", "english": "agreeable", "min_chapter": 35, "tags": ["adjective", "loto"] },
     { "tongan": "loto mamahi", "english": "sad/upset", "min_chapter": 35, "tags": ["adjective", "loto"] },
     { "tongan": "loto toʻa", "english": "courageous", "min_chapter": 35, "tags": ["adjective", "loto"] },
-    { "tongan": "loto lahi", "english": "brave/bold", "min_chapter": 35, "tags": ["adjective", "loto"] },
+    { "tongan": "loto lahi", "english": "brave/eager", "min_chapter": 35, "tags": ["adjective", "loto"] },
     { "tongan": "loto ʻofa", "english": "kind", "min_chapter": 35, "tags": ["adjective", "loto"] },
     { "tongan": "loto kovi", "english": "malicious", "min_chapter": 35, "tags": ["adjective", "loto"] },
     { "tongan": "loto foʻi", "english": "cowardly", "min_chapter": 35, "tags": ["adjective", "loto"] },

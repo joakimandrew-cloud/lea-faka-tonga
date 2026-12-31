@@ -24,7 +24,7 @@ const PROMPTS = [
   { tongan: 'ʻOku ou fiemaʻu ___ taló.',               english: 'I want the taro. (a specific amount)', answer: 'ae', why: 'This particular taro takes the focus marker ʻa and the article e.' },
   { tongan: 'Naʻa mau haʻu mei ___ kolo.',             english: 'We came from the town.',              answer: 'he', why: 'After mei, the definite article is he. mei he kolo.' },
   { tongan: 'Naʻá ku kai ___ talo.',                   english: 'I ate some taro.',                    answer: 'ha', why: 'Indefinite: some taro, not "the taro" → ha.' },
-  { tongan: 'Tokoni ki ___ faiakó.',                   english: 'Help the teacher.',                   answer: 'he', why: 'After ki, definite article is he → ki he faiakó.' },
+  { tongan: 'Tokoni ki ___ faiako.',                   english: 'Help the teacher.',                   answer: 'he', why: 'After ki, definite article is he → ki he faiako.' },
   { tongan: 'Naʻa mau fiemaʻu ___ kava.',              english: 'We wanted some kava.',                answer: 'ha', why: 'Indefinite: some kava → ha. (No specific bowl in mind.)' },
 ]
 

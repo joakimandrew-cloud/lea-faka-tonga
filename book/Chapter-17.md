@@ -143,7 +143,7 @@ This pattern is a common and polite greeting. When you see someone working, you 
 
 ::: {.examples}
 *Ko ho'o lālanga?* Are you weaving? (*lālanga* = weaving)
-*Ko ho'o haka?* Are you doing the hand movements? (*haka* = move the hands rhythmically, especially while singing)
+*Ko ho'o haka?* Are you dancing? (*haka* = dance)
 
 *Ko ho'o ngāue?* Are you working?
 :::
@@ -288,7 +288,7 @@ Fill in the possessive pronoun for the person given in parentheses, choosing the
 | 2. | *'Eku hele.* | b. | Pita's house. |
 | 3. | *Ko ho'o haka?* | c. | My knife. |
 | 4. | *'Ene hele.* | d. | Where is your hat? |
-| 5. | *Ko fē ho tatā?* | e. | Are you doing the hand movements? |
+| 5. | *Ko fē ho tatā?* | e. | Are you dancing? |
 
 ---
 

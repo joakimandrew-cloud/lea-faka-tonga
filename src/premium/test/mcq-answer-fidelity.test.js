@@ -73,8 +73,8 @@ test('the actual solved MCQ presentation retains every end-exercise answer', asy
       if (distinct) annotated += 1
     }
 
-    assert.equal(items.length, 280, 'all current end-exercise MCQ item records are exercised')
-    assert.equal(new Set(items.map(item => plainInline(item.correct))).size, 146, 'all 146 distinct established correct-option texts are covered')
+    assert.equal(items.length, 279, 'all current end-exercise MCQ item records are exercised')
+    assert.equal(new Set(items.map(item => plainInline(item.correct))).size, 145, 'all 145 distinct established correct-option texts are covered')
     assert.ok(annotated >= 29, `${annotated} annotated answers retain teaching text beyond the option`)
   })
 })

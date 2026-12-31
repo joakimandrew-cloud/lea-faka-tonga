@@ -117,7 +117,7 @@ export default function Lessons() {
               ))}
             </h1>
             <Motion.p className="lx-lead" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .35, duration: .8 }}>
-              Every lesson has worked examples, exercises and a 10-question quiz. Start at the beginning or find the lesson you need.
+              Every lesson has worked examples, exercises and a quiz. Start at the beginning or find the lesson you need.
             </Motion.p>
           </div>
           <ResumeCard />

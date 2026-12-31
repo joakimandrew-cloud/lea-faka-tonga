@@ -60,7 +60,7 @@ The word *talu* (or *talu mei*) means "since" or "ever since," referring to a po
 ::: {.examples}
 *Talu 'eku ha'ú 'oku te'eki té u ongo'i ta'elata.* Since I came, I have never felt homesick. (*ongo'i* = feel; *ta'elata* = homesick)
 
-*Talu mei he ta'u kuo 'osí 'o a'u ki he taimí ni 'oku ou kei mo'ui lelei pē.* I’ve been very healthy since last year. (*'o a'u ki he taimí ni* = right up to now)
+*Talu mei he ta'u kuo 'osí 'oku ou kei mo'ui lelei pē.* Since last year I am still quite healthy.
 :::
 
 When a *talu* clause comes first in the sentence, it is often followed by *mo* and a verbal noun. This *mo* does not mean "with" in the usual sense. It shows that the two things go on together in time.
@@ -169,12 +169,6 @@ The interrogative ordinal *fiha* asks "which (in a sequence)":
 | second | *ko hono uá* | *ko hono ua 'o e ta'ú*<br><span class="translation">the second year</span> |
 | third | *ko hono tolú* | *ko hono tolu 'o e tohí*<br><span class="translation">the third book</span> |
 | which? | *fiha* | *ko hono fiha?*<br><span class="translation">which one (in order)?</span> |
-
-The phrase *ko hono fiha?* asks for a position in a sequence. For example, to ask whether someone means the first house, the second or another one in the row, use the ordinal sense of *fiha*:
-
-::: {.examples}
-*'i hono fiha 'o e falé?* In which house, counting in order?
-:::
 
 > *Note:* Tongan also has fraction words based on *vahe* (to divide): *vaheua* means "half" and *vahetolu* means "a third." These are formed by combining *vahe* with the cardinal number. The word *liunga* before a numeral expresses multiplication: *liunga tolu* means "three times as much." You will encounter these in reading, though this lesson does not practise them formally.
 

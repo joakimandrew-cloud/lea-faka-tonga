@@ -1,5 +1,5 @@
 // Lesson 50's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-50.md in the local course, as the site renders it (straight ' to U+02BB),
+// book/Chapter-50.md at origin/main, as the site renders it (straight ' to U+02BB),
 // with its stress accents, macrons and the book's protraction dashes kept. The book's
 // tables already show base and reduplicated forms side by side, so they get no figure;
 // the one picture is the repeated verb, a change inside a sentence.
@@ -15,16 +15,16 @@ export const F50_1 = {
   after: { section: 'vowel-lengthening-for-emphasis-in-repeated-verbs', block: b => b.type === 'p' && b.text.startsWith('The pattern is') },
   scenes: [
     {
-      key: 'kumi',
+      key: 'tuli',
       tiles: {
         tense: [face('Naʻa', 'tense')],
         pron: [face('nau', 'pronoun')],
-        verb: [face('kumi', 'verb'), face('kūmi', 'verb')],
-        verb2: [face('kumi', 'verb'), face('kūmi', 'verb')],
-        rest: [face('ʻo ʻosi ʻa Tongá ni', 'quiet')],
+        verb: [face('tuli', 'verb'), face('tūli', 'verb')],
+        verb2: [face('tuli', 'verb'), face('tūli', 'verb')],
+        rest: [face('ʻo aʻu ki he vaó', 'quiet')],
       },
       before: null,
-      after: { say: 'Naʻa nau kūmi kūmi ʻo ʻosi ʻa Tongá ni.', en: 'They searched and searched and searched all over Tonga.' },
+      after: { say: 'Naʻa nau tūli tūli ʻo aʻu ki he vaó.', en: 'They chased and chased all the way to the bush.' },
       states: [
         [['tense', 0], ['pron', 0], ['verb', 0], ['rest', 0]],
         [['tense', 0], ['pron', 0], ['verb', 0], ['verb2', 0], ['rest', 0]],
@@ -36,33 +36,32 @@ export const F50_1 = {
         { kind: 'en' },
       ],
       alt: [
-        '*Naʻa nau kūmi kūmi ʻo ʻosi ʻa Tongá ni.* They searched and searched and searched all over Tonga.',
-        'The original verb *kumi* (to search) has its penultimate vowel *u* lengthened to *ū* when repeated: *kūmi kūmi*. The repetition signals that the search went on for a long time. The long vowel adds emphasis.',
+        '*Naʻa nau tūli tūli ʻo aʻu ki he vaó.* They chased and chased all the way to the bush.',
+        'The original verb *tuli* (to chase) has its penultimate vowel *u* lengthened to *ū* when repeated: *tūli tūli*. The repetition signals that the chasing went on for a long time. The long vowel adds emphasis.',
       ],
     },
     {
-      key: 'kai',
+      key: 'tohi',
       tiles: {
-        tense: [face('Naʻe', 'tense')],
-        verb: [face('kai', 'verb'), face('kāi', 'verb')],
-        verb2: [face('kai', 'verb'), face('kāi', 'verb')],
-        rest: [face('pea mākona, pea toe tangi', 'quiet')],
+        tense: [face('Naʻá', 'tense')],
+        pron: [face('ne', 'pronoun')],
+        verb: [face('tohi', 'verb')],
+        verb2: [face('tohi', 'verb')],
+        rest: [face('pea ʻosi ʻa e tohí', 'quiet')],
       },
       before: null,
-      after: { say: 'Naʻe kāi kāi pea mākona, pea toe tangi.', en: 'He ate and ate until he was full, then started crying again.' },
+      after: { say: 'Naʻá ne tohi tohi pea ʻosi ʻa e tohí.', en: 'He wrote and wrote until the book was finished.' },
       states: [
-        [['tense', 0], ['verb', 0], ['rest', 0]],
-        [['tense', 0], ['verb', 0], ['verb2', 0], ['rest', 0]],
-        [['tense', 0], ['verb', 1], ['verb2', 1], ['rest', 0]],
+        [['tense', 0], ['pron', 0], ['verb', 0], ['rest', 0]],
+        [['tense', 0], ['pron', 0], ['verb', 0], ['verb2', 0], ['rest', 0]],
       ],
       beats: [
         { kind: 'add', tile: 'verb2', to: 1 },
-        { kind: 'swap', tile: ['verb', 'verb2'], to: 2 },
         { kind: 'en' },
       ],
       alt: [
-        '*Naʻe kāi kāi pea mākona, pea toe tangi.* He ate and ate until he was full, then started crying again.',
-        'Here *kai* (to eat) becomes *kāi kāi*. The words *pea mākona* tell us the result of all that eating. He was full.',
+        '*Naʻá ne tohi tohi pea ʻosi ʻa e tohí.* He wrote and wrote until the book was finished.',
+        'Here *tohi* does not show visible lengthening in spelling. The key structural signal is the immediate repetition of the verb.',
       ],
     },
   ],

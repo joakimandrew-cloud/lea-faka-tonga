@@ -130,8 +130,8 @@ export const F27_4 = {
       key: 'noun',
       cases: [
         {
-          lane: 0, say: 'Naʻe talanoa ʻo hangē ko e tōketā.', en: 'He conversed as though he were a doctor.',
-          row: [face('Naʻe talanoa', 'quiet'), face('ʻo hangē', 'quiet'), { slot: true, form: face('ko', 'quiet') }, { ...face('e tōketā', 'quiet', 'noun'), ring: true }],
+          lane: 0, say: 'Naʻe hiva ʻa Neomai ʻo hangē ko e taʻahine.', en: 'Neomai sang like a young woman.',
+          row: [face('Naʻe hiva ʻa Neomai', 'quiet'), face('ʻo hangē', 'quiet'), { slot: true, form: face('ko', 'quiet') }, { ...face('e taʻahine', 'quiet', 'noun'), ring: true }],
         },
         {
           lane: 1, say: 'Naʻe ngāue ʻa Sēmisi ʻo hangē ha fuʻu hoosí.', en: 'Sēmisi worked like a big horse.',
@@ -150,7 +150,7 @@ export const F27_4 = {
     },
   ],
   alt: [
-    'Like + noun: *ʻo hangē* + *ko* + noun. *Naʻe talanoa ʻo hangē ko e tōketā.* He conversed as though he were a doctor.',
+    'Like + noun: *ʻo hangē* + *ko* + noun. *Naʻe hiva ʻa Neomai ʻo hangē ko e taʻahine.* Neomai sang like a young woman.',
     'Like + noun (indefinite): *ʻo hangē* + *ha* + noun. *Naʻe ngāue ʻa Sēmisi ʻo hangē ha fuʻu hoosí.* Sēmisi worked like a big horse.',
     'As though + clause: *ʻo hangē* + clause. *ʻOku lea ʻa e tamasiʻí ʻo hangē kuo ʻita.* The boy talks as though he is angry.',
   ],
@@ -192,8 +192,9 @@ export const F27_5 = {
   title: 'The thing named first is the one being surpassed',
   after: { section: 'angeange-to-be-surpassed-by', block: b => b.type === 'p' && b.text.startsWith('The word order') },
   scenes: [
-    surpassScene('vela', 'ʻa e vela ʻa Hawaií', 'he vela ʻa Haʻamoá', 'ʻOku ʻangeʻange ʻa e vela ʻa Hawaií he vela ʻa Haʻamoá.', 'The heat of Hawaii is surpassed by that of Samoa.'),
+    surpassScene('momoko', 'ʻa e momoko ʻi hení', 'he momoko ʻi Haʻamoá', 'ʻOku ʻangeʻange ʻa e momoko ʻi hení he momoko ʻi Haʻamoá.', 'The cold here is surpassed by the cold in Samoa. (Samoa is colder.)'),
     surpassScene('poto', 'hoʻo potó', 'heʻeku potó', 'ʻOku ʻangeʻange hoʻo potó heʻeku potó.', 'My skill surpasses yours. (Lit. Your skill is surpassed by my skill.)'),
+    surpassScene('vela', 'ʻa e vela ʻi hení', 'he vela ʻi ʻAmeliká', 'ʻOku ʻangeʻange ʻa e vela ʻi hení he vela ʻi ʻAmeliká.', 'The heat here is surpassed by the heat in America. (America is hotter.)'),
   ],
 }
 

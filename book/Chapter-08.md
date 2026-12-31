@@ -132,7 +132,7 @@ The full contrast looks like this:
 
 > **Preview of the focus marker *'a*:** The word *'a* before the article *e* is a focus marker. It signals which noun is most directly connected to the verb's action. When a definite noun is the object of a verb, *'a* often appears before the article, and this book writes it: *kai 'a e mā* (eat the bread). You will learn the full pattern in Lesson 15: Noun Subjects, and again in Lesson 19: Transitive Word Order. For now, notice that *'a e* belongs together as a unit before definite nouns that are acted on by the verb.
 
-In the third sentence, notice the stress on the last vowel of *taló*. The acute accent marks stress. The vowel stays short. This is the definitive accent, a stress shift that marks a definite noun as fully specific (for example, one that both speaker and listener know). The definitive accent is covered formally in Lesson 18: Definiteness and the Definitive Accent. For this lesson, focus on choosing among a bare noun, *ha*, and *e*/*he*. Without the definitive accent, *e*/*he* points to a particular thing, or sometimes a particular kind of thing, rather than a fully definite "the"; with the accent, as in this sentence (*'a e taló*), both speaker and listener know which taro is meant.
+In the third sentence, notice the stress on the last vowel of *taló*. This is the definitive accent, a stress shift that marks a definite noun as fully specific (for example, one that both speaker and listener know). The definitive accent is covered formally in Lesson 18: Definiteness and the Definitive Accent. For this lesson, focus on choosing among a bare noun, *ha*, and *e*/*he*. Without the definitive accent, *e*/*he* points to a particular thing, or sometimes a particular kind of thing, rather than a fully definite "the"; with the accent, as in this sentence (*'a e taló*), both speaker and listener know which taro is meant.
 
 ---
 
@@ -230,7 +230,7 @@ For each pair, choose the sentence that uses articles correctly.
 2. *'a e*. Did you eat the bread? (definite: the focus marker *'a* appears before the article)
 3. *ha*. I will drink some tea. (indefinite)
 4. *ha*. Do you want some fish? (indefinite)
-5. *'a e*. I ate the taro. (definite: the focus marker *'a* appears before the article and the accent marks the known amount)
+5. *'a e*. I ate the taro. (definite: the focus marker *'a* appears before the article)
 6. *ha*. We wanted some kava. (indefinite)
 
 #### Exercise 2

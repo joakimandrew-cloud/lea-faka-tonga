@@ -212,7 +212,7 @@ export function FinishActions({ n, next, hasQuiz, vocabCount, exStats, firstUnfi
       {hasQuiz && (
         <Link to={`/quizzes/${n}`} className={`nx ${quizIsPrimary ? 'nx-main' : ''}`}>
           <span className="nx-k">Check yourself</span>
-          <span className={`nx-t ${quizIsPrimary ? 'display' : ''}`}>Lesson {n} quiz · 10 questions</span>
+          <span className={`nx-t ${quizIsPrimary ? 'display' : ''}`}>Lesson {n} quiz · {quizzes[String(n)].questions.length} questions</span>
           {quizIsPrimary && <EntryMotif className="nx-entry" index={n - 1} />}
         </Link>
       )}

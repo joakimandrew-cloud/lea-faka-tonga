@@ -59,7 +59,7 @@ test('all quiz Markdown and all 52 first-question routes render without text los
     assert.equal(quizEntries.length, 52, 'all lesson quizzes are present')
 
     for (const [number, quiz] of quizEntries) {
-      assert.equal(quiz.questions.length, 10, `quiz ${number} question count`)
+      assert.equal(quiz.questions.length, number === '9' ? 9 : 10, `quiz ${number} question count`)
       for (const question of quiz.questions) {
         questionCount += 1
         const fragments = [
@@ -96,9 +96,9 @@ test('all quiz Markdown and all 52 first-question routes render without text los
       )
     }
 
-    assert.equal(questionCount, 520)
-    assert.equal(optionCount, 2080)
-    assert.equal(explanationCount, 2080)
+    assert.equal(questionCount, 519)
+    assert.equal(optionCount, 2076)
+    assert.equal(explanationCount, 2076)
 
     const escapedBlank = quizzes['1'].questions[4].prompt
     assert.equal(expectedText(escapedBlank).includes('___'), true)

@@ -125,7 +125,7 @@ test('the sun, the moon and island credit the printed lesson, with no borrowed e
   assert.equal(search('sun').matches[0].foundIn ?? null, null)
   assert.match(lessons[41].split('\n')[35], /la'ā.*sun/)
   assert.match(lessons[41].split('\n')[92], /māhina.*moon/)
-  assert.match(lessons[38].split('\n')[49], /lata 'i homau ki'i motú!\* May you all be contented in our little island!/)
+  assert.match(lessons[38].split('\n')[49], /motú\.\* May you all be happy on our little island\./)
   const pairs = drawExamples()
   for (const [id, n] of [['book-v0097', 104], ['book-v0193', 175]]) {
     const [example] = pairs[id]

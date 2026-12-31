@@ -33,13 +33,13 @@ The verb *ngaohi* *(to make)* combines with *'aki* to state the material.
 The word *'aki* can appear in two positions. It can sit right after the verb, before the object:
 
 ::: {.examples}
-*Fō 'aki ho 'ū kofú ha vai māfana mo ha koa.* Wash your clothes with warm water and soap.
+*Fufulu 'aki ho falá e vai māfaná.* Wash your mat with warm water. (Lit. "Wash with your-mat the warm-water")
 :::
 
-Here *fō* means “wash clothes,” *ho 'ū kofú* means “your clothes,” and *koa* means “soap.” You can also put *'aki* after the object:
+Or it can come after the object, in its logical position:
 
 ::: {.examples}
-*Fō ho 'ū kofú 'aki ha vai māfana mo ha koa.* Wash your clothes with warm water and soap.
+*Fufulu ho falá 'aki e vai māfaná.* Wash your mat with warm water.
 :::
 
 Both orders are correct and mean the same thing. The first pattern, with *'aki* immediately after the verb, is often used in natural Tongan.
@@ -51,15 +51,15 @@ Both orders are correct and mean the same thing. The first pattern, with *'aki* 
 When the instrument has already been mentioned and you want to refer back to it without repeating the noun, *'aki* on its own means "with it" or "with them." In this use, *'aki* functions as a pronominal adverb: a single word that replaces a preposition-plus-pronoun combination. You have already seen this with *ai* (there, in it) in earlier lessons. The word *'aki* works the same way, but for instruments.
 
 ::: {.examples}
-*Na'á ne to'o 'a e maea 'o ne ha'i 'aki hoku ongo nimá.* He took a rope and bound my two hands with it.
+*Na'á ne puke 'a e helé 'o ne tā 'aki 'a e iká.* He grabbed the knife and struck the fish with it.
 :::
 
-The verb *to'o* means “take,” *maea* means “rope,” and *ha'i* means “bind.” Here *'aki* means “with it,” referring back to the rope. The pair marker *ongo* in *hoku ongo nimá* tells us that both hands were bound.
+The word *puke* here means "grabbed" and *tā* means "struck" or "hit." The word *'aki* means "with it," referring back to the knife *(hele)*.
 
 In a relative construction, *'aki* connects back to a noun mentioned earlier, meaning "with which."
 
 ::: {.examples}
-*Ko e maea ena na'á ne ha'i 'aki hoku ongo nimá.* That is the rope with which he bound my two hands.
+*Ko e hele eni na'á ne tā 'aki 'a e iká.* This is the knife with which he struck the fish.
 :::
 
 ---
@@ -141,16 +141,16 @@ When *-'i* is added to a verb that is already transitive, the effect is not to c
 *tāpuni* *(to close, to shut)*:
 
 ::: {.examples}
-*Na'á ku tāpuni 'a e kató.* I closed the basket.
+*Na'á ku tāpuni 'a e katō.* I closed the basket.
 :::
 
 *tāpuni'i*:
 
 ::: {.examples}
-*Na'á ku tāpuni'i 'a e kató.* I closed the basket (with emphasis).
+*Na'á ku tāpuni'i 'a e katō.* I closed the basket (with emphasis).
 :::
 
-With *tāpuni*, you state the action. The form *tāpuni'i* can add emphasis. Either can describe shutting a container. When naming the person or thing shut inside, use *tāpuni'i*.
+With *tāpuni*, you state the action. With *tāpuni'i*, you add emphasis to the action of closing. Both can be said of a basket, but only *tāpuni'i* is used of a person or thing shut inside it.
 
 *vahe* *(to divide)*:
 
@@ -161,7 +161,7 @@ With *tāpuni*, you state the action. The form *tāpuni'i* can add emphasis. Eit
 *vahe'i*:
 
 ::: {.examples}
-*Na'á ne vahe'i 'a e iká.* She divided up the fish.
+*Na'á ne vahe'i 'a e iká.* She divided up the fish. (into portions, completely)
 :::
 
 ---
@@ -203,7 +203,7 @@ The connection: *ngāue* means "to work," and *ngāue'aki* extends this to "to w
 | Tongan | Function | English |
 |--------|----------|---------|
 | *'aki* | instrumental preposition | with, by means of |
-| *-'i* | transitive suffix | makes a verb transitive; on a verb already transitive, can add emphasis, depending on the verb |
+| *-'i* | transitive suffix | makes a verb transitive; on a verb already transitive, stresses completion |
 | *-'aki* | suffix | (on a noun) to use as, to treat as; (on some verbs) with, about |
 | *fai'aki* | verb (from *-'aki*) | to manage with, to decide upon |
 
@@ -230,17 +230,17 @@ The connection: *ngāue* means "to work," and *ngāue'aki* extends this to "to w
 
 #### Exercise 1: Translate into English
 
-1. *Fufulu 'aki 'a e kató e vai māfaná.*
+1. *Fufulu 'aki 'a e katō e vai māfaná.*
 2. *Na'á ku tokoni'i 'a 'Ana.*
 3. *'Okú ne pule'i 'a e fale akó.*
 4. *'Oku mau ngāue'aki 'ene 'ū helé.*
-5. *Na'á ku tāpuni'i 'a e kató.*
+5. *Na'á ku tāpuni'i 'a e katō.*
 6. *Kuo teuteu'i 'a e fale lotú.*
 
 #### Exercise 2: Translate into Tongan
 
 1. I helped Tēvita. (use *tokoni'i*)
-2. She divided up the fish. (use *vahe'i*)
+2. She divided the fish completely. (use *vahe'i*)
 3. We are using his mats (the ones he made). (use *ngāue'aki*)
 4. Wash your mat with warm water. (use *'aki* after the verb)
 5. He manages the work. (use *pule'i*)
@@ -249,7 +249,7 @@ The connection: *ngāue* means "to work," and *ngāue'aki* extends this to "to w
 #### Exercise 3: Rewrite each sentence using the *-'i* transitive form. Change the *ki* (or *kia*) phrase to a direct object with *'a*
 
 1. *Na'á ku tokoni kia Lupe.*
-2. *'Okú ne pule ki he koló.*
+2. *'Okú ne pule ki he kolō.*
 3. *Na'a mau tokoni kia Tēvita.*
 
 #### Exercise 4: Fill in the blank with *'aki* (separate word), *-'i* (suffix), or *-'aki* (suffix)
@@ -257,8 +257,8 @@ The connection: *ngāue* means "to work," and *ngāue'aki* extends this to "to w
 1. *Fufulu \_\_\_ ho falá e vai māfaná.* (Wash your mat with warm water.)
 2. *Na'á ku tokoni \_\_\_ 'a Mele.* (I helped Mele.)
 3. *'Oku mau ngāue \_\_\_ 'ene tohí.* (We are using his book.)
-4. *Na'á ne to'o 'a e maea 'o ne ha'i \_\_\_ hoku ongo nimá.* (He took a rope and bound my two hands with it.)
-5. *Na'á ku tāpuni \_\_\_ 'a e kató.* (I closed the basket with emphasis on the action.)
+4. *Na'á ne puke 'a e helé 'o ne tā \_\_\_ 'a e iká.* (He grabbed the knife and struck the fish with it.)
+5. *Na'á ku tāpuni \_\_\_ 'a e katō.* (I closed the basket with emphasis on the action.)
 
 #### Exercise 5: Translate into English. Pay attention to the difference in meaning between each pair
 
@@ -289,12 +289,12 @@ The connection: *ngāue* means "to work," and *ngāue'aki* extends this to "to w
 3. *'Oku mau ngāue'aki 'ene 'ū falá.* (or *ngaahi* for *'ū*, and *'a 'ene* for *'ene*)
 4. *Fufulu 'aki ho falá e vai māfaná.*
 5. *'Okú ne pule'i 'a e ngāué.*
-6. *Na'a nau tāpuni 'a e kató.*
+6. *Na'a nau tāpuni 'a e katō.*
 
 #### Exercise 3
 
 1. *Na'á ku tokoni'i 'a Lupe.*
-2. *'Okú ne pule'i 'a e koló.*
+2. *'Okú ne pule'i 'a e kolō.*
 3. *Na'a mau tokoni'i 'a Tēvita.*
 
 #### Exercise 4

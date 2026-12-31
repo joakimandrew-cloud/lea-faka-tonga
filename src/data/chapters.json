@@ -998,8 +998,8 @@
           "example_english": "Goodbye. (Said to the person who is leaving.)"
         },
         {
-          "rule": "Ask someone’s name: Ko hai ho hingoá?",
-          "example_tongan": "Ko hai ho hingoá?",
+          "rule": "Ask someone’s name: Ko hai ho hingoā?",
+          "example_tongan": "Ko hai ho hingoā?",
           "example_english": "What is your name?"
         }
       ],
@@ -1116,8 +1116,8 @@
         "rows": [
           [
             "Noun subject",
-            "Ko e faiako poto ʻa Samiu.",
-            "Samiu is an intelligent teacher."
+            "Ko e taʻahine mālohi ʻa Seini.",
+            "Seini is a strong girl."
           ],
           [
             "Pronoun subject",
@@ -1126,8 +1126,8 @@
           ],
           [
             "Subject-first",
-            "Ko Sālesi ko e tangata lelei.",
-            "Sālesi is a good man."
+            "Ko Peau ko e tangata mālohi.",
+            "Peau is a strong man."
           ],
           [
             "Negation",
@@ -1908,9 +1908,9 @@
           "example_english": "She is taking the basket to the teacher."
         },
         {
-          "rule": "A phrase with mei can follow the object to show where something came from",
-          "example_tongan": "ʻOmi ʻa e ngaahi tohí mei hoku lokí.",
-          "example_english": "Bring the books from my room."
+          "rule": "Directional particles usually go right after the verb, before objects or prepositional phrases",
+          "example_tongan": "Naʻá ku ʻomai ʻa e valá mei he falé.",
+          "example_english": "I brought the clothes from the house."
         }
       ],
       "paradigm": {
@@ -2142,8 +2142,8 @@
         },
         {
           "rule": "Faka- + the word for day, week, month or year creates a temporal adverb meaning \"every [time period]\"",
-          "example_tongan": "Naʻe lotu fakaʻaho ʻa e tamasiʻí.",
-          "example_english": "The boy prayed daily."
+          "example_tongan": "ʻOku ou lotu fakaʻaho.",
+          "example_english": "I pray daily."
         }
       ],
       "paradigm": {
@@ -2261,8 +2261,8 @@
       "key_rules": [
         {
           "rule": "Verbs of perception introduce reported content by placing two clauses side by side",
-          "example_tongan": "ʻOku ou fanongo ko e fonua sai ʻa Vavaʻu.",
-          "example_english": "I hear that Vavaʻu is a fine place."
+          "example_tongan": "ʻOku ou fanongo ko e kolo lelei ʻa Nukuʻalofa.",
+          "example_english": "I hear that Nukuʻalofa is a good town."
         },
         {
           "rule": "Pehē introduces what someone said; a speaker given as a name or noun is marked with ʻe",
@@ -2476,8 +2476,8 @@
         },
         {
           "rule": "ʻOfa pē ke expresses a hope or wish (\"may\" or \"I hope that\")",
-          "example_tongan": "ʻOfa pē ke mou lata ʻi homau kiʻi motú!",
-          "example_english": "May you all be contented in our little island!"
+          "example_tongan": "ʻOfa pē ke mou fiefia ʻi homau kiʻi motú.",
+          "example_english": "May you all be happy on our little island."
         },
         {
           "rule": "Naʻa after a command warns of a bad outcome (\"lest\")",
@@ -3182,7 +3182,7 @@
         },
         {
           "rule": "-ʻia attached to a noun means possessing or abounding in",
-          "example_tongan": "ʻOku kumāʻia ʻa e ngoué.",
+          "example_tongan": "ʻOku kumāʻia ʻa e ngouē.",
           "example_english": "The garden is infested with rats."
         }
       ],
@@ -3397,8 +3397,8 @@
         },
         {
           "rule": "The dual pronoun ta (\"you and I\") used with a whole group creates a personal tone",
-          "example_tongan": "Tokaange ha fuʻu ngāue ʻoku tuku mai ke ta fai.",
-          "example_english": "Undoubtedly there is some great work that will be given to us two to do."
+          "example_tongan": "Ke ta feinga ke fai ʻa e ngāué.",
+          "example_english": "That we strive to do the work."
         }
       ],
       "paradigm": {

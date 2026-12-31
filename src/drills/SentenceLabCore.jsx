@@ -16,7 +16,7 @@
  */
 
 import { useMemo, useState, useRef, useEffect } from 'react'
-import { getOptionsForSlot, lockedSlotValue, assembleSentence } from '../engine/slot-engine'
+import { getOptionsForSlot, assembleSentence } from '../engine/slot-engine'
 import { pickPattern, seedFill, reconcile, getPatternById, englishMatches, pronounClarification } from './lab-engine'
 import { newRound } from './graded-lab'
 import DeckComplete from './DeckComplete'
@@ -41,7 +41,7 @@ function ChipRow({ pattern, patternId, filledSlots, maxChapter, activeSlot, setA
   return (
     <div className="x-lab-row">
       {orderedSlots.map((slot) => {
-        const value = slot.locked ? lockedSlotValue(patternId, slot, filledSlots) : filledSlots[slot.id]
+        const value = slot.locked ? slot.locked_value : filledSlots[slot.id]
         if (!value) return null
         if (slot.locked) {
           return <span key={slot.id} className="x-lab-chip is-locked font-tongan">{value.tongan}</span>

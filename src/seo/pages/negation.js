@@ -97,7 +97,7 @@ export default {
       items: [
         { ton: '\'Oku \'ikai té ne hela\'ia.', en: 'He is not tired.' },
         { ton: '\'Oku \'ikai te nau \'ita.', en: 'They are not angry.' },
-        { ton: '\'Ikai, \'oku \'ikai té u poto lelei.', en: 'No, I am not really good at it.' },
+        { ton: '\'Oku \'ikai té ne ngāue mālohi.', en: 'He does not work hard.' },
       ],
     },
 

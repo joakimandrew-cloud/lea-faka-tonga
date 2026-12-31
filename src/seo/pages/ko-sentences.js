@@ -143,7 +143,7 @@ export default {
       k: 'ex',
       items: [
         { ton: 'Ko e faiako \'a Lisiate.', en: 'Lisiate is a teacher.' },
-        { ton: 'Ko e faiako poto \'a Samiu.', en: 'Samiu is an intelligent teacher.' },
+        { ton: 'Ko e ta\'ahine mālohi \'a Seini.', en: 'Seini is a strong girl.' },
         { ton: 'Ko e tangata ngāue \'a Mafi?', en: 'Is Mafi a worker?' },
       ],
     },
@@ -158,7 +158,7 @@ export default {
       items: [
         { ton: 'Ko e tangata ngāue au.', en: 'I am a worker.' },
         { ton: 'Ko e tōketā koe?', en: 'Are you a doctor?' },
-        { ton: 'Ko e faiako poto ia.', en: 'He is an intelligent teacher.' },
+        { ton: 'Ko e ta\'ahine mālohi ia.', en: 'She is a strong girl.' },
       ],
     },
     {
@@ -173,7 +173,7 @@ export default {
       headers: ['With a name', 'With a pronoun'],
       rows: [
         ['*Ko e tangata ngāue \'a Mafi.* Mafi is a worker.', '*Ko e tangata ngāue au.* I am a worker.'],
-        ['*Ko e faiako poto \'a Samiu.* Samiu is an intelligent teacher.', '*Ko e faiako poto ia.* He is an intelligent teacher.'],
+        ['*Ko e ta\'ahine mālohi \'a Seini.* Seini is a strong girl.', '*Ko e ta\'ahine mālohi ia.* She is a strong girl.'],
       ],
     },
 
@@ -190,13 +190,13 @@ export default {
       headers: ['Normal order', 'Subject first'],
       rows: [
         ['*Ko e faiako \'a Lisiate.*', '*Ko Lisiate ko e faiako.*'],
-        ['*Ko e tangata lelei \'a Sālesi.*', '*Ko Sālesi ko e tangata lelei.*'],
+        ['*Ko e tangata mālohi \'a Peau.*', '*Ko Peau ko e tangata mālohi.*'],
       ],
     },
     {
       k: 'p',
       text:
-        'Both English translations read "Lisiate is a teacher" and "Sālesi is a good man", so ' +
+        'Both English translations read "Lisiate is a teacher" and "Peau is a strong man", so ' +
         'the difference lives in the Tongan rather than in the translation. In speech it is ' +
         'carried by context and stress.',
     },

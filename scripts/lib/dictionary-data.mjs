@@ -124,20 +124,20 @@ const REVIEWED_OVERLAPS = [
   {
     owner: 'book-v0640', meaning: 'collect, gather', other: 'add-0097', otherMeaning: 'to add (numbers)',
     lesson: 26,
-    lines: { 146: "*Na'a nau tānaki 'a e pa'anga ma'a Tēvita.* They collected money for Tēvita." },
+    lines: { 142: "*Na'a nau tānaki 'a e pa'anga ma'a Tēvita.* They collected money for Tēvita." },
   },
   {
     owner: 'book-v0173', meaning: 'read', other: 'add-0102', otherMeaning: 'to count',
     lesson: 10,
     lines: {
-      151: "*Na'á ke lau ha tohi kau ki he akó?* Did you read a book about the school?",
-      153: "*Na'á ku lau ha tohi kau ki Tonga.* I read a book about Tonga.",
+      147: "*Na'á ke lau ha tohi kau ki he akó?* Did you read a book about the school?",
+      149: "*Na'á ku lau ha tohi kau ki Tonga.* I read a book about Tonga.",
     },
   },
   {
     owner: 'book-v0175', meaning: 'book; write', other: 'cw-0361', otherMeaning: 'letter (correspondence)',
     lesson: 10,
-    lines: { 153: "*Na'á ku lau ha tohi kau ki Tonga.* I read a book about Tonga." },
+    lines: { 149: "*Na'á ku lau ha tohi kau ki Tonga.* I read a book about Tonga." },
   },
   {
     owner: 'book-v0097', meaning: 'sunny', other: 'cw-0363', otherMeaning: 'sun',
@@ -206,7 +206,7 @@ const REVIEWED_OVERLAPS = [
     owner: 'book-v0497', meaning: 'inside, interior', other: 'cw-0374', otherMeaning: 'to want, be willing',
     lesson: 40,
     lines: {
-      13: "*'i he loto kató*. inside the basket (Lit. \"at the interior basket\")",
+      13: "*'i he loto katō*. inside the basket (Lit. \"at the interior basket\")",
       21: "*'i loto falé*. inside the house",
       46: "*Na'e tuku 'a e helé 'i loto falé.* The knife was put inside the house.",
     },

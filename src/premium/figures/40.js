@@ -58,8 +58,8 @@ export const F40_1 = {
 
 /** The opening row in the hero: a still, with labels. */
 export const OPENING = {
-  row: [face('Tuku', 'verb'), face('he', 'quiet'), face('funga', 'quiet', 'spatial noun'), face('kató', 'quiet', 'noun')],
-  say: 'Tuku he funga kató!',
+  row: [face('Tuku', 'verb'), face('he', 'quiet'), face('funga', 'quiet', 'spatial noun'), face('katō', 'quiet', 'noun')],
+  say: 'Tuku he funga katō!',
   en: 'Put it on top of the basket.',
 }
 

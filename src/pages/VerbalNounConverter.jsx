@@ -22,12 +22,17 @@ export default function VerbalNounConverter() {
         <>
           <h2 className="pcs-lesson-heading">Verbal noun possessives</h2>
           <p>
-            In these examples, write <em>he</em> together with a possessive beginning with <em>ʻe</em>.
-            This gives <em>heʻeku</em>, <em>heʻene</em>, <em>heʻenau</em> and <em>heʻemau</em>.
+            <strong>The pattern.</strong> Subject pronoun + <em>he</em> +
+            verbal noun becomes <em>heʻe + pronoun + verbal noun</em>.
+            The contracted forms are: <em>heʻeku</em> (my), <em>heʻene</em>{' '}
+            (his/her), <em>he ʻenau</em> (their), noting the space before
+            plural <em>ʻenau</em>.
           </p>
           <p>
-            Leave out <em>he</em> before <em>hoʻo</em>, as in <em>ʻi hoʻo ngāue</em>.
-            Keep <em>hoʻo</em>, <em>hoʻomo</em> and <em>hoʻomou</em> separate from the preceding word.
+            <strong>Only two contract.</strong> First-person singular{' '}
+            <em>ku</em> and third-person singular <em>ne</em> fuse with{' '}
+            <em>he</em> into a single written word. All other pronouns
+            keep a space: <em>he ʻenau, he ʻemau,</em> etc.
           </p>
           <p className="pcs-lesson-foot">
             <strong>Which class?</strong> The class follows whether the

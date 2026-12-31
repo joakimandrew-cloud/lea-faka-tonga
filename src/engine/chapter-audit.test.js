@@ -78,13 +78,6 @@ function availableTokens(pattern, chapter) {
 
   for (const slot of pattern.slots) {
     if (slot.locked && slot.locked_value) {
-      // A locked marker may be inflected by a different choice in the sentence.
-      if (pattern.id === 's36' && slot.id === 'prep') {
-        for (const noun of getOptionsForSlot(pattern.id, 'comparison_np', {}, chapter)) {
-          const [form] = getOptionsForSlot(pattern.id, slot.id, { comparison_np: noun }, chapter)
-          set.add(norm(form.tongan))
-        }
-      }
       const t = slot.locked_value.tongan
       set.add(norm(t))
       for (const sub of t.split(/\s+/)) set.add(norm(sub))

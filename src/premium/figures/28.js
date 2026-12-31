@@ -27,14 +27,14 @@ export const F28_1 = {
       key: 'go',
       cases: [
         { particle: 'mai', dirText: 'toward me', from: 'listener', to: 'speaker', say: 'Foki mai!', en: 'Come back! (toward me)' },
-        { particle: 'atu', dirText: 'away from me', from: 'listener', to: 'away', say: 'ʻAlu atu!', en: 'Go over there! (away from me, to check on the boat)' },
+        { particle: 'atu', dirText: 'away from me', from: 'listener', to: 'away', say: 'ʻAlu atu!', en: 'Go away! (away from me)' },
         { particle: 'ange', dirText: 'toward him/her/them', from: 'listener', to: 'third', say: 'Tala ange ke haʻu!', en: 'Tell him/her to come!' },
       ],
     },
   ],
   alt: [
     '*mai*, toward me: *ʻOmai ʻa e tohí.* Bring me the book. *Foki mai!* Come back! (toward me)',
-    '*atu*, away from the speaker, often toward the person being addressed: *Té u ʻoatu ʻa e tohí.* I will give you the book. *ʻAlu atu!* Go over there! (away from me, to check on the boat)',
+    '*atu*, away from the speaker, often toward the person being addressed: *Té u ʻoatu ʻa e tohí.* I will give you the book. *ʻAlu atu!* Go away! (away from me)',
     '*ange*, toward someone who is neither the speaker nor the listener: *ʻOange ʻa e tohí.* Give him/her the book. *Tala ange ke haʻu!* Tell him/her to come!',
   ],
 }
@@ -51,14 +51,14 @@ export const F28_2 = {
     {
       key: 'space',
       cases: [
-        { particle: 'hake', dirText: 'up', dir: 'up', say: 'Mou sio hake ki hē!', en: 'Look up over there! (three or more people)' },
+        { particle: 'hake', dirText: 'up', dir: 'up', say: 'Sio hake ki hē!', en: 'Look up over there!' },
         { particle: 'hifo', dirText: 'down', dir: 'down', say: 'Tangutu hifo!', en: 'Sit down!' },
         { particle: 'holo', dirText: 'around', dir: 'around', say: 'Naʻa mau ō holo ʻo mamata.', en: 'We went around and looked.' },
       ],
     },
   ],
   alt: [
-    '*hake*, up: *Mou sio hake ki hē!* Look up over there! (three or more people)',
+    '*hake*, up: *Sio hake ki hē!* Look up over there!',
     '*hifo*, down: *Tangutu hifo!* Sit down!',
     '*holo*, around, in various directions without a fixed destination: *Naʻa mau ō holo ʻo mamata.* We went around and looked.',
   ],
@@ -97,7 +97,7 @@ export const F28_3 = {
   kind: 'row',
   types: ['add'],
   title: 'Where the particle sits',
-  after: { section: 'combining-directional-particles-with-other-grammar', block: b => b.type === 'p' && b.text.startsWith('In a statement, look for this order') },
+  after: { section: 'combining-directional-particles-with-other-grammar', block: b => b.type === 'p' && b.text.startsWith('Pattern:') },
   scenes: [
     placeScene('hifo', 'Naʻa', 'mau', 'lele', 'hifo', 'ki tahi', 'Naʻa mau lele hifo ki tahi.', 'We ran down to the sea.'),
     placeScene('holo', 'ʻOkú', 'na', 'ō', 'holo', 'ʻi he koló', 'ʻOkú na ō holo ʻi he koló.', 'They (two) are going around in the village.'),
@@ -126,8 +126,8 @@ function hangaScene(key, first, second, lines) {
       { kind: 'add', tile: second, to: 2 },
     ],
     alt: [
-      '*Hanga ʻo tāpuni ʻa e matapaá.* Close the door. *Hanga ange ʻo tāpuni ʻa e matapaá.* With *ange*. *Hanga muʻa ʻo tāpuni ʻa e matapaá.* With *muʻa*. *Hanga ange muʻa ʻo tāpuni ʻa e matapaá.* With both.',
-      'Each version asks someone to close the door. The extra words can soften the request.',
+      '*Hanga ʻo tāpuni ʻa e matapaá.* Polite. *Hanga ange ʻo tāpuni ʻa e matapaá.* More polite. *Hanga muʻa ʻo tāpuni ʻa e matapaá.* More polite. *Hanga ange muʻa ʻo tāpuni ʻa e matapaá.* Very polite.',
+      'The more particles you stack, the more courteous the request.',
     ],
   }
 }
@@ -137,18 +137,18 @@ export const F28_4 = {
   id: '28.4',
   kind: 'row',
   types: ['add'],
-  title: 'Ways to soften a request with *hanga*',
-  after: { section: 'polite-commands-with-hanga', block: b => b.type === 'p' && b.text.startsWith('All four requests') },
+  title: 'The more particles, the more courteous',
+  after: { section: 'polite-commands-with-hanga', block: b => b.type === 'p' && b.text.startsWith('The more particles') },
   scenes: [
     hangaScene('ange-first', 'ange', 'mua', [
-      { say: 'Hanga ʻo tāpuni ʻa e matapaá.', note: 'Base request' },
-      { say: 'Hanga ange ʻo tāpuni ʻa e matapaá.', note: 'With ange' },
-      { say: 'Hanga ange muʻa ʻo tāpuni ʻa e matapaá.', note: 'With both' },
+      { say: 'Hanga ʻo tāpuni ʻa e matapaá.', note: 'Polite' },
+      { say: 'Hanga ange ʻo tāpuni ʻa e matapaá.', note: 'More polite' },
+      { say: 'Hanga ange muʻa ʻo tāpuni ʻa e matapaá.', note: 'Very polite' },
     ]),
     hangaScene('mua-first', 'mua', 'ange', [
-      { say: 'Hanga ʻo tāpuni ʻa e matapaá.', note: 'Base request' },
-      { say: 'Hanga muʻa ʻo tāpuni ʻa e matapaá.', note: 'With muʻa' },
-      { say: 'Hanga ange muʻa ʻo tāpuni ʻa e matapaá.', note: 'With both' },
+      { say: 'Hanga ʻo tāpuni ʻa e matapaá.', note: 'Polite' },
+      { say: 'Hanga muʻa ʻo tāpuni ʻa e matapaá.', note: 'More polite' },
+      { say: 'Hanga ange muʻa ʻo tāpuni ʻa e matapaá.', note: 'Very polite' },
     ]),
   ],
 }
@@ -164,7 +164,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'ʻOkú ne ʻomai ʻa e tohí.', en: 'He is bringing the book (to me/us).' },
   { to: 'ʻOkú ne ʻave ange ʻa e kató ki he faiakó.', en: 'She is taking the basket to the teacher.' },
-  { to: 'ʻOmi ʻa e ngaahi tohí mei hoku lokí.', en: 'Bring the books from my room.' },
+  { to: 'Naʻá ku ʻomai ʻa e valá mei he falé.', en: 'I brought the clothes from the house.' },
 ]
 
 export const FIGURES = [F28_1, F28_2, F28_3, F28_4]

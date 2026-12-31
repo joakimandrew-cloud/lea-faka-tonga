@@ -4,42 +4,42 @@
       "id": "tense_marker_intro",
       "trigger": { "has_node": "tense_marker", "sentence_length": 1 },
       "title": "Tense Markers Start the Sentence",
-      "text": "In this pattern a tense marker comes first. Na'a and na'e mark past time, 'oku the present, kuo the perfect and te the future. Other patterns, such as statements beginning with ko, work differently.",
+      "text": "Every Tongan statement begins with a tense marker (TM). It tells you when the action happens. Na'a/Na'e = past, 'Oku = present, Kuo = has done (perfect), Te = will do (future).",
       "min_chapter": 1
     },
     {
       "id": "naa_vs_nae",
       "trigger": { "any_node_value": { "tense_marker": ["Na'a", "Na'e"] } },
       "title": "Na'a vs. Na'e",
-      "text": "For the past, use na'a before a short subject pronoun. Write na'á before ku, ke and ne. Use na'e when no subject pronoun follows directly.",
+      "text": "Both mean past tense, but they pair with different pronouns. Na'a is used only before ku (I) and ke (you). For all other pronouns (ne, nau, mau, etc.), use na'e instead. This is one of the first rules to memorize.",
       "min_chapter": 1
     },
     {
       "id": "pronoun_form_changes",
       "trigger": { "has_node": "pronoun" },
       "title": "Pronoun Forms Change with Tense",
-      "text": "The short pronoun meaning “I” changes with the tense marker. Compare ku after na'a, ou after 'oku and u after kuo or te.",
+      "text": "The word for 'I' changes depending on the tense marker: ku after na'a, ou after 'oku, and u after kuo or te. All other pronouns (ke, ne, nau, mau, etc.) stay the same regardless of tense marker.",
       "min_chapter": 2
     },
     {
       "id": "second_person_question",
       "trigger": { "any_node_value": { "pronoun": ["ke", "mou", "mo"] } },
       "title": "Questions Use the Same Word Order",
-      "text": "With a second-person pronoun, your voice can turn a statement into a question. Na'á ke kai? means “Did you eat?”",
+      "text": "With second-person pronouns (ke, mou, mo), the sentence becomes a question when spoken with question intonation. Na'a ke kai? = Did you eat? The words are identical to 'You ate' -- only the voice changes.",
       "min_chapter": 1
     },
     {
       "id": "present_action_habitual",
       "trigger": { "has_node_value": { "tense_marker": "'Oku" }, "verb_has_tag": "action" },
       "title": "Present Tense + Action = Habitual",
-      "text": "An action with 'oku can be a habit. When someone talks about a teacher going to school, the teacher might go regularly or be on the way now. Context tells you which.",
+      "text": "'Oku with an action verb like kai or inu describes a habitual action -- something you do regularly. 'Oku ou kai doesn't mean 'I am eating right now.' It means 'I eat (in general).' To say 'I am eating right now,' Tongan uses a different construction (ko + possessive + verbal noun).",
       "min_chapter": 2
     },
     {
       "id": "present_adjective_state",
       "trigger": { "has_node_value": { "tense_marker": "'Oku" }, "verb_has_tag": "adjective" },
       "title": "Present Tense + Adjective = Current State",
-      "text": "With a word like fiefia (happy) or hela'ia (tired), 'oku can describe a state. 'Oku ou fiefia means “I am happy.”",
+      "text": "'Oku with an adjective like fiefia (happy) or hela'ia (tired) describes a current state -- how someone feels right now. 'Oku ou fiefia = 'I am happy (right now).' Unlike action verbs, adjectives with 'oku are not habitual.",
       "min_chapter": 3
     },
     {
@@ -53,35 +53,35 @@
       "id": "perfect_tense",
       "trigger": { "has_node_value": { "tense_marker": "Kuo" } },
       "title": "Kuo = Something Has Happened",
-      "text": "Kuo marks the perfect. Kuó u kai means “I have eaten.” The action has a bearing on the present.",
+      "text": "Kuo marks the perfect tense -- an action that is complete and has a result that matters now. Kuo u kai = 'I have eaten' (so I'm not hungry anymore). It's similar to English 'have done.'",
       "min_chapter": 2
     },
     {
       "id": "modifier_intro",
       "trigger": { "has_node": "modifier" },
       "title": "Modifiers Describe How",
-      "text": "The modifiers in these examples follow the verb or adjective. Lelei means well, lahi a lot, mālohi hard, 'aupito very or extremely, and pē just or only.",
+      "text": "Modifiers come right after the verb (or adjective) to describe how something was done or how much. Lelei = well, lahi = a lot, malohi = hard, 'aupito = very/extremely, pe = just/only.",
       "min_chapter": 3
     },
     {
       "id": "modifier_aupito_position",
       "trigger": { "has_node_value": { "modifier": "'aupito" } },
       "title": "'Aupito Always Goes Last",
-      "text": "In lahi 'aupito (very much), the degree word 'aupito follows lahi.",
+      "text": "'Aupito (very/extremely) must be the last modifier. You can combine it with others: lahi 'aupito = very much, malohi 'aupito = very hard. But 'aupito never comes before another modifier.",
       "min_chapter": 3
     },
     {
       "id": "modifier_with_adjective",
       "trigger": { "has_node": "modifier", "verb_has_tag": "adjective" },
       "title": "Modifiers Intensify Adjectives",
-      "text": "A degree modifier can intensify a state. In hela'ia 'aupito (extremely tired), 'aupito tells you how tired.",
+      "text": "When a modifier follows an adjective in the verb slot, it intensifies the state: fiefia lahi = very happy, hela'ia 'aupito = extremely tired. This works the same way modifiers intensify action verbs.",
       "min_chapter": 3
     },
     {
       "id": "bare_noun_compound",
       "trigger": { "has_node": "object", "object_has_tag": "bare_noun" },
       "title": "Bare Noun = Verb-Object Compound",
-      "text": "In kai mā (eat bread) and inu vai (drink water), the verb and the bare noun work together as a single unit.",
+      "text": "When a bare noun (no article) follows directly after the verb, it forms a compound: kai ma = 'bread-eat,' inu vai = 'water-drink.' The action and object are treated as one idea. This is the simplest way to express what was acted upon.",
       "min_chapter": 3
     },
     {
@@ -95,7 +95,7 @@
       "id": "definite_article",
       "trigger": { "has_node": "object", "object_has_tag": "definite" },
       "title": "E = 'The' (Definite Article)",
-      "text": "For a definite object, this course writes the focus marker 'a before e, as in kai 'a e mā (eat the bread). A final stress can mark the particular item both people know. Compare ha talo (some taro) with 'a e taló (the specific taro).",
+      "text": "The article e before a noun makes the object definite: e ika = the fish, e ma = the bread. Use this when both speaker and listener know which specific item is meant.",
       "min_chapter": 8
     }
   ]

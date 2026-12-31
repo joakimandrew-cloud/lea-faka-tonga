@@ -1303,12 +1303,6 @@ export function getExtensionMenu(state) {
   }
 
   const flatSteps = getFlatSteps(state)
-  // Follow the short requests taught in Lesson 5, including the ʻOua muʻa order.
-  function inRequestPosition(edge) {
-    const last = flatSteps.at(-1)?.nodeId
-    if (edge.node !== 'polite_particle') return true
-    return ['command_verb', 'command_verb_plural', 'prohibition_verb'].includes(last)
-  }
 
   // P2-1: stop treating the menu as the single anchor node's edge list. The
   // post-P1 walker draws continuations from THREE sources — the frame's own
@@ -1343,7 +1337,7 @@ export function getExtensionMenu(state) {
         extensions.push(candidate.edge)
       }
     }
-    return { extensions: extensions.filter(inRequestPosition), terminators, requiredNodeId: null }
+    return { extensions, terminators, requiredNodeId: null }
   }
 
   // Legacy path (meta.useAdjunctHub off): the anchor-only menu with connectors
@@ -1392,7 +1386,7 @@ export function getExtensionMenu(state) {
     }
   }
 
-  return { extensions: extensions.filter(inRequestPosition), terminators, requiredNodeId: null }
+  return { extensions, terminators, requiredNodeId: null }
 }
 
 function isTerminatorEdge(edge) {
@@ -1918,7 +1912,7 @@ export function getRenderedPath(state) {
   // interacts with the lowercase-after-connector pass below.
   for (let i = 0; i < out.length; i++) {
     if (out[i].nodeId === 'time_word' && normalize(out[i].word.tongan) === normalize('ʻaho ni')) {
-      out[i].renderedTongan = 'he ʻahó ni'
+      out[i].renderedTongan = `he ${out[i].renderedTongan}`
     }
   }
   // Phase 2A.6 slice: Possessive pronoun auto-selection (spec §22). Each
@@ -2251,21 +2245,6 @@ export function getRenderedPath(state) {
       }
     }
     out.push({ nodeId: '_ai_backref', word: { tongan: 'ai', english: 'back-reference' }, renderedTongan: backRef })
-  }
-  // Lesson 5. The verb can be chosen first, but the particle follows ʻOua.
-  // Split off te in the display only. Keep each clause and its stored selection order intact.
-  for (let i = 0; i + 1 < out.length; i++) {
-    if (out[i].nodeId !== 'prohibition_marker' || out[i + 1].nodeId !== 'prohibition_pronoun') continue
-    const marker = out[i].renderedTongan
-    if (!/ te$/u.test(marker)) continue
-    const connector = out[i + 1].word.tongan === 'ke' ? 'té' : 'te'
-    if (out[i + 2]?.nodeId === 'prohibition_verb' && out[i + 3]?.nodeId === 'polite_particle') {
-      const [particle] = out.splice(i + 3, 1)
-      out[i].renderedTongan = marker.slice(0, -3)
-      out.splice(i + 1, 0, particle, { nodeId: '_prohibition_te', word: { tongan: 'te' }, renderedTongan: connector })
-    } else {
-      out[i].renderedTongan = marker.slice(0, -2) + connector
-    }
   }
   return out.filter(s => s.renderedTongan !== '')
 }

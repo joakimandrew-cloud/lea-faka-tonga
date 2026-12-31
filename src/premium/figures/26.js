@@ -68,16 +68,16 @@ export const F26_2 = {
       ],
     },
     {
-      key: 'kole-tomui',
+      key: 'kole-uha',
       cases: [
         whyCase(0, 'ke', 'Té u kole kia Mele', 'ne haʻu', 'Té u kole kia Mele ke ne haʻu.', 'I will ask Mele to come.'),
-        whyCase(1, 'he', 'ʻOkú ke tōmui,', 'kuo ʻosi hoko', 'ʻOkú ke tōmui, he kuo ʻosi hoko.', 'You are late, for it has already happened.'),
+        whyCase(1, 'he', 'ʻOua té ke ʻalu,', 'ʻoku ʻuha', 'ʻOua té ke ʻalu, he ʻoku ʻuha.', 'Do not go, because it is raining.'),
       ],
     },
   ],
   alt: [
     'A purpose, *ke*: *Kuo nau ō mai ke lau ʻa e tohí.* They have come to read the book. *Té u kole kia Mele ke ne haʻu.* I will ask Mele to come.',
-    'A reason or explanation, *he*: *ʻOku ou ʻalu ki ʻapi, he ʻoku ou helaʻia.* I am going home, because I am tired. *ʻOkú ke tōmui, he kuo ʻosi hoko.* You are late, for it has already happened.',
+    'A reason or explanation, *he*: *ʻOku ou ʻalu ki ʻapi, he ʻoku ou helaʻia.* I am going home, because I am tired. *ʻOua té ke ʻalu, he ʻoku ʻuha.* Do not go, because it is raining.',
   ],
 }
 

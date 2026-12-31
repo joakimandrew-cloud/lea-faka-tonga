@@ -9,9 +9,9 @@
 import PickerCore from './PickerCore'
 
 const OPTIONS = [
-  { id: 'ko-hai',    label: 'ko hai', fill: 'Ko hai',     detail: 'who' },
-  { id: 'ko-e-ha',   label: 'ko e hā', fill: 'Ko e hā',    detail: 'what' },
-  { id: 'ko-fe',     label: 'ko fē', fill: 'Ko fē',      detail: 'where / which' },
+  { id: 'ko-hai',    label: 'ko hai',     detail: 'who' },
+  { id: 'ko-e-ha',   label: 'ko e hā',    detail: 'what' },
+  { id: 'ko-fe',     label: 'ko fē',      detail: 'where / which' },
   { id: 'ko-e-ha-ai',label: 'ko e hā … ai', fill: 'Ko e hā', detail: 'why' },
 ]
 
@@ -23,7 +23,7 @@ const PROMPTS = [
   { tongan: '___ naʻe mohe?',                        english: 'Who slept?',                                   answer: 'ko-hai',     why: 'Asking about a person → ko hai.' },
   { tongan: '___ ē?',                                english: 'What is that?',                                answer: 'ko-e-ha',    why: 'Short identification question: ko e hā ē (what + that) is the standard "what is that?".' },
   { tongan: '___ naʻe ʻita ai?',                     english: 'Why was he angry?',                            answer: 'ko-e-ha-ai', why: 'Same why-pattern: ko e hā + verb + ai.' },
-  { tongan: '___ ʻa e vaká?',                        english: 'Where is the boat?',                           answer: 'ko-fe',      why: 'Locating an object within view → ko fē.' },
+  { tongan: '___ ʻa e vaka?',                        english: 'Where is the boat?',                           answer: 'ko-fe',      why: 'Locating an object within view → ko fē.' },
 ]
 
 export default function KoQuestionPickerCore() {

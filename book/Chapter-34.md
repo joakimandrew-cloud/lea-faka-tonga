@@ -9,7 +9,7 @@ This lesson introduces ways to report what someone said, thought, or heard: stru
 In English, reported speech often uses "that": "I hear *that* Fiji is beautiful." Tongan does the same thing more simply: it strings two clauses together with no connecting word at all. The first clause states the act of hearing, knowing, or believing. The second clause states the content.
 
 ::: {.examples}
-*'Oku ou fanongo ko e fonua sai 'a Vava'u.* I hear that Vava'u is a fine place.
+*'Oku ou fanongo ko e kolo lelei 'a Nuku'alofa.* I hear that Nuku'alofa is a good town. (Lit. "Is I hear is a town good Nuku'alofa")
 :::
 
 There is no word for "that" between *fanongo* *(to hear, to listen)* and the second clause. The two clauses sit side by side. The verb *fanongo* signals that what follows is something the speaker heard, not something directly witnessed.
@@ -21,16 +21,16 @@ There is no word for "that" between *fanongo* *(to hear, to listen)* and the sec
 Here *'ilo* *(to know)* introduces the reported content. The future tense marker *'e* in the second clause shows that the lateness had not yet happened at the time of knowing.
 
 ::: {.examples}
-*'Ikai, 'oku ou tui té u mo'ui lelei pē.* No, I believe I’ll be healthy.
+*'Oku ou tui té u fiefia pē.* I believe I will be happy.
 :::
 
-The verb *tui* *(to believe)* works the same way. The second clause (*té u mo'ui lelei pē*) states what the speaker believes.
+The verb *tui* *(to believe)* works the same way. The second clause (*té u fiefia pē*) states what the speaker believes.
 
 This pattern works with verbs of hearing, knowing, and believing:
 
 | Verb | Meaning | Example |
 |---|---|---|
-| *fanongo* | hear, listen | *'Oku ou fanongo ko e kakai sino mālohi 'a e kakai Tonga.*<br><span class="translation">I hear that Tongans are physically strong.</span> |
+| *fanongo* | hear, listen | *'Oku ou fanongo ko e tangata mālohi 'a Tēvita.*<br><span class="translation">I hear that Tēvita is a strong man.</span> |
 | *'ilo* | know | *Na'á ku 'ilo 'e foki 'a Mele.*<br><span class="translation">I knew Mele would return.</span> |
 | *tui* | believe | *'Oku ou tui 'e lele 'a Sēmisi.*<br><span class="translation">I believe Sēmisi will run.</span> |
 
@@ -49,7 +49,7 @@ The verb *pehē* means "to say" or "to think." It is one of the most common ways
 The structure is: tense marker + *pehē* + *'e* phrase (naming the speaker) + reported content. The *'e* phrase works the same way as in transitive sentences, marking the person who says or thinks.
 
 ::: {.examples}
-*'Oku pehē 'e he faiakó té ke nofo heni.* The teacher thinks you will stay here.
+*'Oku pehē 'e he faiakō té ke nofo heni.* The teacher thinks you will stay here.
 :::
 
 When the speaker is a definite common noun ("the teacher"), *'e he* introduces it, just as in any transitive sentence.
@@ -63,8 +63,8 @@ When the subject is a pronoun, the pronoun takes its regular place right after t
 | Speaker type | Pattern | Example |
 |---|---|---|
 | Pronoun | TM + pronoun + *pehē* + content | *'Oku ou pehē 'e 'alu 'a Sione.*<br><span class="translation">I think Sione will go.</span> |
-| Name | TM + *pehē* + *'e* + name + content | *Na'e pehē 'e Siale 'e ngāue 'a Mele.*<br><span class="translation">Siale thought Mele would work.</span> |
-| Definite common noun | TM + *pehē* + *'e he* + noun + content | *'Oku pehē 'e he faiakó té ke nofo.*<br><span class="translation">The teacher thinks you will stay.</span> |
+| Name | TM + *pehē* + *'e* + name + content | *Na'e pehē 'e Siale 'e ngāue 'a Mele.*<br><span class="translation">Siale said Mele would work.</span> |
+| Definite common noun | TM + *pehē* + *'e he* + noun + content | *'Oku pehē 'e he faiakō té ke nofo.*<br><span class="translation">The teacher thinks you will stay.</span> |
 
 ---
 
@@ -179,7 +179,7 @@ Here *ne* is a short past-tense marker (Lesson 51), not the pronoun *ne*.
 | *tokua* | reportative word | they say, it is said |
 | *ko ia* | conclusion phrase | therefore, that is why |
 | *tā* | interjection | so! (discovery) (also "hit" (Lesson 33)) |
-| *'oku pehē* | tense marker + verb | says or thinks (with a subject) |
+| *'oku pehē* | the verb *pehē* with nobody named | it is said that, one says |
 
 **New vocabulary** (memorize these meanings):
 
@@ -203,7 +203,7 @@ Here *ne* is a short past-tense marker (Lesson 51), not the pronoun *ne*.
 4. *'Oua té ke pehe'i 'a e tamasi'í!*
 5. *Tā 'oku fiefia 'a Lupe.*
 6. *Ko ia, na'á ku nofo pē 'i 'api.*
-7. *'Oku pehē 'e he faiakó 'e lele 'a e fānaú.*
+7. *'Oku pehē 'e he faiakō 'e lele 'a e fānaú.*
 8. *Na'e pehē pē mei he kamata'angá.*
 
 #### Exercise 2: Translate into Tongan

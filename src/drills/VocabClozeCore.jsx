@@ -30,10 +30,10 @@ const OPTIONS = [
 ]
 
 const PROMPTS = [
-  { tongan: 'Naʻá ku ___ ʻa e maá.',          english: '(ate) the bread',           answer: 'kai',   why: 'kai = eat. Naʻá ku kai ʻa e maá = "I ate the bread".' },
-  { tongan: 'Naʻá ku ___ ʻa e vaí.',         english: '(drank) the water',         answer: 'inu',   why: 'inu = drink. Naʻá ku inu ʻa e vaí = "I drank the water".' },
+  { tongan: 'Naʻá ku ___ ʻa e mā.',          english: '(ate) the bread',           answer: 'kai',   why: 'kai = eat. Naʻá ku kai ʻa e mā = "I ate the bread".' },
+  { tongan: 'Naʻá ku ___ ʻa e vai.',         english: '(drank) the water',         answer: 'inu',   why: 'inu = drink. Naʻá ku inu ʻa e vai = "I drank the water".' },
   { tongan: 'Naʻá ku ___ ki kolo.',          english: '(went) to town',            answer: 'alu',   why: 'ʻalu = go. Naʻá ku ʻalu ki kolo = "I went to town".' },
-  { tongan: 'ʻOkú ne ___ ʻa e tohí.',        english: '(reads) the book',          answer: 'lau',   why: 'lau = read. ʻOkú ne lau ʻa e tohí = "he reads the book".' },
+  { tongan: 'ʻOkú ne ___ ʻa e tohi.',        english: '(reads) the book',          answer: 'lau',   why: 'lau = read. ʻOkú ne lau ʻa e tohi = "he reads the book".' },
   { tongan: 'Naʻa nau ___ ʻi he fale lotu.', english: '(sang) in the church',      answer: 'hiva',  why: 'hiva = sing (it also means "nine"; context decides). Naʻa nau hiva = "they sang".' },
   { tongan: 'ʻOku ou ___.',                  english: 'I am (sleeping)',           answer: 'mohe',  why: 'mohe = sleep. ʻOku ou mohe = "I am sleeping".' },
   { tongan: 'ʻOku mau ___ mālohi.',          english: 'we (work) hard',            answer: 'ngaue', why: 'ngāue = work. ʻOku mau ngāue mālohi = "we work hard".' },

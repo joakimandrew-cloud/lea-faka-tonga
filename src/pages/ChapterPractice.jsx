@@ -333,7 +333,7 @@ export default function ChapterPractice() {
           <div className="text-[var(--accent)] text-[15px] font-semibold">
             Take the Lesson {chapterNum} quiz &rarr;
           </div>
-          <div className="text-[var(--text-muted)] text-sm mt-0.5">10 questions on what you just read</div>
+          <div className="text-[var(--text-muted)] text-sm mt-0.5">Questions on what you just read</div>
         </Link>
       </div>
 

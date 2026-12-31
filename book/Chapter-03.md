@@ -16,7 +16,7 @@ Both sentences follow the same pattern as *'Oku ou kai* (I eat): tense marker + 
 
 In English, you need a helper verb to connect an adjective to its subject: "I **am** happy." Tongan does not. The adjective goes directly into the verb position. In this pattern, there is no separate word for "am," "is," or "are." The tense marker and the pronoun do the job on their own.
 
-In Lesson 2, *'Oku ou kai* meant “I eat” in the sense of something I do regularly. Context helps you interpret an action. With an adjective, *'oku* describes a state or quality that holds now. It can be a passing feeling, like being hungry, or a lasting quality, like being strong.
+In Lesson 2: Tense Markers and Pronouns, you learned that *'oku* with action verbs like *kai* carries a habitual sense: *'Oku ou kai* means "I eat (regularly)," not "I am eating right now." With adjectives, *'oku* works differently: it describes a state or quality that holds at the present time, whether a passing feeling (happy, hungry) or a lasting quality (strong). The reason: action verbs describe things you do, and doing something regularly is the unmarked case; adjectives describe a state or quality you have now, whether it passes or lasts.
 
 Grammatically, an adjective in the verb slot works exactly like a verb. Compare *na'á ku masiva* (I was poor; *masiva* = poor) with *na'á ku 'alu* (I went): same tense marker, same pronoun, same position. The grammar treats them identically.
 

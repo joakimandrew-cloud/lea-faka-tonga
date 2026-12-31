@@ -112,8 +112,8 @@ function timeScene(key, tiles, order, say, en, word) {
     before: null,
     after: { say, en },
     states: [
-      order.filter(id => id !== 'time').map(id => [id, 0]),
       order.map(id => [id, 0]),
+      [...order, 'time'].map(id => [id, 0]),
     ],
     beats: [
       { kind: 'add', tile: 'time', to: 1 },
@@ -135,11 +135,11 @@ export const F32_4 = {
   after: { section: 'temporal-adverbs', block: b => b.type === 'p' && b.text.startsWith('These temporal adverbs') },
   scenes: [
     timeScene('daily', {
-      tense: [face('Naʻe', 'tense')], verb: [face('lotu', 'verb')], time: [face('fakaʻaho', 'particle', 'adverb')], subject: [face('ʻa e tamasiʻí', 'noun', 'subject')],
-    }, ['tense', 'verb', 'time', 'subject'], 'Naʻe lotu fakaʻaho ʻa e tamasiʻí.', 'The boy prayed daily.', 'fakaʻaho'),
+      tense: [face('ʻOku', 'tense')], pron: [face('ou', 'pronoun')], verb: [face('lotu', 'verb')], time: [face('fakaʻaho', 'particle', 'adverb')],
+    }, ['tense', 'pron', 'verb'], 'ʻOku ou lotu fakaʻaho.', 'I pray daily.', 'fakaʻaho'),
     timeScene('weekly', {
       tense: [face('Naʻe', 'tense')], verb: [face('ʻalu', 'verb')], time: [face('fakauike', 'particle', 'adverb')],
-    }, ['tense', 'verb', 'time'], 'Naʻe ʻalu fakauike.', 'He went weekly.', 'fakauike'),
+    }, ['tense', 'verb'], 'Naʻe ʻalu fakauike.', 'He went weekly.', 'fakauike'),
   ],
 }
 
@@ -171,16 +171,16 @@ export const F32_5 = {
 
 /** The opening row in the hero: a still, with labels. */
 export const OPENING = {
-  row: [face('ʻOku tauʻolunga', 'quiet'), face('mālie', 'particle', 'manner'), face('ʻa Fifita', 'noun', 'subject')],
-  say: 'ʻOku tauʻolunga mālie ʻa Fifita.',
-  en: 'Fifita dances superbly.',
+  row: [face('ʻOkú ne haka', 'quiet'), face('fakatangata', 'particle', 'manner')],
+  say: 'ʻOkú ne haka fakatangata.',
+  en: 'He dances in a human manner.',
 }
 
 /** Recall cards, by key rule, in order: book sentences only. */
 export const RECALL = [
-  { to: 'ʻOku tauʻolunga mālie ʻa Fifita.', en: 'Fifita dances superbly.' },
+  { to: 'ʻOkú ne haka fakatangata.', en: 'He dances in a human manner.' },
   { to: 'Kuó ne fakalelei ʻa e vaká.', en: 'He has mended the boat.' },
-  { to: 'Naʻe lotu fakaʻaho ʻa e tamasiʻí.', en: 'The boy prayed daily.' },
+  { to: 'ʻOku ou lotu fakaʻaho.', en: 'I pray daily.' },
 ]
 
 export const FIGURES = [F32_1, F32_2, F32_3, F32_4, F32_5]

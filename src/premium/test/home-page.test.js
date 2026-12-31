@@ -55,7 +55,7 @@ test('every stage starts closed and the stages list all 52 lessons once, in orde
     assert.equal((stages.match(/<details class="home-stages__stage">/g) || []).length, 6, 'six stages, none open')
     const links = [...stages.matchAll(/<a href="([^"]+)"[^>]*>(.*?)<\/a>/g)].map(match => [match[1], text(match[2])])
     assert.deepEqual(links, chapters.map(chapter => [`/lessons/${chapter.chapter}`, `${chapter.chapter} ${chapter.title}`]))
-    assert.ok(text(html).includes('Every lesson has worked examples, exercises and a 10-question quiz.'))
+    assert.ok(text(html).includes('Every lesson has worked examples, exercises and a quiz.'))
   })
 })
 

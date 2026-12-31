@@ -97,9 +97,9 @@ export default {
     {
       k: 'p',
       text:
-        'An action with *\'oku* often describes a habit. In these examples *\'Oku ou kai.* means “I eat”. ' +
-        'Context matters. A teacher going to school might go regularly or be on the way now. ' +
-        'With a descriptive word, *\'oku* ' +
+        'With an action verb, *\'oku* usually reads as a habit rather than as this exact ' +
+        'moment: *\'Oku ou kai.* is "I eat", something you do regularly. Tongan has a separate ' +
+        'way to say an action is in progress right now. With a descriptive word, *\'oku* ' +
         'describes a state that holds at the moment of speaking.',
     },
     {

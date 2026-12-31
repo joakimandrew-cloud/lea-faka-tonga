@@ -342,8 +342,8 @@ const sameKey = (a, b) => foldKey(a) === foldKey(b)
 const equivalentPair = (a, b) => equivalentsFile.sameMeaning.some(p => (sameKey(p.a.word, a) && sameKey(p.b.word, b)) || (sameKey(p.a.word, b) && sameKey(p.b.word, a)))
 
 describe('finding 1: the accent on the word to its left does not give the pronoun away', () => {
-  const rows = ['ch2-ex2-6', 'ch3-ex2-7', 'ch4-ex2-6', 'ch18-ex4-1', 'ch21-ex2-4', 'ch29-ex5-5', 'ch32-ex3-1']
-  it('offers only pronouns with the right word\'s number of vowels on the seven selected pronoun rows', () => {
+  const rows = ['ch2-ex2-6', 'ch3-ex2-7', 'ch4-ex2-6', 'ch18-ex4-1', 'ch21-ex2-4', 'ch29-ex5-5', 'ch32-ex3-2']
+  it('offers only pronouns with the right word\'s number of vowels on the seven rows the judge named that are still in the game', () => {
     for (const id of rows) {
       const d = dialAt(id, 1)
       expect(d.role, id).toBe('pronoun')
@@ -611,12 +611,9 @@ describe('second look: findings 2, 4 and 8', () => {
     for (const o of d.options) expect(foldKey(o), o).not.toBe(dropped)
   })
 
-  it('finding 8b: recognise the legacy marker and the corrected final acute (ch40-ex2-5 #4)', () => {
+  it('finding 8b: a word-final macron the book treats as the definitive accent counts as accented (ch40-ex2-5 #4)', () => {
     const d = dialAt('ch40-ex2-5', 3)
-    const oldFinal = d.right.normalize('NFD').replace(/\u0301$/, '\u0304').normalize('NFC')
-    expect(hasAcute(oldFinal)).toBe(false)
-    expect(hasAccent(oldFinal, 'noun')).toBe(true)
-    expect(hasAcute(d.right)).toBe(true)
+    expect(hasAcute(d.right)).toBe(false)
     expect(hasAccent(d.right, 'noun')).toBe(true)
     if (d.fixed) return // a fixed dial is also acceptable: no invented form
     for (const o of wrongOf(d)) expect(hasAccent(o, 'noun'), o).toBe(true)
@@ -674,15 +671,15 @@ describe('item 2: a tense marker option takes the form the book prints in that s
     expect(tablesFile.tenseForms.elsewhere.length).toBe(2)
     for (const w of [...tablesFile.tenseForms.beforePronoun, ...tablesFile.tenseForms.elsewhere]) expect(tenseByKey.has(tableKey(w)), w).toBe(true)
   })
-  it('ch31-ex2-1, ch32-ex3-2 and ch35-ex6-2 (no pronoun follows) no longer offer a before-pronoun form', () => {
-    for (const id of ['ch31-ex2-1', 'ch32-ex3-2', 'ch35-ex6-2']) {
+  it('ch31-ex2-1 and ch35-ex6-2 (no pronoun follows) no longer offer a before-pronoun form', () => {
+    for (const id of ['ch31-ex2-1', 'ch35-ex6-2']) {
       const d = tenseDial(id)
       expect(sentenceOf(id).dials[d.index + 1].role, id).not.toBe('pronoun')
       for (const o of wrongOf(d)) expect(beforePronoun.has(tableKey(o)), `${id} option ${o}`).toBe(false)
     }
   })
-  it('ch29-ex5-5, ch32-ex3-1 and ch32-ex3-3 (a pronoun follows) no longer offer an everywhere-else form', () => {
-    for (const id of ['ch29-ex5-5', 'ch32-ex3-1', 'ch32-ex3-3']) {
+  it('ch29-ex5-5, ch32-ex3-2 and ch32-ex3-3 (a pronoun follows) no longer offer an everywhere-else form', () => {
+    for (const id of ['ch29-ex5-5', 'ch32-ex3-2', 'ch32-ex3-3']) {
       const d = tenseDial(id)
       expect(sentenceOf(id).dials[d.index + 1].role, id).toBe('pronoun')
       for (const o of wrongOf(d)) expect(elsewhere.has(tableKey(o)), `${id} option ${o}`).toBe(false)
@@ -748,14 +745,14 @@ describe('item 3: R2a reads the Tongan side of a state', () => {
   })
 })
 
-describe('item 4: ch9-ex6-2 #1 offers no present marker', () => {
+describe('item 4: ch9-ex6-1 #1 offers no present marker', () => {
   it('drops it through DROPPED_OPTIONS, copied from the bank', () => {
-    const entry = DROPPED_OPTIONS['ch9-ex6-2#0']
+    const entry = DROPPED_OPTIONS['ch9-ex6-1#0']
     expect(entry.length).toBe(1)
     const word = bankOf(entry[0].sentence).words[entry[0].word]
     expect(bankOf(entry[0].sentence).roles[entry[0].word]).toBe('tense marker')
     expect(tenseByKey.get(tableKey(word)).tense).toBe('present')
-    const d = dialAt('ch9-ex6-2', 0)
+    const d = dialAt('ch9-ex6-1', 0)
     expect(d.fixed).toBe(false)
     expect(d.options.length).toBeGreaterThan(1)
     expect(tenseKinds(d)).not.toContain('present')

@@ -13,16 +13,15 @@ import { isNextWord } from './rounds.js'
 const byId = new Map(allItems(exercises).map(({ item, chapter }) => [item.id, { item, chapter }]))
 
 describe('Sentence Tiles deck', () => {
-  it('keeps 291 of the 409 translate_to_tongan items', () => {
-    expect(byId.size).toBe(409)
-    expect(SENTENCES.length).toBe(291)
-    expect(SENTENCES.find(s => s.id === 'ch39-ex2-6')?.words).toHaveLength(8)
+  it('keeps 288 of the 407 translate_to_tongan items', () => {
+    expect(byId.size).toBe(407)
+    expect(SENTENCES.length).toBe(288)
     const why = {}
     for (const { item } of byId.values()) {
       const w = whyLeftOut(item)
       if (w) why[w] = (why[w] ?? 0) + 1
     }
-    expect(why).toEqual({ length: 47, held: 1, 'not one Tongan span': 66, 'prompt note': 1 })
+    expect(why).toEqual({ length: 48, held: 1, 'not one Tongan span': 66, 'prompt note': 1 })
   })
 
   it('has no stale item since the 2026-12-24 corrections, and still leaves a listed one out until its text changes', () => {

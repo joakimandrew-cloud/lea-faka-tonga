@@ -24,7 +24,7 @@ In the first sentence, the pronoun *ne* (he) sits between the tense marker and t
 
 > *Note:* After *'i*, the article *he* and an 'e-class possessive are written as one word: *he'eku*, *he'ene*, *he'enau*, *he'emau*. There is no *he* before *ho'o*: *'i ho'o ngāue* (Lesson 29). *Ho'o*, *ho'omo*, and *ho'omou* stay separate words.
 
-Compare the verb *tō* *(plant)* with its verbal noun. Notice how *ne* becomes a possessive in *he'ene*.
+Three more verbs illustrate the same conversion. The verb *tō* *(plant)* becomes a verbal noun when the pronoun changes to a possessive:
 
 ::: {.examples}
 *Na'á ne tō 'a e 'akaú.* He planted the tree.
@@ -32,20 +32,20 @@ Compare the verb *tō* *(plant)* with its verbal noun. Notice how *ne* becomes a
 *Na'á ku ofo 'i he'ene tō 'a e 'akaú.* I was surprised at his planting the tree.
 :::
 
-The table shows how *mau* changes to *'emau* in *'i he'emau langa* (when we built). Compare the ordinary verb in the first example with the verbal noun *'i he'eku 'alu* (when I went) at the start of the second.
+The verb *langa* *(build)* works the same way.
 
 ::: {.examples}
 *Na'a mau langa 'a e falé.* We built the house.
 
-*'I he'eku 'alu ki Vava'ú na'á ku nofo 'i he fale 'o Sialé.* When I went to Vava'u, I stayed at Siale’s house.
+*'I he'emau langa 'a e falé, na'e 'uha.* When we built the house, it rained.
 :::
 
-In the next two examples, *ne* identifies who did the work in the first sentence. In the second, *he'ene* tells us who received the gift.
+The verb *fai* *(do, make)* is especially common in verbal noun constructions:
 
 ::: {.examples}
 *Na'á ne fai 'a e ngāué.* He did the work.
 
-*Na'á ku ofo 'i he'ene ma'u 'a e me'a'ofá.* I was surprised when he received the gift. (*me'a'ofa* = gift)
+*'I he'ene fai 'a e ngāué, na'á ku mālōlō.* When he did the work, I rested. (*mālōlō* = rest)
 :::
 
 ---
@@ -139,7 +139,7 @@ The particle *pea* (and then) introduces the main clause. Three phrases shown ea
 This construction also means "when." The limiter *pē* (just) after the verbal noun often gives the sense "as soon as":
 
 ::: {.examples}
-*Ko e lava pē 'a e ngāué, pea mou mālōlō!* When the work is done, you rest! (*mālōlō* = rest)
+*Ko e 'osi pē 'a e me'akaí, pea nau mālōlō.* As soon as the food was finished, they rested.
 :::
 
 When the main clause is in the future, the future tense marker can replace *pea*:
@@ -165,17 +165,11 @@ Compare these with the standard verb pattern:
 | Verbal noun as subject | Standard verb pattern |
 |---|---|
 | *'Oku mālie 'a e hiva 'a Seini.* (Seini's singing is superb.) | *'Oku hiva mālie 'a Seini.* (Seini sings superbly.) |
-| *'Oku vave 'a e lele 'a Sione.* (Sione’s running is fast.) | *'Oku lele vave 'a Sione.* (Sione runs fast.) |
+| *'Oku mālohi 'a e ngāue 'a Tēvita.* (Tēvita's working is strong.) | *'Oku ngāue mālohi 'a Tēvita.* (Tēvita works hard.) |
 | *'Oku lelei 'a e lea 'a Sione.* (Sione's speaking is good.) | *'Oku lea lelei 'a Sione.* (Sione speaks well.) |
 | *'Oku lelei 'a e fai 'a Mele.* (Mele's doing is good.) | *'Oku fai lelei 'a Mele.* (Mele does well.) |
 
-Both columns express the same meaning. In similar pairs Shumway prefers the verbal noun.
-
-In a command, *mālohi* can follow *ngāue* to say how to work.
-
-::: {.examples}
-*Ngāue mālohi he té ke ngali tangata ai.* Work hard, for you will show yourself to be a real man.
-:::
+Both express the same meaning. In similar pairs Shumway calls the verbal noun the better of the two.
 
 ---
 

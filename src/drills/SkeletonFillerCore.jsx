@@ -348,7 +348,7 @@ export default function SkeletonFillerCore({ chapterNum }) {
     setActiveSlot(null)
   }
 
-  const correctSentence = assembleSentence(current.parts) + (current.pattern === 'Past Question' ? '?' : '')
+  const correctSentence = assembleSentence(current.parts)
 
   const perfect = score.total > 0 && score.right === score.total
   const pct = deck.length > 0 ? ((idx + (answered !== null ? 1 : 0)) / deck.length) * 100 : 0

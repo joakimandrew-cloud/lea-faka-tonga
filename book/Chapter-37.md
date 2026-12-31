@@ -42,9 +42,9 @@ The dual and plural forms follow a regular pattern without redoubling:
 | *'anautolu* | theirs (plural) |
 
 ::: {.examples}
-*Ko e fala ia 'amautolu.* That mat is ours. (We made it. The listener is not included.)
+*Ko e fala ia 'amautolu.* That mat is ours (exclusive).
 
-*Ko e me'a ia 'amoutolu.* That's your concern. (Addressing several people about who will look after the animals.)
+*Ko e me'a ia 'amoutolu.* That thing is yours (plural).
 :::
 
 ---
@@ -107,7 +107,7 @@ To ask "whose?" with a ho-class noun, use *'o hai*:
 
 *Ko e vaka eni 'o hai?* Whose boat is this?
 
-*Ko e fatongia 'o hai ke fakama'a 'a e 'apí?* Whose responsibility is it to clean the yard? (*fakama'a* = clean; *'api* = home, here the ground around it, the yard)
+*Ko e fatongia 'o hai ke fakama'a 'a e 'apī?* Whose responsibility is it to clean the yard? (*fakama'a* = clean; *'api* = home, here the ground around it, the yard)
 :::
 
 The *hai* is the interrogative word "who." Combined with the possessive preposition (*'a* or *'o*), it asks who the possessor is.

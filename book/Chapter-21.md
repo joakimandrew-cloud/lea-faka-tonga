@@ -73,10 +73,10 @@ The word *lava* literally means to arrive or achieve. The meaning progresses nat
 ::: {.examples}
 *'Oku ou lava 'o kakau.* I can swim. (*kakau* = swim)
 
-*'Oku 'ikai ke lava 'a Mele 'o lea lelei.* Mele cannot speak well.
+*Na'e lava 'a Siale 'o hiva lelei.* Siale was able to sing well.
 :::
 
-When a noun (rather than a pronoun) is the subject, it follows *lava*, and *'o* still introduces the second verb. The noun takes the focus marker *'a*, as *Mele* does above, when the second verb has no object. Here the second verb has one, and the noun takes *'e*:
+When a noun (rather than a pronoun) is the subject, it follows *lava*, and *'o* still introduces the second verb. The noun takes the focus marker *'a*, as *Siale* does above, when the second verb has no object. Here the second verb has one, and the noun takes *'e*:
 
 ::: {.examples}
 *'E lava 'e Pita 'o fakatau 'a e me'akaí?* Can Pita buy the food? (*fakatau* = buy)
@@ -87,6 +87,8 @@ When a noun (rather than a pronoun) is the subject, it follows *lava*, and *'o* 
 Notice that when the second verb is transitive, the agent marker *'e* replaces the focus marker *'a* before the noun subject, just as in normal transitive sentences. The subject particle is determined by the second verb.
 
 ::: {.examples}
+*'Oku 'ikai ke lava 'a Mele 'o lea lelei.* Mele cannot speak well.
+
 *'Oku 'ikai ke lava 'a 'Ana 'o hiva lelei.* 'Ana cannot sing well.
 :::
 

@@ -12,8 +12,8 @@ import PickerCore from './PickerCore'
 // `fill` is the string PickerCore drops into the sentence blank (renderTongan
 // prefers `fill` over `label`). Every blank takes the prefix taʻe; the base
 // word/clause is printed right after the blank with a space, so the on-screen
-// result joins as real spaced Tongan, e.g. blank "taʻe" + printed "sū" →
-// "taʻe sū" (Shumway L117 writes the prefix spaced). `label` keeps the longer
+// result joins as real spaced Tongan, e.g. blank "taʻe" + printed "su" →
+// "taʻe su" (Shumway L117 writes the prefix spaced). `label` keeps the longer
 // teaching tag for the option button only.
 const OPTIONS = [
   { id: 'without',     label: 'taʻe- + noun',          fill: 'taʻe', detail: 'without (the noun)' },
@@ -22,7 +22,7 @@ const OPTIONS = [
 ]
 
 const PROMPTS = [
-  { tongan: 'Naʻe ʻalu ___ sū ʻa Maikolo.',                              english: 'Maikolo went without shoes.',                  answer: 'without',     why: 'taʻe + noun (sū = shoes) = "without shoes". Marks the absence of a thing.' },
+  { tongan: 'Naʻe ʻalu ___ su ʻa Maikolo.',                              english: 'Maikolo went without shoes.',                  answer: 'without',     why: 'taʻe + noun (su = shoes) = "without shoes". Marks the absence of a thing.' },
   { tongan: 'ʻOku ___ mahino ʻenau leá.',                                english: 'Their speech is unintelligible.',              answer: 'un',          why: 'taʻe + verb/adjective (mahino = clear) = "unclear / unintelligible". Negative state.' },
   { tongan: 'Naʻe ʻalu ʻa Tēvita ___ té ne tala mai.',                   english: 'Tēvita went without telling me.',              answer: 'without-doing', why: 'taʻe + te + pronoun + verb introduces a whole "without doing X" clause.' },
   { tongan: 'ʻOku ngāue ___ totongi ʻa Sēmisi.',                         english: 'Sēmisi is working without pay.',               answer: 'without',     why: 'taʻe + noun (totongi = pay) = "without pay".' },
