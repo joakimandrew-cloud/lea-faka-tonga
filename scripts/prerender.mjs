@@ -455,6 +455,7 @@ function dictionaryWordRootHtml(page, index) {
     dictionaryCrumbs('') +
     `<h1 style="${H1_STYLE}">${page.words.map(to).join(' &middot; ')}</h1>` +
     `<p style="${P_STYLE}">${lead}</p>` +
+    (page.usageNote ? `<h2>${esc(page.usageNote.heading)}</h2><p style="${P_STYLE}">${esc(page.usageNote.text)}</p>` : '') +
     page.entries.map((e) => dictionaryEntryHtml(e, several)).join('') +
     siblingComparisonHtml(index, page.entries) +
     related +

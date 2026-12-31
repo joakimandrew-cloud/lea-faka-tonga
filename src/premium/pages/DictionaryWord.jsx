@@ -125,6 +125,12 @@ export default function DictionaryWord() {
         </div>
       </header>
       <div className="wrap catalog-body">
+        {page.usageNote && (
+          <section className="dictionary-word-entry">
+            <h2 className="catalog-kicker">{page.usageNote.heading}</h2>
+            <p className="dictionary-word-meaning">{page.usageNote.text}</p>
+          </section>
+        )}
         {page.entries.map(entry => <Entry key={entry.id} entry={entry} heading={several} />)}
         <SiblingComparison index={DICTIONARY} shown={page.entries} />
         {page.sameLesson.map(group => (

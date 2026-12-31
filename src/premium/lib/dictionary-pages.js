@@ -288,6 +288,13 @@ export function buildDictionaryIndex({ vocabulary, wordLists, courseWords = null
     const after = pages[index + 1]
     page.previous = before ? { display: before.words.join(', '), path: before.path } : null
     page.next = after ? { display: after.words.join(', '), path: after.path } : null
+    // Andrew, 2026-12-31. This informal use is separate from the Lesson 20 counter.
+    if (page.slug === 'toko') {
+      page.usageNote = {
+        heading: 'Informal address',
+        text: 'Toko is short for tokoua (“sibling”). Men use it with other men like “bro”, and women use it with other women like “sis”. Friends can call each other toko even when they’re not siblings.',
+      }
+    }
     // Other words of the same lesson, one group per lesson on the page.
     page.sameLesson = []
     for (const entry of page.entries) {
