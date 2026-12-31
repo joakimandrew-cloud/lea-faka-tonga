@@ -5078,8 +5078,8 @@
   {
     "id": "book-v0431",
     "tongan": "'oku pehē",
-    "english": "it is said that, one says",
-    "part_of_speech": "reported speech marker",
+    "english": "says or thinks (with a subject)",
+    "part_of_speech": "tense marker + verb",
     "category": "grammar",
     "notes": "",
     "source": "book",
@@ -5426,7 +5426,7 @@
   {
     "id": "book-v0460",
     "tongan": "loto lahi",
-    "english": "brave, bold, eager",
+    "english": "brave, bold",
     "part_of_speech": "compound (loto)",
     "category": "adjectives",
     "notes": "",
@@ -6397,7 +6397,7 @@
   },
   {
     "id": "book-v0541",
-    "tongan": "ta'e'aonga",
+    "tongan": "ta'e 'aonga",
     "english": "useless (from 'aonga, useful)",
     "part_of_speech": "adjective",
     "category": "adjectives",
@@ -6433,7 +6433,7 @@
   },
   {
     "id": "book-v0544",
-    "tongan": "ta'etotonu",
+    "tongan": "ta'e totonu",
     "english": "unjust, wrong",
     "part_of_speech": "adjective",
     "category": "adjectives",
@@ -7382,7 +7382,7 @@
   {
     "id": "book-v0623",
     "tongan": "faka'ofa",
-    "english": "miserable, wretched",
+    "english": "pitiful, pitiable",
     "part_of_speech": "adjective",
     "category": "adjectives",
     "notes": "",
@@ -7598,7 +7598,7 @@
   {
     "id": "book-v0653",
     "tongan": "fuhu",
-    "english": "a fight; to box",
+    "english": "a fistfight, to box",
     "part_of_speech": "noun/verb",
     "category": "nouns",
     "notes": "supplemental (Phase M/M3)",

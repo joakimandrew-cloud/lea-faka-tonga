@@ -1,5 +1,5 @@
 // Lesson 45's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-45.md at origin/main, as the site renders it (straight ' to U+02BB),
+// book/Chapter-45.md in the local course, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. Note heʻene as one contracted form, and
 // valá, tohí with the accent at the end of the group.
 // No figure for impersonal verbal nouns (the book prints no starting sentence),
@@ -9,26 +9,25 @@
 
 const face = (text, role, label) => ({ text, role, ...(label ? { label } : {}) })
 
-/** The book's non-contracting pair: the tense marker goes, ʻi he comes, the verb
- * becomes a verbal noun, and mau becomes the possessive ʻemau, a separate word. */
+/** The subject ne becomes a possessive in the verbal noun construction. */
 export const F45_1 = {
   id: '45.1',
   kind: 'row',
   types: ['drop', 'add', 'swap'],
   title: 'The pronoun subject becomes a possessive',
-  after: { section: 'pronoun-subjects-become-possessives', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('falé')) },
+  after: { section: 'pronoun-subjects-become-possessives', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('tohí')) },
   scenes: [
     {
-      key: 'ta',
+      key: 'lau',
       tiles: {
-        tense: [face('Naʻa', 'tense')],
-        ihe: [face('ʻI he', 'quiet'), face('ʻI', 'quiet')],
-        pron: [face('mau', 'pronoun', 'pronoun'), face('heʻemau', 'pronoun', 'possessive')],
-        verb: [face('langa', 'verb'), face('langa', 'quiet', 'verbal noun')],
-        obj: [face('ʻa e falé', 'quiet', 'object')],
+        tense: [face('Naʻá', 'tense')],
+        ihe: [face('ʻi he', 'quiet'), face('ʻi', 'quiet')],
+        pron: [face('ne', 'pronoun', 'pronoun'), face('heʻene', 'pronoun', 'possessive')],
+        verb: [face('lau', 'verb'), face('lau', 'quiet', 'verbal noun')],
+        obj: [face('ʻa e tohí', 'quiet', 'object')],
       },
-      before: { say: 'Naʻa mau langa ʻa e falé.', en: 'We built the house.' },
-      after: { say: 'ʻI heʻemau langa ʻa e falé', en: 'When we built the house' },
+      before: { say: 'Naʻá ne lau ʻa e tohí.', en: 'He read the book.' },
+      after: { say: 'ʻi heʻene lau ʻa e tohí', en: 'when he read the book' },
       states: [
         [['tense', 0], ['pron', 0], ['verb', 0], ['obj', 0]],
         [['GHOST'], ['pron', 0], ['verb', 0], ['obj', 0]],
@@ -44,7 +43,7 @@ export const F45_1 = {
         { kind: 'en' },
       ],
       alt: [
-        '*Naʻa mau langa ʻa e falé.* We built the house. becomes *ʻI heʻemau langa ʻa e falé*, when we built the house.',
+        '*Naʻá ne lau ʻa e tohí.* He read the book. The time phrase is *ʻi heʻene lau ʻa e tohí*, when he read the book.',
         'When a verb turns into a verbal noun, this kind of pronoun subject moves in front of it as a possessive. The pattern *ʻi he* + possessive + verbal noun creates a clause meaning "when" or "because."',
         'After *ʻi*, the article *he* and an ʻe-class possessive are written as one word: *heʻeku*, *heʻene*, *heʻenau*, *heʻemau*. There is no *he* before *hoʻo*, which stays a separate word.',
       ],
@@ -186,9 +185,9 @@ export const F45_4 = {
       { say: 'ʻOku hiva mālie ʻa Seini.', en: 'Seini sings superbly.' },
       { say: 'ʻOku mālie ʻa e hiva ʻa Seini.', en: "Seini's singing is superb." },
     ]),
-    subjectScene('tevita', 'ngāue', 'mālohi', 'ʻa Tēvita', [
-      { say: 'ʻOku ngāue mālohi ʻa Tēvita.', en: 'Tēvita works hard.' },
-      { say: 'ʻOku mālohi ʻa e ngāue ʻa Tēvita.', en: "Tēvita's working is strong." },
+    subjectScene('sione', 'lele', 'vave', 'ʻa Sione', [
+      { say: 'ʻOku lele vave ʻa Sione.', en: 'Sione runs fast.' },
+      { say: 'ʻOku vave ʻa e lele ʻa Sione.', en: "Sione’s running is fast." },
     ]),
   ],
 }
@@ -204,7 +203,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'Naʻá ku ofo ʻi heʻene lau ʻa e tohí.', en: 'I was surprised at his reading the book.' },
   { to: 'ʻI he ʻalu ʻa Sēmisi ki Fisí', en: 'When Sēmisi went to Fiji' },
-  { to: 'Ko e ʻosi pē ʻa e meʻakaí, pea nau mālōlō.', en: 'As soon as the food was finished, they rested.' },
+  { to: 'Ko e lava pē ʻa e ngāué, pea mou mālōlō!', en: 'When the work is done, you rest!' },
 ]
 
 export const FIGURES = [F45_1, F45_2, F45_3, F45_4]

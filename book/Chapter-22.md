@@ -90,7 +90,7 @@ Before a verb with a noun subject, *te'eki* can stand without *te* or *ke*:
 The word *lolotonga* marks an action as being in progress at the time of speaking (or at the time referred to). English uses "-ing" forms for this; Tongan can use *lolotonga* before the verb.
 
 ::: {.examples}
-*'Oku ou lolotonga lau ha tohi.* I am currently reading a book.
+*'Oku ou lolotonga ako 'a e lea faka-Tongá.* I am currently learning Tongan.
 
 *Na'á ku lolotonga ngāue au he taimi ko iá.* I was working at that time.
 
@@ -138,8 +138,6 @@ The word *toki* is placed before the verb. It has several related uses. This les
 
 ::: {.examples}
 *Na'a mau toki ha'u 'aneafi.* We just came yesterday.
-
-*Na'á ku toki fanongo ki he me'a ko iá.* I only just heard about that.
 :::
 
 **"Not until" (delayed future):**
@@ -263,7 +261,7 @@ Fill in the blank with *toutou* (repeatedly) or *ai pē* (as always, as usual).
 
 ### Counting times: *tu'o* + numeral
 
-To say how many times something has happened or will happen, place *tu'o* before a numeral. The combination follows the verb, or it can come straight after the tense marker, in the place a verb usually takes.
+To say how many times something has happened or will happen, place *tu'o* before a numeral. In these examples, the count can follow the verb. It can also come immediately after the tense marker, with a possessive form introducing the action being counted.
 
 ::: {.examples}
 *Kuó u 'alu tu'o taha pē ki Vava'u.* I have gone just once to Vava'u.
@@ -284,8 +282,10 @@ For "how many times," use *tu'o fiha*:
 For "many times" and "a few times," use *tu'o lahi* and *tu'o si'i*:
 
 ::: {.examples}
-*Kuó ne ha'u heni tu'o lahi.* He has come here many times.
+*Kuo tu'o lahi 'ene ha'u heni.* He came here many times.
 :::
+
+Here the count *tu'o lahi* comes after *kuo*. The phrase *'ene ha'u heni* means “his coming here.”
 
 When *ko e* comes before *tu'o* + numeral, the combination takes on an ordinal sense, "the Nth time":
 
@@ -371,7 +371,7 @@ With higher numerals, *taki* distributes the count: *taki ua* (two each), *taki 
 1. *'Okú ke kei nofo 'i Ha'apai?*
 2. *Kuo 'osi 'alu 'a Mele.*
 3. *Te'eki ai.*
-4. *'Oku ou lolotonga lau ha tohi.*
+4. *'Oku ou lolotonga ako 'a e lea faka-Tongá.*
 5. *Na'á ku toe sio kia Sione 'aneafi.*
 6. *Na'a mau toki ha'u.*
 7. *Foki leva!*
@@ -416,12 +416,12 @@ With higher numerals, *taki* distributes the count: *taki ua* (two each), *taki 
 
 #### Exercise 6: Transform using *tu'o*
 
-Rewrite each sentence to include the number of times given in parentheses.
+Write each sentence in Tongan with the count shown. For number 2, put the count straight after the tense marker.
 
 Example: *Kuó u 'alu ki Vava'u.* (3) → *Kuó u 'alu tu'o tolu ki Vava'u.*
 
 1. *Na'á ku tohi kia Sione.* (twice)
-2. *Kuó ne ha'u ki Tonga.* (many times)
+2. He came here many times. (Begin with *Kuo tu'o lahi* and use *'ene*.)
 3. *'Oku mau lotu he Sāpaté.* (twice)
 4. *Na'á ku lau 'a e tohí.* (three times)
 
@@ -434,7 +434,7 @@ Example: *Kuó u 'alu ki Vava'u.* (3) → *Kuó u 'alu tu'o tolu ki Vava'u.*
 1. Are you still living in Ha'apai?
 2. Mele has already gone.
 3. Not yet.
-4. I am currently reading a book.
+4. I am currently learning Tongan.
 5. I saw Sione again yesterday.
 6. We just came.
 7. Go back at once.
@@ -480,6 +480,6 @@ Example: *Kuó u 'alu ki Vava'u.* (3) → *Kuó u 'alu tu'o tolu ki Vava'u.*
 #### Exercise 6
 
 1. *Na'á ku tohi tu'o ua kia Sione.*
-2. *Kuó ne ha'u tu'o lahi ki Tonga.*
+2. *Kuo tu'o lahi 'ene ha'u heni.*
 3. *'Oku mau lotu tu'o ua he Sāpaté.*
 4. *Na'á ku lau tu'o tolu 'a e tohí.*

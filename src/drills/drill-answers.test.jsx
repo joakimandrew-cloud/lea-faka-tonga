@@ -138,7 +138,7 @@ describe('the sentence shown after a correct choice', () => {
 
   it('leaves the focus marker outside the article slot but inside a two-word drill answer', () => {
     expect(F8_1.lanes.map(lane => lane.forms)).toEqual([['he'], ['e']])
-    expect(F8_2.chips[2]).toMatchObject({ to: 'ʻa e talo', en: 'focus marker ʻa + article e' })
+    expect(F8_2.chips[2]).toMatchObject({ to: 'ʻa e taló', en: 'focus marker ʻa + article e' })
     const examples = F8_1.scenes.flatMap(scene => scene.cases)
     expect(examples).toHaveLength(5)
     for (const { lane, row, say } of examples) {

@@ -225,7 +225,7 @@ describe('P1-A3 — second clauses reach commands / noun-subject / prohibition',
     s = advanceInFrame(s, { tongan: 'Mele' })
     expect(render(s)).toContain('Naʻe ʻalu ʻa Sione kae nofo ʻa Mele')
   })
-  it('prohibition + he + weather reason clause builds (ʻOua te ke ʻalu he ʻoku ʻuha)', () => {
+  it('prohibition + he + weather reason clause builds (ʻOua té ke ʻalu he ʻoku ʻuha)', () => {
     let s = createWalkerState('prohibition', 999)
     s = advanceInFrame(s, { tongan: 'ʻOua te' })
     s = advanceInFrame(s, { tongan: 'ke' })
@@ -235,7 +235,7 @@ describe('P1-A3 — second clauses reach commands / noun-subject / prohibition',
     s = takeExtension(s, 'tense_marker_weather')
     s = advanceInFrame(s, { tongan: 'ʻoku' })
     s = advanceInFrame(s, { tongan: 'ʻuha' })
-    expect(render(s)).toContain('ʻOua te ke ʻalu he ʻoku ʻuha')
+    expect(render(s)).toContain('ʻOua té ke ʻalu he ʻoku ʻuha')
   })
 })
 
@@ -243,7 +243,7 @@ describe('P1-A1 — the experiencer clause extends past the experiencer pronoun'
   // Before P1-A1, `ʻOku mahino kiate au` dead-ended (prep_pronoun.next was
   // FINISH-only). Now prep_pronoun is the experiencer clause's completion node
   // and offers a time word + clause connectors.
-  it('experiencer + time word builds (ʻOku mahino kiate au he ʻaho ni)', () => {
+  it('experiencer + time word builds (ʻOku mahino kiate au he ʻahó ni)', () => {
     let s = createWalkerState('experiencer', 53)
     s = advanceInFrame(s, { tongan: 'ʻOku' })
     s = advanceInFrame(s, { tongan: 'mahino' })
@@ -253,7 +253,7 @@ describe('P1-A1 — the experiencer clause extends past the experiencer pronoun'
     expect(getCurrentFrameWords(s).map(w => w.tongan)).toEqual(['ʻaho ni'])
     s = advanceInFrame(s, { tongan: 'ʻaho ni' })
     // book Ch 4:89 — ʻaho ni as a time expression takes the article `he`
-    expect(render(s)).toBe('ʻOku mahino kiate au he ʻaho ni')
+    expect(render(s)).toBe('ʻOku mahino kiate au he ʻahó ni')
   })
 
   it('past experiencer takes a bare adverb time word (Naʻe ngalo ʻiate au ʻaneafi)', () => {
@@ -283,8 +283,8 @@ describe('P1-A1 — the experiencer clause extends past the experiencer pronoun'
   })
 })
 
-describe('P1-A1 — `he ʻaho ni` render rule applies on every path (book Ch 4:89)', () => {
-  it('statement path renders he ʻaho ni', () => {
+describe('P1-A1 — `he ʻahó ni` render rule applies on every path (book Ch 4:89)', () => {
+  it('statement path renders he ʻahó ni', () => {
     let s = createWalkerState('statement', 53)
     s = advanceInFrame(s, { tongan: 'Naʻa' })
     s = advanceInFrame(s, { tongan: 'ku' })
@@ -292,7 +292,7 @@ describe('P1-A1 — `he ʻaho ni` render rule applies on every path (book Ch 4:8
     s = advanceInFrame(s, { tongan: 'ʻalu' })
     s = takeExtension(s, 'time_word')
     s = advanceInFrame(s, { tongan: 'ʻaho ni' })
-    expect(render(s)).toBe('Naʻa ku ʻalu he ʻaho ni')
+    expect(render(s)).toBe('Naʻa ku ʻalu he ʻahó ni')
   })
   it('a bare adverb time word is unaffected (Naʻa ku ʻalu ʻaneafi)', () => {
     let s = createWalkerState('statement', 53)
@@ -342,30 +342,30 @@ describe('P1-A2 — count predicates extend with the enclitic pē + a time word 
     expect(extIds(s)).toContain('time_word')
   })
 
-  it('count + time word builds; present ʻOku gates the time word to he ʻaho ni (ʻOku nau toko tolu he ʻaho ni)', () => {
+  it('count + time word builds; present ʻOku gates the time word to he ʻahó ni (ʻOku nau toko tolu he ʻahó ni)', () => {
     let s = count('ʻOku', 'nau', 'toko tolu')
     s = takeExtension(s, 'time_word')
     expect(getCurrentFrameWords(s).map(w => w.tongan)).toEqual(['ʻaho ni']) // ʻOku → ʻaho ni only
     s = advanceInFrame(s, { tongan: 'ʻaho ni' })
-    expect(render(s)).toBe('ʻOku nau toko tolu he ʻaho ni') // `he` added per Ch 4:89
+    expect(render(s)).toBe('ʻOku nau toko tolu he ʻahó ni') // `he` added per Ch 4:89
     // time word recorded → cannot repeat; pē is still on offer
     expect(extIds(s)).not.toContain('time_word')
     expect(extIds(s)).toContain('count_enclitic_pe')
   })
 
-  it('pē then a time word both attach, in the canonical order (ʻOku nau toko ono pē he ʻaho ni)', () => {
+  it('pē then a time word both attach, in the canonical order (ʻOku nau toko ono pē he ʻahó ni)', () => {
     let s = count('ʻOku', 'nau', 'toko ono')
     s = takeExtension(s, 'count_enclitic_pe')
     s = advanceInFrame(s, { tongan: 'pē' })
     s = takeExtension(s, 'time_word')
     s = advanceInFrame(s, { tongan: 'ʻaho ni' })
-    expect(render(s)).toBe('ʻOku nau toko ono pē he ʻaho ni')
+    expect(render(s)).toBe('ʻOku nau toko ono pē he ʻahó ni')
     // both consumed → only Finish remains (no double pē, no double time word)
     expect(extIds(s)).toEqual([])
   })
 
   // ADJUDICATION (P1-A2 verification): the reverse pick order is also reachable,
-  // `ʻOku nau toko ono he ʻaho ni pē` (time word, then pē). This is INTENTIONALLY
+  // `ʻOku nau toko ono he ʻahó ni pē` (time word, then pē). This is INTENTIONALLY
   // allowed: `pē` is a freely-attaching postposed limiter (Churchward 27.25a — it
   // "eliminates other suggestions or possibilities", with no host restriction), so
   // sentence-final `pē` reading "... only today" is grammatical, not §B nonsense.

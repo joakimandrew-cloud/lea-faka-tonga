@@ -1,5 +1,5 @@
 // Lesson 38's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-38.md at origin/main, as the site renders it (straight ' to U+02BB),
+// book/Chapter-38.md in the local course, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. Note ké before a one-syllable pronoun, and
 // telia against telia, each as the book prints it.
 // No figure in the warning section (38.3 carries its position rule, after the table in the
@@ -66,7 +66,7 @@ export const F38_2 = {
     {
       key: 'kuo',
       cases: [
-        hopeCase(0, 'ke', 'quiet', null, [face('mou', 'pronoun'), face('fiefia', 'verb'), face('ʻi homau kiʻi motú', 'place')], 'ʻOfa pē ke mou fiefia ʻi homau kiʻi motú.', 'May you all be happy on our little island.'),
+        hopeCase(0, 'ke', 'quiet', null, [face('mou', 'pronoun'), face('lata', 'verb'), face('ʻi homau kiʻi motú', 'place')], 'ʻOfa pē ke mou lata ʻi homau kiʻi motú!', 'May you all be contented in our little island!'),
         hopeCase(1, 'kuo', 'tense', 'tense', [face('nau', 'pronoun'), face('aʻu', 'verb'), face('ki ai', 'quiet')], 'ʻOfa pē kuo nau aʻu ki ai.', 'I hope they have arrived there.'),
       ],
     },
@@ -79,7 +79,7 @@ export const F38_2 = {
     },
   ],
   alt: [
-    'A wish or hope: *ke*. *ʻOfa pē ke mou fiefia ʻi homau kiʻi motú.* May you all be happy on our little island. *ʻOfa pē ke tau aʻusia ʻa e taʻu foʻoú.* May we all live until the new year.',
+    'A wish or hope: *ke*. *ʻOfa pē ke mou lata ʻi homau kiʻi motú!* May you all be contented in our little island! *ʻOfa pē ke tau aʻusia ʻa e taʻu foʻoú.* May we all live until the new year.',
     'Something that may already be true or may have happened: a tense marker instead of *ke*. *ʻOfa pē kuo nau aʻu ki ai.* I hope they have arrived there. *ʻOfa pē ʻoku ʻikai puke.* I hope he is not sick.',
   ],
 }
@@ -261,7 +261,7 @@ export const OPENING = {
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
   { to: 'Tuku ké u nofo heni.', en: 'Let me stay here.' },
-  { to: 'ʻOfa pē ke mou fiefia ʻi homau kiʻi motú.', en: 'May you all be happy on our little island.' },
+  { to: 'ʻOfa pē ke mou lata ʻi homau kiʻi motú!', en: 'May you all be contented in our little island!' },
   { to: 'Hola naʻá ke lavea.', en: 'Run away lest you get hurt.' },
 ]
 

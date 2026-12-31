@@ -91,7 +91,7 @@ export const OPENING = {
 export const RECALL = [
   { to: 'Naʻe ʻuha ʻanepō.', en: 'It rained last night.' },
   { to: 'ha loki mohe', en: 'a bedroom (a room for sleeping)' },
-  { to: 'Naʻa mau fai ʻemau lotú.', en: 'We prayed.' },
+  { to: 'Naʻa mau fai ʻemau lotú.', en: 'We prayed together.' },
   { to: 'ʻOku ngalingali ʻe ʻuha he ʻahó ni.', en: 'It looks like it will rain today.' },
 ]
 

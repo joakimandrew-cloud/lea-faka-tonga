@@ -143,6 +143,15 @@ export default function App() {
           <Route path="/questions" element={<Page><TopicArticle /></Page>} />
           <Route path="/grammar/*" element={<Page><TopicArticle /></Page>} />
           <Route path="/dictionary" element={<Page><Dictionary /></Page>} />
+          <Route path="/dictionary/taetotonu" element={<LegacyRedirect to="/dictionary/tae-totonu" />} />
+          <Route path="/dictionary/taeaonga" element={<LegacyRedirect to="/dictionary/tae-aonga" />} />
+          <Route path="/dictionary/english/fight" element={<LegacyRedirect to="/dictionary/fuhu" />} />
+          <Route path="/dictionary/english/miserable" element={<LegacyRedirect to="/dictionary/fakaofa" />} />
+          <Route path="/dictionary/english/wretched" element={<LegacyRedirect to="/dictionary/fakaofa" />} />
+          <Route path="/dictionary/english/eager" element={<LegacyRedirect to="/dictionary/loto-lahi" />} />
+          <Route path="/dictionary/english/one-says" element={<LegacyRedirect to="/dictionary/oku-pehe" />} />
+          <Route path="/dictionary/english/not-too" element={<LegacyRedirect to="/dictionary" />} />
+          <Route path="/dictionary/loko" element={<LegacyRedirect to="/dictionary" />} />
           <Route path="/dictionary/english" element={<Page><DictionaryEnglishIndex /></Page>} />
           <Route path="/dictionary/english/:slug" element={<Page><DictionaryEnglish /></Page>} />
           <Route path="/dictionary/:slug" element={<Page><DictionaryWord /></Page>} />

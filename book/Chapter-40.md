@@ -10,10 +10,10 @@ The basic pattern:
 *'i he* + spatial noun + noun (with definitive accent on the final noun)
 
 ::: {.examples}
-*'i he loto katō*. inside the basket (Lit. "at the interior basket")
+*'i he loto kató*. inside the basket (Lit. "at the interior basket")
 :::
 
-The spatial noun *loto* (inside) goes before *kato* (basket). The definitive accent falls on the last vowel: *katō*. The preposition *'i*, followed by the article *he*, signals location.
+The spatial noun *loto* (inside) goes before *kato* (basket). The definitive accent falls on the last vowel: *kató*. The preposition *'i*, followed by the article *he*, signals location.
 
 A shorter form is also common. The compound of spatial noun + noun can act as a single location word, taking *'i* with no *he*. Or *'i* can drop before *he*, as in Lesson 8:
 
@@ -137,7 +137,7 @@ Choose the right spatial noun for each blank.
 
 *Na'a mau nofo pē he funga vaká.* We stayed on deck. (Lit. "on top of the boat")
 
-*Tuku he funga katō!* Put it on top of the basket.
+*Tuku he funga kató!* Put it on top of the basket.
 :::
 
 ---
@@ -289,7 +289,7 @@ The rule: with things, the spatial noun goes directly before the noun, though *'
 
 #### Exercise 1: Translate Tongan to English
 
-1. *Na'e tuku 'a e valá 'i loto katō.*
+1. *Na'e tuku 'a e valá 'i loto kató.*
 2. *'Oku tuku 'a e tohí he funga seá.*
 3. *'Oku tu'u 'a Sēmisi he tu'a falé.*
 4. *Na'a mau nofo he ve'e halá.*
@@ -347,7 +347,7 @@ Example: *he tu'a falé* (outside the house) → *he tu'a 'o Tēvita* (behind T�
 2. *'Oku va'inga 'a e fānaú he tu'a falé.*
 3. *Tuku 'a e tohí he funga tēpilé!*
 4. *Na'a mau nofo he ve'e halá.*
-5. *'Oku 'i loto katō 'a e valá.*
+5. *'Oku 'i loto kató 'a e valá.*
 6. *'Oku nau nofo he ve'e matātahí.*
 
 #### Exercise 3

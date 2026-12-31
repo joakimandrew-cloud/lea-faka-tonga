@@ -1,5 +1,5 @@
 // Lesson 36's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-36.md at origin/main, as the site renders it (straight ' to U+02BB),
+// book/Chapter-36.md in the local course, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. Note naʻá ne, naʻá ku but naʻa nau.
 // The Sēmisi row of the book's first table is left out of 36.1: its object also changes,
 // e mā to ʻa e mā, a change the section does not teach. The contrastive ia in the Note,
@@ -277,8 +277,8 @@ export const F36_6 = {
   title: 'The order reverses, with a second *ko*',
   after: { section: 'emphatic-equational-sentences', block: b => b.type === 'table' },
   scenes: [
-    reverseScene('pita', 'Ko e tangata mālohi', 'ko e tangata mālohi', 'ʻa Pita', 'Ko Pita', 'noun',
-      'Ko e tangata mālohi ʻa Pita.', 'Pita is a strong man.', 'Ko Pita ko e tangata mālohi.', 'Pita (and no one else) is a strong man.'),
+    reverseScene('salesi', 'Ko e tangata lelei', 'ko e tangata lelei', 'ʻa Sālesi', 'Ko Sālesi', 'noun',
+      'Ko e tangata lelei ʻa Sālesi.', 'Sālesi is a good man.', 'Ko Sālesi ko e tangata lelei.', 'Sālesi (and no one else) is a good man.'),
     reverseScene('au', 'Ko e faiako', 'ko e faiako', 'au', 'Ko au', 'pronoun',
       'Ko e faiako au.', 'I am a teacher.', 'Ko au ko e faiako.', 'I (specifically) am a teacher.'),
   ],

@@ -20,7 +20,7 @@ const PROMPTS = [
   { tongan: 'Té u tangutu pē ___.',  english: "I'll just sit over there.",                               answer: 'he',  why: 'hē points wherever the speaker indicates: neither near speaker nor near listener.' },
   { tongan: 'Nofo ʻi ___!',          english: 'Point at a far chair and tell someone to sit.',            answer: 'he',   why: 'hē when the speaker is pointing at a place neither near themselves nor near the listener.' },
   { tongan: 'Tau hiva ___.',         english: "Let's sing here.",                                        answer: 'heni', why: 'heni = "here" near me.' },
-  { tongan: 'Tau nofo ʻi ___.',      english: "You're visiting a friend; say your group will stay at their place.", answer: 'hena', why: 'hena = "there" near the listener.' },
+  { tongan: 'Tau nofo ʻi ___.',      english: "Suggest that everyone, including your friend, stay there near your friend. You are speaking to them.", answer: 'hena', why: 'hena = "there" near the listener.' },
   { tongan: 'Kai ʻi ___!',           english: 'Point to a spot across the yard and tell them to eat.',     answer: 'he',   why: 'hē for a place the speaker is pointing to.' },
 ]
 

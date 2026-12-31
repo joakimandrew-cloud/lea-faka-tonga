@@ -35,6 +35,40 @@ import { translateWalkerState } from './translate.js'
 import { CATEGORIES, FINISH_NODES, validateGrammarGraph } from './grammar-graph-schema.js'
 import grammarGraph from '../data/grammar-graph.json'
 
+describe('Lesson 5 request order', () => {
+  function choose(s, word) {
+    return advanceInFrame(s, getCurrentFrameWords(s).find(w => w.tongan === word))
+  }
+
+  it('keeps stored choices and renders the particle after the prohibition marker', () => {
+    const s = ['ʻOua te', 'ke', 'kai'].reduce(choose, createWalkerState('prohibition', 5))
+    expect(renderTongan(s)).toBe('ʻOua té ke kai')
+    const request = choose(takeExtension(s, 'polite_particle'), 'muʻa')
+    const snapshot = JSON.stringify(request)
+    expect(renderTongan(request)).toBe('ʻOua muʻa té ke kai')
+    expect(getFlatSteps(request).at(-1).nodeId).toBe('polite_particle')
+    expect(JSON.stringify(request)).toBe(snapshot)
+    expect(renderTongan(s)).toBe('ʻOua té ke kai')
+  })
+
+  it('does not attach a second request particle or offer it after a time', () => {
+    const single = choose(createWalkerState('command', 52), 'Haʻu')
+    const request = choose(takeExtension(single, 'polite_particle'), 'muʻa')
+    const offered = s => getExtensionMenu(s).extensions.map(e => e.node)
+    expect(offered(request)).not.toContain('polite_particle')
+    const negative = ['ʻOua te', 'ke', 'kai'].reduce(choose, createWalkerState('prohibition', 52))
+    const time = takeExtension(negative, 'time_word')
+    expect(offered(advanceInFrame(time, getCurrentFrameWords(time)[0]))).not.toContain('polite_particle')
+  })
+
+  it('retains the documented singular and plural requests', () => {
+    const single = choose(createWalkerState('command', 5), 'Haʻu')
+    const group = ['Mou', 'ō'].reduce(choose, createWalkerState('command_plural', 5))
+    expect(renderTongan(choose(takeExtension(single, 'polite_particle'), 'muʻa'))).toBe('Haʻu muʻa')
+    expect(renderTongan(choose(takeExtension(group, 'polite_particle'), 'muʻa'))).toBe('Mou ō muʻa')
+  })
+})
+
 describe('getFreeFirstWords', () => {
   const items = getFreeFirstWords(999)
 
@@ -1620,7 +1654,7 @@ describe('2A.4 — setStepDefiniteness + definite accent integration', () => {
     // After the article refactor, the user walks article → object as two
     // steps. The definite article `e` + the bare noun `talo` should produce
     // "e talo" in the rendered sentence. Definitive-accent upgrade (e talo
-    // → e talō) remains a separate opt-in via setStepDefiniteness.
+    // → e taló) is stored in the data. The walker displays the base noun.
     let s = createWalkerState('statement', 999)
     s = advanceInFrame(s, { tongan: 'Naʻa' })
     s = advanceInFrame(s, { tongan: 'ku' })
@@ -3677,7 +3711,7 @@ describe('2C.3a — §26 numeral + personal_count', () => {
 //   - fie + uncomplimentary adjective sub-pattern (fie poto / fie lahi /
 //     fie lelei); needs a fie_uncomplimentary flag on adjective entries
 //     and a translator hook for the insulting gloss
-//   - lava + noun-subject construction (Naʻe lava ʻa Siale ʻo hiva lelei /
+//   - lava + noun-subject construction (ʻOku ʻikai ke lava ʻa Mele ʻo lea lelei /
 //     ʻE lava ʻe Pita ʻo fakatau ʻa e meʻakai) — flips to verb-first order
 //     with the subject marker (ʻa or ʻe) determined by the second verb's
 //     transitivity

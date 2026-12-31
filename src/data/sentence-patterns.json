@@ -379,7 +379,7 @@
           "english": "I want some taro."
         },
         {
-          "tongan": "Naʻá ke kai ʻa e ika?",
+          "tongan": "Naʻá ke kai ʻa e iká?",
           "english": "Did you eat the fish?"
         }
       ]
@@ -390,7 +390,7 @@
       "category": "Statements",
       "subcategory": null,
       "title": "With Time Word: When It Happened",
-      "label_en": "I ate fish last night. / She will go tomorrow.",
+      "label_en": "I ate fish last night. / Will you go tomorrow?",
       "label_to": "TM + Pronoun + Verb + (Object) + Time Word",
       "book_chapters": [
         4,
@@ -517,12 +517,12 @@
           "english": "I ate fish last night."
         },
         {
-          "tongan": "Té ke ʻalu ʻapongipongi.",
+          "tongan": "Té ke ʻalu ʻapongipongi?",
           "english": "Will you go tomorrow?"
         },
         {
-          "tongan": "ʻOku ou kai mā ʻaho ni.",
-          "english": "I eat bread today."
+          "tongan": "Naʻa mau kai talo ʻanenai.",
+          "english": "We (not including you) ate taro a short time ago."
         }
       ]
     },
@@ -646,7 +646,7 @@
           "english": "I am at home."
         },
         {
-          "tongan": "Naʻá ke ʻi kolo.",
+          "tongan": "Naʻá ke ʻi kolo?",
           "english": "Were you in town?"
         },
         {
@@ -957,7 +957,8 @@
           "required": false,
           "locked": false,
           "position": 1,
-          "options_source": "postposed_pronouns_singular_command"
+          "options_source": "postposed_pronouns_singular_command",
+          "condition": { "type": "other_slot_empty", "slot": "polite_particle" }
         },
         {
           "id": "polite_particle",
@@ -966,13 +967,14 @@
           "required": false,
           "locked": false,
           "position": 2,
-          "options_source": "polite_particles"
+          "options_source": "polite_particles",
+          "condition": { "type": "other_slot_empty", "slot": "postposed_pronoun" }
         }
       ],
       "pronoun_dependencies": null,
       "assembly_rules": {
         "sentence_type": "command",
-        "notes": "No tense marker, no pronoun. Bare verb = command to one person. muʻa (please) is optional postposed polite particle."
+        "notes": "A bare verb can command one person. Practise the short polite request or the emphatic pronoun separately."
       },
       "examples": [
         {
@@ -1790,8 +1792,8 @@
           "english": "Are you a doctor?"
         },
         {
-          "tongan": "Ko e taʻahine mālohi ia.",
-          "english": "She is a strong girl."
+          "tongan": "Ko e faiako poto ia.",
+          "english": "He is an intelligent teacher."
         }
       ]
     },
@@ -2950,8 +2952,8 @@
           "english": "He has already gone."
         },
         {
-          "tongan": "ʻOku ou lolotonga lau ha tohi.",
-          "english": "I am currently reading a book."
+          "tongan": "Té u toki ngāue.",
+          "english": "I will work presently."
         }
       ]
     },
@@ -3067,7 +3069,7 @@
       "subcategory": null,
       "title": "Comparison: Tonga is smaller than Fiji",
       "label_en": "Tēvita is stronger than Sēmisi. / The truck is faster than the bicycle.",
-      "label_to": "TM + Adj + ange + ʻa + Subject + ʻi + NP",
+      "label_to": "TM + Adj + ange + ʻa + Subject + ʻi/ʻia + NP",
       "book_chapters": [
         27
       ],
@@ -3152,11 +3154,11 @@
       "pronoun_dependencies": null,
       "assembly_rules": {
         "sentence_type": "comparative",
-        "notes": "Tongan word order: TM + Adj + ange + ʻa + Subject + ʻi + ComparisonNP. Subject slot includes ʻa before proper nouns and ʻa e before common nouns (focus marker is locked but proper noun subjects in comparison_subjects omit the article). ʻi becomes ʻia before proper nouns in some dialects; both ʻi and ʻia are accepted. Before common nouns: ʻi he + noun. Superlative variant: replace ange with taha, drop ʻi phrase. Comparison modifiers kiʻi (a little), fuʻu (much), toe (still) go before the adjective."
+        "notes": "Tongan word order: TM + Adj + ange + ʻa + Subject + ʻi/ʻia + ComparisonNP. Subject slot includes ʻa before proper nouns and ʻa e before common nouns (focus marker is locked but proper noun subjects in comparison_subjects omit the article). Use ʻia before personal names. Before common nouns: ʻi he + noun. Superlative variant: replace ange with taha, drop ʻi phrase. Comparison modifiers kiʻi (a little), fuʻu (much), toe (still) go before the adjective."
       },
       "examples": [
         {
-          "tongan": "ʻOku mālohi ange ʻa Tēvita ʻi Sēmisi.",
+          "tongan": "ʻOku mālohi ange ʻa Tēvita ʻia Sēmisi.",
           "english": "Tēvita is stronger than Sēmisi."
         },
         {
@@ -3164,7 +3166,7 @@
           "english": "The truck is faster than the bicycle."
         },
         {
-          "tongan": "ʻOku lelei ange ʻa Sione ʻi Mele.",
+          "tongan": "ʻOku lelei ange ʻa Sione ʻia Mele.",
           "english": "Sione is better than Mele."
         }
       ]
@@ -3175,7 +3177,7 @@
       "category": "Advanced Patterns",
       "subcategory": null,
       "title": "Directional Particles: Come here",
-      "label_en": "She is coming. / I will tell you. / They went down to the sea.",
+      "label_en": "We came. / I will tell you. / They went down to the sea.",
       "label_to": "TM + Pronoun + Verb + Directional (+ Prep + Place)",
       "book_chapters": [
         28
@@ -3297,12 +3299,12 @@
       },
       "assembly_rules": {
         "sentence_type": "statement",
-        "notes": "Directional particle immediately follows the verb, before any objects or prepositional phrases. mai (toward speaker, 1st person), atu (away from speaker / toward listener, 2nd person), ange (toward third party, 3rd person), hake (upward / to completion), hifo (downward / to quietness), holo (around / in various directions). Note: ange also serves as comparative marker in s36: context disambiguates. haʻu does not combine with directional particles (motion toward the speaker is already built into the verb); other motion verbs pair freely with the directionals. Commands without TM/pronoun also work: Haʻu! ʻAlu atu!"
+        "notes": "Directional particle immediately follows the verb, before any objects or prepositional phrases. mai (toward speaker, 1st person), atu (away from speaker / toward listener, 2nd person), ange (toward third party, 3rd person), hake (upward / to completion), hifo (downward / to quietness), holo (around / in various directions). Note: ange also serves as comparative marker in s36: context disambiguates. haʻu does not combine with directional particles (motion toward the speaker is already built into the verb); choose a verb that takes the intended directional. Do not add a second mai to ō mai. Commands without TM/pronoun also work: Haʻu! ʻAlu atu!"
       },
       "examples": [
         {
-          "tongan": "ʻOku ou ʻalu mai.",
-          "english": "I am coming."
+          "tongan": "Naʻa mau ō mai.",
+          "english": "We came."
         },
         {
           "tongan": "Té u tala atu.",

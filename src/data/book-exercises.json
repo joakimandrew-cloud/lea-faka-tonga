@@ -1370,10 +1370,10 @@
       "items": [
         {
           "id": "ch5-ex5-1",
-          "prompt": "*Mou kai mā mu'a!*",
-          "answer": "Please eat bread! (the \"you\" refers to three or more people)",
+          "prompt": "*Mou kai mā!*",
+          "answer": "Eat bread! (to a group of three or more)",
           "accept": [
-            "Please eat bread!"
+            "Eat bread!"
           ]
         },
         {
@@ -2219,8 +2219,8 @@
         },
         {
           "id": "ch8-ex1-5",
-          "prompt": "*Na'á ku kai ___ talo.* (I ate the taro.)",
-          "answer": "*'a e*. I ate the taro. (definite: the focus marker *'a* appears before the article)",
+          "prompt": "*Na'á ku kai ___ taló.* (I ate the taro.)",
+          "answer": "*'a e*. I ate the taro. (definite: the focus marker *'a* appears before the article and the accent marks the known amount)",
           "accept": [
             "*'a e*. I ate the taro.",
             "*'a e*"
@@ -2443,15 +2443,15 @@
         {
           "id": "ch8-ex5-2",
           "prompt": "",
-          "answer": "(a) *'Oku ou fiema'u 'a e talo.* No preposition before the article, so use *'a e*.",
+          "answer": "(a) *'Oku ou fiema'u 'a e taló.* No preposition before the article, so use *'a e*.",
           "options": [
-            "*'Oku ou fiema'u 'a e talo.*",
-            "*'Oku ou fiema'u he talo.*"
+            "*'Oku ou fiema'u 'a e taló.*",
+            "*'Oku ou fiema'u he taló.*"
           ],
-          "correct": "*'Oku ou fiema'u 'a e talo.*",
+          "correct": "*'Oku ou fiema'u 'a e taló.*",
           "accept": [
-            "*'Oku ou fiema'u 'a e talo.* No preposition before the article, so use *'a e*.",
-            "*'Oku ou fiema'u 'a e talo.*"
+            "*'Oku ou fiema'u 'a e taló.* No preposition before the article, so use *'a e*.",
+            "*'Oku ou fiema'u 'a e taló.*"
           ]
         },
         {
@@ -2621,8 +2621,8 @@
         },
         {
           "id": "ch9-ex3-7",
-          "prompt": "*'Okú ne ngāue mālohi.*",
-          "answer": "*'Oku 'ikai té ne ngāue mālohi.*"
+          "prompt": "*'Okú ne 'ita.*",
+          "answer": "*'Oku 'ikai té ne 'ita.*"
         }
       ]
     },
@@ -2750,14 +2750,14 @@
     {
       "id": "ch9-ex6",
       "number": 6,
-      "title": "Translate into Tongan using *loko* or *teitei*",
+      "title": "Translate into Tongan. Use *teitei* for the two emphatic negatives",
       "type": "translate_to_tongan",
       "instructions": "",
       "items": [
         {
           "id": "ch9-ex6-1",
-          "prompt": "The work is not too good. (*loko*)",
-          "answer": "*'Oku 'ikai ke loko lelei 'a e ngāué.*"
+          "prompt": "I am not happy.",
+          "answer": "*'Oku 'ikai té u fiefia.*"
         },
         {
           "id": "ch9-ex6-2",
@@ -2766,8 +2766,8 @@
         },
         {
           "id": "ch9-ex6-3",
-          "prompt": "It is not too cold. (*loko*)",
-          "answer": "*'Oku 'ikai ke loko momoko.*"
+          "prompt": "It is not raining.",
+          "answer": "*'Oku 'ikai ke 'uha.*"
         },
         {
           "id": "ch9-ex6-4",
@@ -2802,7 +2802,7 @@
         },
         {
           "id": "ch10-ex1-4",
-          "prompt": "*Té ke nofo mo Seini?*",
+          "prompt": "*Té mo nofo mo Seini?*",
           "answer": "Will you stay with Seini?"
         },
         {
@@ -3719,7 +3719,7 @@
         },
         {
           "id": "ch13-ex4-3",
-          "prompt": "*Ko hai té ne tauhi 'a e fānau?*",
+          "prompt": "*Ko hai té ne tauhi 'a e fānaú?*",
           "answer": "Who will take care of the children?"
         },
         {
@@ -3870,7 +3870,7 @@
         {
           "id": "ch14-ex3-1",
           "prompt": "What is your name?",
-          "answer": "*Ko hai ho hingoā?*"
+          "answer": "*Ko hai ho hingoá?*"
         },
         {
           "id": "ch14-ex3-2",
@@ -4276,8 +4276,8 @@
         },
         {
           "id": "ch16-ex2-3",
-          "prompt": "Lātu is a happy boy.",
-          "answer": "*Ko e tamasi'i fiefia 'a Lātu.*"
+          "prompt": "Tupou is a nice boy.",
+          "answer": "*Ko e tamasi'i anga lelei 'a Tupou.*"
         },
         {
           "id": "ch16-ex2-4",
@@ -4326,8 +4326,8 @@
         },
         {
           "id": "ch16-ex3-2",
-          "prompt": "*Ko e tangata mālohi 'a Peau.*",
-          "answer": "*Ko Peau ko e tangata mālohi.*"
+          "prompt": "*Ko e tangata lelei 'a Sālesi.*",
+          "answer": "*Ko Sālesi ko e tangata lelei.*"
         },
         {
           "id": "ch16-ex3-3",
@@ -4336,8 +4336,8 @@
         },
         {
           "id": "ch16-ex3-4",
-          "prompt": "*Ko e fale motu'a 'a e falé ni.*",
-          "answer": "*Ko e falé ni ko e fale motu'a.*"
+          "prompt": "*Ko e fale lelei 'a e falé ni.*",
+          "answer": "*Ko e falé ni ko e fale lelei.*"
         }
       ]
     },
@@ -4781,7 +4781,7 @@
         {
           "id": "ch17-ex6-3",
           "prompt": "*Ko ho'o haka?*",
-          "answer": "Are you dancing?"
+          "answer": "Are you doing the hand movements?"
         },
         {
           "id": "ch17-ex6-4",
@@ -5277,32 +5277,25 @@
         {
           "id": "ch19-ex7-1",
           "prompt": "*Na'á ku fai 'a e ngāué.* (I did the work.) → I did the work myself.",
-          "answer": "*Na'á ku fai 'a e ngāué 'e au* (or *Na'á ku fai 'e au 'a e ngāué*). I did the work myself.",
+          "answer": "*Na'á ku fai 'e au 'a e ngāué.* I did the work myself.",
           "accept": [
-            "*Na'á ku fai 'a e ngāué 'e au* . I did the work myself.",
-            "*Na'á ku fai 'a e ngāué 'e au*",
-            "*Na'á ku fai 'e au 'a e ngāué*"
+            "*Na'á ku fai 'e au 'a e ngāué.*"
           ]
         },
         {
           "id": "ch19-ex7-2",
           "prompt": "*Na'á ke lau 'a e tohí.* (You read the book.) → You read the book yourself.",
-          "answer": "*Na'á ke lau 'a e tohí 'e koe* (or *Na'á ke lau 'e koe 'a e tohí*). You read the book yourself.",
+          "answer": "*Na'á ke lau 'e koe 'a e tohí.* You read the book yourself.",
           "accept": [
-            "*Na'á ke lau 'a e tohí 'e koe* . You read the book yourself.",
-            "*Na'á ke lau 'a e tohí 'e koe*",
-            "*Na'á ke lau 'e koe 'a e tohí*"
+            "*Na'á ke lau 'e koe 'a e tohí.*"
           ]
         },
         {
           "id": "ch19-ex7-3",
           "prompt": "*Na'á ne tunu 'a e iká.* (He grilled the fish.) → He grilled the fish himself.",
-          "answer": "*Na'á ne tunu 'a e iká 'e ia.* (or with *'e ia* before *'a e iká*) He grilled the fish himself.",
+          "answer": "*Na'á ne tunu 'e ia 'a e iká.* He grilled the fish himself.",
           "accept": [
-            "*Na'á ne tunu 'a e iká 'e ia.*  He grilled the fish himself.",
-            "*Na'á ne tunu 'a e iká 'e ia.* He grilled the fish himself.",
-            "*Na'á ne tunu 'a e iká 'e ia.*",
-            "with *'e ia* before *'a e iká*"
+            "*Na'á ne tunu 'e ia 'a e iká.*"
           ]
         }
       ]
@@ -5484,7 +5477,7 @@
         {
           "id": "ch20-ex6-1",
           "prompt": "I ate the fish at seven.",
-          "answer": "*Na'á ku kai 'a e iká he fitū.*"
+          "answer": "*Na'á ku kai 'a e iká he fitú.*"
         },
         {
           "id": "ch20-ex6-2",
@@ -5832,8 +5825,8 @@
         },
         {
           "id": "ch22-ex1-4",
-          "prompt": "*'Oku ou lolotonga lau ha tohi.*",
-          "answer": "I am currently reading a book."
+          "prompt": "*'Oku ou lolotonga ako 'a e lea faka-Tongá.*",
+          "answer": "I am currently learning Tongan."
         },
         {
           "id": "ch22-ex1-5",
@@ -6036,7 +6029,7 @@
       "number": 6,
       "title": "Transform using *tu'o*",
       "type": "transform",
-      "instructions": "Rewrite each sentence to include the number of times given in parentheses. Example: *Kuó u 'alu ki Vava'u.* (3) → *Kuó u 'alu tu'o tolu ki Vava'u.*",
+      "instructions": "Write each sentence in Tongan with the count shown. For number 2, put the count straight after the tense marker. Example: *Kuó u 'alu ki Vava'u.* (3) → *Kuó u 'alu tu'o tolu ki Vava'u.*",
       "items": [
         {
           "id": "ch22-ex6-1",
@@ -6045,8 +6038,8 @@
         },
         {
           "id": "ch22-ex6-2",
-          "prompt": "*Kuó ne ha'u ki Tonga.* (many times)",
-          "answer": "*Kuó ne ha'u tu'o lahi ki Tonga.*"
+          "prompt": "He came here many times. (Begin with *Kuo tu'o lahi* and use *'ene*.)",
+          "answer": "*Kuo tu'o lahi 'ene ha'u heni.*"
         },
         {
           "id": "ch22-ex6-3",
@@ -6996,8 +6989,8 @@
         },
         {
           "id": "ch26-ex1-7",
-          "prompt": "*'Oua té ke 'alu, he 'oku 'uha.*",
-          "answer": "Do not go, because it is raining."
+          "prompt": "*'Oua té ke 'alu!*",
+          "answer": "Do not go!"
         },
         {
           "id": "ch26-ex1-8",
@@ -7739,8 +7732,8 @@
         },
         {
           "id": "ch28-ex2-5",
-          "prompt": "We (three or more, not including you) went up and worked.",
-          "answer": "*Na'a mau ō hake 'o ngāue.*"
+          "prompt": "The Hifofua sailed up to Niua.",
+          "answer": "*Na'e folau hake 'a e Hifofua ki Niua.*"
         },
         {
           "id": "ch28-ex2-6",
@@ -7768,7 +7761,7 @@
       "items": [
         {
           "id": "ch28-ex3-1",
-          "prompt": "*'Alu ______!* (Go away!)",
+          "prompt": "*'Alu ______!* (Go over there, away from me, to check on the boat.)",
           "answer": "*atu*",
           "options": [
             "*atu*",
@@ -7891,16 +7884,13 @@
         },
         {
           "id": "ch28-ex5-2",
-          "prompt": "*Kuó ne hela he lele holó.*",
-          "answer": "He is tired from running around."
+          "prompt": "*Kuo hela 'a Tēvita he lele holó.*",
+          "answer": "David is tired from running around."
         },
         {
           "id": "ch28-ex5-3",
-          "prompt": "*Na'á ku 'omai 'a e tohí mei he falé.*",
-          "answer": "I brought the book from the house. (toward me)",
-          "accept": [
-            "I brought the book from the house."
-          ]
+          "prompt": "*'Omi 'a e ngaahi tohí mei hoku lokí.*",
+          "answer": "Bring the books from my room."
         },
         {
           "id": "ch28-ex5-4",
@@ -7917,8 +7907,11 @@
         },
         {
           "id": "ch28-ex5-6",
-          "prompt": "*Na'a mau 'ā hake he pongipongí.*",
-          "answer": "We woke up in the morning."
+          "prompt": "*Na'a mau 'ā hake, kuo puli 'a Sione ia.*",
+          "answer": "We woke up and John was gone. (had disappeared)",
+          "accept": [
+            "We woke up and John was gone."
+          ]
         }
       ]
     }
@@ -8315,8 +8308,8 @@
         },
         {
           "id": "ch30-ex3-4",
-          "prompt": "*'Eku hela'ia.* / *Té u 'alu pē.* (*neongo ... ka*)",
-          "answer": "*Neongo 'eku hela'ia, ka té u 'alu pē.*"
+          "prompt": "*'Eku hela'iá.* / *Té u 'alu pē.* (*neongo ... ka*)",
+          "answer": "*Neongo 'eku hela'iá, ka té u 'alu pē.*"
         },
         {
           "id": "ch30-ex3-5",
@@ -8349,7 +8342,7 @@
         },
         {
           "id": "ch30-ex4-4",
-          "prompt": "_____ *'eku hela'ia, ka té u tokoni atu pē.*",
+          "prompt": "_____ *'eku hela'iá, ka té u tokoni atu pē.*",
           "answer": "*Neongo*"
         },
         {
@@ -8711,8 +8704,8 @@
         },
         {
           "id": "ch32-ex3-2",
-          "prompt": "I pray daily.",
-          "answer": "*'Oku ou lotu faka'aho.*"
+          "prompt": "The boy prayed daily.",
+          "answer": "*Na'e lotu faka'aho 'a e tamasi'í.*"
         },
         {
           "id": "ch32-ex3-3",
@@ -8755,7 +8748,7 @@
         },
         {
           "id": "ch32-ex4-3",
-          "prompt": "*'Oku ou lotu ___.* (daily)",
+          "prompt": "*Na'e lotu ___ 'a e tamasi'í.* (daily)",
           "answer": "*faka'aho*"
         },
         {
@@ -8815,7 +8808,7 @@
       "items": [
         {
           "id": "ch33-ex1-1",
-          "prompt": "*Fufulu 'aki 'a e katō e vai māfaná.*",
+          "prompt": "*Fufulu 'aki 'a e kató e vai māfaná.*",
           "answer": "Wash the basket with warm water."
         },
         {
@@ -8843,8 +8836,8 @@
         },
         {
           "id": "ch33-ex1-5",
-          "prompt": "*Na'á ku tāpuni'i 'a e katō.*",
-          "answer": "I closed the basket (completely).",
+          "prompt": "*Na'á ku tāpuni'i 'a e kató.*",
+          "answer": "I closed the basket (with emphasis).",
           "accept": [
             "I closed the basket ."
           ]
@@ -8870,7 +8863,7 @@
         },
         {
           "id": "ch33-ex2-2",
-          "prompt": "She divided the fish completely. (use *vahe'i*)",
+          "prompt": "She divided up the fish. (use *vahe'i*)",
           "answer": "*Na'á ne vahe'i 'a e iká.*"
         },
         {
@@ -8896,7 +8889,7 @@
         {
           "id": "ch33-ex2-6",
           "prompt": "They (three or more) closed the basket. (use *tāpuni*)",
-          "answer": "*Na'a nau tāpuni 'a e katō.*"
+          "answer": "*Na'a nau tāpuni 'a e kató.*"
         }
       ]
     },
@@ -8914,8 +8907,8 @@
         },
         {
           "id": "ch33-ex3-2",
-          "prompt": "*'Okú ne pule ki he kolō.*",
-          "answer": "*'Okú ne pule'i 'a e kolō.*"
+          "prompt": "*'Okú ne pule ki he koló.*",
+          "answer": "*'Okú ne pule'i 'a e koló.*"
         },
         {
           "id": "ch33-ex3-3",
@@ -8957,7 +8950,7 @@
         },
         {
           "id": "ch33-ex4-4",
-          "prompt": "*Na'á ne puke 'a e helé 'o ne tā ___ 'a e iká.* (He grabbed the knife and struck the fish with it.)",
+          "prompt": "*Na'á ne to'o 'a e maea 'o ne ha'i ___ hoku ongo nimá.* (He took a rope and bound my two hands with it.)",
           "answer": "*'aki* (pronominal adverb)",
           "accept": [
             "*'aki*"
@@ -8965,7 +8958,7 @@
         },
         {
           "id": "ch33-ex4-5",
-          "prompt": "*Na'á ku tāpuni ___ 'a e katō.* (I closed the basket completely.)",
+          "prompt": "*Na'á ku tāpuni ___ 'a e kató.* (I closed the basket with emphasis on the action.)",
           "answer": "*'i* (→ *tāpuni'i*)",
           "accept": [
             "*'i*"
@@ -9011,7 +9004,7 @@
         {
           "id": "ch33-ex5-6",
           "prompt": "*Na'á ku tāpuni'i 'a e falé.*",
-          "answer": "I closed the house (completely).",
+          "answer": "I closed the house (with emphasis).",
           "accept": [
             "I closed the house ."
           ]
@@ -9059,7 +9052,7 @@
         },
         {
           "id": "ch34-ex1-7",
-          "prompt": "*'Oku pehē 'e he faiakō 'e lele 'a e fānaú.*",
+          "prompt": "*'Oku pehē 'e he faiakó 'e lele 'a e fānaú.*",
           "answer": "The teacher thinks the children will run."
         },
         {
@@ -10055,7 +10048,7 @@
         },
         {
           "id": "ch38-ex1-8",
-          "prompt": "*'Ai ho valá telia 'a e kakaí.*",
+          "prompt": "*'Ai ha'o valá telia 'a e kakaí.*",
           "answer": "Put on your clothes out of respect for the people."
         }
       ]
@@ -10290,7 +10283,7 @@
         },
         {
           "id": "ch38-ex4-5",
-          "prompt": "*Mohe mu'a na'á ke hela 'apongipongi.*",
+          "prompt": "*Hola na'á ke lavea!*",
           "answer": "Warning (*na'a* is followed by the pronoun *ke*, not a tense marker or *ko*)",
           "accept": [
             "Warning"
@@ -10453,14 +10446,14 @@
       "number": 8,
       "title": "Mixed Adverb Review",
       "type": "mcq",
-      "instructions": "Each sentence below contains a blank. Choose the correct adverb from the box. Each adverb is used once. **Word bank:** *loko*, *teitei*, *toutou*, *ai pē*, *meimei*, *mātu'aki*, *lahi pē*, *nai*, *'apē*, *koā*",
+      "instructions": "Each sentence below contains a blank. Choose the correct adverb from the box. Each adverb is used once. **Word bank:** *kei*, *teitei*, *toutou*, *ai pē*, *meimei*, *mātu'aki*, *lahi pē*, *nai*, *'apē*, *koā*",
       "items": [
         {
           "id": "ch38-ex8-1",
           "prompt": "*'Oku _____ tangi 'a e pēpē.* (the baby cries repeatedly)",
           "answer": "*toutou*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10478,7 +10471,7 @@
           "prompt": "*Na'á ku _____ tō 'i he halá.* (I almost fell on the road)",
           "answer": "*meimei*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10496,7 +10489,7 @@
           "prompt": "*'Oku ha'u _____ 'a 'Isileli ki heni.* (Isileli comes here as always)",
           "answer": "*ai pē*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10511,10 +10504,10 @@
         },
         {
           "id": "ch38-ex8-4",
-          "prompt": "*'Oku 'ikai ke _____ sai 'a e ngāué.* (the work is not quite good)",
-          "answer": "*loko*",
+          "prompt": "*'Oku _____ fai ai pē 'a e ngāué.* (the work is still being done as usual)",
+          "answer": "*kei*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10525,14 +10518,14 @@
             "*'apē*",
             "*koā*"
           ],
-          "correct": "*loko*"
+          "correct": "*kei*"
         },
         {
           "id": "ch38-ex8-5",
           "prompt": "*'Oku 'i fē _____ 'a ho'o tohí?* (I wonder where your book is)",
           "answer": "*nai*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10550,7 +10543,7 @@
           "prompt": "*'E 'ikai té u _____ 'alu ki ai.* (I will not go there at all)",
           "answer": "*teitei*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10568,7 +10561,7 @@
           "prompt": "*'Oku _____ mālohi 'a e falé ni.* (this house is extremely strong)",
           "answer": "*mātu'aki*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10586,7 +10579,7 @@
           "prompt": "*'Oku 'i heni hono 'apí, ka 'oku _____ 'ene nofó ki Vava'u.* (his home is here, but he lives mostly at Vava'u)",
           "answer": "*lahi pē*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10604,7 +10597,7 @@
           "prompt": "*Té ke 'alu _____ pe 'ikai?* (are you going or not: I need an answer)",
           "answer": "*koā*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10622,7 +10615,7 @@
           "prompt": "*'E lava _____ 'o fai 'a e ngāué 'apongipongi?* (can the work perhaps be done tomorrow)",
           "answer": "*'apē*",
           "options": [
-            "*loko*",
+            "*kei*",
             "*teitei*",
             "*toutou*",
             "*ai pē*",
@@ -10725,8 +10718,8 @@
         },
         {
           "id": "ch39-ex2-6",
-          "prompt": "Do it like that.",
-          "answer": "*Fai pehē.*"
+          "prompt": "It is fitting for you to do it that way.",
+          "answer": "*'Oku ngali mo koe ke ke fai pehē.*"
         },
         {
           "id": "ch39-ex2-7",
@@ -10815,7 +10808,7 @@
         },
         {
           "id": "ch39-ex4-3",
-          "prompt": "*Fai _____.* (Do it like that.)",
+          "prompt": "*'Oku ngali mo koe ke ke fai _____.* (It is fitting for you to do it that way.)",
           "answer": "*pehē*",
           "options": [
             "*ni*",
@@ -10924,7 +10917,7 @@
       "items": [
         {
           "id": "ch40-ex1-1",
-          "prompt": "*Na'e tuku 'a e valá 'i loto katō.*",
+          "prompt": "*Na'e tuku 'a e valá 'i loto kató.*",
           "answer": "The clothes were put inside the basket."
         },
         {
@@ -10984,7 +10977,7 @@
         {
           "id": "ch40-ex2-5",
           "prompt": "The clothes are inside the basket.",
-          "answer": "*'Oku 'i loto katō 'a e valá.*"
+          "answer": "*'Oku 'i loto kató 'a e valá.*"
         },
         {
           "id": "ch40-ex2-6",
@@ -11327,7 +11320,7 @@
         },
         {
           "id": "ch41-ex3-4",
-          "prompt": "We prayed. Use fai with our praying as its object; use the first-person exclusive plural.",
+          "prompt": "We prayed together. Use fai with our praying as its object; use the first-person exclusive plural.",
           "answer": "*Na'a mau fai 'emau lotú.*"
         },
         {
@@ -12999,8 +12992,8 @@
         },
         {
           "id": "ch48-ex3-2",
-          "prompt": "America is a populated land.",
-          "answer": "*Ko e fonua kakai'ia 'a 'Amelika.*"
+          "prompt": "America is a land where there are many people.",
+          "answer": "*Ko e fonua kakai'ia mo'oni ko 'Amelika.*"
         },
         {
           "id": "ch48-ex3-3",
@@ -13275,8 +13268,8 @@
       "items": [
         {
           "id": "ch49-ex4-1",
-          "prompt": "*Na'á ke mahiki 'a e puha ko iá?*",
-          "answer": "Potential: Were you able to lift that box?"
+          "prompt": "*Kuó na māvae.*",
+          "answer": "Resultative: They two have parted."
         },
         {
           "id": "ch49-ex4-2",
@@ -13285,7 +13278,7 @@
         },
         {
           "id": "ch49-ex4-3",
-          "prompt": "*Na'e movete 'a e katō.*",
+          "prompt": "*Na'e movete 'a e kató.*",
           "answer": "Resultative: The basket came to pieces."
         },
         {
@@ -13976,7 +13969,7 @@
         },
         {
           "id": "ch51-ex3-2",
-          "prompt": "*___ 'alu mu'a 'o sio?*",
+          "prompt": "*___ 'alu mu'a?*",
           "answer": "*Kau* (first person singular, sentence-initial)",
           "accept": [
             "*Kau*"
@@ -14018,7 +14011,7 @@
         },
         {
           "id": "ch51-ex3-5",
-          "prompt": "*'Oku totonu ke te tauhi ___ ngāué.* (One should take care of one's work.)",
+          "prompt": "*'Oku mahu'inga 'a ___ ngāué.* (One's work is important.)",
           "answer": "*'ete* ('e-class: work is something one controls/acts upon)",
           "accept": [
             "*'ete*",

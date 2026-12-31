@@ -163,10 +163,6 @@ Translate each Tongan sentence to English.
 
 ### *Ngali* (to seem, to look like)
 
-::: {.examples}
-*'Oku ngali faingata'a 'a e ngāué.* The work looks difficult.
-:::
-
 The word *ngali* *(to seem, to look like)* appears before an adjective or stative to express how something appears, rather than how it actually is. The pattern is: TM + *ngali* + adjective (+ subject). Like *ngalingali* below, *ngali* can also be followed by a full clause.
 
 ::: {.examples}
@@ -214,6 +210,8 @@ As a preposed modifier (placed directly before a verb or adjective), it works wi
 ::: {.examples}
 *'Oku ngalingali 'uha he 'ahó ni.* It looks like rain today.
 
+*Na'e ngalingali faingata'a 'a e ngāué.* The work appeared to be very difficult.
+
 *Na'e ngalingali faingata'a 'a e halá.* The road appeared to be difficult.
 :::
 
@@ -242,7 +240,7 @@ The difference between *ngali* and *ngalingali* is one of certainty. *Ngali* is 
 | *tunu* | verb | to roast, to grill (from Lesson 19) |
 | *ta'o* | verb | to bake |
 | *ta'ofi* | verb | to hinder, to stop |
-| *fuhu* | noun/verb | a fight; to box |
+| *fuhu* | noun/verb | a fistfight, to box |
 
 ---
 
@@ -273,7 +271,7 @@ State whether the word in parentheses functions as a noun, verb, adjective, or a
 1. It rained last night.
 2. A bedroom.
 3. A stone fence.
-4. We prayed. Use fai with our praying as its object; use the first-person exclusive plural.
+4. We prayed together. Use fai with our praying as its object; use the first-person exclusive plural.
 5. He sleeps during the day.
 6. A sunny day.
 

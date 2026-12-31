@@ -154,10 +154,10 @@ Here *hola* *(run away)* and *mole* *(be lost)* are verbs that follow *ne'ine'i*
 
 | Tongan | Type | English |
 |--------|------|---------|
-| *ta'e'aonga* | adjective | useless (from *'aonga*, useful) |
+| *ta'e 'aonga* | adjective | useless (from *'aonga*, useful) |
 | *ta'efakalao* | adjective | illegal (from *fakalao*, legal) |
 | *ta'e fiemālie* | adjective | uncomfortable, dissatisfied |
-| *ta'etotonu* | adjective | unjust, wrong |
+| *ta'e totonu* | adjective | unjust, wrong |
 | *kaiha'asi* | verb | steal (as in "steal the money"); compare *kaiha'a*, to steal |
 
 ---

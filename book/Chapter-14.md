@@ -189,12 +189,12 @@ Write the appropriate Tongan response or formula for each situation.
 To ask someone's name:
 
 ::: {.examples}
-*Ko hai ho hingoā?* What is your name? (Lit. "Who is your name?")
+*Ko hai ho hingoá?* What is your name? (Lit. "Who is your name?")
 :::
 
 You already know *ko hai* (who) from the previous lesson. The word *hingoa* means "name."
 
-> **Preview:** The word *ho* before *hingoa* is a possessive pronoun meaning "your." Possessive pronouns are formally taught in Lesson 17: Possessives. Treat *Ko hai ho hingoā?* as a set phrase.
+> **Preview:** The word *ho* before *hingoa* is a possessive pronoun meaning "your." Possessive pronouns are formally taught in Lesson 17: Possessives. Treat *Ko hai ho hingoá?* as a set phrase.
 
 The answer uses the *ko* identification pattern:
 
@@ -226,7 +226,7 @@ The answer follows the same pattern:
 
 | Question | Answer |
 |---|---|
-| *Ko hai ho hingoā?*<br><span class="translation">What is your name?</span> | *Ko Sione au.*<br><span class="translation">I am Sione.</span> |
+| *Ko hai ho hingoá?*<br><span class="translation">What is your name?</span> | *Ko Sione au.*<br><span class="translation">I am Sione.</span> |
 | *Ko ho ta'u fiha eni?*<br><span class="translation">How old are you?</span> | *Ko hoku ta'u uofulu eni.*<br><span class="translation">I am twenty.</span> |
 
 ---
@@ -244,7 +244,7 @@ A typical greeting exchange combines several formulas:
 
 *Sai pē!* Just fine.
 
-*Ko hai ho hingoā?* What is your name?
+*Ko hai ho hingoá?* What is your name?
 
 *Ko Mele au.* I am Mele.
 
@@ -360,7 +360,7 @@ d. *Ko hoku ta'u uofulu eni.*
 
 #### Exercise 3
 
-1. *Ko hai ho hingoā?*
+1. *Ko hai ho hingoá?*
 2. *Ko Tēvita au.*
 3. *'E Sione, ha'u ki heni!*
 4. *'E Mele, 'alu ā!*

@@ -27,9 +27,9 @@
       "drift": "hard"
     },
     "book/Chapter-08.md": {
-      "sha256": "c920f25870cca0054e53bf1b6fcfbbfd05fff14c9774444d47d6c929eb41101d",
-      "harvest_sha256": "4cef8fe948833f4326d54a1108f9932e379c80584f3cfc3b7d84a2047b955047",
-      "bytes": 11049,
+      "sha256": "145fe8338152a285e07158d36a48c197a4bab74b3c6ebdf909d787de0eb7c57e",
+      "harvest_sha256": "46a7c85fc7ffca9bc07aac3bf1ec8f0086d5e3d7157bd8c997ddd9b1adfea4a1",
+      "bytes": 11146,
       "lines": 270,
       "drift": "hard"
     },
@@ -55,17 +55,17 @@
       "drift": "hard"
     },
     "book/Chapter-22.md": {
-      "sha256": "461172cc156eee10f37d49763388dd1e8caa10e513ea8cdac08cb8fb5e5c6a67",
+      "sha256": "7485f35fa943d897f3503a31d3592571e8830be23c4dedf4886f615262351a63",
       "harvest_sha256": "85ecf7ed269de5c41cd5fa7ef3239458ab5d610d832b926245ffe7f6792d5aa5",
-      "bytes": 17286,
+      "bytes": 17455,
       "lines": 486,
       "drift": "hard"
     },
     "DECISIONS.md": {
-      "sha256": "a96b181a08eeca6860cfac93d950e108df204a7c1e72c557884fcff772e46cea",
+      "sha256": "c8f1fa01f03ef60fe510f3310e4fdd90ea74ea80e4438eda4e7c4f73c806479e",
       "harvest_sha256": "40c54f40a08c5bf5606f1d5cdf5ab2915a356c4d84f00ecde6b7e323c8b9a8b6",
-      "bytes": 465333,
-      "lines": 2007,
+      "bytes": 477118,
+      "lines": 2092,
       "drift": "hard"
     },
     "audits/Accent-Convention-Audit-Findings.md": {
@@ -90,16 +90,16 @@
       "drift": "warn"
     },
     "lea-faka-tonga-app/src/data/book-vocabulary.json": {
-      "sha256": "53d3e932796cfd75468398d43c38b858d3793c92e62d444ff40706d505f3e188",
+      "sha256": "96b9527cfafeaeb8b931d3dd7c253c917cecf15bb4057b2bc108244e14fc784b",
       "harvest_sha256": null,
       "bytes": 160187,
       "lines": 7791,
       "drift": "warn"
     },
     "lea-faka-tonga-app/src/data/grammar-graph.json": {
-      "sha256": "c6558ca90889920233d77781207a1efa5c818408a392894fc7211cacdbbe0ffc",
+      "sha256": "4668c13a646250c2e224138c2c77b004ed1678d4d3e2047d38b3abc164e98f68",
       "harvest_sha256": null,
-      "bytes": 259771,
+      "bytes": 259769,
       "lines": 2437,
       "drift": "warn"
     }
@@ -116,10 +116,10 @@
     "known_limitation": "Because step 2 folds the macron, a fabricated token differing from a real word ONLY by a macron (e.g. *mama* vs *māmā*) would pass this guard. That is a deliberate trade: false rejections of correct output are the more likely and more damaging failure, and the definitive accent is applied productively so it cannot be checked literally."
   },
   "counts": {
-    "total": 2080,
+    "total": 2079,
     "by_source": {
       "eald": 1805,
-      "book-vocabulary": 583,
+      "book-vocabulary": 582,
       "grammar-graph": 302,
       "particles-and-paradigm": 70,
       "possessive-class-master": 206,
@@ -1767,9 +1767,7 @@
     "taʻemalava",
     "taʻesiokita",
     "taʻetotongi",
-    "taʻetotonu",
     "taʻeʻamanekina",
-    "taʻeʻaonga",
     "taʻo",
     "taʻofi",
     "taʻomi",
@@ -2078,6 +2076,7 @@
     "ʻao",
     "ʻaofi",
     "ʻaokosi",
+    "ʻaonga",
     "ʻaositelelia",
     "ʻaoʻaofia",
     "ʻape",
@@ -2217,5 +2216,5 @@
     "ʻuto",
     "ʻuʻulu"
   ],
-  "content_sha256": "d2b21ff9b27f252b8841bbcda582b622eb2a26c33b9a857d69e1884ca2734e9c"
+  "content_sha256": "58ae2f5381aa87c86dab50b7e2d6c0755d71cc94da3a4b79f3f3f4bcd1e6369f"
 }

@@ -91,7 +91,7 @@ Added to a verb that is already transitive, a first-type suffix (*-'i*) tends to
 
 *'iloa*. to be well known (durational, often used without an agent)
 
-*'Oku 'iloa 'a Sēmisí.* Sēmisi is well known. (Lit. "Is known Sēmisi")
+*'Oku 'iloa 'a Sēmisi.* Sēmisi is well known. (Lit. "Is known Sēmisi")
 :::
 
 The durational character is apparently fundamental. When a verb takes the *-a* suffix, the action may be presented as something with duration, not a single sharp event. This naturally leads to impersonal use (no agent stated), because a state or process often matters more than who caused it.
@@ -157,9 +157,9 @@ Attached to a noun, *-'ia* means "having," "characterized by," or "abounding in"
 
 *kakai'ia*. populated (from *kakai*, people)
 
-*Ko e fonua kakai'ia 'a 'Amelika* *(America)*. America is a populated land.
+*Ko e fonua kakai'ia mo'oni ko 'Amelika.* America is a land where there are many people.
 
-*'Oku kumā'ia 'a e ngouē.* The garden is infested with rats. (Lit. "Is rat-abounding the garden")
+*'Oku kumā'ia 'a e ngoué.* The garden is infested with rats. (Lit. "Is rat-abounding the garden")
 :::
 
 | Noun | + *-'ia* | Meaning |
@@ -326,7 +326,7 @@ Add the suffix shown to the base word and give the meaning.
 #### Exercise 3: Translate into Tongan
 
 1. The road is very dusty.
-2. America is a populated land.
+2. America is a land where there are many people.
 3. I am pleased with it.
 4. She used the basket.
 5. The knife-blade is strong.
@@ -375,7 +375,7 @@ Choose from: *-'ia*, *-'aki*, *-a*, *-ngata'a*, *-ngofua*
 #### Exercise 3
 
 1. *'Oku fu'u efua 'aupito 'a e halá.* (or *'Oku efua 'aupito 'a e halá.*)
-2. *Ko e fonua kakai'ia 'a 'Amelika.*
+2. *Ko e fonua kakai'ia mo'oni ko 'Amelika.*
 3. *'Oku ou lelei'ia ai.* (or *'Oku ou sai'ia ai.*)
 4. *Na'e ngāue'aki 'e ia 'a e kató.* (or *Na'á ne ngāue'aki 'a e kató.*)
 5. *'Oku mālohi 'a e mata'i helé.*

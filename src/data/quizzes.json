@@ -2271,13 +2271,13 @@
         "options": [
           {
             "label": "A",
-            "text": "*'Oku ou fiema'u 'a e talo.*",
+            "text": "*'Oku ou fiema'u 'a e taló.*",
             "correct": true,
-            "explanation": "A definite noun acted on by the verb takes the focus marker *'a* plus the article *e*, giving *'a e talo* (\"the taro\"). This is the standard definite-object pattern."
+            "explanation": "A definite noun acted on by the verb takes the focus marker *'a* plus the article *e*, giving *'a e taló* (\"the taro\"). The accent marks the particular amount both people know."
           },
           {
             "label": "B",
-            "text": "*'Oku ou fiema'u he talo.*",
+            "text": "*'Oku ou fiema'u he taló.*",
             "correct": false,
             "explanation": "The form *he* is used right after *'i* (even a dropped *'i*), *ki*, or *mei*. After a verb with no preposition, the article is *e*, with the focus marker *'a* placed before it."
           },
@@ -2633,31 +2633,31 @@
       },
       {
         "id": "q7",
-        "prompt": "What does *loko* do in *'Oku 'ikai ke loko lelei 'a e iká*?",
+        "prompt": "What does *teitei* add in *Na'e 'ikai té u teitei kai*?",
         "options": [
           {
             "label": "A",
-            "text": "It softens the negation to mean \"not too\" or \"not particularly.\"",
+            "text": "It makes the negative stronger.",
             "correct": true,
-            "explanation": "With *loko*, the sentence means \"The fish is not too good,\" a milder verdict than flat \"not good.\""
+            "explanation": "The speaker says “I absolutely did not eat.” The word *teitei* adds emphasis."
           },
           {
             "label": "B",
-            "text": "It intensifies the negation to mean \"absolutely not.\"",
+            "text": "It tells us who ate.",
             "correct": false,
-            "explanation": "The intensifying word is *teitei*, not *loko*. *Loko* moves the sentence in the opposite direction."
+            "explanation": "The pronoun *u* tells us who the speaker is talking about."
           },
           {
             "label": "C",
             "text": "It turns the sentence into a question.",
             "correct": false,
-            "explanation": "Questions in Tongan are marked by intonation or by question words, not by *loko*."
+            "explanation": "The speaker is making a statement."
           },
           {
             "label": "D",
             "text": "It changes the tense from present to past.",
             "correct": false,
-            "explanation": "Tense is controlled by the marker at the start of the sentence, here *'oku* (present). *Loko* has no tense role."
+            "explanation": "The tense marker *na'e* already places the action in the past."
           }
         ]
       },
@@ -3467,7 +3467,7 @@
             "label": "A",
             "text": "Where is that?",
             "correct": false,
-            "explanation": "\"Where is that\" would use *ko fē ē* or *'oku 'i fē*. The word *hā* is not a location word."
+            "explanation": "A location question can use *'oku 'i fē*. The word *hā* asks what."
           },
           {
             "label": "B",
@@ -3867,7 +3867,7 @@
           },
           {
             "label": "B",
-            "text": "*Ko hai té ne tauhi 'a e fānau?*",
+            "text": "*Ko hai té ne tauhi 'a e fānaú?*",
             "correct": false,
             "explanation": "This is a correct transitive question, but it means \"Who will take care of the children?\" It does not translate the sentence in the prompt."
           },
@@ -4233,19 +4233,19 @@
           },
           {
             "label": "B",
-            "text": "*Ko hai ho hingoā?*",
+            "text": "*Ko hai ho hingoá?*",
             "correct": true,
             "explanation": "The set phrase uses *ko hai* (\"who\") plus the possessive *ho* (\"your\") and *hingoa* (\"name\"), literally \"Who is your name?\"."
           },
           {
             "label": "C",
-            "text": "*Ko e hā ho hingoā?*",
+            "text": "*Ko e hā ho hingoá?*",
             "correct": false,
             "explanation": "The question word *ko e hā* asks the name of a thing. For a person's name, Tongan uses *ko hai* (\"who\")."
           },
           {
             "label": "D",
-            "text": "*Ko fē ho hingoā?*",
+            "text": "*Ko fē ho hingoá?*",
             "correct": false,
             "explanation": "The form *ko fē* asks the name of a place. For a person's name, Tongan uses *ko hai*."
           }
@@ -4655,11 +4655,11 @@
       },
       {
         "id": "q3",
-        "prompt": "What does *Ko Peau ko e tangata mālohi.* emphasise, compared with *Ko e tangata mālohi 'a Peau.*?",
+        "prompt": "What does *Ko Sālesi ko e tangata lelei.* emphasise, compared with *Ko e tangata lelei 'a Sālesi.*?",
         "options": [
           {
             "label": "A",
-            "text": "It puts the spotlight on the subject, Peau, and no one else.",
+            "text": "It puts the spotlight on the subject, Sālesi, and no one else.",
             "correct": true,
             "explanation": "Subject-first order with *Ko* + subject + *ko e* + predicate stresses *who* the person is, in contrast with the normal predicate-first emphasis."
           },
@@ -4671,7 +4671,7 @@
           },
           {
             "label": "C",
-            "text": "It emphasises the adjective *mālohi*, signalling degree.",
+            "text": "It emphasises the adjective *lelei*, signalling degree.",
             "correct": false,
             "explanation": "Degree modifiers like *'aupito* (\"very\") handle intensity. Word order alone does not alter the adjective's strength."
           },
@@ -4715,31 +4715,31 @@
       },
       {
         "id": "q5",
-        "prompt": "Which sentence correctly translates \"Lātu is a happy boy\"?",
+        "prompt": "Which sentence correctly translates \"Tupou is a nice boy\"?",
         "options": [
           {
             "label": "A",
-            "text": "*Ko e tamasi'i fiefia au.*",
+            "text": "*Ko e tamasi'i poto au.*",
             "correct": false,
-            "explanation": "The postposed pronoun *au* means \"I,\" not \"Lātu.\" The sentence would translate as \"I am a happy boy.\""
+            "explanation": "The pronoun *au* means \"I.\" The speaker is saying \"I am a clever boy.\""
           },
           {
             "label": "B",
-            "text": "*Ko Lātu tamasi'i fiefia.*",
+            "text": "*'Oku anga lelei 'a Tupou.*",
             "correct": false,
-            "explanation": "Without *ko e* introducing the predicate, the construction is incomplete. Equational sentences need the identification marker before the predicate noun."
+            "explanation": "This says \"Tupou is nice.\" The question asks for the full description \"a nice boy.\""
           },
           {
             "label": "C",
-            "text": "*Ko e tamasi'i 'a Lātu fiefia.*",
+            "text": "*Ko e tamasi'i anga lelei 'a Tuialo?*",
             "correct": false,
-            "explanation": "The adjective *fiefia* modifies the predicate noun *tamasi'i* and stays inside that phrase. Placing it after the subject separates it from what it describes."
+            "explanation": "This asks whether Tuialo is a good-natured boy. The name after *'a* tells you who the question is about."
           },
           {
             "label": "D",
-            "text": "*Ko e tamasi'i fiefia 'a Lātu.*",
+            "text": "*Ko e tamasi'i anga lelei 'a Tupou.*",
             "correct": true,
-            "explanation": "The pattern is *ko e* + predicate noun phrase + *'a* + proper-noun subject, yielding *Ko e tamasi'i fiefia 'a Lātu*."
+            "explanation": "The description *tamasi'i anga lelei* stays together after *ko e*. The focus marker *'a* introduces the name Tupou."
           }
         ]
       },
@@ -4845,9 +4845,9 @@
           },
           {
             "label": "B",
-            "text": "*ia*, as in *Ko e ta'ahine mālohi ia.*",
+            "text": "*ia*, as in *Ko e faiako poto ia.*",
             "correct": true,
-            "explanation": "Equational sentences take postposed pronouns. For the third-person singular, that form is *ia*, yielding sentences like *Ko e ta'ahine mālohi ia* (\"She is a strong girl\")."
+            "explanation": "Equational sentences take postposed pronouns. For the third-person singular, that form is *ia*, yielding sentences like *Ko e faiako poto ia* (\"He is an intelligent teacher\")."
           },
           {
             "label": "C",
@@ -4865,29 +4865,29 @@
       },
       {
         "id": "q10",
-        "prompt": "Translate into Tongan: \"This house is an old house.\" Use the subject-first pattern.",
+        "prompt": "Translate into Tongan: \"This house is a good house.\" Use the subject-first pattern.",
         "options": [
           {
             "label": "A",
-            "text": "*Ko e fale motu'a 'a e falé ni.*",
+            "text": "*Ko e fale lelei 'a e falé ni.*",
             "correct": false,
             "explanation": "This is the normal predicate-first pattern, not the subject-first emphasis version requested."
           },
           {
             "label": "B",
-            "text": "*Ko e falé ni fale motu'a.*",
+            "text": "*Ko e falé ni fale lelei.*",
             "correct": false,
             "explanation": "The predicate in the subject-first pattern must be introduced by *ko e*, not left bare. Dropping it breaks the construction."
           },
           {
             "label": "C",
-            "text": "*Ko falé ni ko e fale motu'a.*",
+            "text": "*Ko falé ni ko e fale lelei.*",
             "correct": false,
             "explanation": "The definite common-noun subject keeps its article *e*. Dropping *e* would leave *falé ni* without the required article-plus-accent marking."
           },
           {
             "label": "D",
-            "text": "*Ko e falé ni ko e fale motu'a.*",
+            "text": "*Ko e falé ni ko e fale lelei.*",
             "correct": true,
             "explanation": "Subject-first order places the subject first with *Ko e falé ni* and introduces the predicate with a second *ko e*, giving the full pattern."
           }
@@ -5913,19 +5913,19 @@
         "options": [
           {
             "label": "A",
-            "text": "*Tau kamata he fitū.*",
+            "text": "*Tau kamata he fitú.*",
             "correct": true,
-            "explanation": "For \"at\" a specific hour, Tongan uses *he* (from *'i he* with *'i* dropped), and the hour carries the definitive accent: *he fitū*."
+            "explanation": "For \"at\" a specific hour, Tongan uses *he* (from *'i he* with *'i* dropped), and the hour carries the definitive accent: *he fitú*."
           },
           {
             "label": "B",
             "text": "*Tau kamata 'e fitu.*",
             "correct": false,
-            "explanation": "The numeric particle *'e* attaches a number to a noun for counting. For the hour \"at seven,\" Tongan uses *he fitū* or *'i he fitū*."
+            "explanation": "The numeric particle *'e* attaches a number to a noun for counting. For the hour \"at seven,\" Tongan uses *he fitú* or *'i he fitú*."
           },
           {
             "label": "C",
-            "text": "*Tau kamata ki he fitū.*",
+            "text": "*Tau kamata ki he fitú.*",
             "correct": false,
             "explanation": "The preposition *ki* means \"to,\" indicating direction or goal. Time-at uses *he*, not *ki he*."
           },
@@ -6063,25 +6063,25 @@
         "options": [
           {
             "label": "A",
-            "text": "*'Oku toko fiha 'a e sotē?* *'Oku pa'anga 'e taha.*",
+            "text": "*'Oku toko fiha 'a e soté?* *'Oku pa'anga 'e taha.*",
             "correct": false,
             "explanation": "The counter *toko* is for people. Asking a price uses *fiha* directly after the tense marker, with no *toko*."
           },
           {
             "label": "B",
-            "text": "*'Oku fiha 'a e sotē?* *'Oku pa'anga 'e taha.*",
+            "text": "*'Oku fiha 'a e soté?* *'Oku pa'anga 'e taha.*",
             "correct": true,
             "explanation": "Price questions place *fiha* right after *'Oku*, and the answer is a full *'Oku* sentence with the *noun + 'e + number* pattern: *'Oku pa'anga 'e taha* (\"(It's) one dollar\")."
           },
           {
             "label": "C",
-            "text": "*Ko e fiha 'a e sotē?* *Taha pa'anga.*",
+            "text": "*Ko e fiha 'a e soté?* *Taha pa'anga.*",
             "correct": false,
             "explanation": "Price questions start with *'Oku fiha*, not *Ko e fiha*. The latter pattern is used for time (\"what time is it?\")."
           },
           {
             "label": "D",
-            "text": "*'Oku fiha 'a e sotē?* *Taha 'e pa'anga.*",
+            "text": "*'Oku fiha 'a e soté?* *Taha 'e pa'anga.*",
             "correct": false,
             "explanation": "The numeric particle *'e* sits between the noun and the number, not the other way around. The form *taha 'e pa'anga* inverts the pattern."
           }
@@ -6185,31 +6185,31 @@
       },
       {
         "id": "q3",
-        "prompt": "What does *Na'e lava 'a Siale 'o hiva lelei.* mean?",
+        "prompt": "What does *'Oku 'ikai ke lava 'a Mele 'o lea lelei.* mean?",
         "options": [
           {
             "label": "A",
-            "text": "Siale sings well.",
+            "text": "Mele speaks well.",
             "correct": false,
-            "explanation": "The tense marker here is *Na'e* (past), not *'Oku* (present). The sentence is in the past."
+            "explanation": "The words *'ikai ke lava* tell you that Mele cannot do the action."
           },
           {
             "label": "B",
-            "text": "Siale wants to sing well.",
+            "text": "Mele does not want to speak well.",
             "correct": false,
-            "explanation": "The auxiliary for \"want to\" is *fie*, not *lava*. Here *lava 'o* signals ability, not desire."
+            "explanation": "The auxiliary *lava* expresses ability. The word for wanting to do something is *fie*."
           },
           {
             "label": "C",
-            "text": "Siale was able to sing well.",
+            "text": "Mele cannot speak well.",
             "correct": true,
-            "explanation": "The past marker *Na'e* plus *lava 'a Siale 'o hiva* expresses past ability: \"was able to sing,\" with *lelei* modifying the verb as \"well.\""
+            "explanation": "The negative *'ikai ke lava* means \"cannot.\" The name *Mele* follows *lava*, and *'o* introduces the action *lea lelei* (\"speak well\")."
           },
           {
             "label": "D",
-            "text": "Siale did not sing well.",
+            "text": "Mele could not speak well.",
             "correct": false,
-            "explanation": "Negation would require *'ikai*, which is absent here. The sentence is affirmative."
+            "explanation": "The present marker *'oku* gives \"cannot.\" A past negative would begin with *na'e*."
           }
         ]
       },
@@ -6521,31 +6521,31 @@
       },
       {
         "id": "q4",
-        "prompt": "Which Tongan sentence correctly translates \"I am currently reading a book\"?",
+        "prompt": "Which word completes *'Oku ou \\_\\_\\_ ako 'a e lea faka-Tongá* to mean \"I am currently learning Tongan\"?",
         "options": [
           {
             "label": "A",
-            "text": "*Kuó u 'osi lau ha tohi.*",
+            "text": "*'osi*",
             "correct": false,
-            "explanation": "The aspect marker *'osi*, here after *kuo*, means \"already,\" giving \"I have already read a book,\" not \"currently reading.\""
+            "explanation": "The word *'osi* marks completion. The learning in this sentence is still in progress."
           },
           {
             "label": "B",
-            "text": "*'Oku ou toe lau ha tohi.*",
+            "text": "*toe*",
             "correct": false,
-            "explanation": "The aspect marker *toe* means \"again / more,\" giving \"I am reading a book again,\" which changes the meaning."
+            "explanation": "The word *toe* would signal \"again\" or \"more.\" Here the point is what the speaker is doing now."
           },
           {
             "label": "C",
-            "text": "*'Oku ou kei lau ha tohi.*",
+            "text": "*kei*",
             "correct": false,
-            "explanation": "The aspect marker *kei* means \"still,\" which presupposes the reading was already underway. \"Currently\" uses *lolotonga*."
+            "explanation": "The word *kei* means \"still.\" It stresses that something begun earlier continues. The question asks for the word meaning \"currently.\""
           },
           {
             "label": "D",
-            "text": "*'Oku ou lolotonga lau ha tohi.*",
+            "text": "*lolotonga*",
             "correct": true,
-            "explanation": "For an action in progress at the time of speaking, Tongan can use *lolotonga* before the verb, giving *'Oku ou lolotonga lau ha tohi*."
+            "explanation": "The word *lolotonga* goes before the verb *ako* to mark an action in progress, as in *'Oku ou lolotonga ako 'a e lea faka-Tongá*."
           }
         ]
       },
@@ -6993,9 +6993,9 @@
           },
           {
             "label": "C",
-            "text": "The first says it is right to refrain, using the polite, less abrupt *'oua na'a*; the second negates *totonu* directly (\"it is not right that...\").",
+            "text": "The first says it is right to refrain. The second negates *totonu* directly.",
             "correct": true,
-            "explanation": "Embedding *'oua na'a* inside the *ke* clause says it is right to refrain, while *'ikai* negates *totonu* itself: it is not right. (Churchward 9.14 calls *'oua na'a* less abrupt than *'oua te*, and usually preferred in polite speech.)"
+            "explanation": "The first embeds *'oua na'a* inside the *ke* clause. In the second, *'ikai* negates *totonu* itself."
           },
           {
             "label": "D",
@@ -7187,7 +7187,7 @@
             "label": "D",
             "text": "They do not know where I work.",
             "correct": false,
-            "explanation": "The pronouns are reversed. *té u 'ilo* is \"I know\" and *'oku nau ngāue* is \"they work,\" not the other way round."
+            "explanation": "In this sentence *u* refers to “I” and *nau* to “they”. This answer reverses them."
           }
         ]
       },
@@ -7685,7 +7685,7 @@
       },
       {
         "id": "q2",
-        "prompt": "Which word introduces a reason in the sentence *'Oua té ke 'alu, ___ 'oku 'uha*?",
+        "prompt": "Which word introduces a reason in the sentence *'Oku ou 'alu ki 'api, ___ 'oku ou hela'ia*?",
         "options": [
           {
             "label": "A",
@@ -7703,7 +7703,7 @@
             "label": "C",
             "text": "*he*",
             "correct": true,
-            "explanation": "The conjunction *he* introduces a reason, giving \"Do not go, because it is raining.\""
+            "explanation": "The conjunction *he* introduces a reason, giving \"I am going home, because I am tired.\""
           },
           {
             "label": "D",
@@ -7895,31 +7895,31 @@
       },
       {
         "id": "q9",
-        "prompt": "Which sentence correctly translates \"Do not sing, because he is sleeping\"?",
+        "prompt": "In *'Okú ke tōmui, he kuo 'osi kamata.* (You are late, for it has already begun), which word introduces the reason?",
         "options": [
           {
             "label": "A",
-            "text": "*'Oua té ke hiva, ke 'okú ne mohe.*",
+            "text": "*ke*",
             "correct": false,
-            "explanation": "The word *ke* introduces purpose, not reason. \"Because\" here is *he*."
+            "explanation": "In the first clause *ke* refers to the person who is late."
           },
           {
             "label": "B",
-            "text": "*'Oua té ke hiva, he 'okú ne mohe.*",
+            "text": "*he*",
             "correct": true,
-            "explanation": "The negative command *'oua té ke hiva* pairs with the reason clause *he 'okú ne mohe*, giving \"Do not sing, because he is sleeping.\""
+            "explanation": "The second clause gives the reason. It begins with *he*."
           },
           {
             "label": "C",
-            "text": "*'Oua té ke hiva, ka 'okú ne mohe.*",
+            "text": "*ka*",
             "correct": false,
-            "explanation": "The word *ka* means \"but,\" not \"because.\" The sentence would read \"Do not sing, but he is sleeping\", a contrast, not a reason."
+            "explanation": "Here the speaker gives a reason. The word *ka* would introduce a contrast."
           },
           {
             "label": "D",
-            "text": "*'Oua té ke hiva, pea 'okú ne mohe.*",
+            "text": "*pea*",
             "correct": false,
-            "explanation": "The conjunction *pea* means \"and then,\" sequencing rather than giving a cause. The reason marker is *he*."
+            "explanation": "The word *pea* can link successive events. The speaker explains why the listener is late."
           }
         ]
       },
@@ -8171,31 +8171,31 @@
       },
       {
         "id": "q8",
-        "prompt": "What does *'Oku 'ange'ange 'a e momoko 'i hení he momoko 'i Ha'amoá* mean?",
+        "prompt": "What does *'Oku 'ange'ange 'a e vela 'a Hawaií he vela 'a Ha'amoá* mean?",
         "options": [
           {
             "label": "A",
-            "text": "The cold here is the same as the cold in Samoa.",
+            "text": "Hawaii and Samoa are equally hot.",
             "correct": false,
             "explanation": "Sameness would use *tatau*, not *'ange'ange*. The verb *'ange'ange* expresses that one thing is surpassed by another."
           },
           {
             "label": "B",
-            "text": "The cold here surpasses the cold in Samoa.",
+            "text": "Hawaii is hotter than Samoa.",
             "correct": false,
             "explanation": "This reverses the logic. With *'ange'ange*, the thing named first is the one being surpassed, not the one doing the surpassing."
           },
           {
             "label": "C",
-            "text": "The cold here is surpassed by the cold in Samoa, so Samoa is colder.",
+            "text": "The heat of Hawaii is surpassed by that of Samoa, so Samoa is hotter.",
             "correct": true,
-            "explanation": "The verb *'ange'ange* means \"to be surpassed by,\" and the *he*-phrase names the surpasser, so \"the cold here is beaten by the cold in Samoa.\""
+            "explanation": "The heat of Hawaii comes first. The *he*-phrase names the heat that surpasses it, the heat of Samoa."
           },
           {
             "label": "D",
-            "text": "Samoa and here are equally cold.",
+            "text": "Both places are becoming hotter.",
             "correct": false,
-            "explanation": "Equivalence would use *tatau*. *'Ange'ange* specifically sets up an inequality."
+            "explanation": "The comparison tells us which place is hotter. It says nothing about a change over time."
           }
         ]
       },
@@ -8547,9 +8547,9 @@
           },
           {
             "label": "B",
-            "text": "They soften the request, making it very polite.",
+            "text": "They soften the request.",
             "correct": true,
-            "explanation": "The words *ange* (deference) and *mu'a* (please) stack after *hanga* to make the request very polite."
+            "explanation": "Both words can follow *hanga* to make the request less abrupt."
           },
           {
             "label": "C",
@@ -8909,13 +8909,13 @@
       },
       {
         "id": "q2",
-        "prompt": "Which sentence gives the usual way to say \"I'll cook if you return,\" with the result clause first?",
+        "prompt": "Which sentence gives the usual way to say \"I'll prepare food in an earth oven if you return,\" with the result clause first?",
         "options": [
           {
             "label": "A",
             "text": "*Kapau té u fei'umu, té ke foki.*",
             "correct": false,
-            "explanation": "This reverses the clauses: it would mean \"If I cook, you return.\" The *kapau* clause is the condition, not the result."
+            "explanation": "This reverses the clauses: it would mean \"If I prepare food in an earth oven, you return.\" The *kapau* clause is the condition, not the result."
           },
           {
             "label": "B",
@@ -9119,7 +9119,7 @@
       },
       {
         "id": "q9",
-        "prompt": "Which conjunction correctly fills the blank? *\\_\\_\\_ 'eku hela'ia, ka té u ngāue pē.*",
+        "prompt": "Which conjunction correctly fills the blank? *\\_\\_\\_ 'eku hela'iá, ka té u ngāue pē.*",
         "options": [
           {
             "label": "A",
@@ -9149,7 +9149,7 @@
       },
       {
         "id": "q10",
-        "prompt": "What does *faifai* contribute in the sentence *Pea faifai pea hoko 'a e me'á*?",
+        "prompt": "What does *faifai* contribute in the sentence *Pea faifaí, pea hoko 'a e me'á*?",
         "options": [
           {
             "label": "A",
@@ -9173,7 +9173,7 @@
             "label": "D",
             "text": "It signals gradual progression, \"by and by, as time went on.\"",
             "correct": true,
-            "explanation": "The frame *pea faifai pea* + verb creates a narrative sense of an event eventually unfolding after some passage of time."
+            "explanation": "The standalone frame *pea faifaí, pea* + verb creates a narrative sense of an event eventually unfolding after some passage of time."
           }
         ]
       }
@@ -9425,7 +9425,7 @@
       },
       {
         "id": "q9",
-        "prompt": "Why does the sentence *'Oku 'i ai ha fo'i lea* mean \"a single word\" rather than \"a word, a statement, or a language\"?",
+        "prompt": "Why does the phrase *ha fo'i lea* pick out a single word when *ha lea* can have a wider meaning?",
         "options": [
           {
             "label": "A",
@@ -9435,9 +9435,9 @@
           },
           {
             "label": "B",
-            "text": "Because *'i ai* forces the narrow reading on any noun.",
+            "text": "Because *lea* always refers to one item after an article.",
             "correct": false,
-            "explanation": "The existential frame does not itself narrow meaning, plenty of nouns after *'i ai* keep their general sense. The narrowing comes from *fo'i*."
+            "explanation": "The article alone leaves several meanings possible. Look at the classifier."
           },
           {
             "label": "C",
@@ -9701,31 +9701,31 @@
       },
       {
         "id": "q8",
-        "prompt": "Which Tongan sentence correctly says \"He dances in a kingly manner\"?",
+        "prompt": "In *'Oku tau'olunga mālie 'a Fifita.* (Fifita dances superbly), where does *mālie* go? Which form means “in a kingly manner”?",
         "options": [
           {
             "label": "A",
-            "text": "*'Okú ne haka 'a e tu'i.*",
+            "text": "Before the verb, *tu'i*",
             "correct": false,
-            "explanation": "Here *'a e tu'i* only names \"the king\"; it does not say \"in a kingly manner.\" The manner reading requires the *faka-* form."
+            "explanation": "Look at the order in the example. The noun *tu'i* names a king."
           },
           {
             "label": "B",
-            "text": "*'Okú ne haka tu'i.*",
+            "text": "After the verb, *tu'i*",
             "correct": false,
-            "explanation": "Bare *tu'i* after *haka* would suggest \"dances a king\" (however that is read), not \"in a kingly manner.\" The prefix is needed."
+            "explanation": "The position is right. The noun names a king. The manner form needs the prefix."
           },
           {
             "label": "C",
-            "text": "*'Okú ne fakatu'i 'a e haká.*",
+            "text": "Before the verb, *fakatu'i*",
             "correct": false,
-            "explanation": "This reads as the causative: \"He royalizes the dance\" or similar. Here *fakatu'i* is needed as an adverb of manner after the verb, not as a transitive verb with an object."
+            "explanation": "The form is right. In this example *mālie* follows *tau'olunga*."
           },
           {
             "label": "D",
-            "text": "*'Okú ne haka fakatu'i.*",
+            "text": "After the verb, *fakatu'i*",
             "correct": true,
-            "explanation": "The manner adverb *fakatu'i* (\"in a kingly manner\") follows the verb *haka* (to dance), on the pattern of *'Okú ne haka fakatangata* in the lesson."
+            "explanation": "Shumway accepts this order and prefers a version that describes the dancing as superb. Here *mālie* follows the verb. The prefix *faka-* gives *fakatu'i* the sense “in a kingly manner”."
           }
         ]
       },
@@ -9857,31 +9857,31 @@
       },
       {
         "id": "q3",
-        "prompt": "Translate into English: *Na'á ne puke 'a e helé 'o ne tā 'aki 'a e iká.*",
+        "prompt": "Translate into English: *Na'á ne to'o 'a e maea 'o ne ha'i 'aki hoku ongo nimá.*",
         "options": [
           {
             "label": "A",
-            "text": "He grabbed the knife and the fish.",
+            "text": "He took a rope and my two hands.",
             "correct": false,
-            "explanation": "\"And the fish\" would connect two objects with *mo*, not with *'aki*. The *'aki* here refers back to the knife as the instrument."
+            "explanation": "The second clause has its own verb, *ha'i* (“bind”). It tells us what he did with the rope."
           },
           {
             "label": "B",
-            "text": "He struck the knife with the fish.",
+            "text": "He tied the rope with my two hands.",
             "correct": false,
-            "explanation": "This reverses the roles. The knife is the instrument (the \"with it\" referent), and the fish is what gets struck."
+            "explanation": "This reverses the roles. The rope is the instrument. The hands are what he bound."
           },
           {
             "label": "C",
-            "text": "He grabbed the knife and struck the fish with it.",
+            "text": "He took a rope and bound my two hands with it.",
             "correct": true,
-            "explanation": "In the second clause, bare *'aki* refers back to the already-mentioned knife as the instrument, functioning as a pronominal adverb \"with it.\""
+            "explanation": "In the second clause, *'aki* refers back to the rope and means “with it.”"
           },
           {
             "label": "D",
-            "text": "He grabbed the knife to strike the fish.",
+            "text": "He took a rope to bind my two hands.",
             "correct": false,
-            "explanation": "A purpose reading (\"in order to strike\") would need *ke* or a comparable purpose frame, not the referential *'aki*. The *'aki* here is \"with it,\" not \"in order to.\""
+            "explanation": "The second clause says he bound the hands. A purpose clause with *ke* would tell us what he intended to do."
           }
         ]
       },
@@ -9921,13 +9921,13 @@
         "options": [
           {
             "label": "A",
-            "text": "*Fufulu 'aki ho falá e vai māfaná.*",
+            "text": "*Fō 'aki ho 'ū kofú ha vai māfana mo ha koa.*",
             "correct": false,
-            "explanation": "Nothing is wrong with this one: *'aki* sits immediately after the verb, before the object *ho falá*, and the instrument *vai māfaná* comes last."
+            "explanation": "Here *'aki* follows the verb. The object *ho 'ū kofú* comes next, followed by the water and soap."
           },
           {
             "label": "B",
-            "text": "*Na'á ku 'alu 'aki Sione ki he kolō.*",
+            "text": "*Na'á ku 'alu 'aki Sione ki he koló.*",
             "correct": true,
             "explanation": "This is the error. Accompaniment (\"with Sione\") requires *mo*, not *'aki*. *'Aki* names an instrument, a material or an extent, not a companion."
           },
@@ -9939,7 +9939,7 @@
           },
           {
             "label": "D",
-            "text": "*Fufulu ho falá 'aki e vai māfaná.*",
+            "text": "*Fō ho 'ū kofú 'aki ha vai māfana mo ha koa.*",
             "correct": false,
             "explanation": "Nothing is wrong with this one: the alternative word order, with *'aki* after the object, is equally acceptable."
           }
@@ -10007,7 +10007,7 @@
       },
       {
         "id": "q8",
-        "prompt": "What does the *-'i* suffix contribute in *Na'á ku tāpuni'i 'a e katō*, given that *tāpuni* is already transitive?",
+        "prompt": "What does the *-'i* suffix contribute in *Na'á ku tāpuni'i 'a e kató*, given that *tāpuni* is already transitive?",
         "options": [
           {
             "label": "A",
@@ -10023,9 +10023,9 @@
           },
           {
             "label": "C",
-            "text": "It emphasizes that the action is carried through to completion.",
+            "text": "It adds emphasis to the action of closing.",
             "correct": true,
-            "explanation": "With *tāpuni*, the basket is closed; with *tāpuni'i*, the closing is carried through to completion. This executive use of *-'i* stresses follow-through, not transitivity."
+            "explanation": "Both forms can describe closing a container. Here *tāpuni'i* adds emphasis. The ending alone does not tell you how tightly the basket was closed."
           },
           {
             "label": "D",
@@ -10133,31 +10133,31 @@
       },
       {
         "id": "q2",
-        "prompt": "Which Tongan sentence correctly translates \"I hear that Tēvita is a strong man\"?",
+        "prompt": "In *'Oku ou fanongo ko e kakai sino mālohi 'a e kakai Tonga.* (“I hear that Tongans are physically strong”), which word, if any, links *fanongo* to the reported clause beginning with *ko*?",
         "options": [
           {
             "label": "A",
-            "text": "*'Oku ou fanongo that ko e tangata mālohi 'a Tēvita.*",
+            "text": "*that*",
             "correct": false,
             "explanation": "Tongan does not borrow the English word \"that.\" The two clauses simply sit side by side with no connective."
           },
           {
             "label": "B",
-            "text": "*'Oku ou fanongo ke ko e tangata mālohi 'a Tēvita.*",
+            "text": "*ke*",
             "correct": false,
             "explanation": "The word *ke* introduces what should or may happen, not a reported fact. It does not function as \"that\" after *fanongo*."
           },
           {
             "label": "C",
-            "text": "*'Oku ou fanongo ko e tangata mālohi 'a Tēvita.*",
+            "text": "No connecting word",
             "correct": true,
             "explanation": "Verbs of hearing, knowing, and believing string the two clauses together with no connecting word at all."
           },
           {
             "label": "D",
-            "text": "*'Oku ou fanongo 'a ko e tangata mālohi 'a Tēvita.*",
+            "text": "*'a*",
             "correct": false,
-            "explanation": "The focus marker *'a* does not link clauses of reported speech. It marks a noun, as in *'a Tēvita*."
+            "explanation": "The focus marker *'a* does not link clauses of reported speech. It marks a noun, as in *'a e kakai Tonga*."
           }
         ]
       },
@@ -10253,7 +10253,7 @@
       },
       {
         "id": "q6",
-        "prompt": "In *'Oku ou tui té u fiefia pē.* (\"I believe I will be happy\"), why does the second clause keep its own future tense marker *té u*?",
+        "prompt": "In *'Ikai, 'oku ou tui té u mo'ui lelei pē.* (\"No, I believe I’ll be healthy\"), why does the second clause keep its own future tense marker *té u*?",
         "options": [
           {
             "label": "A",
@@ -10305,7 +10305,7 @@
           },
           {
             "label": "D",
-            "text": "*Na'e pehē 'e he faiakō 'e lele 'a e fānaú.*",
+            "text": "*Na'e pehē 'e he faiakó 'e lele 'a e fānaú.*",
             "correct": false,
             "explanation": "This is the verb use: the teacher is thinking/saying that the children will run."
           }
@@ -10545,7 +10545,7 @@
           },
           {
             "label": "C",
-            "text": "*e sotē hinehina*",
+            "text": "*e soté hinehina*",
             "correct": false,
             "explanation": "The accent is placed on the wrong word. The definitive accent falls on the final vowel of the last word in the phrase, which is the adjective, not the noun."
           },
@@ -10661,7 +10661,7 @@
             "label": "B",
             "text": "*loto lahi*",
             "correct": false,
-            "explanation": "The compound *loto lahi* means \"brave, bold, eager\", again the opposite of cowardly."
+            "explanation": "The compound *loto lahi* means \"brave, bold\", again the opposite of cowardly."
           },
           {
             "label": "C",
@@ -11141,7 +11141,7 @@
       },
       {
         "id": "q5",
-        "prompt": "What does *Ko e fatongia 'o hai ke fakama'a 'a e 'apī?* mean in English?",
+        "prompt": "What does *Ko e fatongia 'o hai ke fakama'a 'a e 'apí?* mean in English?",
         "options": [
           {
             "label": "A",
@@ -11153,7 +11153,7 @@
             "label": "B",
             "text": "Whose responsibility is it to clean the yard?",
             "correct": true,
-            "explanation": "The noun *fatongia* (responsibility) is ho-class, so *'o hai* asks whose, and *ke fakama'a 'a e 'apī* names the task."
+            "explanation": "The noun *fatongia* (responsibility) is ho-class, so *'o hai* asks whose, and *ke fakama'a 'a e 'apí* names the task."
           },
           {
             "label": "C",
@@ -11519,7 +11519,7 @@
             "label": "B",
             "text": "*Tuku ke kai!*",
             "correct": false,
-            "explanation": "The phrase *tuku ke kai* means \"let eating happen\" or \"allow the eating\", permission, not urgency."
+            "explanation": "The phrase *tuku ke* expresses permission. The question asks for urgency."
           },
           {
             "label": "C",
@@ -11531,7 +11531,7 @@
             "label": "D",
             "text": "*'Ofa pē ke kai!*",
             "correct": false,
-            "explanation": "The phrase *'ofa pē ke kai* means \"I hope someone eats\", a wish, not an urgent instruction."
+            "explanation": "The phrase *'ofa pē ke* expresses a wish. The question asks for urgency."
           }
         ]
       },
@@ -12089,13 +12089,13 @@
       },
       {
         "id": "q6",
-        "prompt": "What is the definitive accent, as it appears in spatial compounds like *'i he loto katō*?",
+        "prompt": "What is the definitive accent, as it appears in spatial compounds like *'i he loto kató*?",
         "options": [
           {
             "label": "A",
             "text": "An accent that marks the first syllable of the spatial noun.",
             "correct": false,
-            "explanation": "The accent does not fall on the spatial noun. It falls on the last vowel of the final noun in the compound, here *katō*."
+            "explanation": "The accent does not fall on the spatial noun. It falls on the last vowel of the final noun in the compound, here *kató*."
           },
           {
             "label": "B",
@@ -12113,7 +12113,7 @@
             "label": "D",
             "text": "An accent on the final vowel of the whole noun phrase that marks it as fully definite or previously known.",
             "correct": true,
-            "explanation": "The definitive accent (*katō*, *tēpilé*, *falé*) sits on the last vowel of a fully definite noun phrase, and shows up throughout this lesson's spatial examples."
+            "explanation": "The definitive accent (*kató*, *tēpilé*, *falé*) sits on the last vowel of a fully definite noun phrase, and shows up throughout this lesson's spatial examples."
           }
         ]
       },
@@ -12395,7 +12395,7 @@
       },
       {
         "id": "q6",
-        "prompt": "Which sentence says \"We prayed\" with \"our praying\" as the object of *fai*?",
+        "prompt": "Which sentence says \"We prayed together\" with \"our praying\" as the object of *fai*?",
         "options": [
           {
             "label": "A",
@@ -14477,7 +14477,7 @@
       },
       {
         "id": "q4",
-        "prompt": "Translate into English: *'Oku kumā'ia 'a e ngouē.*",
+        "prompt": "Translate into English: *'Oku kumā'ia 'a e ngoué.*",
         "options": [
           {
             "label": "A",
@@ -14549,7 +14549,7 @@
             "label": "B",
             "text": "A durational, often impersonal sense, giving \"to be well known.\"",
             "correct": true,
-            "explanation": "The *-a* type presents the action as an ongoing state, often with no agent named, as in *'Oku 'iloa 'a Sēmisí* (\"Sēmisi is well known\")."
+            "explanation": "The *-a* type presents the action as an ongoing state, often with no agent named, as in *'Oku 'iloa 'a Sēmisi* (\"Sēmisi is well known\")."
           },
           {
             "label": "C",
@@ -14631,7 +14631,7 @@
         "options": [
           {
             "label": "A",
-            "text": "*Ko e fonua kakai'ia 'a 'Amelika.*",
+            "text": "*Ko e fonua kakai'ia mo'oni ko 'Amelika.*",
             "correct": false,
             "explanation": "Here *kakai'ia* means \"populated\", the \"abounding in people\" sense. Not a \"regarding as\" example."
           },
@@ -14643,7 +14643,7 @@
           },
           {
             "label": "C",
-            "text": "*'Oku kumā'ia 'a e ngouē.*",
+            "text": "*'Oku kumā'ia 'a e ngoué.*",
             "correct": false,
             "explanation": "This is the \"abounding in\" sense: the garden is rat-infested. The \"regarding as\" reading does not fit a concrete noun like *kumā*."
           },
@@ -14847,9 +14847,9 @@
         "options": [
           {
             "label": "A",
-            "text": "*Na'á ke mahiki 'a e puha ko iá?*",
+            "text": "*Té ne mafua 'a e puhá?*",
             "correct": true,
-            "explanation": "The question asks whether the listener was able to lift the box by trying. That is the potential use of *ma-*."
+            "explanation": "The question asks whether he will be able to carry the box. The prefix *ma-* in *mafua* expresses ability determined by trying."
           },
           {
             "label": "B",
@@ -15249,9 +15249,9 @@
           },
           {
             "label": "B",
-            "text": "*tūli tūli*",
+            "text": "*kūmi kūmi*",
             "correct": false,
-            "explanation": "The paired *tūli tūli* is verb repetition with vowel lengthening to express prolonged action. It is built from an ordinary verb, not a fixed exclamation."
+            "explanation": "The paired *kūmi kūmi* is verb repetition with vowel lengthening to express prolonged action. It is built from an ordinary verb, not a fixed exclamation."
           },
           {
             "label": "C",
@@ -15269,29 +15269,29 @@
       },
       {
         "id": "q10",
-        "prompt": "What is the meaning of *Na'a nau tūli tūli 'o a'u ki he vaó*?",
+        "prompt": "What is the meaning of *Na'a nau kūmi kūmi 'o 'osi 'a Tongá ni*?",
         "options": [
           {
             "label": "A",
-            "text": "They chased twice and then reached the bush.",
+            "text": "They searched twice in Tonga.",
             "correct": false,
             "explanation": "The repeated verb does not mean \"twice.\" The lengthened repetition signals prolonged action, not a specific count."
           },
           {
             "label": "B",
-            "text": "They chased someone to a bush of tūli plants.",
+            "text": "They searched until they reached Tonga.",
             "correct": false,
-            "explanation": "No botanical term is at work. The repeated *tūli* with lengthened vowel is the verb \"to chase\" in a prolonged-action pattern."
+            "explanation": "The phrase *'o 'osi 'a Tongá ni* tells us how much ground they covered in Tonga."
           },
           {
             "label": "C",
-            "text": "They chased and chased all the way to the bush.",
+            "text": "They searched and searched and searched all over Tonga.",
             "correct": true,
-            "explanation": "Repeating *tuli* with no word between and lengthening the stressed vowel to *tūli tūli* signals prolonged or exhaustive action, giving \"chased and chased.\""
+            "explanation": "The repeated verb *kūmi kūmi* expresses a prolonged search. The search covered the whole of Tonga."
           },
           {
             "label": "D",
-            "text": "They intended to chase but gave up.",
+            "text": "They intended to search but gave up.",
             "correct": false,
             "explanation": "Giving up would not be expressed by verb repetition. This pattern emphasises sustained action, not abandoned effort."
           }
@@ -15365,13 +15365,13 @@
       },
       {
         "id": "q3",
-        "prompt": "Which impersonal possessive form correctly completes \"One should take care of one's work\": *'Oku totonu ke te tauhi ___ ngāué*?",
+        "prompt": "Which impersonal possessive form completes *'Oku mahu'inga 'a ___ ngāué* (“One's work is important”)?",
         "options": [
           {
             "label": "A",
             "text": "*'eku*",
             "correct": false,
-            "explanation": "The form *'eku* is the first-person singular possessive (\"my\"). When the thing belongs to that same \"one,\" the possessive is impersonal too."
+            "explanation": "The form *'eku* means “my.” The English calls for the impersonal possessive “one's.”"
           },
           {
             "label": "B",
@@ -15383,7 +15383,7 @@
             "label": "C",
             "text": "*'ete*",
             "correct": true,
-            "explanation": "The 'e-class impersonal possessive *'ete* pairs with *te*. Work is an 'e-class possession (something one controls or acts upon)."
+            "explanation": "The impersonal possessive *'ete* is used for an 'e-class possession such as one's work."
           },
           {
             "label": "D",
@@ -15863,7 +15863,7 @@
             "label": "B",
             "text": "A polite way to ask someone's name.",
             "correct": false,
-            "explanation": "Asking a name uses *Ko hai ho hingoā?*, not *me'a*. The *me'a* idiom is not an interrogative."
+            "explanation": "Asking a name uses *Ko hai ho hingoá?*, not *me'a*. The *me'a* idiom is not an interrogative."
           },
           {
             "label": "C",

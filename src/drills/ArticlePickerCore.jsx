@@ -21,10 +21,10 @@ const PROMPTS = [
   { tongan: 'Té u ʻalu ki ___ fale.',                  english: 'I will go to the house.',             answer: 'he', why: 'After ki (and ʻi, mei), the definite article takes the form he: ki he fale.' },
   { tongan: 'ʻOkú ke fiemaʻu ___ ika?',                english: 'Do you want some fish?',              answer: 'ha', why: 'A question about an unspecified fish: indefinite → ha.' },
   { tongan: 'Naʻá ku nofo ʻi ___ fale kai.',           english: 'I stayed in the cafeteria.',          answer: 'he', why: 'After ʻi, definite uses he, not ʻa e. ʻi he fale kai.' },
-  { tongan: 'ʻOku ou fiemaʻu ___ talo.',               english: 'I want the taro. (a specific amount)', answer: 'ae', why: 'This particular taro takes the focus marker ʻa and the article e.' },
+  { tongan: 'ʻOku ou fiemaʻu ___ taló.',               english: 'I want the taro. (a specific amount)', answer: 'ae', why: 'This particular taro takes the focus marker ʻa and the article e.' },
   { tongan: 'Naʻa mau haʻu mei ___ kolo.',             english: 'We came from the town.',              answer: 'he', why: 'After mei, the definite article is he. mei he kolo.' },
   { tongan: 'Naʻá ku kai ___ talo.',                   english: 'I ate some taro.',                    answer: 'ha', why: 'Indefinite: some taro, not "the taro" → ha.' },
-  { tongan: 'Tokoni ki ___ faiako.',                   english: 'Help the teacher.',                   answer: 'he', why: 'After ki, definite article is he → ki he faiako.' },
+  { tongan: 'Tokoni ki ___ faiakó.',                   english: 'Help the teacher.',                   answer: 'he', why: 'After ki, definite article is he → ki he faiakó.' },
   { tongan: 'Naʻa mau fiemaʻu ___ kava.',              english: 'We wanted some kava.',                answer: 'ha', why: 'Indefinite: some kava → ha. (No specific bowl in mind.)' },
 ]
 

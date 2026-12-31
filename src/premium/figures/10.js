@@ -32,17 +32,17 @@ export const F10_1 = {
     {
       key: 'time',
       tiles: {
-        rest: [quiet('Naʻá ku ʻalu')], place: [face('ki kolo', 'place')],
-        mo: [face('mo Sione', 'quiet', '*mo* phrase')], time: [face('ʻaneafi', 'quiet', 'time word')],
+        rest: [quiet('Naʻá ma talanoa')], manner: [quiet('fakamātoato')],
+        mo: [face('mo Sione', 'quiet', '*mo* phrase')], time: [face('ʻanepō', 'quiet', 'time word')],
       },
       before: null,
-      after: { say: 'Naʻá ku ʻalu ki kolo mo Sione ʻaneafi.', en: 'I went to town with Sione yesterday.' },
+      after: { say: 'Naʻá ma talanoa fakamātoato mo Sione ʻanepō.', en: 'Sione and I had a serious talk last night.' },
       states: [
-        [['rest', 0], ['place', 0], ['time', 0]],
-        [['rest', 0], ['place', 0], ['mo', 0], ['time', 0]],
+        [['rest', 0], ['manner', 0], ['time', 0]],
+        [['rest', 0], ['manner', 0], ['mo', 0], ['time', 0]],
       ],
       beats: [{ kind: 'add', tile: 'mo', to: 1 }, { kind: 'en' }],
-      alt: ['*Naʻá ku ʻalu ki kolo mo Sione ʻaneafi.* I went to town with Sione yesterday.', 'The *mo* phrase fits naturally into longer sentences. Time words still come last.'],
+      alt: ['*Naʻá ma talanoa fakamātoato mo Sione ʻanepō.* Sione and I had a serious talk last night.', 'The *mo* phrase fits naturally into longer sentences. Time words still come last.'],
     },
   ],
 }

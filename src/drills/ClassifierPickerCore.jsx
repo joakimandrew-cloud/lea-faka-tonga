@@ -31,7 +31,7 @@ const PROMPTS = [
   { tongan: 'ha tohi ___ tolu',           english: 'three books',                               answer: 'e',    why: 'Books are things → ʻe.' },
   { tongan: 'ha ___ moa',                 english: 'an egg (a single one)',                     answer: 'foi',  why: 'foʻi for a single self-contained item like an egg.' },
   { tongan: 'ʻOku ___ hiva pē.',          english: 'Only nine (people).',                       answer: 'toko', why: 'Counting people → toko. The clue: people are implied by the context.' },
-  { tongan: 'ʻOku ___ fiha e kau akó?',   english: 'How many pupils are there?',                answer: 'toko', why: 'Pupils are people → toko fiha for "how many people".' },
+  { tongan: 'ʻOku ___ fiha hoʻo kau akó?',   english: 'How many pupils do you have?',                answer: 'toko', why: 'Pupils are people → toko fiha for "how many people".' },
   { tongan: 'ha ___ mā',                  english: 'a loaf of bread',                           answer: 'foi',  why: 'foʻi marks one complete unit: here, one loaf.' },
   { tongan: 'ha vaka ___ ua',             english: 'two boats',                                 answer: 'e',    why: 'Boats are things → ʻe.' },
   { tongan: 'ha hele ___ fā',             english: 'four knives',                               answer: 'e',    why: 'Knives are things → ʻe.' },

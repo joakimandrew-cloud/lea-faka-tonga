@@ -1,5 +1,5 @@
 // Lesson 22's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-22.md at origin/main, as the site renders it (straight ' to U+02BB),
+// book/Chapter-22.md, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. Note Naʻá ku against Naʻa mau, and ʻOkú ne
 // against ʻOku ou: the accent tracks the next word, so copy, never carry it over.
 // No figure for kei, toe, lolotonga or ʻosi taken one by one (a definition with
@@ -44,7 +44,7 @@ export const F22_4 = {
   scenes: [
     slotScene('kei', 'ʻOku', 'ou', 'kei', 'feinga', 'pē', 'quiet', 'ʻOku ou kei feinga pē.', 'I am still trying.'),
     slotScene('osi', 'Kuó', 'ne', 'ʻosi', 'ʻalu', null, null, 'Kuó ne ʻosi ʻalu.', 'He has already gone.'),
-    slotScene('lolotonga', 'ʻOku', 'ou', 'lolotonga', 'lau', 'ha tohi', 'quiet', 'ʻOku ou lolotonga lau ha tohi.', 'I am currently reading a book.'),
+    slotScene('lolotonga', 'ʻOku', 'ou', 'lolotonga', 'ako', 'ʻa e lea faka-Tongá', 'quiet', 'ʻOku ou lolotonga ako ʻa e lea faka-Tongá.', 'I am currently learning Tongan.'),
     slotScene('toe', 'Naʻá', 'ku', 'toe', 'ʻalu', 'ki kolo', 'place', 'Naʻá ku toe ʻalu ki kolo.', 'I went to town again.'),
   ],
 }
@@ -92,6 +92,14 @@ export const F22_1 = {
   ],
 }
 
+// Keep the same recent arrival beside both examples of future delay.
+function recentArrival() {
+  return {
+    lane: 0, say: 'Naʻa mau toki haʻu ʻaneafi.', en: 'We just came yesterday.',
+    row: [{ ...face('Naʻa', 'tense'), ring: true, label: 'tense' }, face('mau', 'pronoun'), { slot: true, form: face('toki', 'particle') }, face('haʻu', 'verb'), face('ʻaneafi', 'quiet')],
+  }
+}
+
 /** One toki, two meanings: the time the sentence refers to settles which. */
 export const F22_2 = {
   id: '22.2',
@@ -107,10 +115,7 @@ export const F22_2 = {
     {
       key: 'book',
       cases: [
-        {
-          lane: 0, say: 'Naʻa mau toki haʻu ʻaneafi.', en: 'We just came yesterday.',
-          row: [{ ...face('Naʻa', 'tense'), ring: true, label: 'tense' }, face('mau', 'pronoun'), { slot: true, form: face('toki', 'particle') }, face('haʻu', 'verb'), face('ʻaneafi', 'quiet')],
-        },
+        recentArrival(),
         {
           lane: 1, say: 'ʻE toki kamata ʻa e fakatahá ʻapongipongi.', en: 'The meeting will not begin until tomorrow.',
           row: [{ ...face('ʻE', 'tense'), ring: true, label: 'tense' }, { slot: true, form: face('toki', 'particle') }, face('kamata', 'verb'), face('ʻa e fakatahá', 'noun'), face('ʻapongipongi', 'quiet')],
@@ -120,10 +125,7 @@ export const F22_2 = {
     {
       key: 'more',
       cases: [
-        {
-          lane: 0, say: 'Naʻá ku toki fanongo ki he meʻa ko iá.', en: 'I only just heard about that.',
-          row: [{ ...face('Naʻá', 'tense'), ring: true, label: 'tense' }, face('ku', 'pronoun'), { slot: true, form: face('toki', 'particle') }, face('fanongo', 'verb'), face('ki he meʻa ko iá', 'quiet')],
-        },
+        recentArrival(),
         {
           lane: 1, say: 'Té u toki ngāue.', en: 'I will work presently. (Not right now, but soon.)',
           row: [{ ...face('Té', 'tense'), ring: true, label: 'tense' }, face('u', 'pronoun'), { slot: true, form: face('toki', 'particle') }, face('ngāue', 'verb')],
@@ -132,7 +134,7 @@ export const F22_2 = {
     },
   ],
   alt: [
-    'Referring to the past, *toki* emphasizes recency: *Naʻa mau toki haʻu ʻaneafi.* We just came yesterday. *Naʻá ku toki fanongo ki he meʻa ko iá.* I only just heard about that.',
+    'Referring to the past, *toki* emphasizes recency: *Naʻa mau toki haʻu ʻaneafi.* We just came yesterday.',
     'Referring to the future, *toki* emphasizes delay: *ʻE toki kamata ʻa e fakatahá ʻapongipongi.* The meeting will not begin until tomorrow. *Té u toki ngāue.* I will work presently. (Not right now, but soon.)',
   ],
 }

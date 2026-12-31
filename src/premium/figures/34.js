@@ -1,5 +1,5 @@
 // Lesson 34's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-34.md at origin/main, as the site renders it (straight ' to U+02BB),
+// book/Chapter-34.md in the local course, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. Labels use the book's own words.
 // No figure for Ko ia or Tā: each is a definition with examples, and the examples
 // already show it. The adverb pehē is taught in F34_4, after its transitive form.
@@ -39,7 +39,7 @@ export const F34_1 = {
   title: 'No word for "that" between the two clauses',
   after: { section: 'reporting-what-you-hear-know-or-believe', block: b => b.type === 'p' && b.text.startsWith('There is no word for') },
   scenes: [
-    noThatScene('fanongo', 'ʻOku', 'ou', 'fanongo', 'ko e kolo lelei ʻa Nukuʻalofa', 'ʻOku ou fanongo ko e kolo lelei ʻa Nukuʻalofa.', 'I hear that Nukuʻalofa is a good town.'),
+    noThatScene('fanongo', 'ʻOku', 'ou', 'fanongo', 'ko e fonua sai ʻa Vavaʻu', 'ʻOku ou fanongo ko e fonua sai ʻa Vavaʻu.', 'I hear that Vavaʻu is a fine place.'),
     noThatScene('ilo', 'Naʻá', 'ku', 'ʻilo', 'ʻe tōmui ʻa Seini', 'Naʻá ku ʻilo ʻe tōmui ʻa Seini.', 'I knew that Seini would be late.'),
   ],
 }
@@ -100,7 +100,7 @@ export const F34_3 = {
           row: [face('ʻOku', 'tense'), { slot: true, form: face('ou', 'pronoun'), label: 'pronoun' }, face('pehē', 'verb'), face('ʻe ʻalu ʻa Sione', 'quiet')],
         },
         {
-          lane: 1, say: 'Naʻe pehē ʻe Siale ʻe ngāue ʻa Mele.', en: 'Siale said Mele would work.',
+          lane: 1, say: 'Naʻe pehē ʻe Siale ʻe ngāue ʻa Mele.', en: 'Siale thought Mele would work.',
           row: [face('Naʻe', 'tense'), face('pehē', 'verb'), { slot: true, form: face('ʻe', 'quiet') }, { ...face('Siale', 'noun'), ring: true, label: 'name' }, face('ʻe ngāue ʻa Mele', 'quiet')],
         },
       ],
@@ -109,8 +109,8 @@ export const F34_3 = {
       key: 'noun-pronoun',
       cases: [
         {
-          lane: 2, say: 'ʻOku pehē ʻe he faiakō té ke nofo.', en: 'The teacher thinks you will stay.',
-          row: [face('ʻOku', 'tense'), face('pehē', 'verb'), { slot: true, form: face('ʻe he', 'quiet') }, { ...face('faiakō', 'noun'), ring: true, label: 'common noun' }, face('té ke nofo', 'quiet')],
+          lane: 2, say: 'ʻOku pehē ʻe he faiakó té ke nofo.', en: 'The teacher thinks you will stay.',
+          row: [face('ʻOku', 'tense'), face('pehē', 'verb'), { slot: true, form: face('ʻe he', 'quiet') }, { ...face('faiakó', 'noun'), ring: true, label: 'common noun' }, face('té ke nofo', 'quiet')],
         },
         {
           lane: 0, say: 'ʻOkú ke pehē té ke helaʻia ʻi Fisi?', en: 'Do you think you will be tired in Fiji?',
@@ -121,8 +121,8 @@ export const F34_3 = {
   ],
   alt: [
     'Pronoun: tense marker, pronoun, *pehē*, content. *ʻOku ou pehē ʻe ʻalu ʻa Sione.* I think Sione will go. *ʻOkú ke pehē té ke helaʻia ʻi Fisi?* Do you think you will be tired in Fiji?',
-    'Name: tense marker, *pehē*, *ʻe*, name, content. *Naʻe pehē ʻe Siale ʻe ngāue ʻa Mele.* Siale said Mele would work.',
-    'Common noun: tense marker, *pehē*, *ʻe he*, noun, content. *ʻOku pehē ʻe he faiakō té ke nofo.* The teacher thinks you will stay.',
+    'Name: tense marker, *pehē*, *ʻe*, name, content. *Naʻe pehē ʻe Siale ʻe ngāue ʻa Mele.* Siale thought Mele would work.',
+    'Common noun: tense marker, *pehē*, *ʻe he*, noun, content. *ʻOku pehē ʻe he faiakó té ke nofo.* The teacher thinks you will stay.',
   ],
 }
 
@@ -229,7 +229,7 @@ export const OPENING = {
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
-  { to: 'ʻOku ou fanongo ko e kolo lelei ʻa Nukuʻalofa.', en: 'I hear that Nukuʻalofa is a good town.' },
+  { to: 'ʻOku ou fanongo ko e fonua sai ʻa Vavaʻu.', en: 'I hear that Vavaʻu is a fine place.' },
   { to: 'Naʻe pehē ʻe Tēvita ʻe foki ʻa Mele.', en: 'Tēvita thought Mele would return.' },
   { to: 'Tokua kuo foki ʻa Sione ki Fisi.', en: 'It is said that Sione has returned to Fiji.' },
 ]

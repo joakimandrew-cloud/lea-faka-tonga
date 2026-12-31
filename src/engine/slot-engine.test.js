@@ -130,6 +130,16 @@ describe('assembleSentence — correct Tongan output', () => {
     expect(r.tongan).toBe('\u02BBAlu koe')
   })
 
+  it('s08 keeps both short command variants available independently', () => {
+    for (const [a, b] of [['polite_particle', 'postposed_pronoun'], ['postposed_pronoun', 'polite_particle']]) {
+      const opts = getOptionsForSlot('s08', a, {}, 5)
+      expect(opts).toHaveLength(1)
+      const selected = { [a]: opts[0] }
+      expect(getOptionsForSlot('s08', b, selected, 5)).toHaveLength(0)
+      expect(getAvailableSlots('s08', selected).map(s => s.id)).not.toContain(b)
+    }
+  })
+
   it('s08 exposes koe as a postposed_pronoun option at Ch 5', () => {
     const opts = getOptionsForSlot('s08', 'postposed_pronoun', {}, 5)
     expect(opts.map(o => o.tongan)).toEqual(['koe'])
@@ -1693,14 +1703,24 @@ describe('Ch 27: s36 Comparison pattern', () => {
     expect(opts.some(o => o.tongan === 'lahi')).toBe(true)
   })
 
-  it('s36: ʻOku mālohi ange ʻa Tēvita ʻi Sēmisi', () => {
+  it('updates the comparison marker when switching between names and common nouns', () => {
+    const filled = {}
+    for (const [noun, prep] of [['Mele', 'ʻia'], ['he pasikalá', 'ʻi'], ['Sēmisi', 'ʻia']]) {
+      filled.comparison_np = getOptionsForSlot('s36', 'comparison_np', filled, 27).find(x => x.tongan === noun)
+      expect(getOptionsForSlot('s36', 'prep', filled)[0].tongan).toBe(prep)
+      expect(assembleSentence('s36', filled).tongan).toContain(prep + ' ' + noun)
+      expect(slotsToSteps('s36', filled).map(step => step.word.tongan)).toContain(prep)
+    }
+  })
+
+  it('s36: ʻOku mālohi ange ʻa Tēvita ʻia Sēmisi', () => {
     const r = assembleSentence('s36', {
       tense_marker: TM.present,
       adjective: { tongan: 'mālohi', english: 'strong', tags: ['adjective'] },
       subject: { tongan: 'Tēvita', english: 'Tēvita', tags: ['proper'] },
       comparison_np: { tongan: 'Sēmisi', english: 'Sēmisi', tags: ['proper'] },
     })
-    expect(r.tongan).toBe('ʻOku mālohi ange ʻa Tēvita ʻi Sēmisi')
+    expect(r.tongan).toBe('ʻOku mālohi ange ʻa Tēvita ʻia Sēmisi')
   })
 })
 
@@ -1738,6 +1758,17 @@ describe('Ch 28: s37 Directional Particles', () => {
     const t = opts.map(o => o.tongan)
     expect(t).toContain('ō')
     expect(t).toContain('tala')
+    expect(t).not.toContain('haʻu')
+    expect(t).not.toContain('ō mai')
+    const withTake = getOptionsForSlot('s37', 'directional', { verb: { tongan: 'ʻave' } }, 28)
+    expect(withTake.filter(o => ['mai', 'hake', 'hifo'].includes(o.tongan))).toHaveLength(0)
+    const r = assembleSentence('s37', {
+      tense_marker: TM.past,
+      subject: pron('mau', 'we', 1, 'plural'),
+      verb: opts.find(o => o.tongan === 'ō'),
+      directional: getOptionsForSlot('s37', 'directional', {}, 28).find(o => o.tongan === 'mai'),
+    })
+    expect(r.tongan).toBe('Naʻa mau ō mai')
   })
 
   it('s37: Naʻa nau ō hifo ki tahi (directional + destination)', () => {
@@ -2098,10 +2129,8 @@ describe('Adverbs: redistributed vocabulary', () => {
     expect(vocab.uncertainty_adverbs.some(a => a.tongan === 'koā')).toBe(true)
   })
 
-  it('negative_modifying_adverbs includes loko and teitei', () => {
-    expect(vocab.negative_modifying_adverbs.length).toBe(2)
-    expect(vocab.negative_modifying_adverbs.some(a => a.tongan === 'loko')).toBe(true)
-    expect(vocab.negative_modifying_adverbs.some(a => a.tongan === 'teitei')).toBe(true)
+  it('keeps only the taught emphatic negative adverb', () => {
+    expect(vocab.negative_modifying_adverbs.map(a => a.tongan)).toEqual(['teitei'])
   })
 })
 

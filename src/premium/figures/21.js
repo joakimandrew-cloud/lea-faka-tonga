@@ -1,5 +1,5 @@
 // Lesson 21's figures, as data. Every Tongan and English string is copied from
-// book/Chapter-21.md at origin/main, as the site renders it (straight ' to U+02BB),
+// book/Chapter-21.md, as the site renders it (straight ' to U+02BB),
 // with its stress accents and macrons kept. The ʻia lane says a person's name, since the
 // book's examples are all people and its Exercise 2 answer keeps ʻi before Tonga.
 // No figure prints an exercise's answer that the reading does not print.
@@ -89,7 +89,7 @@ export const F21_3 = {
   ],
   scenes: [
     {
-      key: 'pita-siale',
+      key: 'pita-mele',
       cases: [
         {
           lane: 0, say: 'ʻE lava ʻe Pita ʻo fakatau ʻa e meʻakaí?', en: 'Can Pita buy the food?',
@@ -99,10 +99,10 @@ export const F21_3 = {
           ],
         },
         {
-          lane: 1, say: 'Naʻe lava ʻa Siale ʻo hiva lelei.', en: 'Siale was able to sing well.',
+          lane: 1, say: 'ʻOku ʻikai ke lava ʻa Mele ʻo lea lelei.', en: 'Mele cannot speak well.',
           row: [
-            face('Naʻe lava', 'quiet'), { slot: true, form: face('ʻa', 'focus'), label: 'focus marker' }, face('Siale', 'noun'),
-            { ...face('ʻo hiva', 'verb'), ring: true, label: 'second verb' }, face('lelei', 'quiet'),
+            face('ʻOku ʻikai ke lava', 'quiet'), { slot: true, form: face('ʻa', 'focus'), label: 'focus marker' }, face('Mele', 'noun'),
+            { ...face('ʻo lea', 'verb'), ring: true, label: 'second verb' }, face('lelei', 'quiet'),
           ],
         },
       ],
@@ -110,7 +110,7 @@ export const F21_3 = {
   ],
   alt: [
     'When the second verb is transitive, the agent marker *ʻe* replaces the focus marker *ʻa* before the noun subject. *ʻE lava ʻe Pita ʻo fakatau ʻa e meʻakaí?* Can Pita buy the food?',
-    'The focus marker *ʻa*: *Naʻe lava ʻa Siale ʻo hiva lelei.* Siale was able to sing well.',
+    'The focus marker *ʻa*: *ʻOku ʻikai ke lava ʻa Mele ʻo lea lelei.* Mele cannot speak well.',
   ],
 }
 

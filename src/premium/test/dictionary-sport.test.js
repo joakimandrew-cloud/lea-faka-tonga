@@ -87,8 +87,8 @@ test('game, play and sport refer to the right use and the right lesson', () => {
   const [noun, verb] = index.pageBySlug.get('vainga').entries
   assert.deepEqual([noun.id, noun.english, noun.partOfSpeech, noun.lesson.number], ['book-v0176', 'game', 'noun', 10])
   assert.deepEqual([verb.id, verb.partOfSpeech, verb.lesson.href], ['cw-0366', 'verb', '/lessons/24'])
-  assert.match(lessons[10].split('\n')[172], /va'inga.*noun.*game/)
-  assert.match(lessons[24].split('\n')[227], /fie va'inga/)
+  assert.match(lessons[10].split('\n')[176], /va'inga.*noun.*game/)
+  assert.match(lessons[24].split('\n')[229], /fie va'inga/)
   assert.match(lessons[27].split('\n')[147], /va.ingá.*study and sport/)
   assert.match(lessons[40].split('\n')[47], /va'inga.*We played/)
   for (const form of ['vaʻinga', "va'inga", 'vainga']) assert.deepEqual(ids(form), [noun.id, verb.id])

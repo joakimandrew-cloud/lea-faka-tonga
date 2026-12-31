@@ -166,40 +166,6 @@ export const F9_3 = {
   ],
 }
 
-export const F9_4 = {
-  id: '9.4',
-  kind: 'row',
-  types: ['add'],
-  title: 'Where *loko* sits',
-  after: { section: 'softening-a-negative-loko', block: b => b.type === 'p' && b.text.startsWith('In these examples the pattern is') },
-  scenes: [
-    {
-      key: 'ika',
-      tiles: { tense: [face('ʻOku', 'tense')], neg: [neg('ʻikai ke')], loko: [face('loko', 'particle', 'modifier')], verb: [face('lelei', 'verb')], rest: [face('ʻa e iká', 'quiet')] },
-      before: null,
-      after: { say: 'ʻOku ʻikai ke loko lelei ʻa e iká.', en: 'The fish is not too good.' },
-      states: [
-        [['tense', 0], ['neg', 0], ['verb', 0], ['rest', 0]],
-        [['tense', 0], ['neg', 0], ['loko', 0], ['verb', 0], ['rest', 0]],
-      ],
-      beats: [{ kind: 'add', tile: 'loko', to: 1 }, { kind: 'en' }],
-      alt: ['*ʻOku ʻikai ke loko lelei ʻa e iká.* The fish is not too good.', 'The pattern is always: negative + *ke* + *loko* + verb.'],
-    },
-    {
-      key: 'ngaue',
-      tiles: { tense: [face('Naʻe', 'tense')], neg: [neg('ʻikai ke')], loko: [face('loko', 'particle', 'modifier')], verb: [face('lelei', 'verb')], rest: [face('ʻemau ngāué', 'quiet')] },
-      before: null,
-      after: { say: 'Naʻe ʻikai ke loko lelei ʻemau ngāué.', en: 'Our work was not too good.' },
-      states: [
-        [['tense', 0], ['neg', 0], ['verb', 0], ['rest', 0]],
-        [['tense', 0], ['neg', 0], ['loko', 0], ['verb', 0], ['rest', 0]],
-      ],
-      beats: [{ kind: 'add', tile: 'loko', to: 1 }, { kind: 'en' }],
-      alt: ['*Naʻe ʻikai ke loko lelei ʻemau ngāué.* Our work was not too good.', 'The pattern is always: negative + *ke* + *loko* + verb.'],
-    },
-  ],
-}
-
 export const F9_5 = {
   id: '9.5',
   kind: 'row',
@@ -248,4 +214,4 @@ export const RECALL = [
   { to: 'ʻOku ʻikai ke ʻuha.', en: 'It is not raining.' },
 ]
 
-export const FIGURES = [F9_1, F9_2, F9_3, F9_4, F9_5]
+export const FIGURES = [F9_1, F9_2, F9_3, F9_5]

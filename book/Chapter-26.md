@@ -62,8 +62,12 @@ The word *he* introduces a reason or explanation for the preceding statement. In
 The first clause states the situation (*'Okú ke tōmui*). The second clause, introduced by *he*, gives the reason (*kuo 'osi hoko*).
 
 ::: {.examples}
-*'Oua té ke 'alu, he 'oku 'uha.* Do not go, because it is raining.
+*'Oua té ke 'alu!* Do not go!
+:::
 
+The short command stands on its own. In the next example, *he* introduces the reason for going home.
+
+::: {.examples}
 *'Oku ou 'alu ki 'api, he 'oku ou hela'ia.* I am going home, because I am tired.
 :::
 
@@ -219,7 +223,7 @@ The pattern is consistent: replace the *'a* or *'a'a* at the front of the posses
 4. *'Oku langa 'a e falé mo'ou?*
 5. *'Okú ne 'alu koe'uhi ke ne sio ki he faiakó.*
 6. *Na'a nau tānaki 'a e pa'anga ma'ana.*
-7. *'Oua té ke 'alu, he 'oku 'uha.*
+7. *'Oua té ke 'alu!*
 8. *Kuo pau ke ke ako.*
 
 #### Exercise 2: Fill in the blank with *ke*, *he*, or *koe'uhi ke*
@@ -263,7 +267,7 @@ The pattern is consistent: replace the *'a* or *'a'a* at the front of the posses
 4. Is the house being built for you?
 5. He/she is going in order to see the teacher.
 6. They collected money for him/her.
-7. Do not go, because it is raining.
+7. Do not go!
 8. You must study.
 
 #### Exercise 2

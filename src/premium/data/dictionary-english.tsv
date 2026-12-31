@@ -333,7 +333,6 @@ dusty	dusty	cw-0157	dusty	meaning
 duty	duty	book-v0471	duty	meaning
 dwelling place	dwelling-place	book-v0576	dwelling place	meaning
 each one	each-one	book-v0304	each one	meaning
-eager	eager	book-v0460	eager	meaning
 ear	ear	book-v0045 | cw-0266	ear | ear	meaning | meaning
 early	early	book-v0444	early	meaning
 early morning	early-morning	add-0005	early morning	meaning
@@ -404,7 +403,6 @@ fever	fever	add-0032	fever	meaning
 few	few	book-v0289 | book-v0388	few | few	meaning | meaning
 field	field	book-v0129	field	meaning
 fifty	fifty	book-v0277	fifty	meaning
-fight	fight	book-v0653	a fight	meaning
 fill out	fill-out	cw-0152	fill out	meaning
 find it difficult	find-it-difficult	cw-0158	find it difficult	meaning
 fine	fine	book-v0165 | book-v0218 | cw-0352	fine | fine | fine	meaning | meaning | meaning
@@ -420,6 +418,7 @@ first of all	first-of-all	book-v0535	first of all	meaning
 fish	fish	book-v0076	fish	meaning
 fishing	fishing	add-0123	to go fishing	search word
 fishing net	fishing-net	add-0126	net (for catching fish)	search word
+fistfight	fistfight	book-v0653	a fistfight	meaning
 five	five	book-v0034	five	meaning
 fix	fix	book-v0401 | cw-0125	to fix | fix	meaning | meaning
 flee	flee	cw-0129	flee	meaning
@@ -734,7 +733,6 @@ mine	mine	cw-0097 | cw-0100 | cw-0117 | cw-0279	mine | mine | mine | mine	meanin
 minister	minister	book-v0326	minister	meaning
 minute	minute	book-v0276	minute	meaning
 mirror	mirror	add-0082	mirror	meaning
-miserable	miserable	book-v0623	miserable	meaning
 mix	mix	add-0070	to mix	meaning
 model	model	book-v0428	model	meaning
 moderately big	moderately-big	cw-0252	moderately big	meaning
@@ -787,7 +785,6 @@ nostril	nostril	wl-body-023	nostril	meaning
 not at all	not-at-all	book-v0536 | book-v0537	not at all | not at all	meaning | meaning
 not guilty	not-guilty	book-v0579	not guilty	meaning
 not to mention	not-to-mention	book-v0488	not to mention	meaning
-not too	not-too	cw-0016	not too	meaning
 not until	not-until	book-v0306	not until	meaning
 not yet	not-yet	book-v0305	not yet	meaning
 November	november	book-v0529	November	meaning
@@ -810,7 +807,6 @@ on one's behalf	on-ones-behalf	cw-0285	on one's behalf	meaning
 one	one	book-v0042 | cw-0284	one | one	meaning | meaning
 one by one	one-by-one	book-v0308 | book-v0309	one by one | one by one	meaning | meaning
 one hundred	one-hundred	book-v0287	one hundred	meaning
-one says	one-says	book-v0431	one says	meaning
 one third	one-third	cw-0141	one third	meaning
 one's	ones	cw-0280 | cw-0281 | cw-0282 | cw-0283	one's | one's | one's | one's	meaning | meaning | meaning | meaning
 one's best	ones-best	cw-0342	one's best	meaning
@@ -873,6 +869,8 @@ pillar	pillar	cw-0264	pillar	meaning
 pillow	pillow	add-0090	pillow	meaning
 pineapple	pineapple	add-0066	pineapple	meaning
 pit	pit	cw-0253	pit	meaning
+pitiable	pitiable	book-v0623	pitiable	meaning
+pitiful	pitiful	book-v0623	pitiful	meaning
 pity	pity	book-v0621 | cw-0159	a pity | pity	meaning | meaning
 place	place	book-v0358 | book-v0389	place | place	meaning | meaning
 place for sawing	place-for-sawing	cw-0170	place for sawing	meaning
@@ -986,6 +984,7 @@ satisfied	satisfied	cw-0328 | cw-0349	satisfied | satisfied	meaning | meaning
 Saturday	saturday	book-v0103	Saturday	meaning
 sausage	sausage	add-0187	sausage	meaning
 say	say	book-v0369 | book-v0433	say | say	meaning | meaning
+says or thinks	says-or-thinks	book-v0431	says or thinks	meaning
 school	school	book-v0567	school	meaning
 school building	school-building	book-v0246	school building	meaning
 score a try	score-a-try	add-0020	score a try	meaning
@@ -1330,7 +1329,6 @@ workplace	workplace	book-v0575	workplace	meaning
 world	world	book-v0642	world	meaning
 worthy of praise	worthy-of-praise	book-v0217	worthy of praise	meaning
 wounded	wounded	cw-0130	wounded	meaning
-wretched	wretched	book-v0623	wretched	meaning
 wrist	wrist	wl-body-061	wrist	meaning
 write	write	book-v0175	write	meaning
 wrong	wrong	book-v0544	wrong	meaning

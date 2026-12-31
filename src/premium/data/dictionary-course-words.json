@@ -104,14 +104,7 @@
       "tongan": "'emau",
       "english": "our (three or more of us, you not included; 'e-class)",
       "part_of_speech": "possessive pronoun",
-      "lesson": 9
-    },
-    {
-      "id": "cw-0016",
-      "tongan": "loko",
-      "english": "not too (softens a negative)",
-      "part_of_speech": "adverb",
-      "lesson": 9
+      "lesson": 17
     },
     {
       "id": "cw-0017",
@@ -2463,8 +2456,7 @@
       "tongan": "muimui",
       "english": "follow",
       "part_of_speech": "verb",
-      "lesson": 51,
-      "found_in": "workbook"
+      "lesson": 51
     },
     {
       "id": "cw-0354",

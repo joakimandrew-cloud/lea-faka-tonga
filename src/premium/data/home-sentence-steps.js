@@ -12,9 +12,9 @@ const drink = p('action', 'inu', 'drink', 1, 'Actions')
 const water = p('object', 'vai', 'water', 3, 'Verb + object')
 const tonight = p('time', 'ʻapō', 'tonight', 4, 'Time words')
 const go = p('action', 'ʻalu', 'go', 1, 'Actions')
-const town = p('place', 'ki kolo', 'to town', 7, 'Destination')
-const companion = p('companion', 'mo Sione', 'with Sione', 10, 'With someone')
-const yesterday = p('time', 'ʻaneafi', 'yesterday', 4, 'Time words')
+const come = p('action', 'haʻu', 'come', 10, 'Movement')
+const origin = p('place', 'mei Tonga', 'from Tonga', 10, 'Origin')
+const companion = p('companion', 'mo Tēvita', 'with Tēvita', 10, 'With someone')
 const present = p('tense', 'ʻOkú', 'present', 2, 'Tense markers')
 const presentI = [p('tense', 'ʻOku', 'present', 2, 'Tense markers'), p('person', 'ou', 'I', 2, 'Pronouns'), go]
 const run = p('action', 'lele', 'run', 1, 'Actions')
@@ -50,14 +50,13 @@ export const SENTENCE_PATHS = [
     ],
   },
   {
-    id: 'go', group: 'move', title: 'Go', range: 'Through Lesson 10',
-    description: 'An action becomes a journey: where, with whom, and when.',
+    id: 'go', group: 'move', title: 'Come', range: 'Through Lesson 10',
+    description: 'Show where someone came from and who came with him.',
     source: { lesson: 10, section: 'Mo: With, Together With' },
     steps: [
-      s('I went.', 'Start with “go”', 'The same three-part pattern, with a different action.', 1, [past, me, go]),
-      s('I went to town.', 'Add a destination', '*Ki* introduces where you are going.', 7, [past, me, go, town]),
-      s('I went to town with Sione.', 'Add a companion', '*Mo* tells us who came along. It follows the location phrase.', 10, [past, me, go, town, companion]),
-      s('I went to town with Sione yesterday.', 'Add the time', 'The time comes last. This complete sentence appears in Lesson 10.', 4, [past, me, go, town, companion, yesterday]),
+      s('He came.', 'Start with “come”', 'The past marker tells you when.', 1, [past, he, come]),
+      s('He came from Tonga.', 'Add an origin', '*Mei* introduces the starting place.', 10, [past, he, come, origin]),
+      s('He came from Tonga with Tēvita.', 'Add a companion', '*Mo* introduces the companion after the place phrase.', 10, [past, he, come, origin, companion]),
     ],
   },
   {

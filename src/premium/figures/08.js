@@ -46,7 +46,7 @@ export const F8_1 = {
       key: 'i-fiemau',
       cases: [
         theCase(0, [tp('Naʻá ku'), verb('nofo')], prep('ʻi'), 'he', 'fale kai', 'Naʻá ku nofo ʻi he fale kai.', 'I stayed in the cafeteria.'),
-        theCase(1, [tp('ʻOku ou'), verb('fiemaʻu')], face('ʻa', 'quiet', 'focus marker'), 'e', 'talo', 'ʻOku ou fiemaʻu ʻa e talo.', 'I want the taro.'),
+        theCase(1, [tp('ʻOku ou'), verb('fiemaʻu')], face('ʻa', 'quiet', 'focus marker'), 'e', 'taló', 'ʻOku ou fiemaʻu ʻa e taló.', 'I want the taro.'),
       ],
     },
     {
@@ -59,21 +59,21 @@ export const F8_1 = {
   alt: [
     'The form depends on which word comes directly before the article.',
     'After *ʻi*, *ki*, *mei*, use *he*: *Té u ʻalu ki he fale.* I will go to the house. *Naʻá ku nofo ʻi he fale kai.* I stayed in the cafeteria. *Naʻa mau haʻu mei he kolo.* We came from the town.',
-    'Elsewhere, except after *ʻe* (Lesson 19), use *e*. In these examples the focus marker *ʻa* comes before the article *e*. *Naʻá ke kai ʻa e mā?* Did you eat the bread? *ʻOku ou fiemaʻu ʻa e talo.* I want the taro.',
+    'Elsewhere, except after *ʻe* (Lesson 19), use *e*. In these examples the focus marker *ʻa* comes before the article *e*. *Naʻá ke kai ʻa e mā?* Did you eat the bread? *ʻOku ou fiemaʻu ʻa e taló.* I want the taro.',
   ],
 }
 
-/** The book's full contrast: verb and speaker hold still, ha arrives, then the focus marker ʻa and article e take its place (book line: 'Oku ou fiema'u 'a e talo). */
+/** The book's full contrast: verb and speaker hold still, ha arrives, then the focus marker ʻa and article e take its place (book line: 'Oku ou fiema'u 'a e taló). */
 export const F8_2 = {
   id: '8.2',
   kind: 'row',
   types: ['add', 'swap'],
   title: 'Three ways to connect a noun to a verb',
-  after: { section: 'the-contrast-ha-vs-e-he', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('talō')) },
+  after: { section: 'the-contrast-ha-vs-e-he', block: b => b.type === 'examples' && b.pairs.some(p => p.tongan?.includes('taló')) },
   chips: [
     { state: 0, to: 'talo', en: 'Bare noun' },
     { state: 1, to: 'ha talo', en: 'Indefinite article' },
-    { state: 2, to: 'ʻa e talo', en: 'focus marker ʻa + article e' },
+    { state: 2, to: 'ʻa e taló', en: 'focus marker ʻa + article e' },
   ],
   scenes: [
     {
@@ -83,19 +83,19 @@ export const F8_2 = {
         pron: [face('ou', 'pronoun')],
         verb: [face('fiemaʻu', 'verb')],
         art: [face('ha', 'quiet', 'indefinite'), face('ʻa e', 'quiet', 'definite')],
-        noun: [face('talo', 'quiet', 'noun')],
+        noun: [face('talo', 'quiet', 'noun'), face('taló', 'quiet', 'noun')],
       },
       before: null,
       after: null,
       lines: [
         { say: 'ʻOku ou fiemaʻu talo.', en: 'I want taro.' },
         { say: 'ʻOku ou fiemaʻu ha talo.', en: 'I want some taro.' },
-        { say: 'ʻOku ou fiemaʻu ʻa e talo.', en: 'I want the taro.' },
+        { say: 'ʻOku ou fiemaʻu ʻa e taló.', en: 'I want the taro.' },
       ],
       states: [
         [['tense', 0], ['pron', 0], ['verb', 0], ['noun', 0]],
         [['tense', 0], ['pron', 0], ['verb', 0], ['art', 0], ['noun', 0]],
-        [['tense', 0], ['pron', 0], ['verb', 0], ['art', 1], ['noun', 0]],
+        [['tense', 0], ['pron', 0], ['verb', 0], ['art', 1], ['noun', 1]],
       ],
       beats: [
         { kind: 'add', tile: 'art', to: 1 },
@@ -104,7 +104,7 @@ export const F8_2 = {
       alt: [
         'Bare noun: *ʻOku ou fiemaʻu talo.* I want taro.',
         'Indefinite article: *ʻOku ou fiemaʻu ha talo.* I want some taro.',
-        'The focus marker *ʻa* and the definite article *e* give *ʻOku ou fiemaʻu ʻa e talo.* I want the taro.',
+        'The focus marker *ʻa* and the definite article *e* give *ʻOku ou fiemaʻu ʻa e taló.* I want the taro.',
       ],
     },
   ],

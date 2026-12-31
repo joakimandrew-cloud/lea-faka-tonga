@@ -116,12 +116,12 @@ function pleaseScene(key, tiles, row, say, en, sayPlease, enPlease, polite = [..
   }
 }
 
-/** Adding "Please": mu'a comes after the verb, whatever came before it. */
+/** Adding "Please": mu'a comes after the verb, in these short requests. */
 export const F5_3 = {
   id: '5.3',
   kind: 'row',
   types: ['add'],
-  title: '*Muʻa* comes after the verb, or straight after *ʻoua*',
+  title: 'In these examples *muʻa* comes after the verb, or straight after *ʻoua*',
   after: { section: 'adding-please-mua', block: b => b.type === 'p' && b.text.startsWith('The word') },
   scenes: [
     pleaseScene('nofo', { verb: [face('Nofo', 'verb')] }, [['verb', 0]],

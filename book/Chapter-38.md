@@ -47,7 +47,7 @@ With *pē* between *'ofa* and *ke*, the expression is translated "may it be," "i
 ::: {.examples}
 *'Ofa pē ke tau a'usia 'a e ta'u fo'oú.* May we all live until the new year. (*a'usia* = reach, live to see; *ta'u* = year)
 
-*'Ofa pē ke mou fiefia 'i homau ki'i motú.* May you all be happy on our little island. (*motu* here = island, a different word from Lesson 19's *motu* "be severed")
+*'Ofa pē ke mou lata 'i homau ki'i motú!* May you all be contented in our little island! (*lata* = contented, *motu* here = island, a different word from Lesson 19's *motu* "be severed")
 :::
 
 *'Ofa pē* can also be followed by a tense marker instead of *ke*. The hope can be about the present, the past or the future, and the tense marker shows which:
@@ -257,7 +257,7 @@ The idiom *'ikai koā* introduces a fact, like "as a matter of fact" or "to tell
 5. *Mou fanongo lelei, telia na'a mou hala.* (*hala* here = go wrong, err; a different word from *hala* "road")
 6. *'Ofa pē kuo nau a'u ki ai.*
 7. *Tuku ké u nofo heni.*
-8. *'Ai ho valá telia 'a e kakaí.*
+8. *'Ai ha'o valá telia 'a e kakaí.*
 
 #### Exercise 2: Translate English to Tongan
 
@@ -289,7 +289,7 @@ For each sentence, state whether *na'a* means "lest/or else" (warning) or "perha
 2. *Na'a kuo 'osi 'a e me'akaí.*
 3. *Ha'u vave na'a 'osi 'a e me'akaí.*
 4. *Na'a ko 'Ana ia.*
-5. *Mohe mu'a na'á ke hela 'apongipongi.*
+5. *Hola na'á ke lavea!*
 
 #### Exercise 5: Transform sentences
 
@@ -325,12 +325,12 @@ Choose the adverb that matches the tone described in brackets.
 
 Each sentence below contains a blank. Choose the correct adverb from the box. Each adverb is used once.
 
-**Word bank:** *loko*, *teitei*, *toutou*, *ai pē*, *meimei*, *mātu'aki*, *lahi pē*, *nai*, *'apē*, *koā*
+**Word bank:** *kei*, *teitei*, *toutou*, *ai pē*, *meimei*, *mātu'aki*, *lahi pē*, *nai*, *'apē*, *koā*
 
 1. *'Oku \_\_\_\_\_ tangi 'a e pēpē.* (the baby cries repeatedly)
 2. *Na'á ku \_\_\_\_\_ tō 'i he halá.* (I almost fell on the road)
 3. *'Oku ha'u \_\_\_\_\_ 'a 'Isileli ki heni.* (Isileli comes here as always)
-4. *'Oku 'ikai ke \_\_\_\_\_ sai 'a e ngāué.* (the work is not quite good)
+4. *'Oku \_\_\_\_\_ fai ai pē 'a e ngāué.* (the work is still being done as usual)
 5. *'Oku 'i fē \_\_\_\_\_ 'a ho'o tohí?* (I wonder where your book is)
 6. *'E 'ikai té u \_\_\_\_\_ 'alu ki ai.* (I will not go there at all)
 7. *'Oku \_\_\_\_\_ mālohi 'a e falé ni.* (this house is extremely strong)
@@ -410,7 +410,7 @@ Each sentence below contains a blank. Choose the correct adverb from the box. Ea
 1. *toutou*
 2. *meimei*
 3. *ai pē*
-4. *loko*
+4. *kei*
 5. *nai*
 6. *teitei*
 7. *mātu'aki*

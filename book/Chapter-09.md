@@ -77,10 +77,10 @@ More examples across tenses:
 
 *Na'e 'ikai te mau kai ika 'anepō.* We did not eat fish last night.
 
-*'Oku 'ikai té ne ngāue mālohi.* He does not work hard.
+*'Ikai, 'oku 'ikai té u poto lelei.* No, I am not really good at it.
 :::
 
-The verb *ngāue* *(to work)* is used here without an object.
+In the last reply, the first *'ikai* answers “no.” The second one makes the sentence negative. Here *poto* means “to be skilled” and *lelei* means “well.”
 
 > *Note:* You may hear *he 'ikai te* in place of *'e 'ikai te* in future negatives. Both forms mean the same thing. Shumway suggests *he* may give the negative greater emphasis; Churchward says it is apparently used for ease of pronunciation.
 
@@ -136,27 +136,9 @@ On its own, *'Ikai* is a complete negative response, the counterpart of *'Io* (y
 
 ---
 
-### Softening a Negative: *Loko*
-
-The preposed modifier *loko* appears after a negative to weaken it. Where *'ikai* alone means "not," adding *loko* produces "not too" or "not particularly."
-
-::: {.examples}
-*'Oku 'ikai ke loko lelei 'a e iká.* The fish is not too good.
-
-*'Oku 'ikai ke loko momoko.* It is not too cold.
-
-*Na'e 'ikai ke loko lelei 'emau ngāué.* Our work was not too good.
-:::
-
-In the first and third examples the thing described comes after the verb (*'a e iká*, *'emau ngāué*), so *'ikai ke* is used because no pronoun follows; this noun-subject order is taught in Lesson 15. *'Emau* means "our" (not including you); Lesson 17 teaches it.
-
-In these examples the pattern is: negative + *ke* + *loko* + verb. Without the negative, *loko* does not appear.
-
----
-
 ### Strengthening a Negative: *Teitei*
 
-Where *loko* softens a negative, *teitei* intensifies it. Combined with a negative, *teitei* means "at all" or "certainly not."
+Inside a negative, *teitei* strengthens the meaning to “at all” or “certainly not.”
 
 ::: {.examples}
 *'E 'ikai té u teitei 'alu.* I am certainly not going.
@@ -223,7 +205,7 @@ The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / cert
 4. *Té ke kai mā 'apongipongi.*
 5. *Na'á ku kai ika 'anepō.*
 6. *Na'a mau hiva mo Sione 'anepō.*
-7. *'Okú ne ngāue mālohi.*
+7. *'Okú ne 'ita.*
 
 #### Exercise 4: Fill in each blank with *te* or *ke*
 
@@ -242,11 +224,11 @@ The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / cert
 4. *Na'e 'ikai ke matangi lahi 'anepō.*
 5. *'E 'ikai té ne ha'u mei Fisi* *(Fiji)* *'apongipongi.*
 
-#### Exercise 6: Translate into Tongan using *loko* or *teitei*
+#### Exercise 6: Translate into Tongan. Use *teitei* for the two emphatic negatives
 
-1. The work is not too good. (*loko*)
+1. I am not happy.
 2. I am certainly not going to town. (*teitei*)
-3. It is not too cold. (*loko*)
+3. It is not raining.
 4. He absolutely did not help. (*teitei*)
 
 ---
@@ -279,7 +261,7 @@ The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / cert
 4. *'E 'ikai té ke kai mā 'apongipongi.*
 5. *Na'e 'ikai té u kai ika 'anepō.*
 6. *Na'e 'ikai te mau hiva mo Sione 'anepō.*
-7. *'Oku 'ikai té ne ngāue mālohi.*
+7. *'Oku 'ikai té ne 'ita.*
 
 #### Exercise 4
 
@@ -300,7 +282,7 @@ The pattern: TM + *'ikai te* + pronoun + *teitei* + verb. In this "at all / cert
 
 #### Exercise 6
 
-1. *'Oku 'ikai ke loko lelei 'a e ngāué.*
+1. *'Oku 'ikai té u fiefia.*
 2. *'E 'ikai té u teitei 'alu ki kolo.*
-3. *'Oku 'ikai ke loko momoko.*
+3. *'Oku 'ikai ke 'uha.*
 4. *Na'e 'ikai té ne teitei tokoni.*

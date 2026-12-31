@@ -283,7 +283,7 @@ export default {
     {
       k: 'ex',
       items: [
-        { ton: 'Ko hai ho hingoā?', en: 'What is your name? (Literally "Who is your name?")' },
+        { ton: 'Ko hai ho hingoá?', en: 'What is your name? (Literally "Who is your name?")' },
         { ton: 'Ko Sione au.', en: 'I am Sione.' },
         { ton: 'Ko ho ta\'u fiha eni?', en: 'How old are you? (Literally "Is your year how-many this?")' },
         { ton: 'Ko hoku ta\'u uofulu eni.', en: 'I am twenty years old.' },
@@ -310,7 +310,7 @@ export default {
         { ton: '\'Io, mālō e lelei!', en: 'Hello.' },
         { ton: 'Fēfē hake?', en: 'How are you?' },
         { ton: 'Sai pē!', en: 'Just fine.' },
-        { ton: 'Ko hai ho hingoā?', en: 'What is your name?' },
+        { ton: 'Ko hai ho hingoá?', en: 'What is your name?' },
         { ton: 'Ko Mele au.', en: 'I am Mele.' },
         { ton: 'Ko ho ta\'u fiha eni?', en: 'How old are you?' },
         { ton: 'Ko hoku ta\'u uofulu eni.', en: 'I am twenty.' },

@@ -165,7 +165,7 @@ The transitive pattern with noun subjects uses a different marker (*'e* instead 
 When you ask a *fē* question (*'i fē*, *ki fē*) about a noun subject, the question word usually goes between the verb and the noun subject:
 
 ::: {.examples}
-*'Oku lele ki fē 'a Mele?* Where is Mele running to?
+*Na'e lele ki fē 'a Mele?* Where did Mele run to?
 
 *Na'e mohe 'i fē 'a Pita?* Where did Pita sleep?
 :::

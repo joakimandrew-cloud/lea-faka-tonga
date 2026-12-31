@@ -97,7 +97,7 @@ This particle is sometimes written simply *e*. When the noun phrase is fully def
 You have already met *fiha* as a question word meaning "when" or "at what time" (*Te tau kamata ako he fihá?* When shall we start studying?). When *fiha* appears directly after a tense marker, it is the predicate and asks "how many?"; in talk about prices it asks "how much" or "what price":
 
 ::: {.examples}
-*'Oku fiha 'a e sotē?* How much is the shirt? (*sote* = shirt)
+*'Oku fiha 'a e soté?* How much is the shirt? (*sote* = shirt)
 
 *'Oku fiha 'a e iká?* How much is the fish?
 :::
@@ -170,7 +170,7 @@ To answer, state the hour with *ko e*:
 For "at" a specific time, use *he* (which is *'i he* with *'i* dropped, a pattern from Lesson 8: Articles):
 
 ::: {.examples}
-*Tau kamata he fitū.* Let's begin at seven.
+*Tau kamata he fitú.* Let's begin at seven.
 
 *He tolú.* At three.
 :::
@@ -408,7 +408,7 @@ Translate into Tongan.
 4. *'Oku nau tokolahi.*
 
 #### Exercise 6
-1. *Na'á ku kai 'a e iká he fitū.*
+1. *Na'á ku kai 'a e iká he fitú.*
 2. *Na'e langa 'e Pita ha fale 'e ono.*
 3. *Ko e 'uluaki tohí.*
 4. *'E tau mai 'a e faiakó 'i he fihá?*

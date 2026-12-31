@@ -95,7 +95,7 @@ export const F39_2 = {
       key: 'near',
       cases: [
         pointCase(0, 'ʻI he falé', 'ni', 'quiet', 'enclitic', 'ʻoku mau lotu ai', 'ʻI he falé ni ʻoku mau lotu ai.', 'In this house we pray.', 0),
-        pointCase(1, 'Ko ho valá', 'na', 'quiet', 'enclitic', 'ʻoku lelei ʻaupito', 'Ko ho valá na ʻoku lelei ʻaupito.', 'Those clothes of yours are very nice.', 1),
+        pointCase(1, 'ho nimá', 'na', 'quiet', 'enclitic', '', 'ho nimá na', 'That hand of yours.', 1),
       ],
     },
     {
@@ -108,7 +108,7 @@ export const F39_2 = {
   ],
   alt: [
     'Near me: *ni*, *eni*. *ʻI he falé ni ʻoku mau lotu ai.* In this house we pray.',
-    'Near you: *na*, *ena*. *Ko ho valá na ʻoku lelei ʻaupito.* Those clothes of yours are very nice.',
+    'Near you: *na*, *ena*. *ho nimá na* That hand of yours.',
     'Pointing: *ē*, not tied to a particular person. *Ko e hā ē?* What is that? (pointing)',
     'Mentioned: *ia*, detached from both speaker and listener. *Ko ia pē.* That is all.',
   ],
@@ -142,7 +142,7 @@ export const F39_3 = {
       key: 'ia',
       cases: [
         evenCase(0, 'Naʻa mo', 'ia,', 'pronoun', 'he ʻikai té ne lava', 'Naʻa mo ia, he ʻikai té ne lava.', 'Even he cannot.'),
-        evenCase(1, 'Naʻa mo e', 'ʻahó ni', 'quiet', 'ʻoku kei puke pē ʻa Tēvitá', 'Naʻa mo e ʻahó ni ʻoku kei puke pē ʻa Tēvitá.', 'Even today Tēvita is still sick.'),
+        evenCase(1, 'Naʻa mo e', 'ʻahó ni', 'quiet', 'ʻoku kei puke pē ʻa Tēvita', 'Naʻa mo e ʻahó ni ʻoku kei puke pē ʻa Tēvita.', 'Even today Tēvita is still sick.'),
       ],
     },
     {
@@ -154,7 +154,7 @@ export const F39_3 = {
   ],
   alt: [
     'Before a pronoun or name: *naʻa mo*. *Naʻa mo ia, he ʻikai té ne lava.* Even he cannot. *Naʻa mo Mele, naʻe ʻikai fie haʻu.* Even Mele did not want to come.',
-    'Before a common noun with an article: *naʻa mo e*. *Naʻa mo e ʻahó ni ʻoku kei puke pē ʻa Tēvitá.* Even today Tēvita is still sick.',
+    'Before a common noun with an article: *naʻa mo e*. *Naʻa mo e ʻahó ni ʻoku kei puke pē ʻa Tēvita.* Even today Tēvita is still sick.',
   ],
 }
 

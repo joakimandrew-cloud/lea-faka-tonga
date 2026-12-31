@@ -37,7 +37,7 @@ Many verbs that have no inherent direction gain it from *mai*. In *'omai*, *mai*
 The particle *atu* marks movement away from the speaker, often toward the person being addressed.
 
 ::: {.examples}
-*'Alu atu!* Go away! (away from me)
+*'Alu atu!* Go over there! (away from me, to check on the boat)
 
 *'Okú ne lele atu ki he falé.* He is running (away) toward the house.
 
@@ -85,11 +85,11 @@ The three person-based particles work as a set:
 The particle *hake* marks upward movement.
 
 ::: {.examples}
-*Sio hake ki hē!* Look up over there!
+*Mou sio hake ki hē!* Look up over there! (three or more people)
 
 *Na'e folau hake 'a e vaká ki Niuatoputapu.* The boat sailed up to Niuatoputapu.
 
-*Na'a mau 'ā hake he pongipongí.* We woke up in the morning. (Lit. "We waked up"; *'ā* = wake up)
+*Na'a mau 'ā hake, kuo puli 'a Sione ia.* We woke up and John was gone. (had disappeared) (*'ā* = wake up, *puli* = disappear)
 :::
 
 The word *hake* sometimes extends beyond literal upward movement to mean "to completion": *'ai hake* (finish it off, lit. "place it up").
@@ -125,10 +125,10 @@ The particle *holo* marks movement in various directions, without a fixed destin
 
 *Na'á na lele holo fakataha pē.* They (two) ran around together. (*fakataha* = together)
 
-*Kuó ne hela he lue holó.* He is tired from walking around. (*hela* = be tired; *lue* = walk)
+*Kuo hela 'a Tēvita he lele holó.* David is tired from running around. (*hela* = be tired, *lele* = run)
 :::
 
-*He* before a verb turns it into a noun: *he lue holó* "from the walking around" (the "from" is *'i*, dropped before *he*, Lesson 8); verbal nouns were met in Lesson 17 and come back in Lessons 29, 30 and 45.
+*He* before a verb turns it into a noun: *he lele holó* "from the running around" (the "from" is *'i*, dropped before *he*, Lesson 8); verbal nouns were met in Lesson 17 and come back in Lessons 29, 30 and 45.
 
 | Particle | Meaning | Example |
 |---|---|---|
@@ -142,10 +142,12 @@ The particle *holo* marks movement in various directions, without a fixed destin
 
 Directional particles fit into sentence patterns already taught. They come after the verb (usually right after it, though a word describing the action, such as *tāutaha*, one by one, can stand between), and before any objects or prepositional phrases.
 
-Pattern: TM + (pronoun) + verb + directional particle + (object) + (prepositional phrase)
+In a statement, look for this order: TM + (pronoun) + verb + directional particle + (object) + (prepositional phrase)
+
+A command can begin with the verb. In the first example, *'omi* means “bring here.” The plural marker *ngaahi* tells us there is more than one book, and *mei hoku lokí* means “from my room.”
 
 ::: {.examples}
-*Na'á ku 'omai 'a e valá mei he falé.* I brought the clothes from the house. (Lit. "I brought-hither the clothes from the house")
+*'Omi 'a e ngaahi tohí mei hoku lokí.* Bring the books from my room.
 
 *Té ne tala ange 'a e ongoongó ki he fāmilí.* He will tell the news to the family. (toward a third party; *ongoongo* = news, *fāmili* = family)
 
@@ -154,10 +156,12 @@ Pattern: TM + (pronoun) + verb + directional particle + (object) + (prepositiona
 *'Okú na ō holo 'i he koló.* They (two) are going around in the village.
 :::
 
-With the conjunction *'o* linking two actions:
+Compare the direction of a journey with two actions linked by *'o*. In the first example, *hake* gives the direction. In the second, *holo* goes with *ō*, and *'o* links the movement to looking.
 
 ::: {.examples}
-*Na'a nau ō hake 'o ngāue.* They went up and worked.
+*Na'e folau hake 'a e Hifofua ki Niua.* The Hifofua sailed up to Niua.
+
+*Na'a mau ō holo 'o mamata.* We went around and looked.
 :::
 
 ---
@@ -172,16 +176,16 @@ The verb *hanga* (to turn) is used idiomatically to soften commands and requests
 
 Compare this with the blunt imperative *Tāpuni 'a e matapaá.* (Close the door.) The *hanga* version is noticeably more courteous.
 
-To make the request even more polite, add particles after *hanga*. The directional *ange* (expressing deference) and *mu'a* (please) both soften further, and can be stacked:
+To soften a request further, you can put *ange*, *mu'a*, or both immediately after *hanga*.
 
-| Expression | Politeness level |
+| Expression | What follows *hanga* |
 |---|---|
-| *Hanga 'o tāpuni 'a e matapaá.* | Polite |
-| *Hanga ange 'o tāpuni 'a e matapaá.* | More polite |
-| *Hanga mu'a 'o tāpuni 'a e matapaá.* | More polite |
-| *Hanga ange mu'a 'o tāpuni 'a e matapaá.* | Very polite |
+| *Hanga 'o tāpuni 'a e matapaá.* | *'o* |
+| *Hanga ange 'o tāpuni 'a e matapaá.* | *ange 'o* |
+| *Hanga mu'a 'o tāpuni 'a e matapaá.* | *mu'a 'o* |
+| *Hanga ange mu'a 'o tāpuni 'a e matapaá.* | *ange mu'a 'o* |
 
-The more particles you stack, the more courteous the request.
+All four requests mean “Close the door.” The extra words can soften the request. Counting them alone cannot tell you how courteous a request sounds.
 
 ---
 
@@ -249,7 +253,7 @@ The more particles you stack, the more courteous the request.
 2. The children ran down to the ocean.
 3. She is bringing the basket (toward me).
 4. Tell her to come! (toward a third person)
-5. We (three or more, not including you) went up and worked.
+5. The Hifofua sailed up to Niua.
 6. He looked all around for the book.
 7. The mat fell down from the truck.
 8. They (two) are walking around in the village.
@@ -258,7 +262,7 @@ The more particles you stack, the more courteous the request.
 
 Choose *atu*, *ange*, *hake*, *hifo*, or *holo* to complete each sentence.
 
-1. *'Alu \_\_\_\_\_\_!* (Go away!)
+1. *'Alu \_\_\_\_\_\_!* (Go over there, away from me, to check on the boat.)
 2. *Tala \_\_\_\_\_\_ ke ha'u!* (Tell him to come!)
 3. *Na'e tō \_\_\_\_\_\_ 'a e kató.* (The basket fell down.)
 4. *Na'a mau ō \_\_\_\_\_\_ 'o mamata.* (We went around and looked.)
@@ -276,11 +280,11 @@ Change the direction of each sentence by replacing the directional particle with
 #### Exercise 5: Translate Tongan to English
 
 1. *Na'e folau hake 'a e vaká ki Vava'u.*
-2. *Kuó ne hela he lele holó.*
-3. *Na'á ku 'omai 'a e tohí mei he falé.*
+2. *Kuo hela 'a Tēvita he lele holó.*
+3. *'Omi 'a e ngaahi tohí mei hoku lokí.*
 4. *'Oku ō hifo 'a e fanga tamaikí ki tahi.*
 5. *Té ne tala atu 'a e ongoongó.*
-6. *Na'a mau 'ā hake he pongipongí.*
+6. *Na'a mau 'ā hake, kuo puli 'a Sione ia.*
 
 ---
 
@@ -305,7 +309,7 @@ Change the direction of each sentence by replacing the directional particle with
 2. *Na'e lele hifo 'a e fanga tamaikí ki tahi.*
 3. *'Okú ne 'omai 'a e kató.*
 4. *Tala ange ke ha'u!*
-5. *Na'a mau ō hake 'o ngāue.*
+5. *Na'e folau hake 'a e Hifofua ki Niua.*
 6. *Na'á ne kumi holo 'a e tohí.*
 7. *Na'e tō hifo 'a e falá mei he lolí.*
 8. *'Okú na lue holo 'i he koló.*
@@ -328,8 +332,8 @@ Change the direction of each sentence by replacing the directional particle with
 #### Exercise 5
 
 1. The boat sailed up to Vava'u.
-2. He is tired from running around.
-3. I brought the book from the house. (toward me)
+2. David is tired from running around.
+3. Bring the books from my room.
 4. The children are going down to the ocean.
 5. He will tell you the news. (toward the listener)
-6. We woke up in the morning.
+6. We woke up and John was gone. (had disappeared)

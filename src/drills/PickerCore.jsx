@@ -183,7 +183,11 @@ export default function PickerCore({
   // Split on the FIRST blank only and keep the entire tail, so prompts that
   // contain text (or a printed marker) after the blank never get truncated.
   const renderTongan = (text) => {
-    if (!text.includes('___')) return text
+    if (!text.includes('___')) {
+      if (!Number.isInteger(current.focusWord)) return text
+      const words = text.split(' ')
+      return <>{words.slice(0, current.focusWord).join(' ')}{current.focusWord > 0 && ' '}<strong><u>{words[current.focusWord]}</u></strong>{' '}{words.slice(current.focusWord + 1).join(' ')}</>
+    }
     const at = text.indexOf('___')
     const before = text.slice(0, at)
     const after = text.slice(at + 3)
@@ -197,7 +201,7 @@ export default function PickerCore({
         {before}
         <span className={blankCls}>
           {isAnswered && (
-            <span className="pcs-blank-word">{guessOption?.fill ?? guessOption?.label}</span>
+            <span className="pcs-blank-word">{current.fills?.[guess] ?? guessOption?.fill ?? guessOption?.label}</span>
           )}
         </span>
         {after}

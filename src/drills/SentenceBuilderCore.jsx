@@ -15,9 +15,8 @@
  * sentences verified against book/Chapter-19.md (markers L12-114),
  * Chapter-09.md (negation), Chapter-16/17 (possessive), Chapter-25 (kau).
  *
- * The definitive (pronunciation) accent on definite noun groups is left
- * OFF here on purpose — placing it is a separate skill drilled by
- * accent-placement-picker; this exercise grades markers and word order.
+ * Show the definitive forms of the particular nouns in the completed examples.
+ * The exercise still grades markers and word order.
  *
  * Tile mechanic mirrors CleftBuilderCore: pool = parts + distractors,
  * slot count comes from the parts. Content tiles carry an English
@@ -39,7 +38,7 @@ const PHRASES = [
       { id: 'dm', tongan: 'ʻe',   gloss: '' },
       { id: 'doer', tongan: 'Sione', gloss: 'Sione' },
       { id: 'om', tongan: 'ʻa e', gloss: '' },
-      { id: 'obj', tongan: 'mā',  gloss: 'bread' },
+      { id: 'obj', tongan: 'maá',  gloss: 'bread' },
     ],
     distractors: [
       { id: 'd-a',  tongan: 'ʻa',    gloss: '' },
@@ -55,16 +54,16 @@ const PHRASES = [
       { id: 'tm', tongan: 'Naʻe', gloss: 'past' },
       { id: 'v',  tongan: 'kai',  gloss: 'ate' },
       { id: 'dm', tongan: 'ʻe he', gloss: '' },
-      { id: 'doer', tongan: 'tangata', gloss: 'man' },
+      { id: 'doer', tongan: 'tangatá', gloss: 'man' },
       { id: 'om', tongan: 'ʻa e', gloss: '' },
-      { id: 'obj', tongan: 'ika', gloss: 'fish' },
+      { id: 'obj', tongan: 'iká', gloss: 'fish' },
     ],
     distractors: [
       { id: 'd-e',  tongan: 'ʻe', gloss: '' },
       { id: 'd-a',  tongan: 'ʻa', gloss: '' },
       { id: 'd-ha', tongan: 'ha', gloss: '' },
     ],
-    why: 'Here the doer is a definite common noun, so we use ʻe he tangata. The definite object takes ʻa e ika.',
+    why: 'Here the doer is a definite common noun, so we use ʻe he tangatá. The definite object takes ʻa e iká.',
   },
   {
     id: 'sione-went',
@@ -90,14 +89,14 @@ const PHRASES = [
       { id: 'pr', tongan: 'ku',   gloss: 'I' },
       { id: 'v',  tongan: 'lau',  gloss: 'read' },
       { id: 'om', tongan: 'ʻa e', gloss: '' },
-      { id: 'obj', tongan: 'tohi', gloss: 'book' },
+      { id: 'obj', tongan: 'tohí', gloss: 'book' },
     ],
     distractors: [
       { id: 'd-e',  tongan: 'ʻe', gloss: '' },
       { id: 'd-he', tongan: 'he', gloss: '' },
       { id: 'd-ha', tongan: 'ha', gloss: '' },
     ],
-    why: 'A pronoun subject sits before the verb (Naʻá ku), so there is no ʻe agent marker. The definite object "the book" takes ʻa e tohi.',
+    why: 'A pronoun subject sits before the verb (Naʻá ku), so there is no ʻe agent marker. The definite object "the book" takes ʻa e tohí.',
   },
   {
     id: 'mele-clothes',
@@ -108,14 +107,14 @@ const PHRASES = [
       { id: 'dm', tongan: 'ʻe',   gloss: '' },
       { id: 'doer', tongan: 'Mele', gloss: 'Mele' },
       { id: 'om', tongan: 'ʻa e', gloss: '' },
-      { id: 'obj', tongan: 'vala', gloss: 'clothes' },
+      { id: 'obj', tongan: 'valá', gloss: 'clothes' },
     ],
     distractors: [
       { id: 'd-a',  tongan: 'ʻa',    gloss: '' },
       { id: 'd-ehe', tongan: 'ʻe he', gloss: '' },
       { id: 'd-ha', tongan: 'ha',    gloss: '' },
     ],
-    why: 'A name doing a transitive verb takes ʻe: ʻe Mele. The definite object takes ʻa e vala.',
+    why: 'A name doing a transitive verb takes ʻe: ʻe Mele. The definite object takes ʻa e valá.',
   },
   {
     id: 'teachers-went',
@@ -125,7 +124,7 @@ const PHRASES = [
       { id: 'v',  tongan: 'ō',    gloss: 'went', accepts: ['d-alu'] },
       { id: 'sm', tongan: 'ʻa e', gloss: '' },
       { id: 'pl', tongan: 'kau',  gloss: 'plural' },
-      { id: 'noun', tongan: 'faiako', gloss: 'teacher' },
+      { id: 'noun', tongan: 'faiakó', gloss: 'teacher' },
     ],
     distractors: [
       { id: 'd-alu', tongan: 'ʻalu', gloss: 'went' },
@@ -133,7 +132,7 @@ const PHRASES = [
       { id: 'd-e', tongan: 'ʻe', gloss: '' },
       { id: 'd-ha', tongan: 'ha', gloss: '' },
     ],
-    why: 'Intransitive subject takes ʻa e. Teachers are people, so the plural marker is kau (not ngaahi, which is for things): ʻa e kau faiako. With a plural subject, ʻalu takes its plural form ō (Lesson 25): ō is the book’s plural form; ʻalu is also commonly heard in speech, so both are accepted here.',
+    why: 'Intransitive subject takes ʻa e. Teachers are people, so the plural marker is kau (not ngaahi, which is for things): ʻa e kau faiakó. With a plural subject, ʻalu takes its plural form ō (Lesson 25): ō is the book’s plural form; ʻalu is also commonly heard in speech, so both are accepted here.',
   },
   {
     id: 'i-not-eat',
@@ -174,7 +173,7 @@ const PHRASES = [
       { id: 'tm', tongan: 'Naʻe', gloss: 'past' },
       { id: 'v',  tongan: 'ui',   gloss: 'called' },
       { id: 'dm', tongan: 'ʻe he', gloss: '' },
-      { id: 'doer', tongan: 'fefine', gloss: 'woman' },
+      { id: 'doer', tongan: 'fefiné', gloss: 'woman' },
       { id: 'om', tongan: 'ʻa',  gloss: '' },
       { id: 'obj', tongan: 'Pita', gloss: 'Pita' },
     ],
@@ -183,7 +182,7 @@ const PHRASES = [
       { id: 'd-ae', tongan: 'ʻa e', gloss: '' },
       { id: 'd-he', tongan: 'he',   gloss: '' },
     ],
-    why: 'The doer is a definite common noun, so ʻe he fefine. The object Pita is a name, so it takes bare ʻa (no article e): ʻa Pita.',
+    why: 'The doer is a definite common noun, so ʻe he fefiné. The object Pita is a name, so it takes bare ʻa (no article e): ʻa Pita.',
   },
   {
     id: 'they-ate-food',
@@ -193,14 +192,14 @@ const PHRASES = [
       { id: 'pr', tongan: 'nau',  gloss: 'they' },
       { id: 'v',  tongan: 'kai',  gloss: 'ate' },
       { id: 'om', tongan: 'ʻa e', gloss: '' },
-      { id: 'obj', tongan: 'meʻakai', gloss: 'food' },
+      { id: 'obj', tongan: 'meʻakaí', gloss: 'food' },
     ],
     distractors: [
       { id: 'd-e',  tongan: 'ʻe',   gloss: '' },
       { id: 'd-ehe', tongan: 'ʻe he', gloss: '' },
       { id: 'd-ha', tongan: 'ha',   gloss: '' },
     ],
-    why: 'A pronoun subject (nau = they) sits before the verb: Naʻa nau. The definite object takes ʻa e meʻakai.',
+    why: 'A pronoun subject (nau = they) sits before the verb: Naʻa nau. The definite object takes ʻa e meʻakaí.',
   },
   {
     id: 'sione-drank-water',
@@ -217,7 +216,7 @@ const PHRASES = [
       { id: 'd-ae', tongan: 'ʻa e', gloss: '' },
       { id: 'd-ha', tongan: 'ha',   gloss: '' },
     ],
-    why: '"inu vai" (drink water) has a general object and acts as one intransitive verb, so the subject takes ʻa: ʻa Sione. (With a definite object it would be "inu ʻe Sione ʻa e vai".)',
+    why: '"inu vai" (drink water) has a general object and acts as one intransitive verb, so the subject takes ʻa: ʻa Sione. (With a definite object it would be "inu ʻe Sione ʻa e vaí".)',
   },
   {
     id: 'boy-read-book',
@@ -226,16 +225,16 @@ const PHRASES = [
       { id: 'tm', tongan: 'Naʻe', gloss: 'past' },
       { id: 'v',  tongan: 'lau',  gloss: 'read' },
       { id: 'dm', tongan: 'ʻe he', gloss: '' },
-      { id: 'doer', tongan: 'tamasiʻi', gloss: 'boy' },
+      { id: 'doer', tongan: 'tamasiʻí', gloss: 'boy' },
       { id: 'om', tongan: 'ʻa e', gloss: '' },
-      { id: 'obj', tongan: 'tohi', gloss: 'book' },
+      { id: 'obj', tongan: 'tohí', gloss: 'book' },
     ],
     distractors: [
       { id: 'd-e',  tongan: 'ʻe', gloss: '' },
       { id: 'd-a',  tongan: 'ʻa', gloss: '' },
       { id: 'd-ha', tongan: 'ha', gloss: '' },
     ],
-    why: 'The doer is a definite common noun, so ʻe he tamasiʻi. The definite object takes ʻa e tohi.',
+    why: 'The doer is a definite common noun, so ʻe he tamasiʻí. The definite object takes ʻa e tohí.',
   },
 ]
 

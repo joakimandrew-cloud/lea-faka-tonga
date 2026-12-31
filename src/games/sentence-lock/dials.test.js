@@ -342,8 +342,8 @@ const sameKey = (a, b) => foldKey(a) === foldKey(b)
 const equivalentPair = (a, b) => equivalentsFile.sameMeaning.some(p => (sameKey(p.a.word, a) && sameKey(p.b.word, b)) || (sameKey(p.a.word, b) && sameKey(p.b.word, a)))
 
 describe('finding 1: the accent on the word to its left does not give the pronoun away', () => {
-  const rows = ['ch2-ex2-6', 'ch3-ex2-7', 'ch4-ex2-6', 'ch18-ex4-1', 'ch21-ex2-4', 'ch29-ex5-5', 'ch32-ex3-2']
-  it('offers only pronouns with the right word\'s number of vowels on the seven rows the judge named that are still in the game', () => {
+  const rows = ['ch2-ex2-6', 'ch3-ex2-7', 'ch4-ex2-6', 'ch18-ex4-1', 'ch21-ex2-4', 'ch29-ex5-5', 'ch32-ex3-1']
+  it('offers only pronouns with the right word\'s number of vowels on the seven selected pronoun rows', () => {
     for (const id of rows) {
       const d = dialAt(id, 1)
       expect(d.role, id).toBe('pronoun')
@@ -611,9 +611,12 @@ describe('second look: findings 2, 4 and 8', () => {
     for (const o of d.options) expect(foldKey(o), o).not.toBe(dropped)
   })
 
-  it('finding 8b: a word-final macron the book treats as the definitive accent counts as accented (ch40-ex2-5 #4)', () => {
+  it('finding 8b: recognise the legacy marker and the corrected final acute (ch40-ex2-5 #4)', () => {
     const d = dialAt('ch40-ex2-5', 3)
-    expect(hasAcute(d.right)).toBe(false)
+    const oldFinal = d.right.normalize('NFD').replace(/\u0301$/, '\u0304').normalize('NFC')
+    expect(hasAcute(oldFinal)).toBe(false)
+    expect(hasAccent(oldFinal, 'noun')).toBe(true)
+    expect(hasAcute(d.right)).toBe(true)
     expect(hasAccent(d.right, 'noun')).toBe(true)
     if (d.fixed) return // a fixed dial is also acceptable: no invented form
     for (const o of wrongOf(d)) expect(hasAccent(o, 'noun'), o).toBe(true)
@@ -671,15 +674,15 @@ describe('item 2: a tense marker option takes the form the book prints in that s
     expect(tablesFile.tenseForms.elsewhere.length).toBe(2)
     for (const w of [...tablesFile.tenseForms.beforePronoun, ...tablesFile.tenseForms.elsewhere]) expect(tenseByKey.has(tableKey(w)), w).toBe(true)
   })
-  it('ch31-ex2-1 and ch35-ex6-2 (no pronoun follows) no longer offer a before-pronoun form', () => {
-    for (const id of ['ch31-ex2-1', 'ch35-ex6-2']) {
+  it('ch31-ex2-1, ch32-ex3-2 and ch35-ex6-2 (no pronoun follows) no longer offer a before-pronoun form', () => {
+    for (const id of ['ch31-ex2-1', 'ch32-ex3-2', 'ch35-ex6-2']) {
       const d = tenseDial(id)
       expect(sentenceOf(id).dials[d.index + 1].role, id).not.toBe('pronoun')
       for (const o of wrongOf(d)) expect(beforePronoun.has(tableKey(o)), `${id} option ${o}`).toBe(false)
     }
   })
-  it('ch29-ex5-5, ch32-ex3-2 and ch32-ex3-3 (a pronoun follows) no longer offer an everywhere-else form', () => {
-    for (const id of ['ch29-ex5-5', 'ch32-ex3-2', 'ch32-ex3-3']) {
+  it('ch29-ex5-5, ch32-ex3-1 and ch32-ex3-3 (a pronoun follows) no longer offer an everywhere-else form', () => {
+    for (const id of ['ch29-ex5-5', 'ch32-ex3-1', 'ch32-ex3-3']) {
       const d = tenseDial(id)
       expect(sentenceOf(id).dials[d.index + 1].role, id).toBe('pronoun')
       for (const o of wrongOf(d)) expect(elsewhere.has(tableKey(o)), `${id} option ${o}`).toBe(false)

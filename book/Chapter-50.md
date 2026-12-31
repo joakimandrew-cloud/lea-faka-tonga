@@ -268,16 +268,16 @@ These are fixed expressions. They are not built from productive grammar rules. Y
 A related but distinct device appears when a verb is repeated immediately (with no word between the two occurrences) to express long continuance. The stressed vowel of the verb is often lengthened, but not protracted to the extreme degree described above:
 
 ::: {.examples}
-*Na'a nau tūli tūli 'o a'u ki he vaó.* They chased and chased all the way to the bush. (*vao* = bush)
+*Na'a nau kūmi kūmi 'o 'osi 'a Tongá ni.* They searched and searched and searched all over Tonga.
 :::
 
-The original verb *tuli* (to chase) has its second-to-last vowel *u* lengthened to *ū* when repeated: *tūli tūli*. The repetition signals that the chasing went on for a long time, not just that it happened twice; the long vowel adds emphasis.
+The *u* in *kumi* (to search) lengthens to *ū* in *kūmi kūmi*. The repetition tells us how long the search went on. Compare *kumi* (to search) with *tuli* (to chase).
 
 ::: {.examples}
-*Na'á ne tohi tohi pea 'osi 'a e tohí.* He wrote and wrote until the book was finished.
+*Na'e kāi kāi pea mākona, pea toe tangi.* He ate and ate until he was full, then started crying again.
 :::
 
-Here *tohi* is printed without the lengthening, which is common in a repeated verb but does not always happen. The key structural signal is the immediate repetition of the verb.
+Here *kai* (to eat) becomes *kāi kāi*. The words *pea mākona* tell us the result of all that eating. He was full.
 
 The pattern is: repeat the verb with no intervening word, optionally lengthen the stressed vowel, and the meaning shifts from simple repetition to prolonged or exhaustive action.
 

@@ -67,7 +67,7 @@ export const ALL_EXAMPLES = [
       negative:    { present: 'ʻOku ʻikai te nau', past: 'Naʻe ʻikai te nau', perfect: 'ʻOku teʻeki te nau', future: 'ʻE ʻikai te nau' },
     },
     english: {
-      affirmative: { present: 'They are sleeping.', past: 'They slept.', perfect: 'They have slept.', future: 'They will sleep.' },
+      affirmative: { present: 'They are sleeping.', past: 'They slept.', perfect: 'They have fallen asleep.', future: 'They will sleep.' },
       negative:    { present: 'They are not sleeping.', past: 'They did not sleep.', perfect: 'They have not slept (yet).', future: 'They will not sleep.' },
     },
   },
@@ -101,7 +101,7 @@ export const ALL_EXAMPLES = [
       negative:    { present: 'ʻOku ʻikai ke', past: 'Naʻe ʻikai ke', perfect: 'ʻOku teʻeki ke', future: 'ʻE ʻikai ke' },
     },
     english: {
-      affirmative: { present: 'There is a doctor at home.', past: 'There was a doctor at home.', perfect: 'There has been a doctor at home.', future: 'There will be a doctor at home.' },
+      affirmative: { present: 'There is a doctor at home.', past: 'There was a doctor at home.', perfect: 'There is now a doctor at home.', future: 'There will be a doctor at home.' },
       negative:    { present: 'There is no doctor at home.', past: 'There was no doctor at home.', perfect: 'There is not yet a doctor at home.', future: 'There will be no doctor at home.' },
     },
   },

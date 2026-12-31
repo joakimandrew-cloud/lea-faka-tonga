@@ -117,7 +117,7 @@ Tēvita is not here right now, but the speaker imagines the result if he were. T
 ### *ka ne 'ikai*: if it were not for
 
 ::: {.examples}
-*Ka ne 'ikai 'a Sione, 'oku kei vaivai pē 'emau ngāué.* If it were not for Sione, our work would still be weak.
+*Ka ne 'ikai 'a Tupou, 'oku kei ta'e fe'unga pē 'etau lea faka-Tongá.* If it weren't for Tupou, our Tongan would still be inadequate. (*ta'e fe'unga* = inadequate)
 :::
 
 The phrase *ka ne 'ikai* means "if it were not for" or "if it had not been for." It names the person or thing that makes the difference, for better or worse:
@@ -149,7 +149,7 @@ The adverb *mei* (nearly), placed before the verb, softens the statement:
 ::: {.examples}
 *Kuo mei 'osi.* It is nearly finished.
 
-*Kuo nau mei ō atu.* They have nearly gone.
+*Kuo nau mei foki mai.* They will be back soon. (Literally, they have nearly returned here.)
 :::
 
 In conditional sentences, *mei* appears in the main clause to express what "would" or "might" have happened:

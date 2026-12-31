@@ -164,7 +164,7 @@
   "book-v0064": [
    {
     "tongan": "'Oku ou kai.",
-    "english": "I eat. (Something I do regularly, not \"I am eating right now.\")",
+    "english": "I eat. (Here I am talking about a habit.)",
     "line": 22,
     "kind": "sentence",
     "at": [
@@ -1173,7 +1173,7 @@
     ]
    },
    {
-    "tongan": "'Oku ou fiema'u 'a e talo.",
+    "tongan": "'Oku ou fiema'u 'a e taló.",
     "english": "I want the taro. (one particular amount of taro)",
     "line": 83,
     "kind": "sentence",
@@ -1207,7 +1207,7 @@
    {
     "tongan": "'E 'ikai té u teitei 'alu.",
     "english": "I am certainly not going.",
-    "line": 162,
+    "line": 144,
     "kind": "sentence",
     "at": [
      0,
@@ -1285,7 +1285,7 @@
    {
     "tongan": "Na'á ke fanongo kau ki he ngāué?",
     "english": "Did you hear about the work?",
-    "line": 145,
+    "line": 149,
     "kind": "sentence",
     "at": [
      16,
@@ -1295,7 +1295,7 @@
    {
     "tongan": "Na'á ke lau ha tohi kau ki he akó?",
     "english": "Did you read a book about the school?",
-    "line": 147,
+    "line": 151,
     "kind": "sentence",
     "at": [
      20,
@@ -1305,7 +1305,7 @@
    {
     "tongan": "Na'á ku lau ha tohi kau ki Tonga.",
     "english": "I read a book about Tonga.",
-    "line": 149,
+    "line": 153,
     "kind": "sentence",
     "at": [
      20,
@@ -1317,7 +1317,7 @@
    {
     "tongan": "Mo hopo!",
     "english": "Jump! (you two)",
-    "line": 120,
+    "line": 124,
     "kind": "sentence",
     "at": [
      3,
@@ -1329,7 +1329,7 @@
    {
     "tongan": "Na'á ke lau ha tohi kau ki he akó?",
     "english": "Did you read a book about the school?",
-    "line": 147,
+    "line": 151,
     "kind": "sentence",
     "at": [
      8,
@@ -1339,7 +1339,7 @@
    {
     "tongan": "Na'á ku lau ha tohi kau ki Tonga.",
     "english": "I read a book about Tonga.",
-    "line": 149,
+    "line": 153,
     "kind": "sentence",
     "at": [
      8,
@@ -1351,7 +1351,7 @@
    {
     "tongan": "Na'á ku lau ha tohi kau ki Tonga.",
     "english": "I read a book about Tonga.",
-    "line": 149,
+    "line": 153,
     "kind": "sentence",
     "at": [
      15,
@@ -1727,18 +1727,6 @@
     ]
    }
   ],
-  "book-v0208": [
-   {
-    "tongan": "Ko hai té ne tauhi 'a e fānau?",
-    "english": "Who will take care of the children?",
-    "line": 30,
-    "kind": "sentence",
-    "at": [
-     24,
-     29
-    ]
-   }
-  ],
   "book-v0209": [
    {
     "tongan": "Ko e hā 'a e me'a 'okú ke fiema'u?",
@@ -1753,7 +1741,7 @@
   ],
   "book-v0211": [
    {
-    "tongan": "Ko hai té ne tauhi 'a e fānau?",
+    "tongan": "Ko hai té ne tauhi 'a e fānaú?",
     "english": "Who will take care of the children?",
     "line": 30,
     "kind": "sentence",
@@ -1811,9 +1799,9 @@
   ],
   "book-v0222": [
    {
-    "tongan": "'Io, pea ko e tangata mālohi.",
-    "english": "Yes, and he is a strong man.",
-    "line": 176,
+    "tongan": "'Io, pea ko e tamasi'i poto.",
+    "english": "Yes, and he’s a smart boy.",
+    "line": 186,
     "kind": "sentence",
     "at": [
      5,
@@ -1825,7 +1813,7 @@
    {
     "tongan": "Ko e tōketā koe?",
     "english": "Are you a doctor?",
-    "line": 47,
+    "line": 57,
     "kind": "sentence",
     "at": [
      5,
@@ -1835,23 +1823,11 @@
    {
     "tongan": "'Oku 'ikai ko e tōketā 'a Mele.",
     "english": "Mele is not a doctor.",
-    "line": 129,
+    "line": 139,
     "kind": "sentence",
     "at": [
      16,
      22
-    ]
-   }
-  ],
-  "book-v0231": [
-   {
-    "tongan": "Ko ho'o haka?",
-    "english": "Are you dancing?",
-    "line": 146,
-    "kind": "sentence",
-    "at": [
-     8,
-     12
     ]
    }
   ],
@@ -2361,7 +2337,7 @@
    {
     "tongan": "'Okú ke sai'ia he me'akaí?",
     "english": "Do you like the food?",
-    "line": 112,
+    "line": 110,
     "kind": "sentence",
     "at": [
      8,
@@ -2371,7 +2347,7 @@
    {
     "tongan": "'Okú ke sai'ia he hivá?",
     "english": "Do you like the song?",
-    "line": 114,
+    "line": 112,
     "kind": "sentence",
     "at": [
      8,
@@ -2381,7 +2357,7 @@
    {
     "tongan": "'Oku ou sai'ia lahi he lea faka-Tongá.",
     "english": "I like the Tongan language a lot.",
-    "line": 119,
+    "line": 117,
     "kind": "sentence",
     "at": [
      8,
@@ -2393,7 +2369,7 @@
    {
     "tongan": "Ko ia ai pē.",
     "english": "Just the same old thing. / Same as always.",
-    "line": 237,
+    "line": 235,
     "kind": "sentence",
     "at": [
      6,
@@ -2403,7 +2379,7 @@
    {
     "tongan": "'Oku kei fai ai pē 'a e ngāué.",
     "english": "The work is still being done as usual.",
-    "line": 239,
+    "line": 237,
     "kind": "sentence",
     "at": [
      13,
@@ -2413,7 +2389,7 @@
    {
     "tongan": "'Oku ou nofo ai pē 'i kolo.",
     "english": "I still live in town as always.",
-    "line": 243,
+    "line": 241,
     "kind": "sentence",
     "at": [
      13,
@@ -2457,7 +2433,7 @@
    {
     "tongan": "Hili iá, na'e toki 'alu leva 'a Mele.",
     "english": "After that, Mele left immediately.",
-    "line": 170,
+    "line": 168,
     "kind": "sentence",
     "at": [
      24,
@@ -2467,7 +2443,7 @@
    {
     "tongan": "Na'e toki 'alu leva 'a Mele.",
     "english": "Mele then left immediately.",
-    "line": 205,
+    "line": 203,
     "kind": "sentence",
     "at": [
      15,
@@ -2499,19 +2475,9 @@
     ]
    },
    {
-    "tongan": "Na'á ku toki fanongo ki he me'a ko iá.",
-    "english": "I only just heard about that.",
-    "line": 142,
-    "kind": "sentence",
-    "at": [
-     8,
-     12
-    ]
-   },
-   {
     "tongan": "'E toki kamata 'a e fakatahá 'apongipongi.",
     "english": "The meeting will not begin until tomorrow.",
-    "line": 148,
+    "line": 146,
     "kind": "sentence",
     "at": [
      3,
@@ -2523,7 +2489,7 @@
    {
     "tongan": "Na'e toutou lea 'a Tēvita.",
     "english": "Tēvita repeatedly spoke.",
-    "line": 223,
+    "line": 221,
     "kind": "sentence",
     "at": [
      5,
@@ -2623,7 +2589,7 @@
    {
     "tongan": "'Oku ou sai'ia he hivá, ka 'oku 'ikai té u sai'ia he ngāué.",
     "english": "I like singing, but I don't like working.",
-    "line": 75,
+    "line": 77,
     "kind": "sentence",
     "at": [
      24,
@@ -2633,7 +2599,7 @@
    {
     "tongan": "'Alu koe, ka ke foki mai he faá.",
     "english": "Go, but come back at four.",
-    "line": 81,
+    "line": 83,
     "kind": "sentence",
     "at": [
      10,
@@ -2645,7 +2611,7 @@
    {
     "tongan": "Na'e 'alu 'a Sione kae nofo 'a Mele.",
     "english": "Sione went but Mele stayed.",
-    "line": 89,
+    "line": 91,
     "kind": "sentence",
     "at": [
      19,
@@ -2655,7 +2621,7 @@
    {
     "tongan": "Na'e 'alu 'a Pita kae puke 'a Tēvita.",
     "english": "Pita went but Tēvita was sick.",
-    "line": 95,
+    "line": 97,
     "kind": "sentence",
     "at": [
      18,
@@ -2665,7 +2631,7 @@
    {
     "tongan": "Na'e hiva 'a Sēmisi kae fanongo 'a 'Ana.",
     "english": "Sēmisi sang while 'Ana listened.",
-    "line": 103,
+    "line": 105,
     "kind": "sentence",
     "at": [
      20,
@@ -2677,7 +2643,7 @@
    {
     "tongan": "'Oku mālohi pe vaivai?",
     "english": "Is he strong or weak?",
-    "line": 125,
+    "line": 127,
     "kind": "sentence",
     "at": [
      12,
@@ -2687,7 +2653,7 @@
    {
     "tongan": "'Oku 'ikai té u 'ilo pe 'oku fiefia pe 'ita.",
     "english": "I don't know whether (she) is happy or angry.",
-    "line": 131,
+    "line": 133,
     "kind": "sentence",
     "at": [
      21,
@@ -2699,7 +2665,7 @@
    {
     "tongan": "'Oku 'ikai té u 'ilo pe 'oku fiefia pe 'ita.",
     "english": "I don't know whether (she) is happy or angry.",
-    "line": 131,
+    "line": 133,
     "kind": "sentence",
     "at": [
      16,
@@ -2709,7 +2675,7 @@
    {
     "tongan": "'Oku 'ikai té u 'ilo pe 'oku nau ngāue 'i fē.",
     "english": "I don't know where they work.",
-    "line": 133,
+    "line": 135,
     "kind": "sentence",
     "at": [
      16,
@@ -2875,7 +2841,7 @@
    {
     "tongan": "Té u foki koe'uhi ko Mele.",
     "english": "I will return because of Mele. (for Mele's sake)",
-    "line": 87,
+    "line": 91,
     "kind": "sentence",
     "at": [
      10,
@@ -2887,7 +2853,7 @@
    {
     "tongan": "Ko e kato ika eni ma'a Tēvita.",
     "english": "This basket of fish is for Tēvita.",
-    "line": 119,
+    "line": 123,
     "kind": "sentence",
     "at": [
      18,
@@ -2897,7 +2863,7 @@
    {
     "tongan": "Na'a nau tānaki 'a e pa'anga ma'a Tēvita.",
     "english": "They collected money for Tēvita.",
-    "line": 142,
+    "line": 146,
     "kind": "sentence",
     "at": [
      29,
@@ -2909,7 +2875,7 @@
    {
     "tongan": "Na'a nau langa 'a e falé mo'o Mele.",
     "english": "They built the house for Mele.",
-    "line": 144,
+    "line": 148,
     "kind": "sentence",
     "at": [
      25,
@@ -2953,23 +2919,13 @@
     ]
    },
    {
-    "tongan": "Na'e hiva 'a Neomai 'o hangē ko e ta'ahine.",
-    "english": "Neomai sang like a young woman.",
-    "line": 228,
-    "kind": "sentence",
-    "at": [
-     23,
-     28
-    ]
-   },
-   {
-    "tongan": "Na'á ne ngāue 'o hangē ha fu'u laioné.",
-    "english": "He worked like a lion.",
+    "tongan": "Na'e fuhu 'a Sione 'o hangē ha fu'u laione.",
+    "english": "John fought like a lion.",
     "line": 256,
     "kind": "sentence",
     "at": [
-     17,
-     22
+     22,
+     27
     ]
    }
   ],
@@ -2977,7 +2933,7 @@
    {
     "tongan": "Kapau 'okú ne 'ofa ki he fanga puaká, huanoa 'ene 'ofa ki he kakaí!",
     "english": "If he loves the pigs, how much more does he love the people.",
-    "line": 303,
+    "line": 301,
     "kind": "sentence",
     "at": [
      38,
@@ -2987,7 +2943,7 @@
    {
     "tongan": "Kapau na'e lava ia 'e Mele, huanoa 'a Sione.",
     "english": "If Mele was able to do it, how much more Sione.",
-    "line": 309,
+    "line": 307,
     "kind": "sentence",
     "at": [
      28,
@@ -2995,13 +2951,13 @@
     ]
    },
    {
-    "tongan": "Kapau 'oku momoko 'a e 'ahó ni, huanoa 'a Kanata.",
-    "english": "If today is cold, how much more so is Canada.",
-    "line": 311,
+    "tongan": "Na'a mo eni 'oku faka'ofo'ofa. Kae huanoa 'i he taimi ko iá!",
+    "english": "Even now it is beautiful. But how much more at that time.",
+    "line": 315,
     "kind": "sentence",
     "at": [
-     32,
-     38
+     35,
+     41
     ]
    }
   ],
@@ -3031,7 +2987,7 @@
    {
     "tongan": "'Oku 'i heni hono 'apí, ka 'oku lahi pē 'ene nofó ki Vava'u.",
     "english": "His home is here, but he lives mostly in Vava'u.",
-    "line": 329,
+    "line": 327,
     "kind": "sentence",
     "at": [
      32,
@@ -3077,7 +3033,7 @@
    {
     "tongan": "'Oku lahi 'aupito 'a e fiekaiá 'i māmani, kae tautefito ki 'Eulopé.",
     "english": "There is great hunger in the world, particularly in Europe.",
-    "line": 343,
+    "line": 341,
     "kind": "sentence",
     "at": [
      46,
@@ -3110,7 +3066,7 @@
   "book-v0354": [
    {
     "tongan": "'Alu atu!",
-    "english": "Go away! (away from me)",
+    "english": "Go over there! (away from me, to check on the boat)",
     "line": 40,
     "kind": "sentence",
     "at": [
@@ -3232,7 +3188,7 @@
   "book-v0376": [
    {
     "tongan": "Té u fei'umu 'o kapau té ke foki.",
-    "english": "I'll cook if you return.",
+    "english": "I'll prepare food in an earth oven if you return.",
     "line": 30,
     "kind": "sentence",
     "at": [
@@ -3256,18 +3212,8 @@
   "book-v0379": [
    {
     "tongan": "Kapau té ke foki, té u fei'umu.",
-    "english": "If you return, I'll cook.",
+    "english": "If you return, I'll prepare food in an earth oven.",
     "line": 12,
-    "kind": "sentence",
-    "at": [
-     0,
-     5
-    ]
-   },
-   {
-    "tongan": "Kapau té ke tokoni mai, 'e sai 'aupito 'a e ngāué.",
-    "english": "If you help, the work will be very good.",
-    "line": 18,
     "kind": "sentence",
     "at": [
      0,
@@ -3277,7 +3223,7 @@
   ],
   "book-v0380": [
    {
-    "tongan": "Neongo 'eku hela'ia, ka té u ngāue pē.",
+    "tongan": "Neongo 'eku hela'iá, ka té u ngāue pē.",
     "english": "Although I am tired, I will work anyway.",
     "line": 100,
     "kind": "sentence",
@@ -3287,8 +3233,8 @@
     ]
    },
    {
-    "tongan": "Neongo 'eku vaivai, ka té u feinga atu pē.",
-    "english": "Even though I am weak, I will keep trying.",
+    "tongan": "Neongo 'eku puké, ka té u 'alu pē.",
+    "english": "Although I'm sick, I'll go anyway.",
     "line": 102,
     "kind": "sentence",
     "at": [
@@ -3451,7 +3397,7 @@
    {
     "tongan": "'Oku totonu ke tau tokoni ki he kakai vaivaí, kae tautefito kiate kinautolu 'oku nau puké.",
     "english": "We should help people who are weak, especially those who are sick.",
-    "line": 345,
+    "line": 343,
     "kind": "sentence",
     "at": [
      32,
@@ -3473,21 +3419,21 @@
   ],
   "book-v0398": [
    {
-    "tongan": "'Oku ou lotu faka'aho.",
-    "english": "I pray daily.",
-    "line": 105,
+    "tongan": "Na'e lotu faka'aho 'a e tamasi'í.",
+    "english": "The boy prayed daily.",
+    "line": 107,
     "kind": "sentence",
     "at": [
-     13,
-     21
+     10,
+     18
     ]
    }
   ],
   "book-v0406": [
    {
-    "tongan": "Na'á ne fakamama'o mei he kolō.",
+    "tongan": "Na'á ne fakamama'o mei he koló.",
     "english": "He departed from the village.",
-    "line": 87,
+    "line": 89,
     "kind": "sentence",
     "at": [
      8,
@@ -3499,7 +3445,7 @@
    {
     "tongan": "Na'á ku fakatotonu 'a e falá.",
     "english": "I straightened the mat.",
-    "line": 51,
+    "line": 53,
     "kind": "sentence",
     "at": [
      8,
@@ -3511,7 +3457,7 @@
    {
     "tongan": "Na'e 'alu fakauike.",
     "english": "He went weekly.",
-    "line": 107,
+    "line": 109,
     "kind": "sentence",
     "at": [
      10,
@@ -3541,13 +3487,13 @@
     ]
    },
    {
-    "tongan": "Fufulu ho falá 'aki e vai māfaná.",
-    "english": "Wash your mat with warm water.",
-    "line": 42,
+    "tongan": "Fō 'aki ho 'ū kofú ha vai māfana mo ha koa.",
+    "english": "Wash your clothes with warm water and soap.",
+    "line": 36,
     "kind": "sentence",
     "at": [
-     15,
-     19
+     3,
+     7
     ]
    }
   ],
@@ -3719,19 +3665,9 @@
   ],
   "book-v0443": [
    {
-    "tongan": "Na'á ku sio ki ha fu'u vaka lahi.",
-    "english": "I saw a very big boat.",
-    "line": 77,
-    "kind": "sentence",
-    "at": [
-     18,
-     22
-    ]
-   },
-   {
-    "tongan": "Na'e fu'u lele lahi 'a e tangata mālohí.",
-    "english": "The strong man really ran too fast.",
-    "line": 95,
+    "tongan": "Na'e fu'u lele lahi 'a e tangata faka'ulí.",
+    "english": "The driver really drove too fast.",
+    "line": 93,
     "kind": "sentence",
     "at": [
      5,
@@ -3742,6 +3678,16 @@
     "tongan": "ha fu'u fale",
     "english": "a big house",
     "line": 51,
+    "kind": "phrase",
+    "at": [
+     3,
+     7
+    ]
+   },
+   {
+    "tongan": "ha fu'u me'a lahi",
+    "english": "a great big thing",
+    "line": 71,
     "kind": "phrase",
     "at": [
      3,
@@ -3765,7 +3711,7 @@
    {
     "tongan": "'Oku anga-lelei 'a e fānaú.",
     "english": "The children are well-behaved.",
-    "line": 167,
+    "line": 165,
     "kind": "sentence",
     "at": [
      5,
@@ -3777,7 +3723,7 @@
    {
     "tongan": "'Oku faingata'a 'a e akó.",
     "english": "The studying is difficult.",
-    "line": 190,
+    "line": 188,
     "kind": "sentence",
     "at": [
      5,
@@ -3789,7 +3735,7 @@
    {
     "tongan": "'Oku faingofua 'a e ngāué.",
     "english": "The work is easy.",
-    "line": 188,
+    "line": 186,
     "kind": "sentence",
     "at": [
      5,
@@ -3801,7 +3747,7 @@
    {
     "tongan": "Na'á ku fakatau mai ha sote kulokula.",
     "english": "I bought a red shirt.",
-    "line": 135,
+    "line": 133,
     "kind": "sentence",
     "at": [
      28,
@@ -3809,35 +3755,11 @@
     ]
    }
   ],
-  "book-v0460": [
+  "book-v0459": [
    {
-    "tongan": "'Oku loto lahi 'a Mele ké ne 'alu.",
-    "english": "Mele is eager to go.",
-    "line": 220,
-    "kind": "sentence",
-    "at": [
-     5,
-     14
-    ]
-   }
-  ],
-  "book-v0461": [
-   {
-    "tongan": "'Oku ou loto mamahi 'i he me'a ko iá.",
-    "english": "I am upset about that.",
-    "line": 212,
-    "kind": "sentence",
-    "at": [
-     8,
-     19
-    ]
-   }
-  ],
-  "book-v0462": [
-   {
-    "tongan": "Ko e tamasi'i loto to'a 'a Sēmisi.",
-    "english": "Sēmisi is a courageous boy.",
-    "line": 218,
+    "tongan": "Ko e tamasi'i loto kovi 'a Muli.",
+    "english": "Muli is a malicious boy.",
+    "line": 216,
     "kind": "sentence",
     "at": [
      14,
@@ -3845,15 +3767,27 @@
     ]
    }
   ],
-  "book-v0464": [
+  "book-v0461": [
    {
-    "tongan": "Ko e tangata sino-mālohi 'a Tēvita.",
-    "english": "Tēvita is a strong-bodied man.",
-    "line": 165,
+    "tongan": "'Oku ou loto mamahi 'i he me'a ko iá.",
+    "english": "I am upset about that.",
+    "line": 210,
     "kind": "sentence",
     "at": [
-     13,
-     24
+     8,
+     19
+    ]
+   }
+  ],
+  "book-v0464": [
+   {
+    "tongan": "ha tangata sino-mālohi",
+    "english": "a strong-bodied man",
+    "line": 163,
+    "kind": "phrase",
+    "at": [
+     11,
+     22
     ]
    }
   ],
@@ -3861,7 +3795,7 @@
    {
     "tongan": "e tupenu 'uli'ulí",
     "english": "the black lava-lava",
-    "line": 143,
+    "line": 141,
     "kind": "phrase",
     "at": [
      2,
@@ -3881,7 +3815,7 @@
     ]
    },
    {
-    "tongan": "Ko e fatongia 'o hai ke fakama'a 'a e 'apī?",
+    "tongan": "Ko e fatongia 'o hai ke fakama'a 'a e 'apí?",
     "english": "Whose responsibility is it to clean the yard?",
     "line": 110,
     "kind": "sentence",
@@ -4103,7 +4037,7 @@
     ]
    },
    {
-    "tongan": "Na'a mo e 'ahó ni 'oku kei puke pē 'a Tēvitá.",
+    "tongan": "Na'a mo e 'ahó ni 'oku kei puke pē 'a Tēvita.",
     "english": "Even today Tēvita is still sick.",
     "line": 163,
     "kind": "sentence",
@@ -4122,18 +4056,6 @@
     "at": [
      15,
      21
-    ]
-   }
-  ],
-  "book-v0493": [
-   {
-    "tongan": "Té u 'alu ki he māketi he Falaite ko'eni.",
-    "english": "I will go to the market this Friday.",
-    "line": 103,
-    "kind": "sentence",
-    "at": [
-     16,
-     22
     ]
    }
   ],
@@ -4171,7 +4093,7 @@
     ]
    },
    {
-    "tongan": "Tuku he funga katō!",
+    "tongan": "Tuku he funga kató!",
     "english": "Put it on top of the basket.",
     "line": 140,
     "kind": "sentence",
@@ -4225,7 +4147,7 @@
     ]
    },
    {
-    "tongan": "'i he loto katō",
+    "tongan": "'i he loto kató",
     "english": "inside the basket (Lit. \"at the interior basket\")",
     "line": 13,
     "kind": "phrase",
@@ -4317,7 +4239,7 @@
    {
     "tongan": "'Oku ngali totonu 'ene ma'u 'a e 'apí.",
     "english": "His getting the home seems right. (Lit. is apparently right his getting the home)",
-    "line": 173,
+    "line": 169,
     "kind": "sentence",
     "at": [
      5,
@@ -4327,7 +4249,7 @@
    {
     "tongan": "'Oku ngali fe'unga 'a e me'akaí.",
     "english": "The food looks like enough.",
-    "line": 175,
+    "line": 171,
     "kind": "sentence",
     "at": [
      5,
@@ -4339,7 +4261,7 @@
    {
     "tongan": "'Oku ngalingali sai ange 'a e fakakaukau ko iá.",
     "english": "That idea seems better.",
-    "line": 209,
+    "line": 205,
     "kind": "sentence",
     "at": [
      5,
@@ -4351,7 +4273,7 @@
    {
     "tongan": "Na'á ku ha'u au ki mu'a he onó.",
     "english": "I came before six o'clock.",
-    "line": 190,
+    "line": 196,
     "kind": "sentence",
     "at": [
      16,
@@ -4361,7 +4283,7 @@
    {
     "tongan": "Na'e 'alu atu ia ki mu'a 'ia Mele.",
     "english": "He went there before Mele.",
-    "line": 192,
+    "line": 198,
     "kind": "sentence",
     "at": [
      17,
@@ -4371,7 +4293,7 @@
    {
     "tongan": "Mou teuteu ki mu'a, na'a mou tōmui.",
     "english": "Get ready ahead of time, lest you be late.",
-    "line": 194,
+    "line": 200,
     "kind": "sentence",
     "at": [
      11,
@@ -4383,7 +4305,7 @@
    {
     "tongan": "Na'e toki ha'u 'a Siale ki mui 'ia 'Ana.",
     "english": "Siale came after 'Ana.",
-    "line": 202,
+    "line": 208,
     "kind": "sentence",
     "at": [
      24,
@@ -4393,7 +4315,7 @@
    {
     "tongan": "Na'á ku toki 'ilo ki mui kuo lavea 'a e tamasi'í.",
     "english": "I just found out afterward that the boy was hurt.",
-    "line": 204,
+    "line": 210,
     "kind": "sentence",
     "at": [
      18,
@@ -4413,8 +4335,8 @@
     ]
    },
    {
-    "tongan": "Talu mei he ta'u kuo 'osí 'oku ou kei mo'ui lelei pē.",
-    "english": "Since last year I am still quite healthy.",
+    "tongan": "Talu mei he ta'u kuo 'osí 'o a'u ki he taimí ni 'oku ou kei mo'ui lelei pē.",
+    "english": "I’ve been very healthy since last year.",
     "line": 63,
     "kind": "sentence",
     "at": [
@@ -4437,7 +4359,7 @@
    {
     "tongan": "'Oku 'i ai ha ngaahi me'a lahi 'e hoko 'amui.",
     "english": "There are many things that will happen in the future.",
-    "line": 212,
+    "line": 218,
     "kind": "sentence",
     "at": [
      39,
@@ -4447,7 +4369,7 @@
    {
     "tongan": "Tau toki 'ilo 'amui.",
     "english": "We will find out later on.",
-    "line": 214,
+    "line": 220,
     "kind": "sentence",
     "at": [
      14,
@@ -4507,7 +4429,7 @@
    {
     "tongan": "Tau tōmu'a tokanga'i 'a 'apí.",
     "english": "Before anything else, let's take care of home.",
-    "line": 224,
+    "line": 230,
     "kind": "sentence",
     "at": [
      4,
@@ -4753,7 +4675,7 @@
    {
     "tongan": "hotau kaungālotu",
     "english": "our fellow-worshipper(s) (inclusive)",
-    "line": 217,
+    "line": 215,
     "kind": "phrase",
     "at": [
      6,
@@ -4765,7 +4687,7 @@
    {
     "tongan": "hoku kaungāngāue",
     "english": "my fellow-worker(s)",
-    "line": 215,
+    "line": 213,
     "kind": "phrase",
     "at": [
      5,
@@ -4777,7 +4699,7 @@
    {
     "tongan": "Té ne mafua 'a e puhá?",
     "english": "Will he be able to carry the box?",
-    "line": 100,
+    "line": 98,
     "kind": "sentence",
     "at": [
      6,
@@ -4788,24 +4710,12 @@
   "book-v0599": [
    {
     "tongan": "Na'e mahae 'a e kofu 'o Sialé.",
-    "english": "Siale's garment was torn. (Something tore it, or it tore on its own.)",
-    "line": 116,
+    "english": "Siale's garment was torn.",
+    "line": 114,
     "kind": "sentence",
     "at": [
      5,
      10
-    ]
-   }
-  ],
-  "book-v0600": [
-   {
-    "tongan": "Na'á ke mahiki 'a e puha ko iá?",
-    "english": "Were you able to lift that box?",
-    "line": 98,
-    "kind": "sentence",
-    "at": [
-     8,
-     14
     ]
    }
   ],
@@ -4843,33 +4753,11 @@
     ]
    }
   ],
-  "book-v0636": [
-   {
-    "tongan": "Kapau té ke foki, té u fei'umu.",
-    "english": "If you return, I'll cook.",
-    "line": 12,
-    "kind": "sentence",
-    "at": [
-     23,
-     30
-    ]
-   },
-   {
-    "tongan": "Té u fei'umu 'o kapau té ke foki.",
-    "english": "I'll cook if you return.",
-    "line": 30,
-    "kind": "sentence",
-    "at": [
-     5,
-     12
-    ]
-   }
-  ],
   "book-v0637": [
    {
     "tongan": "'Oku totonu ke toutou ako'i kinautolu.",
     "english": "They need to be taught again and again.",
-    "line": 225,
+    "line": 223,
     "kind": "sentence",
     "at": [
      22,
@@ -4893,7 +4781,7 @@
    {
     "tongan": "Na'a nau tānaki 'a e pa'anga ma'a Tēvita.",
     "english": "They collected money for Tēvita.",
-    "line": 142,
+    "line": 146,
     "kind": "sentence",
     "at": [
      9,
@@ -4905,35 +4793,11 @@
    {
     "tongan": "'Oku lahi 'aupito 'a e fiekaiá 'i māmani, kae tautefito ki 'Eulopé.",
     "english": "There is great hunger in the world, particularly in Europe.",
-    "line": 343,
+    "line": 341,
     "kind": "sentence",
     "at": [
      34,
      40
-    ]
-   }
-  ],
-  "book-v0645": [
-   {
-    "tongan": "Kuó ne hela he lue holó.",
-    "english": "He is tired from walking around.",
-    "line": 128,
-    "kind": "sentence",
-    "at": [
-     7,
-     11
-    ]
-   }
-  ],
-  "book-v0646": [
-   {
-    "tongan": "Kuó ne hela he lue holó.",
-    "english": "He is tired from walking around.",
-    "line": 128,
-    "kind": "sentence",
-    "at": [
-     15,
-     18
     ]
    }
   ],
@@ -4949,9 +4813,31 @@
     ]
    }
   ],
+  "book-v0650": [
+   {
+    "tongan": "Fō 'aki ho 'ū kofú ha vai māfana mo ha koa.",
+    "english": "Wash your clothes with warm water and soap.",
+    "line": 36,
+    "kind": "sentence",
+    "at": [
+     26,
+     32
+    ]
+   },
+   {
+    "tongan": "Fō ho 'ū kofú 'aki ha vai māfana mo ha koa.",
+    "english": "Wash your clothes with warm water and soap.",
+    "line": 42,
+    "kind": "sentence",
+    "at": [
+     26,
+     32
+    ]
+   }
+  ],
   "book-v0651": [
    {
-    "tongan": "Ko e fatongia 'o hai ke fakama'a 'a e 'apī?",
+    "tongan": "Ko e fatongia 'o hai ke fakama'a 'a e 'apí?",
     "english": "Whose responsibility is it to clean the yard?",
     "line": 110,
     "kind": "sentence",
@@ -4965,23 +4851,11 @@
    {
     "tongan": "'Oku ngali fe'unga 'a e me'akaí.",
     "english": "The food looks like enough.",
-    "line": 175,
+    "line": 171,
     "kind": "sentence",
     "at": [
      11,
      18
-    ]
-   }
-  ],
-  "book-v0653": [
-   {
-    "tongan": "'Oku ta'e ngali 'a e fuhu 'a e lahí mo e si'í.",
-    "english": "It is not fitting for the big one to fight the little one.",
-    "line": 189,
-    "kind": "sentence",
-    "at": [
-     21,
-     25
     ]
    }
   ],
@@ -4999,16 +4873,6 @@
   ],
   "book-v0659": [
    {
-    "tongan": "'I he'ene fai 'a e ngāué, na'á ku mālōlō.",
-    "english": "When he did the work, I rested.",
-    "line": 48,
-    "kind": "sentence",
-    "at": [
-     34,
-     40
-    ]
-   },
-   {
     "tongan": "'I he 'osi 'enau ngāué, pea nau mālōlō.",
     "english": "When their work was finished, they rested.",
     "line": 132,
@@ -5019,13 +4883,13 @@
     ]
    },
    {
-    "tongan": "Ko e 'osi pē 'a e me'akaí, pea nau mālōlō.",
-    "english": "As soon as the food was finished, they rested.",
+    "tongan": "Ko e lava pē 'a e ngāué, pea mou mālōlō!",
+    "english": "When the work is done, you rest!",
     "line": 142,
     "kind": "sentence",
     "at": [
-     35,
-     41
+     33,
+     39
     ]
    }
   ],
@@ -5168,7 +5032,7 @@
   "cw-0005": [
    {
     "tongan": "'Oku ou kai.",
-    "english": "I eat. (Something I do regularly, not \"I am eating right now.\")",
+    "english": "I eat. (Here I am talking about a habit.)",
     "line": 22,
     "kind": "sentence",
     "at": [
@@ -5231,55 +5095,11 @@
     ]
    }
   ],
-  "cw-0015": [
-   {
-    "tongan": "Na'e 'ikai ke loko lelei 'emau ngāué.",
-    "english": "Our work was not too good.",
-    "line": 148,
-    "kind": "sentence",
-    "at": [
-     25,
-     30
-    ]
-   }
-  ],
-  "cw-0016": [
-   {
-    "tongan": "'Oku 'ikai ke loko lelei 'a e iká.",
-    "english": "The fish is not too good.",
-    "line": 144,
-    "kind": "sentence",
-    "at": [
-     14,
-     18
-    ]
-   },
-   {
-    "tongan": "'Oku 'ikai ke loko momoko.",
-    "english": "It is not too cold.",
-    "line": 146,
-    "kind": "sentence",
-    "at": [
-     14,
-     18
-    ]
-   },
-   {
-    "tongan": "Na'e 'ikai ke loko lelei 'emau ngāué.",
-    "english": "Our work was not too good.",
-    "line": 148,
-    "kind": "sentence",
-    "at": [
-     14,
-     18
-    ]
-   }
-  ],
   "cw-0017": [
    {
     "tongan": "'Oku 'ikai té u teitei ngāue.",
     "english": "I absolutely do not work.",
-    "line": 164,
+    "line": 146,
     "kind": "sentence",
     "at": [
      16,
@@ -5289,7 +5109,7 @@
    {
     "tongan": "Na'e 'ikai té u teitei kai.",
     "english": "I absolutely did not eat.",
-    "line": 166,
+    "line": 148,
     "kind": "sentence",
     "at": [
      16,
@@ -5311,7 +5131,7 @@
   ],
   "cw-0021": [
    {
-    "tongan": "Ko hai ho hingoā?",
+    "tongan": "Ko hai ho hingoá?",
     "english": "What is your name? (Lit. \"Who is your name?\")",
     "line": 192,
     "kind": "sentence",
@@ -5459,7 +5279,7 @@
    {
     "tongan": "'Oku fakalaka ai pē 'a Tonga ki mu'a.",
     "english": "Tonga is continuing to go forward.",
-    "line": 241,
+    "line": 239,
     "kind": "sentence",
     "at": [
      5,
@@ -5469,8 +5289,8 @@
   ],
   "cw-0044": [
    {
-    "tongan": "'Oku ou lolotonga lau ha tohi.",
-    "english": "I am currently reading a book.",
+    "tongan": "'Oku ou lolotonga ako 'a e lea faka-Tongá.",
+    "english": "I am currently learning Tongan.",
     "line": 93,
     "kind": "sentence",
     "at": [
@@ -5517,7 +5337,7 @@
    {
     "tongan": "Ko e kato ika eni ma'aku.",
     "english": "This basket of fish is for me.",
-    "line": 168,
+    "line": 172,
     "kind": "sentence",
     "at": [
      18,
@@ -5529,7 +5349,7 @@
    {
     "tongan": "'Oku langa 'a e falé mo'ou?",
     "english": "Is the house being built for you?",
-    "line": 125,
+    "line": 129,
     "kind": "sentence",
     "at": [
      21,
@@ -5538,6 +5358,16 @@
    }
   ],
   "cw-0055": [
+   {
+    "tongan": "'Oku 'ange'ange 'a e vela 'a Hawaií he vela 'a Ha'amoá.",
+    "english": "The heat of Hawaii is surpassed by that of Samoa. (Samoa is hotter.)",
+    "line": 279,
+    "kind": "sentence",
+    "at": [
+     5,
+     15
+    ]
+   },
    {
     "tongan": "'Oku 'ange'ange ho'o potó he'eku potó.",
     "english": "My skill surpasses yours. (Lit. Your skill is surpassed by my skill.)",
@@ -5561,21 +5391,23 @@
     ]
    }
   ],
+  "cw-0057": [
+   {
+    "tongan": "Na'e fuhu 'a Sione 'o hangē ha fu'u laione.",
+    "english": "John fought like a lion.",
+    "line": 256,
+    "kind": "sentence",
+    "at": [
+     36,
+     42
+    ]
+   }
+  ],
   "cw-0059": [
    {
     "tongan": "'Okú ne 'omai 'a e tohí.",
     "english": "He is bringing the book (to me/us). (Lit. \"He brings-hither the book\")",
     "line": 28,
-    "kind": "sentence",
-    "at": [
-     8,
-     13
-    ]
-   },
-   {
-    "tongan": "Na'á ku 'omai 'a e valá mei he falé.",
-    "english": "I brought the clothes from the house. (Lit. \"I brought-hither the clothes from the house\")",
-    "line": 148,
     "kind": "sentence",
     "at": [
      8,
@@ -5599,7 +5431,7 @@
    {
     "tongan": "ha me'a fakaekolo",
     "english": "a matter pertaining to one particular village, or to each individual village",
-    "line": 121,
+    "line": 123,
     "kind": "phrase",
     "at": [
      8,
@@ -5611,7 +5443,7 @@
    {
     "tongan": "ha me'a fakakolo",
     "english": "a village matter (relating to villages in general)",
-    "line": 119,
+    "line": 121,
     "kind": "phrase",
     "at": [
      8,
@@ -5623,7 +5455,7 @@
    {
     "tongan": "Na'á ne fakamohe 'ene tamasi'í.",
     "english": "She put her child to sleep.",
-    "line": 43,
+    "line": 45,
     "kind": "sentence",
     "at": [
      8,
@@ -5652,18 +5484,6 @@
     "at": [
      4,
      12
-    ]
-   }
-  ],
-  "cw-0094": [
-   {
-    "tongan": "Na'á ne vahe'i 'a e iká.",
-    "english": "She divided up the fish. (into portions, completely)",
-    "line": 164,
-    "kind": "sentence",
-    "at": [
-     8,
-     14
     ]
    }
   ],
@@ -5728,20 +5548,8 @@
   "cw-0102": [
    {
     "tongan": "Ko e fala ia 'amautolu.",
-    "english": "That mat is ours (exclusive).",
+    "english": "That mat is ours. (We made it. The listener is not included.)",
     "line": 45,
-    "kind": "sentence",
-    "at": [
-     13,
-     22
-    ]
-   }
-  ],
-  "cw-0104": [
-   {
-    "tongan": "Ko e me'a ia 'amoutolu.",
-    "english": "That thing is yours (plural).",
-    "line": 47,
     "kind": "sentence",
     "at": [
      13,
@@ -6007,7 +5815,7 @@
    {
     "tongan": "Tau tōmu'a tokanga'i 'a 'apí.",
     "english": "Before anything else, let's take care of home.",
-    "line": 224,
+    "line": 230,
     "kind": "sentence",
     "at": [
      11,
@@ -6183,7 +5991,7 @@
   ],
   "cw-0166": [
    {
-    "tongan": "'Oku 'iloa 'a Sēmisí.",
+    "tongan": "'Oku 'iloa 'a Sēmisi.",
     "english": "Sēmisi is well known. (Lit. \"Is known Sēmisi\")",
     "line": 94,
     "kind": "sentence",
@@ -6195,7 +6003,7 @@
   ],
   "cw-0171": [
    {
-    "tongan": "'Oku kumā'ia 'a e ngouē.",
+    "tongan": "'Oku kumā'ia 'a e ngoué.",
     "english": "The garden is infested with rats. (Lit. \"Is rat-abounding the garden\")",
     "line": 162,
     "kind": "sentence",
@@ -6233,7 +6041,7 @@
    {
     "tongan": "Kātaki'i 'eku tōmui, na'á ku mo'umohea.",
     "english": "Forgive my lateness, I overslept.",
-    "line": 179,
+    "line": 177,
     "kind": "sentence",
     "at": [
      0,
@@ -6245,7 +6053,7 @@
    {
     "tongan": "Ako ke maako.",
     "english": "To learn thoroughly. (Lit. \"Study so-as-to ma-study\")",
-    "line": 148,
+    "line": 146,
     "kind": "sentence",
     "at": [
      7,
@@ -6257,7 +6065,7 @@
    {
     "tongan": "Tu'u ke matu'u.",
     "english": "To stand firm.",
-    "line": 150,
+    "line": 148,
     "kind": "sentence",
     "at": [
      8,
@@ -6269,7 +6077,7 @@
    {
     "tongan": "Kuo mo'unofoa 'a e vaká 'i he motú.",
     "english": "The boat has stayed too long at the island.",
-    "line": 181,
+    "line": 179,
     "kind": "sentence",
     "at": [
      4,
@@ -6281,7 +6089,7 @@
    {
     "tongan": "Kuó ne mo'utu'ua 'i he māketí.",
     "english": "He has remained standing at the market for a long time.",
-    "line": 183,
+    "line": 181,
     "kind": "sentence",
     "at": [
      7,
@@ -6349,23 +6157,11 @@
     ]
    }
   ],
-  "cw-0280": [
-   {
-    "tongan": "'Oku totonu ke te tauhi 'ete ngāué.",
-    "english": "One should take care of one's work.",
-    "line": 51,
-    "kind": "sentence",
-    "at": [
-     24,
-     28
-    ]
-   }
-  ],
   "cw-0283": [
    {
     "tongan": "'Oku totonu ke tokanga ki hoto fāmilí.",
     "english": "One should care for one's family.",
-    "line": 53,
+    "line": 51,
     "kind": "sentence",
     "at": [
      26,
@@ -6443,6 +6239,18 @@
     ]
    }
   ],
+  "cw-0328": [
+   {
+    "tongan": "Na'e kāi kāi pea mākona, pea toe tangi.",
+    "english": "He ate and ate until he was full, then started crying again.",
+    "line": 277,
+    "kind": "sentence",
+    "at": [
+     17,
+     23
+    ]
+   }
+  ],
   "cw-0329": [
    {
     "tongan": "'Oku lelei ke fō leva 'a e valá.",
@@ -6469,11 +6277,23 @@
    {
     "tongan": "Na'a nau langa 'a e falé mo'onautolu.",
     "english": "They built the house for them.",
-    "line": 170,
+    "line": 174,
     "kind": "sentence",
     "at": [
      25,
      36
+    ]
+   }
+  ],
+  "cw-0353": [
+   {
+    "tongan": "'Oku 'aonga kiate kitautolu kotoa pē 'oku tau fie muimui ki he hala totonú.",
+    "english": "It is of value to all of us who want to follow the right path.",
+    "line": 133,
+    "kind": "sentence",
+    "at": [
+     50,
+     56
     ]
    }
   ],

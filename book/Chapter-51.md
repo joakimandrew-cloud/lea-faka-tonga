@@ -45,11 +45,9 @@ Just as the regular pronouns have possessive forms, the impersonal pronoun has i
 | *ha'ate* | 'e-class preposed indefinite | one's (indefinite, 'e-class) |
 | *hato* | ho-class preposed indefinite | one's (indefinite, ho-class) |
 
-The class distinction works the same way as with all other possessive pronouns. As a rule, use *'ete* for things you act upon or control ('e-class), and *hoto* for things that belong to you by nature or shelter you (ho-class):
+The class distinction works the same way as with all other possessive pronouns. As a rule, use *'ete* for things you act upon or control ('e-class), as in *'ete ngāué* (one's work), and *hoto* for things that belong to you by nature or shelter you (ho-class):
 
 ::: {.examples}
-*'Oku totonu ke te tauhi 'ete ngāué.* One should take care of one's work.
-
 *'Oku totonu ke tokanga ki hoto fāmilí.* One should care for one's family.
 :::
 
@@ -64,10 +62,10 @@ Tongan speakers sometimes use the inclusive dual (*ta*, "you and I") where you m
 This applies to the possessive and "for" forms as well as to the plain pronouns. The effect is to make a general statement feel like a conversation between two people.
 
 ::: {.examples}
-*Ke ta feinga ke fai 'a e ngāué.* That we strive to do the work. (Said to a group, but using the dual to make it personal.)
+*Tokaange ha fu'u ngāue 'oku tuku mai ke ta fai.* Undoubtedly there is some great work that will be given to us two to do.
 :::
 
-Where the plural *tau* would be factually accurate, the dual *ta* draws the listener in as though the speaker is talking to each person individually.
+Here *ke ta fai* includes the speaker and one listener. In a speech to a group, the same dual form can make each person feel individually addressed.
 
 ---
 
@@ -132,10 +130,10 @@ The first *mou* functions as "who" (you who have just arrived). The second *mou*
 This works with all persons. The pronoun in the relative clause matches the person it refers back to:
 
 ::: {.examples}
-*'Oku 'aonga kiate kitautolu kotoa pē 'oku tau fie 'alu 'i he hala totonú.* It is of value to all of us who want to walk the right path.
+*'Oku 'aonga kiate kitautolu kotoa pē 'oku tau fie muimui ki he hala totonú.* It is of value to all of us who want to follow the right path.
 :::
 
-Here *tau* (we, inclusive) is used in a relative sense: "all of us who want to walk."
+Here *tau* (we, inclusive) is used in a relative sense: "all of us who want to follow the right path."
 
 ---
 
@@ -146,10 +144,10 @@ In certain types of clauses, *te* and *'e* sometimes do not indicate the future 
 This happens specifically in adjectival clauses (clauses that describe a noun), most commonly when the noun being described is indefinite:
 
 ::: {.examples}
-*'Oku 'ikai ha tamasi'i ako heni té ne ta'e 'ofa ki homou fonuá.* There is not a school child here who does not love your country.
+*'Oku 'ikai ha tamasi'i ako heni té ne ta'e 'ilo 'a e faka'ofo'ofa 'o homou fonuá.* There is no schoolchild here who does not know the beauty of your country.
 :::
 
-The main clause uses *'oku* (present tense). The relative clause uses *té ne*, but this does not mean "who will not love" (future). It means "who does not love" (present), matching the main clause.
+The main clause uses *'oku* (present tense). The relative clause uses *té ne*, but the meaning is “who does not know” in the present. The tense comes from the main clause.
 
 ::: {.examples}
 *Na'e 'ikai ha'ane lea 'e fai.* He did not say a word. (Lit. There was not a word of his to say.)
@@ -233,10 +231,10 @@ This is a subtle distinction. *Ne* is sometimes used in place of *na'a* or *na'e
 Select the most appropriate pronoun form for each blank.
 
 1. *'Oku 'ikai totonu ke ___ siokita.* (*te* / *ou* / *tau*) (One should not be selfish.)
-2. *___ 'alu mu'a 'o sio?* (*Kau* / *Ku* / *Ka u*)
+2. *___ 'alu mu'a?* (*Kau* / *Ku* / *Ka u*)
 3. *Na'á ___ nofo mo ia.* (I stayed with him.) (*ku* / *ma* / *ta*)
 4. *Té ___ haka mo ia?* (Will you dance with her?) (*ke* / *mo* / *mou*)
-5. *'Oku totonu ke te tauhi ___ ngāué.* (*'ete* / *'eku* / *hoto*) (One should take care of one's work.)
+5. *'Oku mahu'inga 'a ___ ngāué.* (*'ete* / *'eku* / *hoto*) (One's work is important.)
 
 #### Exercise 4: Transform these sentences
 

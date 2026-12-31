@@ -12,9 +12,9 @@
 import PickerCore from './PickerCore'
 
 const OPTIONS = [
-  { id: 'present', label: 'ʻoku ʻikai totonu ke',     detail: 'should not (present)' },
-  { id: 'past',    label: 'naʻe ʻikai totonu ke',     detail: 'should not have (past)' },
-  { id: 'oua',     label: 'ʻoku totonu ke ʻoua naʻa', detail: "shouldn't (emphatic)" },
+  { id: 'present', fill: 'ʻOku ʻikai totonu ke', label: 'ʻoku ʻikai totonu ke',     detail: 'should not (present)' },
+  { id: 'past',    fill: 'Naʻe ʻikai totonu ke', label: 'naʻe ʻikai totonu ke',     detail: 'should not have (past)' },
+  { id: 'oua',     fill: 'ʻOku totonu ke ʻoua naʻa', label: 'ʻoku totonu ke ʻoua naʻa', detail: "shouldn't (emphatic)" },
 ]
 
 const PROMPTS = [
@@ -24,8 +24,8 @@ const PROMPTS = [
   { tongan: '___ ke mohe.',         english: 'You should not sleep.',            answer: 'present', why: 'Plain "should not": ʻOku ʻikai totonu ke ke mohe (from the all-patterns table).' },
   { tongan: '___ ʻi heni ʻa Pita.', english: 'Pita should not have been here.',  answer: 'past',    why: 'Past "should have" takes naʻe, like all negatives, Naʻe ʻikai totonu ke ʻi heni ʻa Pita.' },
   { tongan: '___ ʻi heni ʻa Tēvita.', english: 'Tēvita should not have been here.', answer: 'past', why: 'Past negative obligation with a noun subject, Naʻe ʻikai totonu ke ʻi heni ʻa Tēvita.' },
-  { tongan: 'ʻOku totonu ke ___ ke ʻita.',     english: "You shouldn't be angry.",  answer: 'oua', why: 'Emphatic prohibition: ʻoua naʻa is embedded in the ke clause, ʻOku totonu ke ʻoua naʻá ke ʻita.' },
-  { tongan: 'ʻOku totonu ke ___ haʻu ʻa Mele.', english: 'Mele should not come.',    answer: 'oua', why: 'Emphatic "should not" with a noun subject, ʻOku totonu ke ʻoua naʻa haʻu ʻa Mele.' },
+  { tongan: '___ ke ʻita.',     english: "You shouldn't be angry.",  answer: 'oua', fills: { oua: 'ʻOku totonu ke ʻoua naʻá' }, why: 'Emphatic prohibition: ʻoua naʻa is embedded in the ke clause, ʻOku totonu ke ʻoua naʻá ke ʻita.' },
+  { tongan: '___ haʻu ʻa Mele.', english: 'Mele should not come.',    answer: 'oua', why: 'Emphatic "should not" with a noun subject, ʻOku totonu ke ʻoua naʻa haʻu ʻa Mele.' },
 ]
 
 export default function NegativeObligationCore() {

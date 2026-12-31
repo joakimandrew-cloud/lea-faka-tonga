@@ -27,10 +27,10 @@ The word *lele* means "run." In these sentences, *ko hai* is the unknown subject
 When the question uses a transitive verb with a direct object, the third-person pronoun *ne* does appear after the tense marker:
 
 ::: {.examples}
-*Ko hai té ne tauhi 'a e fānau?* Who will take care of the children?
+*Ko hai té ne tauhi 'a e fānaú?* Who will take care of the children?
 :::
 
-The word *tauhi* means "care for" or "look after," and *fānau* means "children." The full transitive pattern is covered in Lesson 19: Transitive Word Order. The *'a* before *e fānau* is the focus marker, which here marks the object of *tauhi*; it also stands before the noun after *ko fē* below. Lesson 15 introduces it, and Lessons 16 and 19 cover these two uses.
+The word *tauhi* means "care for" or "look after," and *fānau* means "children." The full transitive pattern is covered in Lesson 19: Transitive Word Order. The *'a* before *e fānaú* is the focus marker, which here marks the object of *tauhi*; it also stands before the noun after *ko fē* below. Lesson 15 introduces it, and Lessons 16 and 19 cover these two uses.
 
 By contrast, *tokoni* takes a *ki* phrase for the person receiving the help, so the tense marker stands alone:
 
@@ -172,7 +172,7 @@ The full form of this question is *ko e hā 'a e 'uhinga ... ai* (what is the re
 
 a. *Ko fē 'a e vaka?*
 b. *Ko e hā na'e 'ita ai?*
-c. *Ko hai té ne tauhi 'a e fānau?*
+c. *Ko hai té ne tauhi 'a e fānaú?*
 d. *Ko e hā 'a e me'a 'okú ke fiema'u?*
 e. *Ko hai 'e lele?*
 

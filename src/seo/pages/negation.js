@@ -8,7 +8,7 @@
 // NOT A COPY OF LESSON 9. /lessons/9 publishes the core pattern, so this page
 // has to earn its own URL rather than compete with it. It does that by
 // covering negation wherever the course teaches it: lesson 9 ('ikai te and
-// 'ikai ke, the marker shift, loko and teitei), lesson 15 (negating a sentence
+// 'ikai ke, the marker shift, teitei), lesson 15 (negating a sentence
 // whose subject is a name), lesson 12 (negating a sentence that has no verb),
 // lesson 29 (there is no such thing as "to have", so the negative runs through
 // the existential), lesson 43 (the ta'e- prefix and the double negative). No
@@ -97,7 +97,7 @@ export default {
       items: [
         { ton: '\'Oku \'ikai té ne hela\'ia.', en: 'He is not tired.' },
         { ton: '\'Oku \'ikai te nau \'ita.', en: 'They are not angry.' },
-        { ton: '\'Oku \'ikai té ne ngāue mālohi.', en: 'He does not work hard.' },
+        { ton: '\'Ikai, \'oku \'ikai té u poto lelei.', en: 'No, I am not really good at it.' },
       ],
     },
 
@@ -239,28 +239,18 @@ export default {
       ],
     },
 
-    { k: 'h2', text: 'Not too, and not at all' },
+    { k: 'h2', text: 'Strengthening a negative' },
     {
       k: 'p',
       text:
-        'Two words tune the strength of a negative. *Loko* weakens it to "not too" or "not ' +
-        'particularly", and it sits after *ke*. *Teitei* strengthens it to "at all" or ' +
-        '"certainly not", and it sits after the pronoun.',
+        'In the following examples *teitei* comes after the pronoun. It strengthens the negative to “at all” or “certainly not”.',
     },
     {
       k: 'ex',
       items: [
-        { ton: '\'Oku \'ikai ke loko lelei \'a e iká.', en: 'The fish is not too good.' },
-        { ton: '\'Oku \'ikai ke loko momoko.', en: 'It is not too cold.' },
         { ton: '\'E \'ikai té u teitei \'alu.', en: 'I am certainly not going.' },
         { ton: 'Na\'e \'ikai té u teitei kai.', en: 'I absolutely did not eat.' },
       ],
-    },
-    {
-      k: 'p',
-      text:
-        'Neither word appears outside a negative in this sense: *loko* follows a negative and ' +
-        '*teitei* sits inside one.',
     },
 
     { k: 'h2', text: 'The other negative: taʻe-' },

@@ -61,12 +61,12 @@ These forms refer to what is near the speaker or in the speaker's current focus.
 
 #### Near you: *na*, *ena*, *hena*, *pehena*
 
-These forms refer to what is near the listener, or to what the listener is looking at. *Na* is also an enclitic: *fále* becomes *falé na*.
+These forms refer to what is near the listener, or to what the listener is looking at. *Na* is also an enclitic: *fále* becomes *falé na*. Compare *ho nimá na* (That hand of yours.) with the sentence about clothes below, where the possessive stands on its own.
 
 ::: {.examples}
-*Ko ho valá na 'oku lelei 'aupito.* Those clothes of yours are very nice.
+*Ko ho'o valá 'oku faka'ofo'ofa 'aupito.* Your clothes are very beautiful.
 
-*Ko ho'o kató ena 'i he lokí.* There (near you) is your basket in the room.
+*Ko ho'o tohí ena 'oku lī 'i he lalo mohengá.* There (near you) is your book lying under the bed.
 :::
 
 #### Pointing: *ē*, *hē*, *pehē*
@@ -97,10 +97,10 @@ When *ko ia* begins a sentence followed by a pause, it means "therefore" or "tha
 
 ### *Ko'eni* with days of the week
 
-After a noun, *ko'eni* means "this." With days of the week, it means "this" day of the current week.
+After a noun, *ko'eni* means “this.” With a day of the week, it points to that day in the current week. For example, *he Falaite ko'eni* means “this Friday.” Compare *kaha'ú* (“next”) in the sentence below.
 
 ::: {.examples}
-*Té u 'alu ki he māketi he Falaite ko'eni.* I will go to the market this Friday. (*māketi* = market)
+*Té u 'alu he Mōnite kaha'ú.* I will go next Monday.
 :::
 
 | Tongan | English |
@@ -140,7 +140,7 @@ The manner demonstrative *pehē* also functions as an adjective meaning "of this
 ::: {.examples}
 *Ha me'a pehē.* A thing like that. / Such a thing.
 
-*Fai pehē.* Do it like that.
+*'Oku ngali mo koe ke ke fai pehē.* It is fitting for you to do it that way.
 
 *'Oua té ke fai peheni.* Do not do it like this.
 :::
@@ -160,7 +160,7 @@ The expression *na'a mo* before a pronoun or name (or *na'a mo e* before a commo
 
 *Na'a mo Mele, na'e 'ikai fie ha'u.* Even Mele did not want to come. (Lesson 9 taught *'ikai ke* before a verb. The *ke* is sometimes left out, as here. Keeping it is right too.)
 
-*Na'a mo e 'ahó ni 'oku kei puke pē 'a Tēvitá.* Even today Tēvita is still sick.
+*Na'a mo e 'ahó ni 'oku kei puke pē 'a Tēvita.* Even today Tēvita is still sick.
 :::
 
 #### *Kae 'uma'ā*: and also, not to mention
@@ -219,7 +219,7 @@ The expression *na'a mo* before a pronoun or name (or *na'a mo e* before a commo
 3. Even he cannot.
 4. That is the island I came from.
 5. Pay attention (you all) to the children and also to the elders. (Use the Lesson 20 word for children.)
-6. Do it like that.
+6. It is fitting for you to do it that way.
 7. That being so, she just stayed at home.
 8. I will go to the market this Wednesday.
 
@@ -241,7 +241,7 @@ Choose from: *ni*, *na*, *eni*, *ena*, *ē*, *ia*, *heni*, *pehē*
 
 1. *'I he 'ahó \_\_\_\_\_ 'oku ou ngāue.* (this day = today)
 2. *Ko \_\_\_\_\_!* (There it is, pointing)
-3. *Fai \_\_\_\_\_.* (Do it like that.)
+3. *'Oku ngali mo koe ke ke fai \_\_\_\_\_.* (It is fitting for you to do it that way.)
 4. *Ko \_\_\_\_\_ pē.* (That is all.)
 5. *Nofo \_\_\_\_\_.* (Stay here.)
 6. *Ko ho'o kató \_\_\_\_\_ 'i he lokí.* (There is your basket, near you, in the room.)
@@ -276,7 +276,7 @@ Choose from: *ni*, *na*, *eni*, *ena*, *ē*, *ia*, *heni*, *pehē*
 3. *Na'a mo ia, he 'ikai té ne lava.*
 4. *Ko e motu ia na'á ku ha'u mei aí.*
 5. *Mou tokanga ki he tamaikí, kae 'uma'ā 'a e kau mātu'á.*
-6. *Fai pehē.*
+6. *'Oku ngali mo koe ke ke fai pehē.*
 7. *Ko ia, na'á ne nofo pē 'i 'api.*
 8. *Té u 'alu ki he māketi he Pulelulu ko'eni.*
 

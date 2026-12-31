@@ -20,13 +20,13 @@ const OPTIONS = [
 ]
 
 const PROMPTS = [
-  { tongan: '___ u ʻalu.',                                           english: 'I will go.',                                         answer: 'future',     why: 'te at the start of the sentence + pronoun u + verb = future tense. The Lesson 2 pattern.' },
-  { tongan: 'ʻOku ʻikai ___ u kai.',                                 english: 'I am not eating.',                                   answer: 'neg',        why: 'te right after ʻikai is the negation connector. ʻikai te + pronoun is the standard negative skeleton.' },
-  { tongan: 'ʻOku ʻikai totonu ke ___ tokanga pē kiate kita.',       english: 'One should not attend only to oneself.',             answer: 'impersonal', why: 'te here is the impersonal pronoun "one": not the future TM and not the negation connector. Paired with kita (postposed "oneself").' },
-  { tongan: '___ ke ako.',                                           english: 'You will study.',                                    answer: 'future',     why: 'Sentence-initial té + pronoun ke = future tense.' },
-  { tongan: 'ʻE ʻikai ___ nau haʻu.',                                english: 'They will not come.',                                answer: 'neg',        why: 'te after ʻikai → negation connector. (The future-negative also embeds te here.)' },
-  { tongan: 'ʻOkú te fie ʻalu ka ʻoku ʻikai ___ lava.',              english: 'One wants to go but one cannot.',                    answer: 'impersonal', why: 'Both te tokens here are the impersonal pronoun. Notice the overall meaning is general (about anyone), not future-specific.' },
-  { tongan: '___ tau hiva.',                                         english: 'We will sing.',                                      answer: 'future',     why: 'Sentence-initial té + pronoun tau (we incl.) = future.' },
+  { tongan: 'Té u ʻalu.', focusWord: 0,                                           english: 'I will go.',                                         answer: 'future',     why: 'te at the start of the sentence + pronoun u + verb = future tense. The Lesson 2 pattern.' },
+  { tongan: 'ʻOku ʻikai té u fiefia.', focusWord: 2,                                 english: 'I am not happy.',                                   answer: 'neg',        why: 'te right after ʻikai is the negation connector. ʻikai te + pronoun is the standard negative skeleton.' },
+  { tongan: 'ʻOku ʻikai totonu ke te tokanga pē kiate kita.', focusWord: 4,       english: 'One should not attend only to oneself.',             answer: 'impersonal', why: 'te here is the impersonal pronoun "one": not the future TM and not the negation connector. Paired with kita (postposed "oneself").' },
+  { tongan: 'Té ke ʻalu.', focusWord: 0,                                           english: 'You will go.',                                    answer: 'future',     why: 'Sentence-initial té + pronoun ke = future tense.' },
+  { tongan: 'ʻE ʻikai te nau haʻu ʻapongipongi.', focusWord: 2,                                english: 'They will not come tomorrow.',                                answer: 'neg',        why: 'te after ʻikai → negation connector. (The future-negative also embeds te here.)' },
+  { tongan: 'ʻOkú te fie ʻalu ka ʻoku ʻikai té te lava.', focusWord: 8,              english: 'One wants to go but one cannot.',                    answer: 'impersonal', why: 'The first and last te mean “one”. The middle té follows ʻikai and introduces the negative clause.' },
+  { tongan: 'Te tau hiva mo Mele ʻapō.', focusWord: 0,                                         english: 'We will sing with Mele tonight.',                                      answer: 'future',     why: 'Sentence-initial Te + pronoun tau (we incl.) = future.' },
 ]
 
 export default function TeDisambiguatorCore() {
@@ -34,7 +34,7 @@ export default function TeDisambiguatorCore() {
     <PickerCore
       options={OPTIONS}
       prompts={PROMPTS}
-      question="Which job is te doing here?"
+      question="Which job does the underlined word do here?"
       promptLabel="Sentence"
     />
   )

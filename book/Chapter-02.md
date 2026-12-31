@@ -14,17 +14,17 @@ So far, the only tense marker you have used is *na'a*, which marks the past tens
 *'Okú ke kai.* You eat.
 :::
 
-*'Oku* marks the present tense. Its meaning depends on the type of verb that follows it. With action verbs like *kai* (eat), *'alu* (go), or *mohe* (sleep), *'oku* carries a habitual sense: you do this regularly, not necessarily at this exact moment. With descriptive or feeling words (covered in Lesson 3: Descriptive Words), *'oku* describes a current state rather than a habit. The verbs in this lesson are all action verbs, so for now, read *'oku* as habitual.
+*'Oku* marks the present tense. With an action verb, it often describes a habit. Context matters. When someone says that a teacher goes to school, they might mean a regular trip or that the teacher is on the way now. With descriptive words, *'oku* can describe a present state. Lesson 3 introduces those words.
 
 ::: {.examples}
 *'Okú ke mohe.* You sleep. (You regularly sleep.)
 
-*'Oku ou kai.* I eat. (Something I do regularly, not "I am eating right now.")
+*'Oku ou kai.* I eat. (Here I am talking about a habit.)
 :::
 
 > *Note:* After *'oku*, the word for "I" is *ou*, and after *kuo* or *te* it is *u*; the section on the three forms for "I" below sets out all these forms.
 
-Tongan also has ways to say that an action is happening right now, in progress at this moment ("I am eating" rather than "I eat"), using an extra word before the verb. Those constructions are covered in a later lesson. For now, read *'oku* with an action verb as habitual, and focus on the building blocks of the simple pattern: tense marker + pronoun + verb.
+In these examples, practise the habitual reading. A later lesson shows how to make it clear that an action is in progress. The building blocks here are the tense marker, the pronoun and the verb.
 
 #### Future: *te*
 

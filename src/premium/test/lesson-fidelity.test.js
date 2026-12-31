@@ -208,8 +208,8 @@ test('all 52 lessons preserve production paragraph and example-pair structure', 
   assert.ok(lesson7.blocks.some(block => block.type === 'examples' && block.pairs.some(pair => pair.tongan?.includes("Té ke 'alu ki Vava'u?")) && block.pairs.some(pair => pair.tongan?.includes("'Io, té u 'alu ki ai."))), 'Lesson 7 adjacent question and answer stay distinct')
   assert.ok(lesson17.blocks.some(block => block.type === 'examples' && block.pairs.some(pair => pair.tongan?.includes("Ko ho'o huo?")) && block.pairs.some(pair => pair.tongan?.includes("Ko ho'o ako?"))), 'Lesson 17 adjacent examples stay distinct')
   assert.ok(lesson46.blocks.some(block => block.type === 'examples' && block.pairs.some(pair => !pair.english && pair.line?.includes('ki tahi') && pair.line.includes('ki he tahí'))), 'Lesson 46 lowercase annotation remains a Tongan-only line')
-  assert.equal(fallbackLines, 155, 'all 155 fallback example lines retain source Markdown')
-  assert.deepEqual(totals, { paragraphs: 1517, pairBlocks: 1, exampleBlocks: 703, translatedLines: 1086, tonganOnlyLines: 155 })
+  assert.equal(fallbackLines, 154, 'all 154 fallback example lines retain source Markdown')
+  assert.deepEqual(totals, { paragraphs: 1525, pairBlocks: 1, exampleBlocks: 704, translatedLines: 1084, tonganOnlyLines: 154 })
 })
 
 test('all 52 lessons retain the ordered reading text and structural data from the frozen oracle', () => {

@@ -23,7 +23,9 @@ The preposition *mo* goes directly before a person's name to show accompaniment.
 | *Na'á ku 'alu mo 'Ofa.* | I went with 'Ofa. |
 | *'Oku ou ako mo Seini.* | I study with Seini. |
 | *Na'a mau hiva mo Sione.* | We sang with Sione. |
-| *Té ke nofo mo 'Ana?* | Will you stay with 'Ana? |
+| *Té mo nofo mo 'Ana?* | Will you stay with 'Ana? |
+
+In the last question, the first *mo* is the pronoun “you two.” It counts the person you are asking and 'Ana together. The second *mo* means “with.” Speakers often count both people this way when they stay together.
 
 The verb *ako* *(to study, to learn)* is used here without an object, like *'alu* and *nofo*. It follows the same sentence pattern.
 
@@ -32,7 +34,7 @@ The verb *ako* *(to study, to learn)* is used here without an object, like *'alu
 The *mo* phrase fits naturally into longer sentences. In these sentences, time words still come last:
 
 ::: {.examples}
-*Na'á ku 'alu ki kolo mo Sione 'aneafi.* I went to town with Sione yesterday.
+*Na'á ma talanoa fakamātoato mo Sione 'anepō.* Sione and I had a serious talk last night. (*talanoa* = talk, *fakamātoato* = seriously, *'anepō* = last night. Here *ma* counts the speaker and Sione together.)
 
 *Te tau hiva mo Mele 'apō.* We will sing with Mele tonight.
 :::
@@ -107,10 +109,12 @@ Unlike the prepositions *ki*, *'i*, and *mei*, which change form before pronouns
 ::: {.examples}
 *Na'a mau 'alu ki kolo mo ia.* We went to town with him.
 
-*'Okú ne nofo mo au.* She lives with me.
+*'Okú ma nofo mo au.* She is staying with me.
 
 *Té ke ha'u mo kimautolu?* Will you come with us?
 :::
+
+In the second example, *ma* counts the speaker and the person staying with the speaker. The phrase *mo au* tells you who she is staying with.
 
 ---
 
@@ -184,7 +188,7 @@ The verb *lau* *(to read)* is new here.
 1. *Na'á ku 'alu ki kolo mo Mele.*
 2. *'Oku ou ako mo Tēvita.*
 3. *Na'a mau hiva mo 'Ofa 'anepō.*
-4. *Té ke nofo mo Seini?*
+4. *Té mo nofo mo Seini?*
 5. *Na'á ne ha'u mei Fisi* *(Fiji)* *mo Sione.*
 6. *Te tau 'alu ki tahi mo 'Ana 'apongipongi.*
 

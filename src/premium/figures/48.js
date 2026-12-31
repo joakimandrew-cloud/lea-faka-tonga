@@ -126,7 +126,7 @@ export const F48_3 = {
 export const RECALL = [
   null,
   null,
-  { to: 'ʻOku kumāʻia ʻa e ngouē.', en: 'The garden is infested with rats.' },
+  { to: 'ʻOku kumāʻia ʻa e ngoué.', en: 'The garden is infested with rats.' },
 ]
 
 export const FIGURES = [F48_1, F48_2, F48_3]

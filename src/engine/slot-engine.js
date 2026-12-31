@@ -349,6 +349,7 @@ function getVocabularyOptions(source, hasPronounDeps) {
 
 function evaluateSlotCondition(condition, filledSlots) {
   if (!condition) return true
+  if (condition.type === 'other_slot_empty') return !filledSlots[condition.slot]
   if (condition.type === 'verb_has_tag') {
     const verb = filledSlots.verb
     if (!verb || !verb.tags) return false
@@ -399,6 +400,14 @@ export function getAvailableSlots(patternId, filledSlots = {}) {
   })
 }
 
+// Lesson 27. The word for "than" follows the current comparison noun.
+export function lockedSlotValue(patternId, slot, filledSlots) {
+  if (patternId === 's36' && slot.id === 'prep' && filledSlots.comparison_np?.tags?.includes('proper')) {
+    return { ...slot.locked_value, tongan: 'ʻia' }
+  }
+  return slot.locked_value
+}
+
 /**
  * 2. Get vocabulary options for a specific slot, filtered by chapter and
  *    pronoun dependencies.
@@ -411,10 +420,31 @@ export function getOptionsForSlot(patternId, slotId, filledSlots = {}, maxChapte
   if (!slot) return []
 
   // Locked slots expose only the locked value
-  if (slot.locked) return slot.locked_value ? [slot.locked_value] : []
+  if (slot.locked) return slot.locked_value ? [lockedSlotValue(patternId, slot, filledSlots)] : []
 
   const hasDeps = !!pattern.pronoun_dependencies
   let options = getVocabularyOptions(slot.options_source, hasDeps)
+
+  // These templates model a single event. Keep yesterday with the past forms.
+  if (['s04', 's33'].includes(patternId)) {
+    if (slot.id === 'time' && normalize(filledSlots.tense_marker?.tongan || '') === 'kuo') {
+      options = options.filter(o => o.tongan !== 'ʻaneafi')
+    }
+    if (slot.id === 'tense_marker' && filledSlots.time?.tongan === 'ʻaneafi') {
+      options = options.filter(o => normalize(o.tongan) !== 'kuo')
+    }
+  }
+
+  // This pattern already supplies a directional. Lesson 28 and Churchward 27 §3(v–vi).
+  if (patternId === 's37' && slot.id === 'verb') {
+    options = options.filter(o => !["ha'u", 'ō mai'].includes(normalize(o.tongan)))
+    if (['mai', 'hake', 'hifo'].includes(filledSlots.directional?.tongan)) {
+      options = options.filter(o => normalize(o.tongan) !== "'ave")
+    }
+  }
+  if (patternId === 's37' && slot.id === 'directional' && normalize(filledSlots.verb?.tongan || '') === "'ave") {
+    options = options.filter(o => !['mai', 'hake', 'hifo'].includes(o.tongan))
+  }
 
   // Preposition slot: synthesise class-form variants (ki, kia, kiate, ki he, ...)
   // from grammar-graph so practice exposes every form the chapter teaches.
@@ -531,7 +561,7 @@ export function assembleSentence(patternId, filledSlots, isQuestionOverride) {
   const tonganParts = []
   const parts = []
   for (const slot of sortedSlots) {
-    const value = slot.locked ? slot.locked_value : filledSlots[slot.id]
+    const value = slot.locked ? lockedSlotValue(patternId, slot, filledSlots) : filledSlots[slot.id]
     if (!value) continue
     // For experiencer patterns, insert the verb-dependent preposition before prep_pronoun
     if (slot.id === 'prep_pronoun' && pattern.assembly_rules?.sentence_type === 'experiencer') {
@@ -681,13 +711,13 @@ export function slotsToSteps(patternId, filledSlots) {
 
     if (nodeId === '_MERGE') {
       if (steps.length > 0) {
-        const value = slot.locked ? slot.locked_value : filledSlots[slot.id]
+        const value = slot.locked ? lockedSlotValue(patternId, slot, filledSlots) : filledSlots[slot.id]
         if (value) steps[steps.length - 1].word.tongan += ' ' + value.tongan
       }
       continue
     }
 
-    const value = slot.locked ? slot.locked_value : filledSlots[slot.id]
+    const value = slot.locked ? lockedSlotValue(patternId, slot, filledSlots) : filledSlots[slot.id]
     if (!value) continue
 
     // A modal_frame slot's value decides which obligation head it is.

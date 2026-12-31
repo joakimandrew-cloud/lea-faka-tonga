@@ -9,13 +9,13 @@ This lesson introduces conjunctions that express conditions and timing: "if," "w
 The word *kapau* means "if." It introduces a condition: something that may or may not happen.
 
 ::: {.examples}
-*Kapau té ke foki, té u fei'umu.* If you return, I'll cook. (*fei'umu* = prepare food in an earth oven)
+*Kapau té ke foki, té u fei'umu.* If you return, I'll prepare food in an earth oven. (*fei'umu* = prepare food in an earth oven)
 :::
 
 The *kapau* clause states the condition, and it always has its own tense marker or *ko*. The second clause states the result. It normally has its own tense marker too, but it can be a command, and after *pea* it may drop the tense marker, as in Lesson 24. The condition can use any tense marker, depending on when the condition applies. Here it is the future:
 
 ::: {.examples}
-*Kapau té ke tokoni mai, 'e sai 'aupito 'a e ngāué.* If you help, the work will be very good.
+*Masi'i, kapau té ke tokoni mai, 'e faingofua 'aupito 'a e ngāue.* Man, if you help, the work will be very easy. (*Masi'i* = man, a form of address, *faingofua* = easy)
 :::
 
 *Kapau* is always followed by a tense marker (*'oku*, *te*, *na'a*, *na'e*, *kuo*, *'e*) or by *ko*. It never stands alone without one of these.
@@ -27,7 +27,7 @@ When the *kapau* clause comes first, the result clause may optionally begin with
 When the result comes first and the condition follows, *'o* is usually placed before *kapau*:
 
 ::: {.examples}
-*Té u fei'umu 'o kapau té ke foki.* I'll cook if you return.
+*Té u fei'umu 'o kapau té ke foki.* I'll prepare food in an earth oven if you return.
 :::
 
 This means the same thing as *Kapau té ke foki, té u fei'umu.* The only difference is clause order. When the "if" clause comes first, use *kapau* alone. When it comes second, *'o kapau* is usual, though bare *kapau* also occurs; *'o kapau* is also found in some other positions, such as after *ka* (but).
@@ -83,7 +83,7 @@ The *'osi* here is the same *'osi* (finished, completed) you know as an aspect m
 Another pattern for "when" uses *ko e* with *pē* (just, only) to express "as soon as":
 
 ::: {.examples}
-*Ko e ha'u pē 'a Mele, peá u 'ave leva 'ene kato.* As soon as Mele came, I carried her basket right away.
+*Ko e ha'u pē 'a Mele, peá u 'ave leva 'ene kató.* As soon as Mele came, I carried her basket right away.
 :::
 
 Both patterns often use *pea* to begin the main clause. The *'i he* pattern emphasizes a moment in time. The *ko e ... pē* pattern emphasizes immediacy.
@@ -97,9 +97,9 @@ Both patterns often use *pea* to begin the main clause. The *'i he* pattern emph
 The word *neongo* means "although," "even though," or "in spite of." When the *neongo* clause comes first, the second clause often begins with *ka* (but):
 
 ::: {.examples}
-*Neongo 'eku hela'ia, ka té u ngāue pē.* Although I am tired, I will work anyway.
+*Neongo 'eku hela'iá, ka té u ngāue pē.* Although I am tired, I will work anyway.
 
-*Neongo 'eku vaivai, ka té u feinga atu pē.* Even though I am weak, I will keep trying.
+*Neongo 'eku puké, ka té u 'alu pē.* Although I'm sick, I'll go anyway.
 :::
 
 The *ka* is optional but common. Without it, the sentence still works:
@@ -114,7 +114,7 @@ When *neongo* follows the main clause (as in the sentence below), it states the 
 *Té ke lava 'o tokoni lahi, neongo ho'o masivá.* You can help a lot, even though you are poor.
 :::
 
-> *Note:* After *neongo*, the possessive pronoun + verb pattern is common: *neongo 'eku hela'ia* (although my being-tired, i.e., although I am tired). This is the same verbal noun construction used with *'i he* above and throughout the possessive system.
+> *Note:* After *neongo*, the possessive pronoun + verb pattern is common: *neongo 'eku hela'iá* (although my being-tired, i.e., although I am tired). This is the same verbal noun construction used with *'i he* above and throughout the possessive system.
 
 ---
 
@@ -183,10 +183,10 @@ In its basic use, *kehe* simply means "different":
 The intransitive verb *faifai* *(by and by, as time went on)* is typically framed between two occurrences of *pea* (and/then):
 
 ::: {.examples}
-*Pea faifai pea hoko 'a e me'á.* And by and by the thing happened.
+*Pea faifaí, pea hoko 'a e me'á.* And by and by the thing happened.
 :::
 
-The pattern *pea faifai pea* + verb creates a narrative sense of gradual progression: "and as time passed, eventually..." This pairs naturally with the temporal conjunctions above: *lolotonga* marks simultaneous events, *kae'oua ke* marks the endpoint, and *faifai* marks a gradual unfolding.
+In this standalone example *pea faifaí, pea* + verb creates a narrative sense of gradual progression: "and as time passed, eventually..." This pairs naturally with the temporal conjunctions above: *lolotonga* marks simultaneous events, *kae'oua ke* marks the endpoint, and *faifai* marks a gradual unfolding.
 
 *Faifai* can also be turned into a verbal noun with *'i he*:
 
@@ -263,7 +263,7 @@ The pattern *pea faifai pea* + verb creates a narrative sense of gradual progres
 1. *Té ke ha'u.* / *Té u fiefia.* (*kapau*)
 2. *Na'á ku tohi.* / *Na'á ne hiva.* (*lolotonga*)
 3. *Té u nofo.* / *Nau foki mai.* (*kae'oua ke*)
-4. *'Eku hela'ia.* / *Té u 'alu pē.* (*neongo ... ka*)
+4. *'Eku hela'iá.* / *Té u 'alu pē.* (*neongo ... ka*)
 5. *'Osi 'emau ako.* / *Mau kai.* (*'i he ... pea*)
 
 #### Exercise 4: Fill in the blank with the correct conjunction
@@ -271,7 +271,7 @@ The pattern *pea faifai pea* + verb creates a narrative sense of gradual progres
 1. _____ *té ke ako, 'e sai ho'o ngāue.*
 2. *Té u nofo heni* _____ *ke nau foki mai.*
 3. *Na'á ku lau tohi* _____ *na'á ne mohe.* (I was reading while she was sleeping, both at the same time.)
-4. _____ *'eku hela'ia, ka té u tokoni atu pē.*
+4. _____ *'eku hela'iá, ka té u tokoni atu pē.*
 5. _____ *'osi 'ene hiva, peá ne kai.*
 
 #### Exercise 5: Rewrite each sentence, moving the "if" clause to the opposite position. Remember: *'o kapau* is usual when the condition follows the result, and *kapau* alone is used when it comes first
@@ -323,7 +323,7 @@ The pattern *pea faifai pea* + verb creates a narrative sense of gradual progres
 1. *Kapau té ke ha'u, té u fiefia.*
 2. *Na'á ku tohi lolotonga na'á ne hiva.*
 3. *Té u nofo kae'oua ke nau foki mai.*
-4. *Neongo 'eku hela'ia, ka té u 'alu pē.*
+4. *Neongo 'eku hela'iá, ka té u 'alu pē.*
 5. *'I he 'osi 'emau ako, pea mau kai.*
 
 #### Exercise 4

@@ -22,8 +22,8 @@ export const F30_1 = {
         cond: [face('té ke foki,', 'quiet', 'condition'), face('té ke foki.', 'quiet', 'condition')],
         res: [face('té u feiʻumu.', 'quiet', 'result'), face('Té u feiʻumu', 'quiet', 'result')],
       },
-      before: { say: 'Kapau té ke foki, té u feiʻumu.', en: "If you return, I'll cook." },
-      after: { say: 'Té u feiʻumu ʻo kapau té ke foki.', en: "I'll cook if you return." },
+      before: { say: 'Kapau té ke foki, té u feiʻumu.', en: "If you return, I'll prepare food in an earth oven." },
+      after: { say: 'Té u feiʻumu ʻo kapau té ke foki.', en: "I'll prepare food in an earth oven if you return." },
       states: [
         [['kapau', 0], ['cond', 0], ['res', 0]],
         [['res', 1], ['kapau', 0], ['cond', 1]],
@@ -35,7 +35,7 @@ export const F30_1 = {
         { kind: 'en' },
       ],
       alt: [
-        "*Kapau té ke foki, té u feiʻumu.* If you return, I'll cook. becomes *Té u feiʻumu ʻo kapau té ke foki.* I'll cook if you return.",
+        "*Kapau té ke foki, té u feiʻumu.* If you return, I'll prepare food in an earth oven. becomes *Té u feiʻumu ʻo kapau té ke foki.* I'll prepare food in an earth oven if you return.",
         'When the result comes first and the condition follows, *ʻo* is placed before *kapau*.',
       ],
     },
@@ -94,15 +94,15 @@ export const F30_3 = {
           row: [{ slot: true, form: face('ʻI he', 'quiet') }, face('ʻosi ʻenau hivá,', 'quiet'), face('pea nau mohe.', 'quiet')],
         },
         {
-          lane: 1, say: 'Ko e haʻu pē ʻa Mele, peá u ʻave leva ʻene kato.', en: 'As soon as Mele came, I carried her basket right away.',
-          row: [{ slot: true, form: face('Ko e', 'quiet') }, face('haʻu', 'quiet'), { ...face('pē', 'quiet'), ring: true }, face('ʻa Mele,', 'quiet'), face('peá u ʻave leva ʻene kato.', 'quiet')],
+          lane: 1, say: 'Ko e haʻu pē ʻa Mele, peá u ʻave leva ʻene kató.', en: 'As soon as Mele came, I carried her basket right away.',
+          row: [{ slot: true, form: face('Ko e', 'quiet') }, face('haʻu', 'quiet'), { ...face('pē', 'quiet'), ring: true }, face('ʻa Mele,', 'quiet'), face('peá u ʻave leva ʻene kató.', 'quiet')],
         },
       ],
     },
   ],
   alt: [
     'The *ʻi he* pattern emphasizes a moment in time. *ʻI he ʻosi ʻenau hivá, pea nau mohe.* When they finished singing, they slept.',
-    'The *ko e ... pē* pattern emphasizes immediacy. *Ko e haʻu pē ʻa Mele, peá u ʻave leva ʻene kato.* As soon as Mele came, I carried her basket right away.',
+    'The *ko e ... pē* pattern emphasizes immediacy. *Ko e haʻu pē ʻa Mele, peá u ʻave leva ʻene kató.* As soon as Mele came, I carried her basket right away.',
   ],
 }
 
@@ -122,8 +122,8 @@ export const F30_4 = {
       key: 'concession',
       cases: [
         {
-          lane: 0, say: 'Neongo ʻeku helaʻia, ka té u ngāue pē.', en: 'Although I am tired, I will work anyway.',
-          row: [{ slot: true, form: face('Neongo', 'quiet') }, { ...face('ʻeku helaʻia,', 'quiet'), ring: true, label: 'conceded fact' }, face('ka té u ngāue pē.', 'quiet')],
+          lane: 0, say: 'Neongo ʻeku helaʻiá, ka té u ngāue pē.', en: 'Although I am tired, I will work anyway.',
+          row: [{ slot: true, form: face('Neongo', 'quiet') }, { ...face('ʻeku helaʻiá,', 'quiet'), ring: true, label: 'conceded fact' }, face('ka té u ngāue pē.', 'quiet')],
         },
         {
           lane: 1, say: 'Naʻe faingataʻa ʻa e ngāué, kae kehe, naʻa nau lava ia.', en: 'The work was difficult, nevertheless, they accomplished it.',
@@ -133,7 +133,7 @@ export const F30_4 = {
     },
   ],
   alt: [
-    '*neongo* introduces the conceded fact. *Neongo ʻeku helaʻia, ka té u ngāue pē.* Although I am tired, I will work anyway.',
+    '*neongo* introduces the conceded fact. *Neongo ʻeku helaʻiá, ka té u ngāue pē.* Although I am tired, I will work anyway.',
     '*kae kehe* introduces the contrasting result. *Naʻe faingataʻa ʻa e ngāué, kae kehe, naʻa nau lava ia.* The work was difficult, nevertheless, they accomplished it.',
   ],
 }
@@ -142,12 +142,12 @@ export const F30_4 = {
 export const OPENING = {
   row: [face('Kapau', 'quiet', ''), face('té ke foki,', 'quiet', 'condition'), face('té u feiʻumu.', 'quiet', 'result')],
   say: 'Kapau té ke foki, té u feiʻumu.',
-  en: "If you return, I'll cook.",
+  en: "If you return, I'll prepare food in an earth oven.",
 }
 
 /** Recall cards, by key rule: book sentences only. */
 export const RECALL = [
-  { to: 'Té u feiʻumu ʻo kapau té ke foki.', en: "I'll cook if you return." },
+  { to: 'Té u feiʻumu ʻo kapau té ke foki.', en: "I'll prepare food in an earth oven if you return." },
   { to: 'ʻOkú ne hiva lolotonga ʻoku ou ngāue.', en: 'She sings while I work.' },
   { to: 'Té u ngāue heni kaeʻoua ke nau foki mai.', en: 'I will work here until they come back.' },
 ]

@@ -21,7 +21,7 @@ In Tongan, the standard position for an attributive adjective is after the noun.
 The noun comes first, the adjective follows. This is the opposite of English word order ("a big thing" vs. *ha me'a lahi*, literally "a thing big").
 
 ::: {.examples}
-*'Oku ou fiema'u ha kato lahi.* I want a big basket.
+*'Oku ou fiema'u ha vai māfana.* I want some warm water.
 
 *Na'á ku fakatau mai ha vaka fo'ou.* I bought a new boat.
 :::
@@ -73,8 +73,6 @@ When you want extra emphasis on size, you can use a preposed adjective and a pos
 *ha ki'i me'a si'i*. a little tiny thing
 
 *ha fu'u fale lahi*. a very big house
-
-*Na'á ku sio ki ha fu'u vaka lahi.* I saw a very big boat.
 :::
 
 The pattern is: article + preposed adjective + noun + postposed adjective. When the two adjectives mean much the same, this combination intensifies the description beyond what either adjective alone would convey.
@@ -92,7 +90,7 @@ The word *fu'u* has two uses beyond its role as a preposed adjective meaning "bi
 
 *fu'u lelei*. really good
 
-*Na'e fu'u lele lahi 'a e tangata mālohí.* The strong man really ran too fast.
+*Na'e fu'u lele lahi 'a e tangata faka'ulí.* The driver really drove too fast. (*tangata faka'ulí* = the driver)
 
 *'Oku fu'u hela'ia 'a Mele.* Mele is really tired.
 :::
@@ -106,7 +104,7 @@ The word *fu'u* has two uses beyond its role as a preposed adjective meaning "bi
 | *fu'u mei*<br><span class="translation">a breadfruit tree</span> | *fo'i mei*<br><span class="translation">a breadfruit</span> |
 
 ::: {.examples}
-*Na'e hinga 'a e fu'u niú he matangí.* The coconut palm fell in the wind. (*hinga* = fall over, said of a tree or a post)
+*Na'e holo 'a e fu'u niú he matangí.* The coconut palm fell in the wind. (*holo* = fall down)
 
 *'Oku ou fiema'u ha fo'i mango, kae 'ikai ko e fu'u mango.* I want a mango (fruit), not a mango tree.
 :::
@@ -162,7 +160,7 @@ Tongan builds compound adjectives by joining two words. Three patterns are commo
 | *anga-kovi* | behaviour-bad | ill-behaved |
 
 ::: {.examples}
-*Ko e tangata sino-mālohi 'a Tēvita.* Tēvita is a strong-bodied man.
+*ha tangata sino-mālohi*. a strong-bodied man
 
 *'Oku anga-lelei 'a e fānaú.* The children are well-behaved.
 :::
@@ -203,7 +201,7 @@ The noun *loto* (mind, heart, spirit) combines with adjectives to form compound 
 | *loto lelei* | mind-good | agreeable, willing |
 | *loto mamahi* | mind-painful | sad, upset |
 | *loto to'a* | mind-brave | courageous |
-| *loto lahi* | mind-big | brave, bold, eager |
+| *loto lahi* | mind-big | brave, bold |
 | *loto 'ofa* | mind-loving | affectionate, kind |
 | *loto kovi* | mind-bad | malicious, ill-disposed |
 | *loto fo'i* | mind-defeated | cowardly |
@@ -215,14 +213,14 @@ The noun *loto* (mind, heart, spirit) combines with adjectives to form compound 
 
 *'Oua té ke loto fo'i!* Do not be a coward.
 
-*Ko e tamasi'i loto to'a 'a Sēmisi.* Sēmisi is a courageous boy.
+*Ko e tamasi'i loto kovi 'a Muli.* Muli is a malicious boy.
 
-*'Oku loto lahi 'a Mele ké ne 'alu.* Mele is eager to go.
+*'Oku ou loto lahi ke u 'alu.* I'm anxious to go.
 :::
 
 *Ko iá* after a noun means "that" (the thing just mentioned); Lesson 39 covers it.
 
-These compounds follow all the standard patterns: they can appear after a noun (*ha tangata loto lahi* = a brave man), in the verb slot (*'oku ou loto mamahi* = I am upset), and with the full range of tense markers.
+Here the speaker wants very much to go. The words *ke u 'alu* tell us what the speaker wants to do. These compounds follow all the standard patterns: they can appear after a noun (*ha tangata loto lahi* = a brave man), in the verb slot (*'oku ou loto mamahi* = I am upset), and with the full range of tense markers.
 
 ---
 
@@ -255,7 +253,7 @@ These compounds follow all the standard patterns: they can appear after a noun (
 | *tu'utāmaki* | compound adjective | unfortunate |
 | *loto mamahi* | compound (*loto*) | sad, upset |
 | *loto to'a* | compound (*loto*) | courageous |
-| *loto lahi* | compound (*loto*) | brave, eager |
+| *loto lahi* | compound (*loto*) | brave, bold |
 | *loto 'ofa* | compound (*loto*) | affectionate, kind |
 | *loto kovi* | compound (*loto*) | malicious |
 | *loto fo'i* | compound (*loto*) | cowardly |

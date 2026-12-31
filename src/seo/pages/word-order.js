@@ -301,7 +301,7 @@ export default {
     {
       k: 'ex',
       items: [
-        { ton: '\'Oku lele ki fē \'a Mele?', en: 'Where is Mele running to?' },
+        { ton: 'Na\'e lele ki fē \'a Mele?', en: 'Where did Mele run to?' },
         { ton: 'Na\'e \'alu ki fē \'a Tēvita?', en: 'Where did Tēvita go?' },
       ],
     },
